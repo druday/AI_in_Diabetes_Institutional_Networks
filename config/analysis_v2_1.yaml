@@ -1,0 +1,1332 @@
+# Analysis protocol for the re-analysis on the codebook v2.1 domain labels (plan section 3, A1-A13).
+#
+# Written 27 Nov 2026 and committed before any result on the v2.1 labels existed (the whole-frame
+# run was still labeling). The plan requires the eligible papers, the paper-size adjustment and the
+# reference size distribution to be fixed before results are seen (A2, A6). Each item says whether
+# it is decided (by the plan, a TASKS decision or the senior author) or proposed (recommended here,
+# to be confirmed by Uday). A change after results are seen is logged as a deviation, with the
+# result under both versions.
+#
+# Status of the whole: every item first marked proposed was accepted as written by Uday (first
+# author) on 27 Nov 2026 ("ok, do it for me", answering the session's list of the eleven proposed
+# items, the 13 preprints included), after the interim and audited results; none was changed.
+# D8 decided the same day: first the unit-level permutation, then (deviation D8-1, 13:15 CST)
+# the paper-level reference as the main test (domain_mixing below).
+# The structural network steps (A3, A4, A7, A13), geography (A9) and funding (A10) wait on L3, L8
+# and L9 and are specified here only where they touch the domain-only steps.
+
+status: committed_before_results
+written_on: 2026-11-27
+decided_on: 2026-11-27
+decided_by: >-
+  Uday (first author), 27 Nov 2026: the proposed items, "ok, do it for me"; D8, the
+  permutation, "ok." Both answered the session's plain-language list of the items and of D8.
+
+labels:
+  # decided: one frozen protocol, the whole frame re-labeled; old and new labels never mixed
+  run: data/labels_v2/runs_v2_1/full/final_labels.parquet
+  protocol: config/protocol_v2_1.yaml
+  require_finished: true          # stop if any unit is unlabeled or awaiting adjudication
+  require_lock: true              # run manifest hashes equal the frozen protocol's lock
+  domains: [V01, V02, V03, V04, V05, V06, V07, V08, V09, V10, V11, V12, V13, V14, V15, V16,
+            V17, V18, V19, V20, V21, V22]
+  not_domains:                    # decided (A5): distinct states, none contributes a domain
+    unit_not_specified: V23
+    procedural: [UNRESOLVED, UNCLASSIFIED]
+  human_audit:
+    # decided (D4): the adjudicated label is provisional, then a targeted human audit; where the
+    # reviewer differs, the reviewer's label stands (plan L6). Drawn, rated and scored 27 Nov
+    # 2026 (outputs_v2/l6_audit/score/; 35 overrides).
+    # decided (Uday, 27 Nov 2026, as proposed): results computed before the audit are labeled interim and computed
+    # again with the audit's overrides; both are reported if any conclusion changes.
+    overrides: data/labels_v2/audit_v2_1/overrides.parquet
+    before_audit: interim
+
+cohort:
+  # decided in outline (D1, plan L1); the cohort table is built by l1_build_cohort.py
+  table: data/labels_v2/cohort.parquet
+  year: pubmed_dp_year            # affiliations.approximate_publication_date; cap 2025-12-31
+  max_year: 2025
+  errata: exclude_everywhere
+  preprints:
+    with_published_version: exclude_everywhere
+    without_published_version: publication_series_only   # decided (Uday, 27 Nov 2026, as proposed): includes the 13
+                                  # preprints whose journal version exists outside the cohort
+  meeting_abstracts:              # identified by PMID (none carries the Congress type)
+    pmids: [27885969, 27409075, 27294413, 27490260]
+    rule: publication_series_flagged_only
+  retracted: keep_flagged         # excluded in sensitivity s11
+  # Added 27 Nov 2026 after the code review of the cohort builder, before any v2.1 result
+  # (decided (Uday, 27 Nov 2026, as proposed)): rules the plan does not state.
+  retraction_notices: exclude_everywhere   # decided (Uday, 27 Nov 2026, as proposed): notices, not publications, like errata
+  doi_duplicates: keep_lower_pmid          # decided (Uday, 27 Nov 2026, as proposed): distinct PMIDs sharing a DOI are one publication
+  no_affiliation: exclude                  # decided (Uday, 27 Nov 2026, as proposed): the corpus is publications with affiliations, as submitted
+  # unit_table_member: the publication was in the population the frozen unit table was built
+  # over (the May cohort and the L1 additions); a member may have no units (only e-mail or
+  # punctuation in its affiliations) and then has n_units 0 and is never eligible for A5/A6
+  unparsed_dp:
+    # decided (Uday, 27 Nov 2026, as proposed): records the submitted date parser could not read ("2022 Winter") but whose DP text
+    # gives a year, and that pass the screening with affiliations: in the publication series with
+    # that year; outside the network series, because the frozen unit table was built without them
+    rule: publication_series_only
+    year_from: dp_text            # the first year the DP text gives ("1987-1988" is 1987)
+    min_year: 1988                # decided (Uday, 27 Nov 2026, as proposed): the study period starts in 1988, as submitted
+  preprint_screen:
+    # decided (plan L1): every candidate pair is checked by hand before the table is frozen; the
+    # builder first writes the candidates only, then builds the table with the hand check
+    hand_check: required
+  series:
+    publication: annual counts (A1, A2), geography counts (A9)
+    network: every other analysis (A3-A8, A13, the domain analyses)
+
+windows:
+  primary: [2016, 2025]           # decided (A1)
+  descriptive: [1988, 2015]       # decided: annual output only
+  check: [2019, 2025]             # decided: main results repeated
+  periods:                        # decided (A2, D6): five count-balanced periods
+    method: build_balanced_periods   # ai_diabetology.config; equal counts, dynamic program
+    n_bins: 5
+    series: network               # decided (Uday, 27 Nov 2026, as proposed)
+    recompute_after_cohort: true
+
+units:
+  # decided (Uday, 27 Nov 2026, as proposed): domains sit on units, so paper size is the number of distinct L2 units on a
+  # publication (unit_occurrences de-duplicated on pmid and unit); institutions (L3) are added to
+  # the A6 model when L3 exists
+  dedupe_on: [pmid, unit_id]
+  size_basis: distinct_units
+  large_record_basis: raw_strings # decided (Uday, 27 Nov 2026, as proposed): the submitted definition of "affiliations"
+
+interdisciplinarity:              # A5 per publication
+  span: distinct V01-V22 codes among a publication's units
+  outcomes:
+    primary: span_ge_3            # decided (A6 names three or more as the modeled outcome)
+    secondary: span_ge_2          # decided (A5 reports both)
+  eligible:
+    # decided (Uday, 27 Nov 2026, as proposed): publications in the network series with at least two distinct units (the only
+    # ones whose units can span two domains); coverage reported under the alternatives
+    rule: at_least_2_units
+    report_coverage_under: [at_least_1_domain_unit, at_least_2_domain_units, all]
+  state_shares: report V23 and procedural units separately, by year
+
+size_adjustment:                  # A6
+  strata: ["2", "3-4", "5-7", "8+"]   # decided
+  model:
+    outcome: span_ge_3
+    year: categorical             # decided (Uday, 27 Nov 2026, as proposed): annual estimates carry the trend claim
+    size: strata                  # decided (Uday, 27 Nov 2026, as proposed): the four strata as categories
+    institutions_term: after_L3   # decided in the plan; added when L3 exists (interim until then)
+    trend_test: linear year term in the same model with size strata   # decided (Uday, 27 Nov 2026, as proposed)
+    fit: sklearn LogisticRegression, no penalty (statsmodels not installed)
+  standardize_to: pooled 2016-2025 eligible papers' stratum distribution   # decided (Uday, 27 Nov 2026, as proposed)
+  # a paper with two units spans at most two domains, so stratum "2" has span >= 3 with
+  # probability 0 by construction: the model is fit on the other strata and stratum "2" enters the
+  # standardization with probability 0
+  structural_zero_stratum: "2"
+  levels_across_codebooks: not compared   # decided (A6)
+
+uncertainty:                      # A8
+  proportions: wilson_95          # decided (Uday, 27 Nov 2026, as proposed); a bootstrap 95% interval is reported beside it (plan A8)
+  standardized: bootstrap over publications, 1000 resamples, percentile 95%   # decided (Uday, 27 Nov 2026, as proposed)
+  bootstrap_seed: 20261210
+  growth: log-linear OLS on annual counts, t-based 95% CI   # as in plan_draft2_checks
+
+domain_mixing:                    # A5 pairs
+  descriptive: [pair counts by window, triple counts by window, partner profiles by domain]   # now
+  permutation:
+    status: decided
+    # D8, Uday 27 Nov 2026. First decided (11:25 CST): the unit-level permutation (unit_level
+    # below). Changed the same day (deviation D8-1, below) to the paper-level reference as the
+    # main test, with the unit-level result reported beside it.
+    primary: paper_level
+    paper_level:
+      # decided (Uday, 27 Nov 2026, 13:15 CST, "Paper-level shuffle"); specified by Claude before
+      # any paper-level result was computed
+      matrix: >-
+        binary publication x domain matrix per window: rows the eligible publications (network
+        series, at least two distinct units) carrying at least one V01-V22 domain, columns
+        V01-V22, a cell 1 when any of the publication's units carries the domain (V23 and the
+        procedural states kept out, as in the descriptive pair counts)
+      preserves: [row sums (each publication's span), column sums (each domain's number of publications)]
+      algorithm: >-
+        curveball (Strona et al. 2014, Nature Communications 5:4114): pick two rows at random
+        and trade a random subset of the domains they do not share, keeping each row's count;
+        samples matrices with fixed row and column sums uniformly
+      chain: one per window, from the observed matrix
+      burn_in_trades_per_row: 20    # 20 x n_rows trades before the first sample
+      thin_trades_per_row: 5        # 5 x n_rows trades between samples
+      n_permutations: 1000          # samples kept per window
+      seed: 20261212                # the window's stream: default_rng([seed, first_year, last_year])
+      stratify_by: window           # each count-balanced period, and the 2016-2025 pool
+      pooled_window: one_stratum    # the 2016-2025 pool is one stratum
+      statistics: >-
+        for each domain pair, the number of publications carrying both, as in the descriptive
+        pair counts; expected = the mean over the samples; observed/expected; the 2.5th and
+        97.5th sample percentiles (linear interpolation) as the band; the two-sided p of the
+        unit-level reference; the hub statistics against the same samples, with a statistic the
+        margins fix (a domain's number of publications) flagged constant
+      mixing_check: >-
+        reported, not a gate: for pairs expected on at least 10 publications, the expected counts
+        from the first and second halves of the samples, and the largest relative difference
+    unit_level:
+      # decided first (Uday, 27 Nov 2026, 11:25 CST); since D8-1 a secondary reference, reported
+      # beside the paper-level one: the domain labels shuffled among the units of the eligible
+      # papers, keeping every paper's set of unit slots (its size) and each domain's overall
+      # frequency in the window; the same statistics
+      role: secondary
+      unit: unit occurrence on an eligible paper (V01-V22 only; V23 and procedural states kept out)
+      stratify_by: window
+      pooled_window: one_stratum
+      n_permutations: 1000
+      seed: 20261211
+    within_between_institutions_reference: >-
+      specified 27 Nov 2026, built with the final stage after L3: the same curveball on rows that
+      are institution blocks (the distinct domains of one institution's units on one
+      publication), keeping each block's span and each domain's number of blocks, per window;
+      pairs inside a block are within-institution pairs, pairs between two blocks of one
+      publication are across-institution pairs; each observed/expected as above
+    deviation_d8_1: >-
+      27 Nov 2026. The adversarial review of the D8 code ran the unit-level reference on the
+      audited labels in a scratch dry run (the only mixing result seen): same-domain units
+      cluster on papers (27.5% of within-paper unit pairs share a domain, 7.0% after a shuffle;
+      mean span 2.83 observed, 3.77 after a shuffle), so 212 of 231 pooled pairs fell below the
+      band, and a domain's observed/expected tracked its own clustering (r = 0.90), not its
+      attraction to other domains. The reference was changed because it measured the wrong
+      quantity, not because of the direction of any result. Explained to Uday in plain terms;
+      he chose the paper-level reference ("Paper-level shuffle (Recommended)"). No paper-level
+      result existed when this was written; both references are reported.
+  within_between_institutions: after_L3
+  hub_test: after_D8
+
+groups:                           # A-H analysis groups (codebook_v2_draft.md section 5), by code
+  A: [V01, V02, V03]
+  B: [V04, V05, V06, V07]
+  C: [V08, V09, V10, V11, V12]
+  D: [V13, V14, V15, V16, V17]
+  E: [V18, V19]
+  F: [V20]
+  G: [V21]
+  H: [V22]
+
+sensitivity:                      # A11: decided list; those runnable on domain labels and L1 now
+  s01_2019_2025: main_text
+  s02_large_records_excluded:     # main text; raw-string basis, PMIDs listed here (decided (Uday, 27 Nov 2026, as proposed))
+    threshold: 50
+    pmids_other_than_meeting_abstracts: [37042071, 38839884, 32920811, 39030266, 40307701]
+  s04_v23_and_unclassified_excluded:
+    # main text; decided (Uday, 27 Nov 2026, as proposed): V23, UNRESOLVED and UNCLASSIFIED units dropped before counting units,
+    # so size and eligibility are recomputed on the remaining units
+    recompute_size: true
+  s09_eight_groups: supplement    # span counted on groups A-H instead of codes
+  s10_merged_specialties:         # supplement; V04, V06 and V07 merged (as Supplementary Table S11)
+    merge: [V04, V06, V07]
+  s11_retracted_excluded: supplement
+  deferred: [s03_parent_rollup, s05_healthcare_v23, s06_registry_matched, s07_string_network,
+             s08_v1_crosswalk, s12_corresponding_author]   # need L3, L8 or a v2.1 crosswalk
+  material_change:
+    # decided (Uday, 27 Nov 2026, as proposed): a change in the direction of a trend or difference, or in whether its 95% CI
+    # excludes no change, is material and reported in the main text
+    rule: direction_or_ci_excludes_null
+    # refined 27 Nov 2026, before any v2.1 result (decided (Uday, 27 Nov 2026, as proposed)): a change of sign counts only when at
+    # least one of the two 95% CIs excludes no change; an estimate that cannot be made in either
+    # run is reported as not estimable, not as a change
+    sign_change_needs_a_ci_excluding_null: true
+
+outputs:
+  dir: outputs_v2/analysis_v2_1
+  manifest: input sha256s, commit, seeds, library versions
+
+# ==================================================================================================
+# Institution-level steps (plan A2 structural checks, A3, A4, A5 within/between, A6 institutions
+# term, A7, A8, A9, A10, A11 deferred sensitivities, A12, A13).
+#
+# Written 28 Nov 2026, after L3 (local route assembled), L8 (final stage) and L9, and before any
+# institution-level result existed. Nothing here was derived from an analysis quantity on the real
+# tables. What was looked at: column names and types, whole-table row counts, key coverage of the
+# joins, the values categorical columns take, the field structure of the ROR v2.16 dump, the
+# header rows of the submitted tables, and timings on synthetic data (docs/revision/
+# ANALYSIS_NETWORK_SPEC.md, section 2). Everything above this block is unchanged.
+#
+# Each item is decided (with its source in the plan, TASKS, another decided config or a reviewer
+# letter) or proposed (with the recommendation and the reason), for Uday to accept as a list. The
+# build spec is docs/revision/ANALYSIS_NETWORK_SPEC.md. Units are always de-duplicated on
+# (pmid, unit_id) first (units.dedupe_on, decided).
+institution_level:
+  status: decided_before_results
+  written_on: 2026-11-28
+  accepted_by: >-
+    Uday (first author), 28 Nov 2026, about 09:05 CST, before any institution-level result:
+    "Yes, please take a lean path", answering the session's lean-path proposal: every proposed
+    item accepted as written (the recommended option of each), with the answers and cuts listed
+    under acceptance below; where an item below says otherwise, acceptance stands
+  acceptance:
+    # the session's eight open questions (six from this block, two from the checks step) and the
+    # lean-path cuts, as proposed to Uday and accepted, 28 Nov 2026, about 09:05 CST
+    l3_gate: >-
+      run now, labeled provisional, and re-run as validated once the institution check is
+      scored; if the 95% gate is missed, keep every route in the main network, move the ROR-only
+      check (s06) into the main text beside every network result, and name the miss in the
+      Limitations (question 2, the recommended option)
+    fig2: >-
+      rebuild Fig. 2 as two panels: tier shares by period on size-matched windows with 95%
+      intervals, and retention and entry between consecutive periods; the alluvial chart moves
+      to the supplement (question 1, the recommended option)
+    hub: >-
+      the hub test treats group C (V08-V12) as clinical medicine; V08 alone and v1 General
+      Clinical Medicine are reported as checks (question 3, the recommended option)
+    s05_code: >-
+      a "Unit not specified" unit at a healthcare organization takes V08 (question 4, the
+      recommended option)
+    s08_crosswalk: >-
+      an obstetrics and women's health text branch maps those V10 units to Pediatrics_Maternal_
+      Health for s08 only; the signed-off crosswalk file and the L7a anchor stay as they are
+      (question 5, the recommended option)
+    s12_corresponding_author: >-
+      cut (lean path): not run; the e-mail proxy covers about 35% of publications, so the 80%
+      threshold could not be met; the Methods and Limitations say so, and that PubMed has no
+      corresponding-author field (question 6 superseded by the cut)
+    a4_null_windows: >-
+      cut (lean path): the null is computed for the five count-balanced periods and the s01
+      windows only, not for the single years or the two-year rolling windows; the structural
+      checks on years, rolling windows and size-matched subsamples still run without a null
+  reviewed: >-
+    adversarial methods review, 28 Nov 2026, before any institution-level result: proposed
+    items amended in place say "amended in review"; items it added say "added in review"; no
+    decided item's text was changed (one status, a9_geography.us_series, was corrected from
+    decided to partly proposed)
+
+  inputs:
+    status: decided
+    source: >-
+      plan L3, L8, L9 and A12 (the analysis reads only the label tables); TASKS log 28 Nov 2026
+      06:30 and 06:45 CST (the tables as written)
+    institutions: data/labels_v2/ror/unit_institution_all.parquet
+    local_registry: data/labels_v2/ror/local_registry_v2_1.parquet
+    ror_dump: data/labels_v2/ror/dump/v2.16-2026-11-19-ror-data.zip
+    l3_manifest: outputs_v2/l3_local/assemble_manifest.json
+    countries: data/labels_v2/countries_v2_1/unit_country_final.parquet
+    l8_manifest: outputs_v2/l8_countries/final/manifest.json
+    funding: data/labels_v2/funders_v2_1/publication_funding.parquet
+    l9_manifest: outputs_v2/l9_funders/manifest.json
+    string_units: data/labels_v2/string_units.parquet
+    string_removals: data/labels_v2/string_removals.parquet
+    crosswalk: config/crosswalk_v2_to_v1.yaml
+    # frozen record of the submitted analysis, read only (CLAUDE.md), for s07 and A13
+    submitted_publications: data/processed/publications.parquet
+    submitted_graphs: [outputs/networks/institutions_2016_2019.graphml,
+                       outputs/networks/institutions_2020_2021.graphml,
+                       outputs/networks/institutions_2022_2023.graphml,
+                       outputs/networks/institutions_2024_2024.graphml,
+                       outputs/networks/institutions_2025_2025.graphml]
+    submitted_metrics: [outputs/tables/global_network_metrics.csv,
+                        outputs/tables/funding_global_network_metrics.csv]
+    l3_validation_score: outputs_v2/checks_v2_1/score/results.json   # validated label only (a12)
+
+  a3_network:
+    node:
+      status: decided
+      text: >-
+        a node is an institution: the unit's institution_id, a ROR ID (id_kind ror) or a local ID
+        (id_kind local); units stay beneath their institution with their domain label
+      source: >-
+        plan A3 and L3; config/institutions_v2_1.yaml rules.r1_node; config/
+        institutions_l3b_v2_1.yaml local_resolution.sensitivity ("primary networks use ROR and
+        local IDs")
+    unidentified_units:
+      status: proposed
+      value: excluded_and_counted
+      recommendation: >-
+        units with id_kind none (no institution identified) are not nodes; each window reports
+        the units, unit occurrences and publications they touch, and the publications left with
+        no identified institution
+      reason: >-
+        a unit with no identified institution cannot be told apart from a unit of another
+        institution; making each its own node would bring back, for these units, the
+        string-as-institution fault the reviewers raised (R1-1, R2-1, R3-2). Leaving them out can
+        only remove ties, so it cannot make the network look more connected than it is
+    publication_institutions:
+      status: decided
+      text: >-
+        a publication's institutions are the distinct institution_ids of its de-duplicated units;
+        k is their number; two departments of one institution make k = 1
+      source: plan A3 ("k distinct harmonized institutions"; "ties only between different institutions")
+    series:
+      status: decided
+      text: the network series (cohort.series.network); meeting abstracts are not in it
+      source: plan A3 and L1; cohort.meeting_abstracts.rule above
+    weighting:
+      status: decided
+      text: >-
+        for k >= 2 each pair of the publication's institutions gets 1/(k-1), so each institution
+        gets incident weight 1 from the publication; edge weight is the sum over publications
+      source: plan A3
+    single_institution_publications:
+      status: decided
+      text: k = 1 publications are kept as node observations with no edge
+      source: plan A3
+    publications_without_institution:
+      status: proposed
+      recommendation: >-
+        a network-series publication whose units have no identified institution (k = 0) is not a
+        row of the network; it is counted per window
+      reason: it has no node to add; counting it keeps the denominator visible
+    lcc_share_denominator:
+      status: proposed
+      value: all_institutions
+      recommendation: >-
+        the largest connected component's share of all institutions in the window, isolates
+        (institutions on k = 1 publications only) included; its share of institutions with at
+        least one partner is reported beside it
+      reason: >-
+        the submitted LCC share counted every node, isolates included
+        (network_metrics.global_metrics), so this keeps the comparison with the submitted 1.4-5.7%
+        like for like
+    clustering:
+      status: proposed
+      value: binary_transitivity
+      recommendation: >-
+        primary: global transitivity of the binary projection (3 x triangles / connected
+        triples); secondary: mean local clustering, binary, over institutions with two or more
+        partners. Weighted clustering is computed only for s07, to compare with the submission
+      reason: >-
+        every publication is a clique of its institutions, and cliques inflate weighted
+        clustering (R2-4); the binary measure read against the null (a4_null), whose randomized
+        publications are cliques too, shows clustering beyond what paper cliques give
+    degree:
+      status: proposed
+      recommendation: >-
+        degree is the number of distinct partner institutions; strength (the sum of incident
+        weights, which under 1/(k-1) equals the institution's number of publications with
+        k >= 2) is reported separately; mean and median of each
+      reason: >-
+        distinct partners is what the tiers (A7) and the reviewers' "mean degree" (R2-6) mean;
+        strength mixes partners with output volume
+    metrics:
+      status: proposed
+      list: [n_publications_network_series, n_publications_no_institution, n_rows, n_rows_k1,
+             n_rows_k2plus, n_unit_occurrences, n_incidences, n_institutions, n_isolates,
+             isolate_share, n_edges,
+             total_weight, repeat_edge_share, density, mean_partners, median_partners,
+             max_partners, mean_strength, median_strength, n_components, n_components_multi,
+             n_single_publication_components, single_publication_component_share, lcc_size,
+             lcc_share, lcc_share_connected, second_component_size, transitivity,
+             mean_local_clustering]
+      recommendation: >-
+        reported per window; n_incidences (publication-institution pairs) is Table 2's
+        "institution mentions"; n_components counts isolated institutions as components and
+        n_components_multi counts components of two or more; a single-publication component is
+        one whose ties all come from one publication (R2-4: "many components are single papers");
+        repeat_edge_share is the share of distinct pairs on two or more publications.
+        Amended in review, 28 Nov 2026, before results: single_publication_component_share is
+        taken over n_components_multi (an isolate has no ties, so it is never a
+        single-publication component); n_unit_occurrences (distinct publication-unit pairs,
+        unidentified units included) is the bridge to the submitted "institution mentions",
+        which counted strings
+      reason: >-
+        covers submitted Tables 2 and 3 (nodes, edges, density, mean and median degree, LCC) and
+        the reviewers' points on components (P10) and cliques (R2-4)
+    top_institutions:
+      status: proposed
+      recommendation: >-
+        per period, the 25 institutions with the most distinct partners and the 25 with the
+        highest strength, with name, ID kind and country; institution names only, never unit text
+      reason: lets the Results name the most connected institutions without reading unit text
+
+  a2_structural:
+    periods:
+      status: decided
+      text: >-
+        the five count-balanced periods on the network series (windows.periods above), the same
+        periods.csv the domain stage writes
+      source: plan A2; TASKS D6
+    years:
+      status: decided
+      text: a network for each year 2016 to 2025
+      source: plan A2
+    rolling:
+      status: decided in outline (two-year rolling windows); step proposed
+      step_years: 1
+      recommendation: 2016-2017, 2017-2018, ..., 2024-2025 (nine windows)
+      reason: a one-year step uses every adjacent pair of years
+      source: plan A2
+    subsampling:
+      status: decided in outline (one common number of publications per window, 1,000 repeats); details proposed
+      source: plan A2
+      n_repeats: 1000
+      population:
+        status: proposed
+        recommendation: the window's network rows (network-series publications with k >= 1)
+        reason: these are exactly the publications the full-window network is built from
+      draw:
+        status: proposed
+        recommendation: >-
+          m rows uniformly without replacement (numpy Generator.choice over the window's rows in
+          PMID order); the A3 metrics and the A7 tiers are computed on each subsample
+        reason: one set of draws serves A2, A7 and A8
+      m_rule:
+        status: proposed
+        fraction: 0.9
+        significant_figures: 2
+        recommendation: >-
+          m = 0.9 x N_min, rounded down to two significant figures, where N_min is the smallest
+          number of rows among the windows compared; one m per family: the five periods, the ten
+          years, the nine rolling windows, the s01 windows, and the three funding strata within a
+          window (a10). Fixed from the frozen counts when the stage runs and written to
+          a2_structure/windows.csv before any subsample is drawn
+        reason: >-
+          m must be below the smallest window, or that window has no subsampling variation; on
+          the current network-series counts (smallest period about 2,264) the rule gives 2,000,
+          the plan's figure
+        examples: {"2264": 2000, "427": 380, "931": 830}
+        variants:
+          # amended in review, 28 Nov 2026, before results: the rule did not say which m a
+          # sensitivity variant uses
+          status: proposed
+          recommendation: >-
+            m is set on the main variant's rows and reused for every variant of that family
+            (s02, s03, s06, s07, with_meeting_abstracts); a variant window with fewer than m rows
+            stops the stage with a plain message instead of changing m
+          reason: >-
+            main and variant values are then compared at one size; a silent change of m would
+            mix a size effect into the sensitivity
+        minimum_m:
+          status: proposed
+          value: 100
+          recommendation: >-
+            a family (or a set of funding strata) whose m would fall below 100 rows is not
+            size-matched; its rows say "not computed" and why
+          reason: network metrics on a few dozen publications describe single papers, not structure
+        sampling_fraction:
+          status: proposed
+          recommendation: >-
+            a2_structure/windows.csv gives m / N for every window. The subsampling interval
+            shrinks as m / N nears 1 (about 0.9 in the smallest window, about 0.55 in the
+            largest period), so interval widths are not compared across windows; the Methods
+            say the interval describes the metric at a common size, not sampling error
+          reason: a reader would otherwise read the narrow interval of the smallest window as precision
+      seed:
+        status: proposed
+        value: 20261301
+        recommendation: >-
+          each window's stream is numpy default_rng([seed, first_year, last_year])
+          (mixing_v2_1.rng_key), with a fourth key element for a funding stratum (0 US federal,
+          1 non-US or international, 2 no grant recorded in PubMed); sensitivity variants reuse the
+          main stream (common random numbers)
+        reason: a window's draws do not depend on which other windows run
+    pooled_window:
+      status: proposed
+      recommendation: >-
+        the pooled 2016-2025 network is built for A10 (Table 5 was aggregated across periods) and
+        A13; it gets no institution null (A4) and no A2 subsampling of its own. Amended in review,
+        28 Nov 2026: the size-matched funding strata of a10_funding.size_matching are drawn
+        inside it, which the earlier wording ("no subsampling") contradicted
+      reason: a ten-year pooled network is not a snapshot of structure; A2 uses periods and years
+
+  a4_null:
+    method:
+      status: decided
+      text: >-
+        fixed-margin randomization of the binary publication x institution matrix of each window,
+        keeping each publication's number of institutions and each institution's number of
+        publications, by the curveball algorithm (Strona et al. 2014), with the same projection
+        and weighting as A3 in every sample
+      source: plan A4 and its method reference (Strona et al., Nat Commun 2014;5:4114); TASKS D7
+    rows:
+      status: proposed
+      recommendation: the window's network rows, k = 1 rows included
+      reason: k = 1 rows hold margins and can trade institutions with other rows
+    chain:
+      status: proposed
+      burn_in_trades_per_row: 20
+      thin_trades_per_row: 5
+      recommendation: >-
+        one chain per window from the observed matrix; trades on rows (publications), the smaller
+        dimension; 20 x n_rows trades before the first sample, 5 x n_rows between samples
+      reason: the same settings as the decided paper-level chain (domain_mixing.permutation)
+    n_samples:
+      status: decided
+      value: 1000
+      source: plan A4
+    windows:
+      status: decided (lean path, institution_level.acceptance.a4_null_windows)
+      decided: the five periods and the s01 windows; no null for the single years, the rolling
+        windows, the pooled window or the funding strata
+      recommendation: >-
+        the five periods (main); the ten years 2016-2025, the nine two-year rolling windows and
+        the s01 windows (checks); no null for the pooled window or the funding strata. Amended in
+        review, 28 Nov 2026, before results: the rolling windows were left out (superseded by
+        the lean-path cut, 28 Nov 2026)
+      reason: >-
+        plan A4 asks for the null "for each window" and plan A2 names the rolling windows as a
+        check of the structural results; the nine rolling windows add about 20-35 minutes on one
+        core (3-5 with 8 workers; spec section 9)
+    metrics_compared:
+      status: decided for lcc_share, n_components and clustering (plan A4); the others proposed
+      decided: [lcc_share, n_components, transitivity]
+      proposed: [n_components_multi, lcc_share_connected, isolate_share, mean_partners,
+                 repeat_edge_share, mean_local_clustering]
+      not_compared: >-
+        strength, n_institutions and n_rows: the margins fix them or nearly fix them
+      note: >-
+        added in review, 28 Nov 2026: plan A4 decides "clustering"; which clustering measure
+        (binary global transitivity) is proposed in a3_network.clustering, so transitivity is
+        decided only once that item is accepted
+    statistics:
+      status: proposed
+      recommendation: >-
+        per metric: observed, null mean, null sd (ddof 1), z = (observed - mean) / sd (empty and
+        flagged constant when sd is 0), observed / mean, the 2.5th and 97.5th null percentiles
+        (linear interpolation), and the two-sided empirical p of mixing_v2_1.two_sided_p,
+        min(1, 2 min((1 + #{T >= t}) / (n + 1), (1 + #{T <= t}) / (n + 1))). Amended in review,
+        28 Nov 2026, before results: the null median is reported too, and every statement of
+        "above" or "below" the null rests on the band and the empirical p, not on z; z is
+        reported as plan A4 asks, as a descriptive distance
+      reason: >-
+        the same definitions as the domain-mixing reference; no multiplicity adjustment. The null
+        of a share bounded by 1 or of a count can be skewed, so |z| = 1.96 need not mark a 5%
+        tail, and an observed value far outside the null gives a z whose size means little
+    mixing_check:
+      status: proposed
+      recommendation: >-
+        reported, not a gate: each metric's mean over the first and second halves of the samples
+        and their difference relative to the overall mean; the lag-1 autocorrelation of
+        lcc_share and transitivity along the chain
+      reason: shows whether the chain mixed, as the domain-mixing check does
+    random_numbers:
+      status: proposed
+      seed: 20261302
+      recommendation: >-
+        a window's numpy Generator from [seed, first_year, last_year]; it seeds one Python
+        random.Random (its first integers(0, 2**63) draw) that picks each trade's two distinct
+        rows and the subset (random.sample on the sorted pool of the rows' unshared institutions)
+      reason: reproducible per window; sorting the pool makes the result independent of set order
+    k2_rows_check:
+      # added in review, 28 Nov 2026, before results
+      status: proposed
+      recommendation: >-
+        a second null on the five periods with only the k >= 2 rows: each institution keeps its
+        number of multi-institution publications, so the institutions that appear only on
+        single-institution publications stay isolates in every sample. Same chain, statistics
+        and 1,000 samples, its own seed 20261306; compared: lcc_share (isolates kept in the
+        denominator), lcc_share_connected, n_components_multi, transitivity,
+        mean_local_clustering, repeat_edge_share, mean_partners. Reported beside the main null
+      reason: >-
+        the main null (k = 1 rows included, the literal reading of plan A4) can move an
+        institution's single-institution papers onto multi-institution papers, so part of any
+        gap between the real and the random network comes from which institutions publish
+        alone, not from how collaborating institutions are linked (R2-4's question). This check
+        separates the two. It adds about 5-10 minutes on one core
+
+  a5_within_between:
+    primary_reference:
+      status: decided
+      text: >-
+        the curveball on institution blocks of domain_mixing.permutation.
+        within_between_institutions_reference, with the paper-level chain's settings (burn-in 20,
+        thinning 5, 1,000 samples), per window
+      source: domain_mixing.permutation (D8, deviation D8-1, 27 Nov 2026)
+    seed:
+      status: proposed
+      value: 20261305
+      recommendation: a seed of its own (the protocol states none; mixing_v2_1.block_reference)
+      reason: otherwise the block chain draws the paper-level chain's stream
+    windows:
+      status: proposed
+      recommendation: the five periods and the pooled 2016-2025 window as one stratum
+      reason: the same windows as the paper-level reference, so the two compare
+    institution_map:
+      status: proposed
+      recommendation: >-
+        the A3 node of each unit (ROR or local ID); units with id_kind none are in no block and
+        are counted (as mixing_v2_1.build_block_strata already does)
+      reason: one definition of institution across A3, A5 and A13
+    secondary_reference:
+      status: decided
+      text: >-
+        the unit-level shuffle (domain_mixing.permutation.unit_level, seed 20261211) with the
+        institution map, so within and between pairs are counted on the same shuffles as the
+        pooled unit-level result
+      source: deviation D8-1 (both references reported); TASKS D8
+    hub_test:
+      status: proposed
+      recommendation: >-
+        the hub statistics of mixing_v2_1 (partner papers, strength, partners, effective
+        partners, largest partner's share), per kind (all, within, between), under the
+        paper-level and block references. Clinical medicine is called a hub beyond its
+        prevalence when the observed strength and partner papers both lie above the null band in
+        the pooled window and in at least four of the five periods; "the principal hub" also
+        needs the first rank by observed strength in every period. Which codes are clinical
+        medicine is question 3 for Uday (group C, V08-V12, recommended; V08 alone and v1 General
+        Clinical Medicine as checks; a group is run as one label through a code map)
+      reason: >-
+        the plan asks for the hub claim against an expectation that accounts for each domain's
+        prevalence (A5); the paper-level reference fixes each domain's number of publications
+    same_domain_pairs:
+      status: proposed
+      recommendation: >-
+        descriptive, observed only: among unit pairs whose units both carry a V01-V22 code, the
+        share that share a domain, within one institution and between institutions, by window
+      reason: shows how much of within-institution collaboration is one discipline (R2-1)
+
+  a6_institutions_term:
+    status: decided in the plan (A6, "adjusted for the number of units and institutions"); its form proposed
+    source: plan A6; size_adjustment.model.institutions_term (after_L3) above
+    count:
+      status: proposed
+      recommendation: k, the distinct identified institutions (A3 nodes) among the publication's units
+      reason: the same institution count as the network
+    coding:
+      status: proposed
+      strata: ["0-1", "2", "3-4", "5+"]
+      recommendation: >-
+        four categories; 0 (no institution identified) joins 1, since such papers are rare and
+        neither has a between-institution pair
+      reason: categories, as the decided size strata are (size_adjustment.model.size)
+    model:
+      status: proposed
+      recommendation: >-
+        span >= 3 on categorical year + the unit size strata + the institution strata, fitted on
+        cells (year x unit stratum x institution stratum) as now; unit stratum "2" stays a
+        structural zero; the trend test is the linear year term with both strata
+      reason: extends the decided model without changing its other parts
+    standardize_to:
+      status: proposed
+      recommendation: >-
+        the pooled 2016-2025 eligible papers' joint distribution over unit stratum x institution
+        stratum, held fixed across bootstrap resamples (1,000, seed 20261210 as decided)
+      reason: the decided reference is the pooled 2016-2025 eligible papers
+    units_only:
+      status: proposed
+      recommendation: >-
+        the decided units-only model is also written (a6_size_units_only/) and must equal the
+        audited stage's a6_size/ outputs file for file; the model with the institutions term is
+        the A6 result
+      reason: shows what the institutions term changes, and checks that nothing else did
+
+  a7_participation:
+    tiers:
+      status: proposed
+      cuts: {none: 0, low: [1, 2], middle: [3, 9], high: 10}
+      labels: ["no partner", "1-2 partners", "3-9 partners", "10 or more partners"]
+      recommendation: fixed thresholds on distinct partner institutions (A3 degree)
+      reason: plan A7 proposes them; fixed cuts answer R2-5 (percentile tiers are circular)
+      source: plan A7 (proposed there)
+    basis:
+      status: proposed
+      recommendation: >-
+        tier shares on the size-matched subsamples of A2 (the same draws), with 95% intervals;
+        full-window shares beside them
+      reason: plan A7 ("computed on size-matched windows"); partner counts grow with window size
+    presence:
+      status: proposed
+      recommendation: an institution is present in a window when it is on at least one network row
+      reason: the same population as the network nodes
+    retention:
+      status: proposed
+      recommendation: >-
+        for consecutive periods t and t+1: retention = present in both / present in t; exit =
+        1 - retention; entry = present in t+1 and not in t / present in t+1; new since 2016 =
+        present in t+1 and in no earlier primary-window period / present in t+1 (none for the
+        first period). Reported on full windows and on size-matched windows (draw r of t paired
+        with draw r of t+1, 1,000 pairs, intervals from the pairs)
+      reason: >-
+        plan A7 asks for entry, exit and retention on harmonized institutions; retention depends
+        on the next window's size, so the size-matched version is the comparison across
+        transitions. 1988-2015 is left out of "new" because pre-2014 records list mostly the
+        first author's affiliation (A1)
+    transitions:
+      status: proposed
+      recommendation: >-
+        tier-to-tier counts between consecutive periods with an Absent state, on full windows,
+        with role_flow.build_role_transition_counts' bookkeeping and the fixed tiers (never
+        role_labels_from_graph)
+      reason: the data for an alluvial chart, if Fig. 2 keeps one
+    fig2:
+      status: proposed
+      recommendation: >-
+        question 1 for Uday. Recommended: rebuild Fig. 2 as two panels (tier shares by period on
+        size-matched windows with intervals; retention and entry by transition) and move the
+        alluvial chart to the supplement
+      reason: plan A7 and M7 leave "rebuilt or dropped" open; it is a manuscript decision
+
+  a8_uncertainty:
+    network_metrics:
+      status: decided in outline (plan A8, subsampling intervals); details proposed
+      recommendation: >-
+        the 2.5th and 97.5th percentiles of the 1,000 size-matched draws, at m, for each A3 metric;
+        a difference between two windows gets the percentiles of the draw-by-draw differences
+        (draws are independent across windows); full-window values carry the null z-scores
+      reason: >-
+        the interval describes the metric at a common size, not a confidence interval for the
+        full-window value; the Methods say so
+    proportions:
+      status: decided
+      text: Wilson 95% with a percentile bootstrap 95% beside it, over publications
+      source: uncertainty.proportions above (decided 27 Nov 2026); plan A8
+    fractional_shares:
+      status: proposed
+      recommendation: >-
+        shares of tie weight (A13) and fractional country shares (A9): percentile bootstrap over
+        publications, 1,000 resamples
+      reason: a ratio of sums over publications has no Wilson interval
+    means_and_medians:
+      status: proposed
+      recommendation: >-
+        publication-level means and medians (A10): percentile bootstrap over publications, 1,000
+        resamples; institution-level means and medians of partners and strength: the
+        size-matched subsampling intervals
+      reason: resampling publications with replacement duplicates papers in a network, which
+        does not change distinct partners, so the subsampling interval is used for networks
+    annual_trend:
+      status: proposed
+      recommendation: >-
+        an annual share 2016-2025 (multinational, within/between, any grant recorded): logistic
+        regression of the publication indicator on a linear year term (sklearn, no penalty), the
+        odds ratio per year with a percentile bootstrap 95% interval
+      reason: the same form as the decided A6 trend test
+    growth:
+      status: decided
+      text: log-linear OLS on annual counts with a t-based 95% CI (the US series)
+      source: uncertainty.growth above
+    multiplicity:
+      status: proposed
+      recommendation: none, stated in the Methods
+      reason: as for the domain-mixing pairs; every result is reported whatever it shows
+    seeds:
+      status: proposed
+      network_bootstrap: 20261303          # A13 and A10 publication-level bootstraps
+      geofund_bootstrap: 20261304          # A9 and the A10 grant-reporting shares
+      recommendation: >-
+        one stream per table and window, default_rng([seed, first_year, last_year, table index]),
+        the table index fixed in the module's list of tables
+      reason: adding a table never changes another table's draws
+
+  a9_geography:
+    unit_country:
+      status: decided
+      text: >-
+        the unit's country_code in the L8 final table where its status is resolved; ambiguous
+        and none units give no country
+      source: plan L8; TASKS L8 (decided detail rules, 27 Nov 2026 13:19 CST)
+    publication_countries:
+      status: proposed
+      recommendation: the distinct resolved countries of the publication's de-duplicated units
+      reason: the unit is the labeled object; duplicates are already removed
+    series:
+      status: decided for counts (cohort.series.publication, geography counts); proposed for collaboration
+      recommendation: >-
+        counts and shares on the publication series; measures of collaboration between countries
+        and regions on the network series, 2016-2025
+      reason: collaboration measures belong with the network analyses
+    counting:
+      status: proposed
+      whole: a publication counts once for each of its countries (main)
+      fractional: each publication's weight 1 split equally among its distinct countries (check)
+      recommendation: whole counting with fractional beside it
+      reason: >-
+        plan A9 proposes whole with fractional as a check; the equal split is used because units
+        per country reflect how authors write affiliations, and author-affiliation links are not
+        available
+      source: plan A9 (proposed there)
+    denominator:
+      status: proposed
+      recommendation: publications with at least one resolved country
+      source: plan A9 (proposed there)
+      reason: shares then sum over countries to 1 under fractional counting
+    multinational:
+      status: proposed
+      recommendation: publications with two or more resolved countries, reported as their own annual series
+      source: plan A9 (proposed there)
+      reason: shows the growth of international collaboration apart from country output
+    unresolved:
+      status: proposed
+      recommendation: >-
+        publications with no resolved country, by year, as their own group, split by reason (no
+        units in the unit table; units but none resolved; ambiguous units only); never spread
+        over countries
+      source: plan A9 (proposed there); plan M3 (delete "distributed across regions")
+      reason: the plan's rule, with the reason shown
+    who_regions:
+      status: proposed
+      recommendation: >-
+        a reviewed ISO alpha-2 to WHO region table built from geography.WHO_REGION_MAP through
+        geography_v2.COUNTRY_NAME; 19 of the 160 L8 codes do not reach a region by name and are
+        set by hand: CZ, MD, RU, TR, XK and LI to EURO; KP to SEARO; HK, MO and TW to WPRO
+        (Taiwan stays its own country in the country series); territories follow their
+        sovereign (geography_v2.TERRITORY_OF: GG, GI, JE, GL and RE to EURO) except where a WHO
+        regional office covers them by location (PR, CW and GP to AMRO; GU to WPRO); unresolved
+        publications are their own group. The table is an output (who_region_map.csv), each
+        hand-set code has a test. Amended in review, 28 Nov 2026, before results: the submitted
+        map writes the Americas as "PAHO" while the hand fixes write "AMRO", which would give the
+        Americas two labels; the table uses one code, AMRO, recording "PAHO" as the submitted
+        label (basis name_map_renamed), and the manuscript names the region "Region of the
+        Americas (AMRO)", noting the submitted label. Taiwan, Liechtenstein and Kosovo are not
+        WHO member states; their basis column says "by location"
+      reason: >-
+        the submitted map is keyed by English names, and the L8 table uses alpha-2 codes; reuse
+        "after review" (plan section 2 table) needs the 19 gaps closed
+    admin1:
+      status: proposed
+      recommendation: >-
+        state or province from the ROR record's first location (geonames_details
+        country_subdivision_code and _name), for ROR-identified units whose record country
+        equals the unit's L8 country; local IDs and unidentified units have none ("not
+        recorded"); per country, whole counting over its states or provinces, with coverage (the
+        share of the country's publications with at least one unit of that country carrying a
+        state or province); reported for the leading countries, in the supplement
+      reason: plan A9 and Prof. Benis's suggestion ("where the registry records it"); 99.3% of
+        the ROR records used carry a subdivision (key coverage, 28 Nov 2026)
+    leading_countries:
+      status: proposed
+      recommendation: >-
+        the 10 countries with the most publications by whole counting over 2016-2025 in the
+        publication series, fixed once (no re-ranking by year), ties broken by fractional count,
+        then by code; the US annual series is reported whatever its rank
+      reason: one fixed list avoids choosing countries after seeing yearly results
+    country_by_period:
+      # added in review, 28 Nov 2026, before results
+      status: proposed
+      recommendation: >-
+        the leading countries' whole and fractional shares by count-balanced period (the
+        submitted Fig. 4b), beside the annual series; the rest grouped as "other countries"
+      reason: submitted Fig. 4b showed country shares by study period, and no step wrote them
+    meeting_abstracts_flagged:
+      # added in review, 28 Nov 2026, before results
+      status: proposed
+      recommendation: >-
+        the four 2016 meeting abstracts stay in the geography counts (cohort.meeting_abstracts:
+        publication series, flagged); every count table carries a column with their part, and
+        the 2016 shares are also given without them
+      reason: >-
+        under whole counting one abstract with hundreds of affiliations adds 1 to every country it
+        lists, so a small country's 2016 count can move by up to 4; "flagged" means a reader can
+        see that part
+    us_series:
+      # status corrected in review, 28 Nov 2026: R2-7 and plan A9 decide the series; the counting
+      # rule is a9_geography.counting (proposed) and the growth rate is added here
+      status: decided for the series (annual US counts from our own data); the counting rule and the growth rate proposed
+      text: >-
+        annual US publication counts from our own data (whole counting; fractional beside),
+        1988-2025 with 2016-2025 primary, with the log-linear growth rate and its 95% CI
+      source: R2-7 (minor 1); plan A9
+    collaboration_by_region:
+      status: proposed
+      recommendation: >-
+        per period and pooled: the share of network-series publications spanning two or more WHO
+        regions, region x region publication counts (whole), and country x country counts among
+        the leading countries
+      reason: plan A9 keeps Prof. Benis's regional view of collaboration
+    corresponding_author:
+      status: proposed
+      proxy: >-
+        the countries of the units of the publication's e-mail-bearing affiliation strings
+        (string_removals rule email or email_intro); a publication has a proxy country when those
+        units resolve to exactly one country
+      coverage: >-
+        the share of 2016-2025 network-series publications with a proxy country, computed first
+        and written (a9_geography/corresponding_author_coverage.json) before s12
+      threshold: 0.80
+      recommendation: question 6 for Uday (80% recommended)
+      reason: >-
+        plan A9: the check runs only if coverage is adequate. An earlier diagnostic (session
+        analysis plan, 27 Nov 2026) saw an e-mail-bearing string on about 35% of 2016-2025
+        publications, so this threshold is set after that number was seen, and the Methods say so
+      linkage: >-
+        linking authors to affiliations (first or last author, or the e-mail author's other
+        affiliations) needs a PubMed XML re-fetch; it runs only in Uday's terminal (CLAUDE.md)
+        and is not part of this stage
+    missingness_by_group:
+      status: proposed
+      recommendation: >-
+        the L5 "Done when" parts that waited: shares of units and of unit occurrences coded V23,
+        UNRESOLVED (and UNCLASSIFIED, expected 0), 2016-2025 network series, by country (the
+        leading countries, the rest, no country) and by institution type, with Wilson intervals.
+        Amended in review, 28 Nov 2026, before results: 45.9% of the ROR records used carry more
+        than one type, so a table over "each type a record carries" counts a unit several times.
+        The main table gives each unit one type: its record's first type in the fixed order
+        education, healthcare, company, government, facility, nonprofit, archive, other, funder
+        (education before healthcare, as s05 treats a record typed both; funder last, since it
+        is mostly a second role), then local ID, then not identifiable. The overlapping
+        all-types table is written beside it and labeled as overlapping
+      reason: R3-4 asks whether failures vary by country and institution type; plan L5
+
+  a10_funding:
+    strata:
+      status: decided
+      labels: ["US federal", "non-US or international", "no grant recorded in PubMed"]
+      text: the three categories of L9's publication_funding.category, used verbatim
+      source: plan L9 and A10; TASKS L9 decided detail rules (27 Nov 2026 13:19 CST)
+    precedence:
+      status: decided
+      text: >-
+        a publication is US federal if any of its awards is US federal (L9 rule 5, the submitted
+        hierarchy); category_detail splits "US federal only" from "US federal and other grants",
+        reported as a check
+      source: src/ai_diabetology/funding_v2.py rule 5; TASKS L9
+    network_per_stratum:
+      status: decided
+      text: the fractionally counted institution network (A3) built on each stratum's network-series publications
+      source: plan A10
+    windows:
+      status: proposed
+      recommendation: the pooled 2016-2025 window (main, as Table 5); the five periods in the supplement
+      reason: submitted Table 5 was "aggregated across study periods"
+    size_matching:
+      status: proposed
+      recommendation: >-
+        network metrics per stratum on full networks and on size-matched subsamples (m by the
+        a2 rule on the smallest stratum in the window, 1,000 repeats, the stratum's stream);
+        publication-level measures are not size-matched
+      reason: >-
+        the strata differ several-fold in size, and network metrics such as LCC share and mean
+        partners grow with size; per-publication measures do not depend on stratum size
+    medians_beside_means:
+      status: decided
+      text: medians beside means
+      source: plan A10; R2-6
+      measures:
+        status: proposed
+        institution_level: [partners, strength]
+        publication_level: [n_institutions, n_units, n_countries, span, has_within, has_between]
+    within_between:
+      status: decided
+      text: the A13 measures by stratum
+      source: plan A10 and A13
+    grant_reporting:
+      status: decided
+      text: the share of publications with any grant recorded in PubMed, by year and by country
+      source: plan L9 and A10; R3-6
+      detail:
+        status: proposed
+        recommendation: publication series; by country with whole counting, for the leading countries; Wilson and bootstrap intervals
+        reason: shows that strata reflect reporting as well as funding
+    presentation:
+      status: decided
+      text: descriptive, no test across strata, the group labeled "no grant recorded in PubMed" throughout
+      source: plan A10; R3-6
+
+  a13_within_between:
+    pairs:
+      status: decided
+      text: >-
+        for each publication, every pair of its distinct units is within one institution (both
+        units have the same institution_id) or between institutions (different institution_ids)
+      source: plan A13
+    unidentified:
+      status: proposed
+      recommendation: a pair with a unit of id_kind none is "unknown"; its weight is reported apart
+      reason: it cannot be placed in either kind
+      denominators:
+        # added in review, 28 Nov 2026, before results: the shares' denominators were not stated
+        status: proposed
+        recommendation: >-
+          weight shares are of all pair weight, so within + between + unknown = 1; the within
+          share among identified pairs, within / (within + between), is reported beside it. The
+          shares of publications with a within pair, a between pair, or both are over all
+          eligible publications, those whose pairs are all unknown included, with the count of
+          such publications given
+        reason: >-
+          leaving unknown pairs out of the denominator assumes they split like the identified
+          ones; unidentified units are not spread evenly over countries (L3 report), so both
+          views are shown
+    eligible:
+      status: proposed
+      recommendation: network-series publications with at least two distinct units (the A5 rule)
+      reason: one definition of eligible papers across the unit-level analyses
+    weighting:
+      status: proposed
+      recommendation: >-
+        each unit pair gets 1/(n_units - 1), n_units counting every distinct unit (unidentified
+        ones included), so each unit has incident weight 1
+      reason: the unit-level analog of A3's 1/(k-1); large papers do not dominate the tie shares
+    measures:
+      status: decided
+      text: >-
+        the share of publications with at least one within pair and with at least one between
+        pair; the fractional share of tie weight of each kind
+      source: plan A13
+      also:
+        status: proposed
+        recommendation: the share with both kinds, and unit-pair counts by kind
+        reason: completes the two-by-two picture
+      within_cross_domain:
+        # added in review, 28 Nov 2026, before results
+        status: proposed
+        recommendation: >-
+          beside the within share, the share of eligible publications with a within pair whose
+          two units carry different V01-V22 codes, and that kind's share of tie weight. The
+          Methods call a within pair "two distinct affiliation units of one institution", not
+          "two departments"
+        reason: >-
+          a unit is a cleaned affiliation string, so two spellings of one department on one paper
+          are two units, and "Stanford University" (V23) beside "Department of Medicine, Stanford
+          University" is a within pair too; the unit table cannot tell these from two departments
+          working together. A pair of different domains at one institution can only be two
+          different units, so it is the measure that matches R2-1's "departments of the same
+          university"
+    by:
+      status: decided for period and funding stratum; proposed for year and the pooled window
+      source: plan A13
+      recommendation: also each year 2016-2025 and the pooled window
+      reason: annual estimates carry temporal claims (A2)
+    domain_mix:
+      status: decided
+      text: the domain mix of each kind against expectation, from a5_within_between
+      source: plan A13 and A5
+    unit_level_network:
+      status: proposed
+      recommendation: >-
+        the zoom-in network whose nodes are institution x code pairs (every code, V23 and
+        UNRESOLVED included, so no unit is dropped), with A3's weighting and metrics, per period,
+        no null; supplement
+      reason: plan A13 names the institution-domain view; the institution network stays primary
+    submitted_ties:
+      status: decided
+      text: the share of the ties the submitted analysis called inter-institutional that fall within one institution
+      source: plan A13; R2-1
+      method:
+        status: proposed
+        record: >-
+          the frozen graphml files of the five submitted periods from 2016 (outputs/networks/,
+          read only): nodes are raw strings, edge weight is the number of publications the pair
+          shares (full counting, as submitted)
+        rebuild_check: >-
+          the same networks rebuilt in memory from data/processed/publications.parquet
+          (institutions column, network_metrics.build_collaboration_graph) must equal the graphml
+          files (nodes, edges, weights) exactly, or the stage stops; the rebuild carries the
+          publication of each tie, which splits off the four meeting-abstract records
+        string_institutions: >-
+          a raw string's institutions are the distinct identified institutions of its units
+          (string_units -> unit_institution_all); a split string can hold several
+        classes: >-
+          within: both strings hold exactly one institution, the same; between: both hold at
+          least one and they share none; partial: they share one but are not the same single
+          institution (a split string is involved); unknown: either holds none
+        basis: tie instances (edge weights, main) and distinct edges (beside), by period, with and without meeting abstracts
+        recommendation: as above
+        reason: >-
+          the frozen files are the record of what was submitted; the rebuild proves they are
+          read correctly and gives the publication identity the weights lack
+
+  a11_deferred:
+    s01_network:
+      status: proposed
+      windows: ["2019", "2020-2021", "2022-2023", "2024", "2025"]
+      recommendation: >-
+        the decided cut points with 2016-2019 cut to 2019; A3, A4 (null), A2 (size-matched, m by
+        the rule on these windows), A7 and A13
+      reason: keeps the later windows identical, so only the first one changes
+    s02_network:
+      status: decided for the records (the five PMIDs of s02 above; meeting abstracts already out); outputs proposed
+      recommendation: A3, A4 (periods), A2, A7, A10 (Table 5) and A13 without the five records
+      reason: R2-6 names Table 5; R3-5 asks for the comparison to be prominent
+    with_meeting_abstracts:
+      # added in review, 28 Nov 2026, before results: no step produced the comparison M7 needs
+      status: decided for the comparison (plan M7, "the comparison with and without meeting-abstract records moves into the main text"); its form proposed
+      recommendation: >-
+        the main network with the four 2016 meeting abstracts added back (all four are
+        unit-table members), with A3's 1/(k-1) weighting: A3 metrics on every window holding
+        2016 (the 2016-2019 period, the year 2016, the rolling 2016-2017 window, the pooled
+        window) and the A4 null on the 2016-2019 period; Tables 2-3 carry both rows. Meeting
+        abstracts stay out of the main network (L1, A3, decided)
+      reason: >-
+        shows how far fractional counting alone tames the records that supplied 414,166 of the
+        439,972 submitted 2016-2019 ties (R2-6, R3-5); about 2-4 minutes on one core
+    s03_parent_rollup:
+      status: decided for the rule (config/institutions_v2_1.yaml rules.r3_campuses_and_members); outputs proposed
+      text: >-
+        each ROR node is replaced by its top_parent_id; a record with several parents stays
+        itself; a local ID stays itself (its top_parent_id is its own ID)
+      recommendation: A3, A4 (periods), A2, A7, A13 and A5 within/between
+      reason: main text (plan A11); parents merge campuses and members, which raises within shares
+      node_source:
+        # added in review, 28 Nov 2026
+        status: proposed
+        recommendation: >-
+          the node is top_parent_id exactly as the L3 table writes it, never re-derived from the
+          flags: a record with one parent whose own parent has several parents carries the flag
+          several_parents and rolls up to that parent, where L3's walk stopped (rules.r3)
+        reason: a builder reading the flag as "stays itself" would split those records from their parent
+    s05_healthcare_v23:
+      status: decided for the rule (plan A11; TASKS A11, 24 Nov 2026); details proposed
+      text: >-
+        a V23 unit at an institution of ROR type healthcare is counted as clinical; medical
+        schools are left out
+      registry_types:
+        status: proposed
+        recommendation: >-
+          from the dump: the record's types include healthcare and do not include education (a
+          record typed both is left out, as a medical school is); local IDs have no type and their
+          V23 units stay V23 (counted); unidentified units stay V23
+        reason: the plan leaves out medical schools; 0.1% of the ROR records used carry both types
+      target_code:
+        status: proposed
+        recommendation: question 4 for Uday (V08 recommended)
+      outputs:
+        status: proposed
+        recommendation: A5 span, A6 and the summary row, like the other domain sensitivities
+        reason: it is a sensitivity on the treatment of missing domains (main text)
+    s06_registry_matched:
+      status: decided
+      text: >-
+        the network measures (A3, A4, A7, A13) on ROR institutions only; local and unidentified
+        units left out
+      source: config/institutions_l3b_v2_1.yaml local_resolution.sensitivity
+      also:
+        status: proposed
+        recommendation: A2 size-matched values and A5 within/between as well
+        reason: same cost, and the main-text comparisons use them
+    s07_string_network:
+      status: decided for the comparison (plan A11); variants proposed
+      variants:
+        as_submitted: >-
+          the frozen submitted graphs (the a13 rebuild check applies), with the A3 metrics and
+          the submitted weighted clustering; the submitted table's values must be reproduced from
+          the graphs (network_metrics.global_metrics against outputs/tables/global_network_metrics.csv)
+        strings_on_v2_1: >-
+          raw strings as nodes on the v2.1 network series, with A3's 1/(k-1) weighting and
+          metrics, periods only; also the A7 retention, entry and exit on full windows (added in
+          review, 28 Nov 2026, proposed: R2-1 says turnover is an artifact of spelling, and this
+          is the like-for-like comparison, the cohort and weighting held, only the node changed)
+      recommendation: both
+      reason: the first is the submitted network; the second isolates the effect of harmonization from the cohort and weighting changes
+    s08_v1_crosswalk:
+      status: decided for the crosswalk (config/crosswalk_v2_to_v1.yaml, decided); the fit check and registry branch proposed
+      fit_to_v2_1: >-
+        the crosswalk fits v2.1 by code (the codes and the 23 names are unchanged), but change
+        C31 moved obstetrics, gynecology, maternal and women's health from V07 to V10, which the
+        crosswalk sends to General_Clinical_Medicine, where v1 placed them in
+        Pediatrics_Maternal_Health. C38 moved medical schools from V23 to V08; both collapse to
+        General_Clinical_Medicine, so C38 changes nothing here
+      registry_branch:
+        status: proposed
+        recommendation: >-
+          V23_registry_healthcare is applied now with the dump's types (healthcare in the
+          record's types); a V23 unit at a local ID has no type, so the medical-school text
+          branch decides it, else Other
+        reason: the crosswalk names the branch and waits on L3 (applied false until then)
+      c31_branch:
+        status: proposed
+        recommendation: question 5 for Uday (an obstetrics and women's health branch recommended)
+      outputs: A5 span, A6 and the summary row (supplement)
+      c31_branch_patterns:
+        # specified 28 Nov 2026, before results: the patterns of the branch acceptance.s08_crosswalk
+        # accepted (question 5), written here before s08 is computed, as build spec section 7
+        # says; no decided item changes, and the signed-off crosswalk file and the L7a anchor stay
+        # as they are. Read by analysis_v2_1.institution_level_settings and v1_unit_labels.
+        status: specified 28 Nov 2026, before results (acceptance.s08_crosswalk; question 5)
+        code: V10
+        v1_label: Pediatrics_Maternal_Health
+        applies_to: >-
+          V10 units that the signed-off crosswalk sends to General_Clinical_Medicine through its
+          code table; a dental V10 unit still goes to Other through the dentistry branch
+        text: >-
+          the unit's text, folded as the crosswalk's branches read it (Unicode to ASCII,
+          casefolded, spacing collapsed); a pattern match sends the unit to
+          Pediatrics_Maternal_Health unless an exclusion matches
+        source: >-
+          codebook v2.1 change C31: obstetrics, gynecology, maternal-fetal, perinatal and
+          reproductive medicine and endocrinology, and women's and maternal health and hospitals
+          moved from V07 to V10; the patterns name those fields and their spellings in the
+          languages the crosswalk's other branches read
+        patterns:
+          - '\bobstet\w*'
+          - '\bg[iy]n(?:a|ae|e)?[ck]olog\w*'
+          - '\bob ?[/&-]? ?gyn\b'
+          - '\bgeburtshilf\w*'
+          - '\bfrauen(?:heilkunde|klinik)\w*'
+          - '\bmatern\w*'
+          - '\bperinat\w*'
+          - '\breproducti(?:ve|on)\b'
+          - "\\bwom[ae]n'?s (?:health|medicine|hospital|clinic)\\b"
+          - "\\bwom[ae]n'?s? and (?:children|infants)\\b"
+        exclusions:
+          # a general hospital whose name holds "women's" (its specialty departments are V10)
+          - "\\bbrigham and wom[ae]n'?s\\b"
+      v1_span:
+        # specified 28 Nov 2026, before results: which v1 labels count as domains in s08's span
+        status: specified 28 Nov 2026, before results
+        labels: [Technical_AI_Informatics, Endocrinology_Diabetes, Ophthalmology_Vision,
+                 Complications_Cardiometabolic_Nephrology_Neurology, Pediatrics_Maternal_Health,
+                 General_Clinical_Medicine, Public_Health_Epidemiology, Nutrition,
+                 Nursing_Diabetes_Education, Behavioral_Psychological, Exercise_Lifestyle,
+                 Industry_Digital_Health_Device]
+        text: >-
+          span at v1 resolution counts the twelve v1 labels other than Other, as the submitted
+          analysis left Other out of its key fields (network_metrics.cluster_interdisciplinarity_
+          metrics); Other also holds V23 units no branch decides, which are not domains in v2.1;
+          UNRESOLVED stays a procedural state
+    s12_corresponding_author:
+      status: proposed
+      recommendation: >-
+        run only when a9_geography.corresponding_author coverage meets the threshold: the A9
+        country series on the proxy country; otherwise not_run.json with the coverage and the
+        threshold
+      reason: plan A9 and A11 ("if coverage is adequate")
+    material_change_network:
+      status: proposed
+      recommendation: >-
+        the decided rule (sensitivity.material_change) applied to: the change in size-matched
+        lcc_share and transitivity from the first to the last period, the 2.5-97.5 percentiles of
+        the draw-by-draw differences standing in for the 95% CI (the Methods say so); and, per
+        period, whether the observed lcc_share, n_components and transitivity lie below, inside
+        or above the null's 2.5-97.5 band; a change in that position between the main run and a
+        sensitivity is material. Amended in review, 28 Nov 2026, before results: the earlier
+        wording used |z| >= 1.96 and the sign of z
+      reason: >-
+        the decided rule needs an estimate with an interval; these are the network ones. A
+        bounded share or a count can have a skewed null, where |z| >= 1.96 need not match the 5%
+        tails; the band is read from the samples themselves
+
+  a12_stage:
+    status: proposed
+    name: institutions
+    labels:
+      provisional: >-
+        before the L3 validation is scored, if Uday allows that (question 2; plan section 5 says
+        work does not move past an unmet gate); every output labeled provisional. Amended in
+        review, 28 Nov 2026: the earlier wording ran the proposed items as written, which would
+        show results before Uday accepts or changes them. The driver now refuses any label
+        until this block reads accepted (accepted_by filled, every item decided, the six
+        questions answered, the rule for a missed L3 gate included); an item changed after a
+        run is a deviation, logged with the result under both versions, as the header of this
+        file says
+      validated: >-
+        after the L3 validation (outputs_v2/checks_v2_1/score/results.json); records the gate
+        result; needs every item of this block decided; applies the rule Uday gives for a missed
+        gate (question 2)
+      frozen: >-
+        after the L10 freeze; refuses unless every input's sha256 equals the L10 release record
+    write_once: >-
+      outputs_v2/analysis_v2_1/institutions_<label>/, each label written once and logged in
+      runs.log, folders read-only, as the domain stages
+    runs_everything: >-
+      A1-A13 in one run (plan A12): the domain steps, the D8 references, and the institution
+      steps; a6_size_units_only/ and every output the audited stage wrote that this block does
+      not change must equal the audited stage's files
+    checks: >-
+      the audited stage's guards, plus: the institution, country and funding tables' sha256 equal
+      their L3, L8 and L9 manifests; the dump's md5 equals the L3 assemble manifest's; one row per
+      unit in the institution and country tables, every ROR ID and top parent in the dump, every
+      local ID in the local registry; publication_funding's PMIDs equal the cohort's; the
+      submitted graphs rebuild exactly
+    rerun: >-
+      a later label re-runs everything and writes a comparison with the previous label
+      (inputs changed, and the material-change rule on the summary quantities)
+    source: plan A12 ("a single pipeline ... stamps each output with the label version and the code commit")
+    reason: the analysis must not wait for the L3 validation but must re-run cleanly after it
+
+  compute:
+    status: proposed
+    estimate: >-
+      on one core, about 2.5 to 5 hours in all, mostly the institution nulls (about 1.2 to 2
+      minutes per window for 1,000 samples on synthetic matrices of 2,300 to 3,700 publications
+      with 6,400 to 11,200 institutions present; spec section 9); with 8 worker processes, one
+      chain per task, about 35 to 60 minutes. Amended in review, 28 Nov 2026: the institution
+      count now matches the spec's benchmark, and the estimate includes the nulls added in
+      review (rolling windows, the k >= 2 check, with_meeting_abstracts)
+    approach: >-
+      the curveball runs on Python sets (trades are sequential); each sample's metrics come from
+      scipy.sparse (incidence, projection, connected_components, triangles from A @ A), never
+      networkx in a loop (8 times slower on the synthetic test); windows and variants run in
+      parallel processes, each with its own stream; no new dependency

@@ -1,0 +1,92 @@
+# Revision protocol, version 2 (plan Draft 3: L2, L5, L6, L7): the labeling protocol.
+#
+# status: "draft" until the freeze on 25 November 2026 at 16:00 (Uday's decision of
+# 24 November), after the smoke test and before the pilot. Freezing sets status to "frozen",
+# records the date and writes config/protocol_v2.lock.json (hashes of this file, both rendered
+# prompts, the unit table and the gold IDs). From then on every run refuses to start if any of
+# them has changed; the pilot and the full run need the frozen protocol. A change after the
+# freeze is a new protocol version, with its reason recorded, and the pilot is repeated under it.
+# Items still to agree (validation gate, audit size) are in config/evaluation_v2.yaml, outside
+# the freeze.
+
+protocol_version: "2.0"
+status: frozen
+frozen_on: "2026-11-25"
+
+codebook:
+  version: "v2, decisions settled 24 November 2026 (docs/revision/codebook_v2_draft.md)"
+  prompt_text: config/prompts/codebook_v2_prompt.md
+  codes: [V01, V02, V03, V04, V05, V06, V07, V08, V09, V10, V11, V12, V13, V14, V15,
+          V16, V17, V18, V19, V20, V21, V22, V23]
+  # Procedural statuses, never domains: no completed label; not resolvable after adjudication.
+  procedural: [UNCLASSIFIED, UNRESOLVED]
+
+corpus:
+  cohort: data/processed/publications.parquet          # frozen, 16,953 publications
+  additions: data/raw_v2/pubmed_records_block2_missing_69.jsonl   # L1, fetched by Uday
+  missing_pmids: "Reports/Draft Three/merge_v5.0_supplementary/block2_missing_69_pmids.txt"
+
+units:                                                 # L2
+  builder: scripts/revision/l2_build_units.py
+  table: data/labels_v2/units.parquet
+  string_map: data/labels_v2/string_units.parquet
+  occurrences: data/labels_v2/unit_occurrences.parquet
+
+gold:                                                  # L7b
+  dir: data/labels_v2/gold
+  random_n: 100
+  # Enriched draw: for each keyword-tally domain, enough units to bring the expected number
+  # of reference cases (random + enriched) to this many. About 150 units with the May frame.
+  enriched_expected_per_domain: 10
+  seed: 20261126
+  raters: 2
+
+labeling:                                              # L5, L6
+  interface: claude_code_cli        # one headless `claude -p` call per batch: a fresh session
+  billing: subscription             # Uday, 24 Nov 2026: Claude subscription, not an API key;
+                                    # costs in the reports are notional (API rates)
+  cli:
+    binary: claude                  # override with the CLAUDE_BIN environment variable
+    input: stdin                    # the batch is sent on standard input
+    extra_flags:
+      - --output-format
+      - json
+      - --tools
+      - ""
+      - --safe-mode
+      - --strict-mcp-config
+      - --no-session-persistence
+      - --disable-slash-commands
+      - --permission-mode
+      - dontAsk
+    use_json_schema: true           # --json-schema; the pilot smoke test confirms it works
+    timeout_seconds: 1800
+    max_budget_usd_per_call: 5.0
+  labeler:
+    model: claude-sonnet-5-5
+    effort: medium
+    prompt: config/prompts/label_v2_system.md
+    batch_size: 200
+  adjudicator:
+    model: claude-opus-5-5
+    effort: high
+    prompt: config/prompts/adjudicate_v2_system.md
+    batch_size: 50
+  passes:
+    pass1: {seed: 101}
+    pass2: {seed: 202}
+  adjudicate_if:
+    disagreement: true
+    confidence_below: 0.70          # an agreement where either pass is below this
+  retry:
+    max_output_attempts: 2          # a batch failing the output check is re-run once
+    pause_if_share_failing_twice_exceeds: 0.01
+  infra_retry:                      # rate limits, overload, network: wait, not counted
+    waits_seconds: [60, 120, 300, 600, 900]
+  concurrency: 4
+  runs_dir: data/labels_v2/runs
+
+pilot:                                                 # L5
+  n_units: 500
+  seed: 20261127
+  exclude: gold

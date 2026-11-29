@@ -1,0 +1,748 @@
+# L3, after the first ROR round: what happens to the units ROR's matcher left unmatched, the
+# OpenAlex cross-check, and the checks of every institution, country and funder label.
+#
+# Written 27 Nov 2026, while the first round (`l3_ror.py match --set all`, settings in
+# config/institutions_v2_1.yaml, which stays unchanged so its report re-checks equal) was still
+# running, before its unmatched count was known. Settled by Uday (first author) on 27 Nov 2026;
+# his words are quoted under decided_by. Items marked "specified" fill in details his decision
+# left open; they were written before any result of the step they govern.
+
+status: decided
+written_on: 2026-11-27
+decided_by: >-
+  Uday (first author), 27 Nov 2026, answering the session's list of open decisions: "Lets
+  search them on Google by two separate sonnett agents, and then adjudication of all by opus
+  agent and giving them a unique local ID and use them as outside ROR codes. Properly managed for
+  the ones that are not in ROR. Please plan, random 50 human checks of AI outputs, only Opus,
+  best performance by AI" and "OpenAlex: a go for the cross-check. Yes please." Asked to choose,
+  he answered: all three web-search roles by Opus 5.5 (two searchers and the adjudicator); the
+  free automatic second ROR pass first, the web search only for what it leaves; the plan's hand
+  checks (300 institution assignments, 200 country labels, 200 funder labels) done by Opus, with
+  Uday checking a random 50 of each; no extension, the revision is due on 7 December 2026.
+
+revised:
+  # Uday (first author), 27 Nov 2026, 15:30 CST, after the second-pass pilot and the scratch test
+  # of a no-web route: "I accept your recommendation. Please switch L3 to this route, reject the
+  # second pass and drop the web search and build it now."
+  second_pass: >-
+    rejected at its pilot gate (outputs_v2/l3_ror/pass2_pilot_gate.json): 13 of 112 pilot
+    leftovers accepted, 8 of the 13 judged correct by two blind Opus readers (62%, against the
+    90% bar); the full second pass is not run
+  web_search: >-
+    dropped before any web search ran (no result of it exists); the web_search and
+    local_registry blocks below are kept as written for the record and their code is not run
+  route: local_resolution (the block at the end of this file) replaces both for every unit the
+    first round left without an accepted match
+  deviation: >-
+    plan L3 curated unmatched names with five or more mentions by hand; this file's first
+    version planned an automatic second pass and an AI web search; the route used is an Opus
+    reading of the unit text without web access, deterministic normalization, an exact offline
+    lookup in the archived ROR dump, and local IDs, checked by Opus and by Uday
+
+revised_2:
+  # Uday (first author), 27 Nov 2026, 18:09 CST, before the production prepare and before any
+  # production reading, after the build's verification (workflow wf_1777a12e-eb3) measured each
+  # point on the data. Asked one question per point, in plain words with a worked example; he
+  # chose the recommended option on all four: "City picks, all 3", "Add the retry", "Add the
+  # city", "Both". The texts of the keys named below are amended in place in local_resolution
+  # in the resolve-side round, before resolve; this block is the record of the decision.
+  status: decided
+  ror_by_city: >-
+    (1) the multi-campus family of ror_lookup.family_rule counts only campus records (the rest
+    of the record's name is only its place, or "campus" or "branch" closing it, or "system" or
+    a connector), not foundations, presses, settlement associations, hospitals or divisions
+    that share the leading words; (2) a name with no exact record whose campus family has
+    exactly one member in the unit's city takes that member; (3) a name held by several active
+    records in the country takes the one in the unit's city when exactly one is (ror_lookup.
+    accept, flag link_by_city). Sample evidence: (1) right in 30 of 30 differing proxy units
+    against 0 of 30 for the literal reading; (2) right in 30 of 30
+  folded_retry: >-
+    when the exact name finds nothing, ror_lookup tries once more with trailing legal-form
+    words (Inc., LLC, GmbH, AB, Corporation and the code's list) and function words (of, for,
+    and, ...) removed from both the tried name and the ROR names, with the same one-record,
+    country, family and successor rules, for non-generic names only (flag link_folded). 13 of
+    292 identifiable real answers (smoke batch and the 200 test units) missed a ROR record
+    this way
+  city_in_shared_keys: >-
+    the key of a non-generic name also carries the normalized city when ROR shows the name is
+    shared: two or more active records with that exact name in the country, or the name is the
+    leading part of two or more campus records (key); units without a city keep name|CC with a
+    flag. Proxy: 8 names (23 units) split, all correctly
+  settle_and_merge: >-
+    (1) reading.agreement: r1 and r2 that agree on the name and country but give two different
+    cities (compared as the family rule compares cities) go to the settle reading as well; (2)
+    local_ids.merge_check: every pair of keys inside a group joined by candidate pairs is read
+    by both merge readings, so a group merges only when every two of its keys were read and
+    both readings said same (a clique); a group still not confirmed stays unmerged and listed
+
+revised_3:
+  # Uday (first author), 27 Nov 2026, answered by 23:10 CST, after the production r1, r2 and
+  # settle readings and finalize, and before resolve. The resolve-side round's review (workflow
+  # wf_9b7354d8-1a7) removed three rules its builder had added without a decision and found one
+  # more gap; each was put to him as one question in plain words with a worked example and the
+  # development counts on the proxy (rule candidates as answers; not results). No production
+  # reading answer was read to prepare them. He chose the recommended option on all four:
+  # "Keep as decided", "System steps aside", "Add it, all names", "Add it". The texts of the
+  # keys named below are amended in local_resolution before resolve; this block is the record.
+  status: decided
+  city_pick_generic_names: >-
+    kept as decided in revised_2.ror_by_city (3): the one same-name record in the unit's city is
+    taken for generic names too. Proxy: 16 links, 15 right and 1 wrong (Tufts' Clinical and
+    Translational Science Institute, Boston, takes Boston University's CTSI record, 04hs54263);
+    the links carry the flag link_by_city and fall in the offline-ROR validation stratum
+  system_steps_aside: >-
+    in the campus pick of revised_2.ror_by_city (2) (a name with no exact record of its own), a
+    campus record whose ROR name ends in "System" does not count when another campus record of
+    the family is in the unit's city ("University of Wisconsin", Madison, takes UW-Madison, not
+    the University of Wisconsin System office); an exact match of the name is unchanged (a unit
+    that names the System takes the System record); ROR's parent and child links are not used
+    (a version that followed them sent Drexel University to its Elkins Park campus)
+  city_suffix_retry: >-
+    when the name as written and its known names find nothing, ror_lookup tries once more with a
+    trailing city or campus word removed from the name, then the same rules, the city pick
+    included, for every name, generic remainders too ("National Institute of Pharmaceutical
+    Education and Research Guwahati" takes NIPER Guwahati, 04p9b6182; "University of Torino"
+    rests on the one "University of ..." record in Torino); flag link_city_suffix. Proxy: 28
+    links, all judged right in the reviewer's sample
+  umlaut_fold: >-
+    the folded retry of revised_2.folded_retry also reads ue, oe and ae inside a word as u, o
+    and a on both sides, as the city comparison does ("University of Tuebingen" finds the
+    University of Tuebingen record written with an umlaut, 03a1kwz48), under the folded retry's
+    one-record, country, family and successor rules and its flag. Proxy: 8 links (Max Delbrueck
+    Center x3, Tuebingen x2, Duesseldorf x2, Wuerzburg x1); in the v2.16 dump the fold makes 59
+    same-country name pairs one, the 8 checked being one organization spelled two ways
+
+revised_4:
+  # Uday (first author), 28 Nov 2026, answered by 05:57 CST, after the revised_3 build was
+  # reviewed and verified (workflow wf_3a6bea79-37d, commit 515b9cd) and before resolve. The
+  # round's fixer put four details of the city-suffix retry to him, each as one question in
+  # plain words with a worked example and the development counts on the proxy (not results).
+  # No production reading answer was read to prepare them. He chose the recommended option on
+  # all four: "As built", "Not simplified", "Require the city", "Keep as decided". Only
+  # campus_word_rest_city changes the code; ror_lookup.retries and validation.limitations are
+  # amended in place before resolve; this block is the record.
+  status: decided
+  retry_gate: >-
+    as built: the city-suffix retry tries each name whose own exact lookup found no record of
+    that exact name, a campus family with no one campus in the unit's city included
+    ("Institute of Engineering Pulchowk", Pulchowk, takes the Institute of Engineering,
+    03ny67e60); not the stricter reading in which a campus record elsewhere counts as found.
+    Proxy: 0 units differ
+  rest_not_folded: >-
+    as built: the shortened name of the city-suffix retry is not put through the folded retry
+    ("Bayer AG Leverkusen", Leverkusen, gets no link through "Bayer"). Proxy: 0 units differ
+  campus_word_rest_city: >-
+    changed: a generic rest left by removing only a closing "campus" or "branch" word links
+    only when its record (the record found, before r4's successor walk) lies in one of the
+    unit's cities ("Medical Branch", Galveston, no longer takes College Station Medical Center,
+    04663jx74). Of 89 unit text segments ending in Campus or Branch, 4 linked this way and 1
+    was wrong; no proxy link used such a rest
+  one_word_generic_rest: >-
+    kept as decided (revised_3.city_suffix_retry, generic remainders too): a generic rest such
+    as "university" goes through the campus pick and takes the one "University of <place> ..."
+    record in the city (Torino 7, Genova 2, Duisburg-Essen 1 on the proxy, all right;
+    "University of Prague" would take the University of New York in Prague); recorded as
+    limitation R3-Q3b; such links carry link_city_suffix and fall in the validation sample
+
+amends:
+  # This file amends rule r5 of config/institutions_v2_1.yaml (no hand curation; Uday to decide
+  # after the first round). Both departures from plan L3 are recorded as deviations: no hand
+  # curation of unmatched names with five or more mentions (an automatic second pass and an AI
+  # web search instead), and the plan's 300-assignment audit done by an AI reader with a random
+  # 50 checked by Uday, instead of by hand.
+  r5_unmatched: >-
+    decided: a unit with no accepted match after the first round goes through (1) the automatic
+    second ROR pass, then (2) the AI web search. A unit the web search places in a ROR
+    institution takes that record (checked against the v2.16 dump); a unit it places in an
+    institution ROR does not hold takes a local ID (local_registry); a unit that names no
+    identifiable institution keeps its normalized name (the L2 unit_key) and the flag
+    not_identifiable, as the original r5.
+  r5_unmatched_superseded: >-
+    superseded on 27 Nov 2026 (15:30 CST) by revised.route: the second pass was rejected at its
+    pilot gate and the web search dropped before any search ran; a unit with no accepted match
+    after the first round goes through local_resolution (an Opus reading without web access, an
+    exact offline lookup in the archived v2.16 dump, local IDs); a unit that names no
+    identifiable institution keeps its normalized name (the L2 unit_key) and the flag
+    not_identifiable, as the original r5.
+
+second_pass:
+  # decided (Uday): automatic, no AI; specified: the rules below.
+  input: units the first round left without an accepted match (status other than matched)
+  segments: >-
+    the unit text split at commas (and semicolons) into segments; a segment "names an
+    organization" when it holds a whole-word organization term (organization_terms) and is not
+    a sub-unit phrase alone (Department of, Division of, Section of, Unit of, Laboratory of,
+    Lab of, Program in, Group). Each such segment is sent with the location segments that follow
+    it in the text (city, region, country), as one query
+  order: left to right; the first segment whose query returns a chosen item passing the
+    country check is the match (the leftmost organization is the most specific one named, the
+    level rule r2 and r3 already apply to it)
+  organization_terms: [university, universidad, universidade, universita, università,
+    universität, universitat, université, universite, universiteit, universitet, uniwersytet,
+    college, hospital, hôpital, hopital, ospedale, hospital universitario, klinikum, klinik,
+    clinic, clinique, institute, institut, instituto, istituto, center, centre, centro,
+    foundation, fundación, fundacion, ministry, academy, akademie, school of medicine,
+    medical school, faculty of medicine, polytechnic, politecnico, inc, ltd, llc, gmbh, ag,
+    corporation, company, laboratories, nhs, trust, agency, council, organization,
+    organisation, society]
+  acceptance: chosen_only and country_agrees
+  country_check: >-
+    the chosen record's country (ROR locations[0].geonames_details.country_code) must be named
+    in the unit text, by the L8 country parser's explicit names and aliases (no fuzzy matching);
+    a unit text naming no country, or naming a different one, is not accepted
+  api: same endpoint, strategy, rate limit, retries and archive rules as the first round;
+    its own archive file (archive_pass2_{set}.jsonl)
+  pilot:
+    # specified: before the full second pass, it runs on the pilot's unmatched units and an
+    # Opus reader (blind to the method, as in the pilot AI check) judges every accepted match;
+    # the full second pass runs only if Uday accepts the judged precision
+    set: the first-round pilot's units without an accepted match
+    judge_model: claude-opus-5-5
+  refinements:
+    # decided (Uday, 27 Nov 2026, 14:00 CST, "Accept all"), after the adversarial review of the
+    # second-pass code and before any second-pass request was sent; they extend the rules above
+    decided_by: >-
+      Uday (first author), 27 Nov 2026, answering the session's plain-language list of four
+      refinements: "Accept all (Recommended)"
+    subunit_phrases_other_languages:
+      # (a) department words in other languages: like the sub-unit phrases above, a segment
+      # opening with one of them (an optional article aside) is a sub-unit phrase, never
+      # queried alone; the institution may follow its own name inside the segment, as for
+      # "Department of"
+      [Clinic of, Clinic for, Klinik für, Klinika, Servicio de, Serviço de, Service de, Service d',
+       Unidad de, Unidade de, Unité de, Departamento de, Département de, Departement,
+       Dipartimento di, Abteilung für, Divisione di, Reparto di]
+    group_rule: >-
+      (b) a segment whose last word is Group (or that opens with Group of, for, on or in) is a
+      sub-unit phrase (a research group) unless it also holds an organization term
+      (organization_terms) other than the word group itself: "Aier Eye Hospital Group" and
+      "Ireland East Hospital Group" name organizations and are queried; "Diabetes Research
+      Group" is not
+    country_check_reading: >-
+      (c) "named in the unit text" means the country of the site the address ends with
+      (geography_v2.site_names_country: a country name or code, a postal code, or a state or
+      province; a city alone does not count; other countries the text names do not count); a
+      unit whose text names two sites in different countries (the L8 multi_site flag) is not
+      sent and goes to the web search
+    full_set_check:
+      # (d) the full second pass's accepted matches are checked by Opus before they are used
+      reader_model: claude-opus-5-5
+      readers: two independent blind readers (they see the unit text and the matched record,
+        not the method or each other); a third Opus reading settles their disagreements
+      verdicts: [correct, wrong_level, wrong_institution, unsure]
+      strata: the risk flags of the details table (subunit_tail, generic_segment, corporate,
+        non_english_lead, center_first, key_laboratory, later_segment) and none
+      per_stratum: 40              # up to 40 accepted matches drawn per stratum (all if fewer)
+      seed: 20261233
+      threshold: 0.90              # judged correct / judged, unsure counted as not correct
+      below_threshold: >-
+        every accepted second-pass match in that stratum is not accepted; those units go to
+        the web search; a unit in several strata is kept only if every one of its strata meets
+        the threshold
+
+web_search:
+  # decided (Uday): two independent Opus searchers per unit, Opus adjudicates every unit.
+  input: units still without an accepted match after the second pass
+  interface: claude_code_cli      # one headless `claude -p` call per batch, as the labeling
+  billing: subscription           # Uday's Claude subscription, as the labeling (24 Nov 2026)
+  tools: [WebSearch, WebFetch]    # the only tools; no files, no shell
+  cli:
+    # specified (27 Nov 2026, with the runner scripts/revision/l3c_websearch.py, before any
+    # call): the labeling's command (config/protocol_v2_1.yaml labeling.cli), with the two web
+    # tools made available (--tools) and pre-approved (--allowedTools) so that dontAsk mode does
+    # not deny them; every other tool stays off. The pilot measures time and usage per unit.
+    search_tool: >-
+      the Claude Code CLI's own WebSearch and WebFetch tools, not a Google search: the Methods
+      and the response letter name these tools and the CLI version, which each run records at
+      its start (run_start in the role's log)
+    binary: claude                  # override with the CLAUDE_BIN environment variable
+    input: stdin                    # the batch is sent on standard input
+    extra_flags:
+      - --output-format
+      - json
+      - --tools
+      - WebSearch,WebFetch
+      - --allowedTools
+      - WebSearch,WebFetch
+      - --safe-mode
+      - --strict-mcp-config
+      - --no-session-persistence
+      - --disable-slash-commands
+      - --permission-mode
+      - dontAsk
+    use_json_schema: true           # --json-schema with the answer fields
+    timeout_seconds: 3600           # web search is slower than labeling (1800 s there)
+    max_budget_usd_per_call: 15.0   # notional (subscription); a guard against a runaway batch
+    concurrency: 4
+    retry:
+      max_output_attempts: 2        # a batch failing the output check is re-run once
+      pause_if_share_failing_twice_exceeds: 0.01
+    infra_retry:                    # rate limits, overload, network: waited out, not counted
+      waits_seconds: [60, 120, 300, 600, 900]
+    prompts:
+      searcher: config/prompts/l3c_search_system.md
+      adjudicator: config/prompts/l3c_adjudicate_system.md
+  searcher:
+    model: claude-opus-5-5
+    effort: high
+    batch_size: 10                # specified; the pilot measures time and usage per unit
+    passes:
+      s1: {seed: 20261224}        # different unit orders and batch compositions
+      s2: {seed: 20261225}
+    independent: true             # separate sessions, no access to the other pass
+  adjudicator:
+    model: claude-opus-5-5
+    effort: high
+    batch_size: 10
+    sees: [unit text, both searchers' answers and evidence URLs]
+    may_search: true
+    adjudicates: all              # every unit, also where the searchers agree (Uday)
+  answer_fields: [unit_id, identifiable, in_ror, ror_id, institution_name, country_code, city,
+    institution_type, parent_name, parent_ror_id, website, evidence_urls, confidence, note]
+  ror_id_check: >-
+    every ROR ID an answer gives is checked against the archived v2.16 dump: it must exist, and
+    an inactive record follows rule r4; an ID not in the dump is not accepted (the unit is then
+    treated as not in ROR, with the flag ror_id_not_in_dump)
+  pilot: >-
+    specified: first on the units the second pass leaves among the pilot units, to measure time
+    and subscription usage per unit and the agreement of the two searchers; the full run starts
+    on Uday's go after that report
+  human_check:
+    n: 50                         # decided (Uday): a random 50 of the adjudicated answers
+    seed: 20261226
+    reviewer: Uday (rater A)
+    shows: [unit text, the adjudicated answer, its evidence links]
+
+local_registry:
+  # decided (Uday): institutions not in ROR get a unique local ID, used beside ROR IDs.
+  file: data/labels_v2/ror/local_registry.parquet
+  id_format: "LOC-<10 hex>"       # specified: from sha256 of the merge key; stable on re-runs
+  merge_key: normalized institution name + country code
+  merge_also: >-
+    specified: two local entries with the same website host (www. dropped) in one country, or
+    whose names an Opus merge check judges to be the same institution, take one ID; every merge
+    is listed with its reason
+  fields: [local_id, institution_name, country_code, city, institution_type, parent_name,
+    parent_ror_id, website, evidence_urls, n_units, n_pubs, merged_from]
+
+openalex:
+  # decided (Uday, "Yes please"; D2: OpenAlex the cross-check).
+  base_url: https://api.openalex.org
+  api_key: none                   # keys are optional (help.openalex.org, read 27 Nov 2026);
+                                  # no mailto: no personal address leaves the machine
+  user_agent: ai-diabetology-revision-l3/1.0
+  works_by_pmid: >-
+    /works with an OR filter on the PubMed ID, at most 100 values a request, per_page 100, and a
+    select of id, ids, authorships, institutions_distinct_count; the filter key (pmid or
+    ids.pmid) is confirmed on the first request and recorded; works with more than 100
+    authorships are fetched one by one (the list view shows only the first 100)
+  rate_limit: {requests_per_second: 5}
+  scope: every publication of the network series (specified; the cost is about 170 list calls)
+  archive: data/labels_v2/openalex/archive.jsonl
+  compare: >-
+    per raw affiliation string (OpenAlex authorships[].affiliations[] maps raw strings to
+    institutions; our strings map to units and units to institutions): agreement of the ROR IDs;
+    per publication: our institution set against OpenAlex's ROR set (shared, ours only, theirs
+    only); both by period, country and match route (first round, second pass, web search,
+    direct ID)
+
+checks:
+  # decided (Uday): Opus does the plan's hand checks; Uday checks a random 50 of each.
+  reader_model: claude-opus-5-5
+  institutions: {n: 300, seed: 20261227, human_n: 50, human_seed: 20261228}
+  countries: {n: 200, seed: 20261229, human_n: 50, human_seed: 20261230}
+  funders: {n: 200, seed: 20261231, human_n: 50, human_seed: 20261232}
+  institutions_gate: at least 95% correct (plan L3, proposed there), false merges and false
+    splits reported apart
+
+timeline:
+  # decided (Uday, 27 Nov 2026): assume no extension; the revision is due on 7 December 2026.
+  due: 2026-12-07
+
+local_resolution:
+  # decided (Uday, 27 Nov 2026, 15:30 CST; see revised above). Specified by Claude the same day
+  # before any real reading ran. A scratch test on the same units (workflow wf_c00cdc44-07b,
+  # scratchpad/tests/local_ids/; development, not a result) informed the rules: rule-based names
+  # alone were right for 123 of a random 200, an Opus reading without web for 182 of 200; one
+  # test reader's answers shifted by one unit (the alignment check below); the six wrong dump
+  # links were multi-campus names (the family rule below). Those 200 test units are kept out of
+  # the validation draws.
+  status: decided
+  input: units without an accepted first-round match (status other than matched in
+    data/labels_v2/ror/matches_all.parquet), 16,156 units
+  candidate: >-
+    shown to the readers, not used as a label: the rule-based institution name of each unit
+    (the second pass's segmentation and sub-unit rules; the host rule: a leading center,
+    institute, key laboratory or research group gives way to a later university, college,
+    hospital, clinic, medical school or company; the generic rule: a name made only of
+    organization terms and function words gives way to the next named organization) and the
+    L8 site country
+  reading:
+    interface: claude_code_cli      # one headless `claude -p` call per batch, as the labeling
+    billing: subscription
+    model: claude-opus-5-5
+    effort: high
+    tools: none                     # no web search, no web fetch, no files
+    batch_size: 100
+    concurrency: 4
+    readings:
+      r1: {seed: 20261240}          # independent sessions, their own unit orders and batches
+      r2: {seed: 20261241}
+      settle: {seed: 20261242}      # only the units where r1 and r2 differ
+    shows: [unit_id, unit text, the rule-based candidate, the L8 site country]
+    answer_fields: [unit_id, text_start, identifiable, institution_name, known_official_name,
+      campus_or_city, country_code, note]
+    level_rules: >-
+      the institution is the organization with its own identity that the text names: a
+      university, a hospital (its own institution also when university-affiliated, as r2), a
+      company, a government agency or an independent research institute; a department,
+      division, section, unit, laboratory, research group, or a center or institute inside a
+      university or hospital is not the institution, its host is; a school, faculty or college
+      of a university gives way to the university the text names (the faculty is kept only
+      when no host is named); a named campus or branch of a multi-campus university is kept
+      with its campus ("University of Illinois Chicago", "All India Institute of Medical
+      Sciences Bhubaneswar"); the name is given as written in the text, cleaned of departments,
+      addresses and extras, abbreviations expanded only when the text itself makes them
+      unambiguous; known_official_name only when the reader is confident of the standard
+      official name of that exact institution, never a guess; identifiable false when the text
+      names no institution
+    alignment_check: >-
+      each answer copies the first 40 characters of its unit's text (text_start); a batch whose
+      answers do not cover exactly its units, or in which any text_start differs from its unit's
+      text (whitespace collapsed, case kept), fails the output check and is run again under the
+      labeling's retry rules (re-run once; pause if more than 1% of batches fail twice)
+    # The six keys below specify, before any production reading (27 Nov 2026, evening), details
+    # the decided text leaves open. They change no decided rule. Evidence: the verification of
+    # the build (workflow wf_1777a12e-eb3) and a real one-batch r1 smoke test run in scratch mode
+    # (scratchpad/smoke/l3_local/; development, not a result).
+    # Stage pins: every key under reading is fixed by the r1/r2 readings (read stage) unless its
+    # name starts with agreement or settle (settle stage) or merge (merge stage); readings.settle
+    # is the settle stage's. Amend only those, or keys outside reading, while r1 and r2 run.
+    level_rules_specified: >-
+      in the prompts as rules 6 and 8: when the text names several organizations with their own
+      identity, the institution is the first one reading from the left, the one the department
+      or unit belongs to; identifiable is false when the text names only a department or a
+      sub-unit, a person, a place, a journal, a consortium or study group without a host, or a
+      vague phrase
+    alignment_specified: >-
+      a copy passes when, with both it and the unit's text in one form (Unicode NFKC, invisible
+      and format characters removed, quote and dash forms made one, accents folded, whitespace
+      collapsed, a trailing ellipsis removed, case kept), it is the start of the unit's text and
+      has at least 30 characters (the whole text when that is shorter), so a copy a few
+      characters longer or shorter than 40 passes; no two units of one batch share their first
+      30 characters in that form (see batches), so a passing copy fits its own unit only. In the
+      smoke test 90 of 100 answers copied 41 characters and all 100 passed this rule; over all
+      r1 and r2 batches a one-position shift of answers passed in none of 63,976 tests
+    batches: >-
+      each reading takes its units in its own seeded order (the labeling's make_batches order
+      with the reading's seed) and deals them into ceil(n / batch_size) batches so that no batch
+      holds two units with the same first 30 characters in the alignment form
+    settle_batches: >-
+      the settle reading is batched the same way as r1 and r2, with its own seed
+    shows_specified: >-
+      items are numbered 1, 2, ... within a batch (the saved records carry the unit_id); the
+      unit text and the candidate are shown as stored (Unicode NFKC, invisible and format
+      characters removed, whitespace collapsed) with e-mail addresses, links, phone numbers,
+      bracketed and leading personal names, bracketed initials and a short name before a job
+      title or degree masked; a unit with several sites shows every site country, separated by
+      "; ", mostly in text order (the L8 site country comes last when the parser's site list
+      lacks it); an empty candidate or country shows as "(none)"
+    model_check: >-
+      a call is accepted only when claude-opus-5-5 is among the models its usage records and it
+      made no web search or web fetch request; the CLI's own small claude-haiku-5-5 call per
+      batch is recorded and gives no answers; concurrency 4 unless a run's --workers says
+      otherwise, recorded in the run log
+    # Amended in place in the resolve-side round: the cities are revised_2.settle_and_merge (1)
+    # (Uday, 27 Nov 2026, 18:09 CST); the settle stage's copy of the city comparison and the two
+    # known names specified 27 Nov 2026, evening, before resolve (F6, OD-1).
+    agreement: >-
+      r1 and r2 agree when both say not identifiable, or both say identifiable with the same
+      normalized name and the same country and do not give two different cities (campus_or_city
+      compared as the family rule compares cities, city_match of ror_lookup.cities, a campus or
+      branch word dropped, by a copy the settle stage keeps so that a later change of resolve's
+      city rules changes no settle batch; a city given by one reading only is no difference);
+      every other unit goes to the settle reading, which sees the text, the candidate and both
+      answers and gives the final answer. An agreed unit whose readings give two different known
+      official names keeps both (known_official_name r1's, known_official_name_r2 r2's; flag
+      known_name_disagree) for the lookup (ror_lookup.known_names)
+  # Amended in place in the resolve-side round: specified 27 Nov 2026, evening, before resolve
+  # (F14: the order the code applies, with Unicode NFKC first).
+  normalization: >-
+    in this order: Unicode NFKC (full-width brackets and digits become ASCII ones); e-mail
+    addresses and links removed; bracketed text removed; postal codes removed (not an
+    institution's own number after one of the code's NUMBERED_WORDS, such as "CIC 1436"); the
+    letters ß æ ø œ ł đ ı þ ð transliterated; "&" to "and"; Unicode NFKD to ASCII; casefold;
+    punctuation to spaces; an explicit abbreviation table (in the code and exported with the
+    outputs); digit runs of four or more removed (the same exception); a leading "the" dropped;
+    whitespace collapsed
+  # Amended in place in the resolve-side round: the city of a shared name is
+  # revised_2.city_in_shared_keys (Uday, 27 Nov 2026, 18:09 CST); the city's source and form,
+  # and the keys without a city, specified 27 Nov 2026, evening, before resolve (RM5, RM10,
+  # RM11, F15, F11, RB5, RB6 and the resolve lens's missed item on keys without a city or
+  # country). Amended in place: a word with two capitals in a row before a small letter is no
+  # place, specified 27 Nov 2026, night, before resolve (R3-F3).
+  key: >-
+    normalized name + country (ISO-2), written name|CC; a generic name (only organization terms,
+    function words and the code's listed generic words, such as "university hospital" or
+    "ministry of health") also + the normalized city (name|CC|city); so does a non-generic name
+    without a ROR link when ROR shows the name is shared: two or more active records with that
+    exact name in the country, or the name is the leading part of two or more campus records.
+    The city is in the city_match form (ror_lookup.cities) and is never a state, a province or
+    a country: the reader's campus_or_city when the L8 parser reads it as a city or it is one of
+    the unit's text cities, else the first text city, else the reader's city unless the parser
+    reads it as only a state or a country, else the first place segment after the organization
+    in its own part of the text (only its words before a state, province or country it names;
+    "New York, NY" is a city), else the first other segment there that reads as a place (its
+    postal codes and numbers dropped, then letters only, not an acronym nor a word with two
+    capitals in a row before a small letter, and no organization-term, generic, street,
+    sub-unit or function word: "Mayagüez", "Shabestar" and "A-6800 Feldkirch" are places, "York
+    Avenue", "Executive Division", "UCL" and "CIBERehd" are not);
+    whether a name is generic is read from the final name (F15), and the places are
+    recomputed from the unit's text at resolve. A generic name without a city keeps name|CC|
+    (flag generic_key_without_city), or name|CC|region:<state> when the reader's
+    campus_or_city is a state or province or the text names one after the organization (flag
+    generic_key_by_region: "National Institute of Technology", Goa, and the same name in
+    Meghalaya are two keys), and one without a country is keyed by the unit's own L2 unit_key;
+    a shared name without a city keeps name|CC (flag shared_name_key_without_city)
+  ror_lookup:
+    source: data/labels_v2/ror/dump (v2.16), offline; no request
+    names: [ror_display, label, alias]   # of active records; acronyms are not used
+    try: [institution_name, known_official_name]
+    # Amended in place in the resolve-side round: the city pick is revised_2.ror_by_city (3) and
+    # the folded retry revised_2.folded_retry (Uday, 27 Nov 2026, 18:09 CST); the split case
+    # follows decided rule r4, specified 27 Nov 2026, evening, before resolve (F16).
+    # Amended in place again: the city pick for generic names is kept, the umlaut fold is added
+    # to the folded retry and the city-suffix retry is named, as revised_3 (Uday, 27 Nov 2026,
+    # by 23:10 CST); "after a letter and before a consonant" (the city comparison's form) is
+    # specified 27 Nov 2026, night, before resolve.
+    accept: >-
+      exactly one active record whose normalized name equals the tried name in the unit's
+      country; several such records: the one in the unit's city when exactly one is (flag
+      link_by_city), a generic name too, as decided and kept by revised_3; otherwise no link; a
+      name equal only to a withdrawn or inactive record follows its successor when ROR gives
+      exactly one (r4), is kept and flagged when ROR gives several (a split, as r4 says; flag
+      inactive_several_successors), and gives no link when ROR gives none. When the exact name
+      finds nothing, the retries follow (ror_lookup.retries), among them the folded retry:
+      trailing legal-form words (Inc., LLC, GmbH, AB, Corporation and the code's list) and
+      function words removed from both the tried name and the ROR names, and ue, oe and ae
+      inside a word, after a letter and before a consonant, read as u, o and a on both sides,
+      as the city comparison reads them ("University of Tuebingen" finds the University of
+      Tübingen), with the same one-record, country, family and successor rules, for non-generic
+      names only (flag link_folded); and last the city-suffix retry (flag link_city_suffix)
+    # Amended in place in the resolve-side round: campus records only, and the campus pick of a
+    # name without a record of its own, are revised_2.ror_by_city (1) and (2) (Uday, 27 Nov 2026,
+    # 18:09 CST); "campus" or "branch" closing the added words specified 27 Nov 2026, evening,
+    # before resolve (RM2, OD-3). The rest is the decided text as it was. Amended in place
+    # again: the System record steps aside in the campus pick, as revised_3 (Uday, 27 Nov 2026,
+    # by 23:10 CST); its flag and the "ror_display" reading of "ROR name" are specified 27 Nov
+    # 2026, night, before resolve.
+    family_rule: >-
+      the multi-campus family of a name counts only campus records: the other active records in
+      the same country with a name that begins with it and adds only the record's own place, or
+      "campus" or "branch" closing the added words (only connectors or place words after the
+      last one), or "system" or a connector; foundations, presses, settlement associations,
+      hospitals or divisions that share the leading words are not family. When the matched
+      record has a family, it is accepted only if its city equals the unit's city; otherwise the
+      one campus whose city equals the unit's city is taken when there is exactly one; otherwise
+      no link. A name with no exact record whose campus family has exactly one member in the
+      unit's city takes that member (flag link_campus_in_city). In this campus pick a campus
+      record whose ROR name (ror_display) ends in "System" does not count when another campus
+      record of the family is in the unit's city ("University of Wisconsin", Madison, takes
+      UW-Madison, not the University of Wisconsin System office; flag
+      link_system_stepped_aside); a System record that is the only member in the city still
+      links. An exact match is unchanged (a unit that names "University of Wisconsin System"
+      takes the System record). ROR's parent and child links are not used
+    # Specified 27 Nov 2026, evening, before resolve (resolve-side round; RM3, OD-6, RM10, OD-5,
+    # RB8 and the resolve lens's missed item on campus_or_city): the unit's cities.
+    cities: >-
+      the reader's campus_or_city with campus or branch words dropped ("Shabestar Branch" is
+      Shabestar), tried first alone, then together with the L8 city mentions of the candidate
+      organization's own part of the text (recomputed from the unit's text at resolve), less a
+      city inside the institution's own name when another one is left ("Manipal University,
+      Jaipur" is in Jaipur); the first of these two that decides wins. Cities are compared as
+      city_match: normalized, a trailing si, shi, gun, gu, ku or city dropped, the native, older
+      and English names in the code's CITY_VARIANTS made one (Calicut and Kozhikode, Trichy and
+      Tiruchirappalli, Bombay and Mumbai, Peking and Beijing), ae, oe and ue read as a, o and u
+      inside a word before a consonant (Duesseldorf and Düsseldorf; Sagae and Saga stay two),
+      spaces removed
+    # Specified 27 Nov 2026, evening, before resolve (resolve-side round; RB4): the order of the
+    # lookups. The retries are the decided ones (revised_2.ror_by_city (2) and
+    # revised_2.folded_retry); a name is tried only as written and as its known names.
+    # Amended in place: the city-suffix retry is revised_3.city_suffix_retry (Uday, 27 Nov 2026,
+    # by 23:10 CST); its place last in the order, the removed city as the rest's only city, the
+    # record in that city, the exact rules and campus pick for the rest (not the folded names)
+    # and the acronym rule are specified 27 Nov 2026, night, before resolve. Amended in place
+    # again (revised_3 review, R3A-3 and R3A-4): which names the retry tries, the acronym rule's
+    # exception for a record's own acronym name, and the rest's own flag are specified 27 Nov
+    # 2026, night, before resolve. Amended in place a third time: a generic campus-word rest
+    # needs its record in one of the unit's cities (revised_4.campus_word_rest_city, Uday, 28
+    # Nov 2026, by 05:57 CST).
+    retries: >-
+      the exact lookups of institution_name and then of the known names come first; only when
+      none of them links, the retries of each name in the same order, the first that links
+      winning: the campus pick of family_rule (flag link_campus_in_city), then the folded retry
+      of accept (flag link_folded). A known name's exact link is taken before a link that
+      institution_name reaches only by a retry ("Jiangsu Provincial People's Hospital", Nanjing,
+      whose campus pick is a branch hospital, takes the reader's "Jiangsu Province Hospital").
+      Last, only when no name links by any of these, the city-suffix retry of each name in the
+      same order (institution_name, then the known names by the known_names rule) whose own
+      exact lookup found no record (a campus family with no one campus in the unit's city
+      included; not a name with several records or an inactive record, or one written as an
+      acronym): the name less a closing "campus" or "branch" word, then less a trailing city of
+      the unit's cities (one to three words, with the connectors left before it), each rest
+      looked up by the exact rules of accept (the city pick included) and the campus pick of
+      family_rule (its System rule included), not by the folded retry, with the removed city as
+      the rest's only city, for every name, generic remainders too; a rest of one word written
+      as an acronym is not looked up unless it is a record's own name in the country, as for
+      any tried name ("SINTEF Trondheim" takes SINTEF); with a city removed, the link stands
+      only when its record lies in that city (the record found, before r4's successor walk);
+      a generic rest left by removing only the closing "campus" or "branch" word links only
+      when its record (found the same way) lies in one of the unit's cities (revised_4);
+      flag link_city_suffix, and also link_by_city or link_campus_in_city when the rest's
+      record was taken by the city pick or the campus pick
+      ("National Institute of Pharmaceutical Education and Research Guwahati"
+      takes NIPER Guwahati, 04p9b6182; "University of Torino", Torino, takes the one
+      "University of ..." campus record in Torino, the University of Turin). It comes after the
+      campus pick and the folded retry because it drops a word the reader wrote: a link reached
+      with every word of some name is taken first ("Heinrich-Heine University Duesseldorf"
+      links by the folded retry, as written)
+    # Specified 27 Nov 2026, evening, before resolve (resolve-side round; OD-1).
+    known_names: >-
+      known_official_name is tried after institution_name; when the two readings of an agreed
+      unit gave two different known official names, both are looked up: the link stands when
+      both reach the same record, or one links and the other finds nothing (no record of the
+      name at all), otherwise no link through them (flag known_name_disagree_no_link)
+  local_ids:
+    file: data/labels_v2/ror/local_registry_v2_1.parquet
+    id: LOC- followed by the first 10 hex characters of sha256(key)
+    batches: >-
+      the merge readings take 50 pairs a batch, a pair keyed by the starts of both names
+      (specified 27 Nov 2026, evening, before any production reading; moved here from
+      reading.batches so the resolve stage pins it)
+    # Amended in place in the resolve-side round: reading every pair inside a joined group is
+    # revised_2.settle_and_merge (2) (Uday, 27 Nov 2026, 18:09 CST); the safety stop (it never
+    # reads a group in part; the proxy's largest group held 24 keys, a development count) and
+    # the pairs of generic keys specified 27 Nov 2026, evening, before resolve (F5, F6, RM12).
+    merge_check: >-
+      candidate pairs of local keys in the same country with near-duplicate names (token-set
+      Jaccard at least 0.8; one name's tokens a subset of the other's with at least two tokens;
+      equal without spaces); two keys of one name that carry their cities are not paired; a
+      generic key with a city pairs only with keys of its city (the key's own city, or the
+      cities its units name), and one without a city with none. Every pair of keys inside a
+      group joined by candidate pairs (a connected component) is read by two independent Opus
+      readings (same interface, seeds 20261243 and 20261244); a pair is merged only when both
+      say same institution, so a group merges only when every two of its keys were read and
+      both readings said same (a clique); a group still not confirmed stays unmerged and listed
+      (merge_conflicts); every group is listed with its size (merge_components). When a group
+      holds more than 50 keys, resolve stops before it writes any merge batch, for Uday's
+      decision; a group is never read in part. A merged group takes the ID of its member key
+      with the most units (ties: the smaller key); every merge is listed with both readings'
+      reasons
+  not_identifiable: keeps the L2 unit_key and the flag not_identifiable (r5)
+  # Amended in place in the resolve-side round: specified 27 Nov 2026, evening, before resolve
+  # (F13: one city format; RM9: lists of keys as JSON).
+  output: >-
+    data/labels_v2/ror/unit_institution_all.parquet: unit_id, institution_id (short ROR ID, LOC-
+    ID, or null), id_kind (ror, local, none), institution_name, country_code, city, route
+    (direct_id, first_round, offline_ror, local, not_identifiable), top_parent_id, flags;
+    written once with a manifest. city is the city as written: for ror the record's city as ROR
+    writes it (the first round's when it matched the same record); for local the city its units
+    name, the spelling most often written in the group that compares equal under city_match
+    with the most units; empty when none. The registry's merged_keys and merge_conflicts' keys
+    are JSON lists of keys
+  validation:
+    # supersedes checks.institutions for L3; the plan's 95% target stays proposed
+    reader_model: claude-opus-5-5
+    n: 300
+    strata: {first_round: 100, offline_ror: 100, local: 100}
+    seed: 20261227
+    exclude: the 200 units of the scratch test
+    human_n: 50                     # drawn from the 300, split as human_split
+    # Specified 27 Nov 2026, evening, before resolve (resolve-side round; F11): the split the
+    # code reads, replacing the comment above that held it.
+    human_split: {first_round: 17, offline_ror: 17, local: 16}
+    human_seed: 20261228
+    verdicts: [correct, wrong_level, wrong_institution, unsure]
+    overall: correctness per stratum with Wilson 95% intervals, and overall weighted by each
+      route's share of units; false merges (local keys covering different institutions) and
+      false splits reported apart
+    # Specified 27 Nov 2026, evening, before resolve (resolve-side round; F12: kept under
+    # validation, whose results they qualify): known limits of the rules above, reported as
+    # such with their counts in the report, not changed.
+    limitations:
+      - >-
+        RM8: the same institution written in two languages (Universidad Miguel Hernández and
+        Miguel Hernández University) is never a merge candidate pair, so such local keys stay
+        split; most such institutions are in ROR and link through the readers' known official
+        names or the folded retry.
+      - >-
+        OD-7: a school or college the first round matched to its own ROR record (Icahn School
+        of Medicine at Mount Sinai, Duke-NUS) is a university in the local route when the
+        readers send it to its host (rule 4), so one school can be two network nodes across the
+        routes (about 26 local-route units).
+      - >-
+        OD-8: a multi-campus name with no city in the unit's text or answer gets no link (Ohio
+        State University, SINTEF); the report counts these family_no_link units without a city
+        (family_no_link_without_city).
+      - >-
+        RB9: a multi-campus name the first round matched to its main or System record is a
+        campus in the local route when the unit names that campus's city (the first round gave
+        30 "University of Colorado, Aurora" units the University of Colorado System; the local
+        route gives such a unit CU Anschutz), so one name can be two network nodes across the
+        routes; the report lists these records (cross_route_family).
+      # Specified 27 Nov 2026, night, before resolve (revised_3 round; R3-F3): a known limit of
+      # the key's place test, reported as such, not changed.
+      - >-
+        R3-F3: a one-word subject of a department's name split at its commas reads as a place
+        when the text names no city ("University of New Hampshire, Department of Agriculture,
+        Nutrition, and Food Systems" gives the shared name the key city Nutrition); 1 of 761
+        local units with a key city on the proxy (rule candidates as answers; a development
+        count).
+      # Specified 27 Nov 2026, night, before resolve (revised_3 round): known limits of the
+      # System rule and the umlaut fold of revised_3, reported as such, not changed. R3-Q2
+      # amended in place (revised_3 review, RD3): the Río Piedras and city-suffix cases.
+      - >-
+        R3-Q2: when a System record steps aside, the campus pick takes the one other campus
+        record in the city even where ROR holds another institution of the name there that is
+        no campus record by the family rule's place test ("University of Puerto Rico", San
+        Juan, takes the Medical Sciences Campus; the Río Piedras campus, also in San Juan, adds
+        a place that is not its ROR city; "University of Arkansas", Little Rock, takes UA Little
+        Rock, not UAMS, "for Medical Sciences"); such links carry link_system_stepped_aside.
+        The same pick is made when the reader names Río Piedras and the text names San Juan (no
+        family member lies in Río Piedras, so the text's San Juan decides), and for "University
+        of Puerto Rico San Juan" through the city-suffix retry; on the proxy no unit is affected
+        (the one Río Piedras unit names no San Juan and gets no link).
+      - >-
+        R3-Q4: the umlaut fold makes the names of two records of one country one in 3 pairs of
+        the v2.16 dump (Roehm and Rohm, Germany; the DOEN Foundation and the DON foundation,
+        Stichting Diabetes Onderzoek Nederland, twice); a name that reaches either record only
+        through the folded retry gets no link (the one-record rule); their exact names still
+        link.
+      # Specified 27 Nov 2026, night, before resolve (revised_3 review, RD1 and RD2): known
+      # limits of the city-suffix retry as decided ("the same rules", "generic remainders too"),
+      # reported as such, not changed; put to Uday with the options.
+      - >-
+        R3-Q3a: closed by revised_4.campus_word_rest_city. A rest left by removing only a
+        closing "campus" or "branch" word has no removed city to lie in, and a generic rest held
+        by one record in the country linked to it wherever it was ("Medical Branch", Galveston,
+        unit u1b75788a4a81, took College Station Medical Center, 04663jx74, whose names include
+        "Medical"; of the 89 text segments that end in Campus or Branch, 4 linked this way and 1,
+        this one, was wrong). Such a generic rest now links only when its record lies in one of
+        the unit's cities; a non-generic rest keeps the rule ("Monash University Malaysia
+        Campus" takes Monash University Malaysia).
+      - >-
+        R3-Q3b: a generic rest ("university" of "University of Prague", "general hospital" of
+        "General Hospital Athens") goes through the campus pick of its family, which holds every
+        record of the country that adds a place to it ("University of <place> ..."), so it takes
+        the one such record in the city, which can be another institution: Athens gives KAT
+        General Hospital of Attica (04prmqc97), Prague gives the University of New York in Prague (042hb4t21), Bengaluru the
+        University of Liverpool Bengaluru, Thessaloniki the University of Macedonia, Durham (US)
+        the University of New Hampshire, and Frankfurt am Main the European University Viadrina
+        of Frankfurt (Oder), the city comparison reading both as Frankfurt. Of the unit texts
+        only one writes such a form ("Aristoteleion University of Thessaloniki", which gets no
+        link); on the proxy the 10 links of this kind are right (University of Torino 7,
+        University of Genova 2, University of Essen 1, the University of Duisburg-Essen).
+  sensitivity: >-
+    primary networks use ROR and local IDs; a prespecified sensitivity analysis recomputes the
+    network measures (A3, A4, A7, A13) on ROR institutions only (local and not identifiable
+    units left out)

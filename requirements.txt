@@ -1,0 +1,20 @@
+# Pinned to the project's Python 3.12.3 environment (versions read on 28 Nov 2026).
+# The submitted pipeline's HTML network files also need pyvis: pip install -e ".[submitted]".
+biopython==1.85
+httpx==0.28.1
+lxml==5.4.0
+matplotlib==3.10.5
+networkx==3.5
+numba==0.62.1
+numpy==2.3.5
+openpyxl==3.1.5
+pandas==2.2.3
+pyarrow==21.0.0
+pydantic==2.11.7
+python-dateutil==2.9.0.post0
+python-docx==1.2.0
+PyYAML==6.0.2
+scikit-learn==1.7.1
+scipy==1.16.1
+seaborn==0.13.2
+tqdm==4.66.5

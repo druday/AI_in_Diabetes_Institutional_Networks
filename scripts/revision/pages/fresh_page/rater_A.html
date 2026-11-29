@@ -1,0 +1,476 @@
+<title>Fresh Sample Rater A</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one affiliation at a time; sticky progress and tabs on top; the 23 codes as a tall
+   radio list under the text; Back / Next unlabeled / Next docked at thumb height. */
+:root {
+  --bg: #f5f6f4;
+  --panel: #ffffff;
+  --ink: #1c2320;
+  --muted: #5b6761;
+  --line: #d8ded9;
+  --accent: #0f6b5c;
+  --accent-ink: #ffffff;
+  --accent-soft: #e1efea;
+  --flag: #8a5a00;
+  --flag-soft: #fdf0d2;
+  --err: #b3261e;
+  --done: #1c7a3e;
+  --done-soft: #e3f3e8;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121614; --panel: #1b201e; --ink: #e5ebe8; --muted: #9aa8a1; --line: #2e3633;
+    --accent: #5cc3ac; --accent-ink: #0d1b17; --accent-soft: #1d3530; --flag: #ffd27a; --flag-soft: #3d3014;
+    --err: #ff8a80; --done: #6fd08f; --done-soft: #1c3324;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121614; --panel: #1b201e; --ink: #e5ebe8; --muted: #9aa8a1; --line: #2e3633;
+  --accent: #5cc3ac; --accent-ink: #0d1b17; --accent-soft: #1d3530; --flag: #ffd27a; --flag-soft: #3d3014;
+  --err: #ff8a80; --done: #6fd08f; --done-soft: #1c3324;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--panel); }
+.wrap { max-width: 720px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line); }
+header.bar .wrap { padding-block: 10px; display: grid; gap: 8px; }
+.titlerow { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+h1 { font-size: 17px; font-weight: 600; margin: 0; letter-spacing: 0.01em; text-wrap: balance; }
+.count { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 13px; }
+.progress { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+.progress > i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .2s; }
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.tab { font: 500 13px var(--sans); border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+.tab[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+main .wrap { padding-block: 14px 150px; display: grid; gap: 12px; }
+.view { display: grid; gap: 12px; min-width: 0; }
+.meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+.meta b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.jump { display: flex; gap: 6px; align-items: center; }
+.jump input { width: 4.5em; font: 16px var(--sans); padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); font-variant-numeric: tabular-nums; }
+.jump button { font: 500 13px var(--sans); padding: 5px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); cursor: pointer; }
+.state { font: 600 12px var(--mono); padding: 2px 8px; border-radius: 4px; letter-spacing: .02em; }
+.state.open { background: var(--line); color: var(--muted); font-family: var(--sans); }
+.state.coded { background: var(--accent-soft); color: var(--accent); }
+.state.flag { background: var(--flag-soft); color: var(--flag); }
+.state.err { background: var(--flag-soft); color: var(--err); font-family: var(--sans); }
+.block { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; min-width: 0; }
+.label { font: 600 11px var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 6px; display: block; }
+.affil { font: 500 17px/1.55 var(--sans); overflow-wrap: anywhere; }
+.switch { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; font-size: 14px; }
+.switch input { width: 20px; height: 20px; margin: 1px 0 0; accent-color: var(--flag); flex: none; }
+.switch span small { display: block; color: var(--muted); font-size: 13px; }
+textarea { width: 100%; min-height: 56px; font: 16px/1.5 var(--sans); color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; resize: vertical; margin-top: 10px; }
+textarea:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.codes-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.codes-head .label { margin: 0; }
+.mini { display: flex; gap: 6px; align-items: center; font-size: 13px; color: var(--muted); cursor: pointer; }
+.mini input { accent-color: var(--accent); }
+.codes { display: grid; gap: 6px; margin-top: 8px; }
+.code { display: grid; grid-template-columns: 3.4em 1fr; gap: 10px; align-items: start; text-align: left; width: 100%; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px; cursor: pointer; }
+.code .cid { font: 600 14px var(--mono); color: var(--accent); padding-top: 1px; }
+.code .cname { display: block; font-weight: 600; font-size: 15px; }
+.code .ccov { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; color: var(--muted); font-size: 13px; line-height: 1.45; margin-top: 2px; }
+.codes.full .ccov, .code[aria-checked="true"] .ccov { display: block; -webkit-line-clamp: unset; overflow: visible; }
+.code[aria-checked="true"] { border: 2px solid var(--accent); background: var(--accent-soft); padding: 9px; }
+.code:disabled { cursor: default; opacity: .55; }
+.dock { position: fixed; left: 0; right: 0; bottom: 0; background: var(--panel); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom, 0px); z-index: 5; }
+.dock .wrap { padding-block: 8px 10px; display: grid; gap: 6px; }
+.dock .nav { display: grid; grid-template-columns: 1fr 1.5fr 1fr; gap: 8px; }
+.btn { font: 600 15px var(--sans); border-radius: 10px; padding: 12px 8px; border: 2px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.btn.primary { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
+.btn:disabled { opacity: .4; cursor: default; }
+.status { font-size: 13px; color: var(--muted); min-height: 19px; overflow-wrap: anywhere; }
+.status.err { color: var(--err); }
+.empty { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px; color: var(--muted); }
+.done { background: var(--done-soft); color: var(--done); border-radius: 10px; padding: 14px; font-weight: 500; }
+.ref h2 { font-size: 15px; letter-spacing: .06em; margin: 8px 0 4px; }
+.ref p, .ref li { max-width: 68ch; font-size: 14px; line-height: 1.6; margin: 6px 0; }
+.ref ul { margin: 0; padding-left: 20px; }
+.ref .rn { font-weight: 600; }
+.cb { display: grid; gap: 10px; }
+.cb div { display: grid; grid-template-columns: 3.4em 1fr; gap: 10px; }
+.cb .cid { font: 600 14px var(--mono); color: var(--accent); }
+.cb b { display: block; }
+.cb span { color: var(--muted); font-size: 14px; line-height: 1.55; }
+@media (prefers-reduced-motion: reduce) { .progress > i { transition: none; } }
+</style>
+
+<header class="bar">
+  <div class="wrap">
+    <div class="titlerow">
+      <h1>Fresh sample · rater A</h1>
+      <span class="count" id="count">Loading…</span>
+    </div>
+    <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" id="tab-label" data-view="label" aria-selected="true">Label</button>
+      <button class="tab" role="tab" id="tab-codebook" data-view="codebook" aria-selected="false">Codebook</button>
+      <button class="tab" role="tab" id="tab-rules" data-view="rules" aria-selected="false">Rules</button>
+      <button class="tab" role="tab" id="tab-howto" data-view="howto" aria-selected="false">How to</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="view" id="view-label">
+      <div class="empty" id="loading">Loading your 100 units and saved labels…</div>
+      <div class="empty" id="notice" hidden></div>
+      <div class="view" id="card" hidden>
+        <div class="meta">
+          <span><b id="pos"></b></span>
+          <span class="jump">
+            <label for="jump-to">Go to</label>
+            <input id="jump-to" type="number" inputmode="numeric" min="1" step="1">
+            <button id="jump-go" type="button">Go</button>
+          </span>
+          <span class="state open" id="state">Not labeled</span>
+        </div>
+        <div class="block">
+          <span class="label">Affiliation</span>
+          <div class="affil" id="affil"></div>
+        </div>
+        <div class="block">
+          <label class="switch" for="unresolved">
+            <input type="checkbox" id="unresolved">
+            <span>Unresolved
+              <small>The text does not let me decide between codes; my code below is my best one.</small>
+            </span>
+          </label>
+          <label class="label" for="note" style="margin-top:12px">Note (optional)</label>
+          <textarea id="note" placeholder="Anything you want to record"></textarea>
+        </div>
+        <div class="block">
+          <div class="codes-head">
+            <span class="label">Code</span>
+            <label class="mini" for="full"><input type="checkbox" id="full"> Show full descriptions</label>
+          </div>
+          <div class="codes" id="codes" role="radiogroup" aria-label="Code"></div>
+        </div>
+      </div>
+      <div class="done" id="alldone" hidden></div>
+    </section>
+
+    <section class="view ref" id="view-codebook" hidden>
+      <div class="block"><div class="cb" id="cb"></div></div>
+    </section>
+    <section class="view ref" id="view-rules" hidden>
+      <div class="block" id="rules"></div>
+    </section>
+    <section class="view ref" id="view-howto" hidden>
+      <div class="block" id="howto"></div>
+    </section>
+  </div>
+</main>
+
+<div class="dock">
+  <div class="wrap">
+    <div class="status err" id="warn" role="alert" hidden></div>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+    <div class="nav">
+      <button class="btn" id="prev" disabled>‹ Back</button>
+      <button class="btn primary" id="next-open" disabled>Next unlabeled</button>
+      <button class="btn" id="next" disabled>Next ›</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/json" id="codebook-data">{"codes": [{"code": "V01", "domain": "Computing, AI & Engineering", "covers": "Computer science, AI, machine learning, data science, software, information technology and systems; electrical, electronic and other engineering and technology; mathematics, physics, chemistry and materials science"}, {"code": "V02", "domain": "Biomedical & Health Informatics", "covers": "Biomedical, clinical, health, nursing and public health informatics; bioinformatics, computational biology; biomedical, medical, clinical or health data science; biomedical and clinical engineering, bioengineering, medical technology; digital health, telemedicine; health information and its technology, medical records"}, {"code": "V03", "domain": "Statistics & Biostatistics", "covers": "Statistics, biostatistics, biometry"}, {"code": "V04", "domain": "Endocrinology, Diabetes & Metabolism", "covers": "Endocrinology, diabetology, metabolism, obesity, thyroid, lipids; diabetes centers and research units; diabetes nonprofits and professional societies"}, {"code": "V05", "domain": "Ophthalmology & Vision", "covers": "Ophthalmology and ophthalmic surgery, retina, optometry, vision science; eye hospitals and institutes; retinal image reading centers and imaging units of eye hospitals, institutes and departments"}, {"code": "V06", "domain": "Diabetes Complications Specialties", "covers": "Cardiology, nephrology, neurology and neuroscience, vascular medicine, stroke, cardiometabolic medicine; cardiac, vascular and neurological surgery; cardiac rehabilitation; podiatry, diabetic foot and wound care"}, {"code": "V07", "domain": "Pediatrics & Maternal Health", "covers": "Pediatrics, neonatology, adolescent medicine, children's hospitals; units and hospitals naming children or newborns together with women or mothers (maternal and child health)"}, {"code": "V08", "domain": "General & Internal Medicine, Primary Care", "covers": "Internal medicine (\"Department of Medicine\"), general and hospital medicine, family medicine, general practice, primary care and primary health care centers; geriatrics; medical education; tuberculosis; chronic diseases in general (their epidemiology, prevention or control is V18)"}, {"code": "V09", "domain": "Surgery, Anesthesia & Critical Care", "covers": "General surgery and other surgical specialties; orthopedics, trauma surgery and hospital traumatology; urology, otolaryngology; anesthesiology, perioperative, emergency, intensive and critical care medicine"}, {"code": "V10", "domain": "Other Medical Specialties", "covers": "Oncology, hematology; gastroenterology, hepatology; pulmonary medicine; infectious diseases other than tuberculosis; allergy, clinical immunology, rheumatology; medical and clinical genetics, genetic counseling; dermatology; dentistry, oral health and oral surgery; obstetrics, gynecology, perinatal and reproductive medicine and endocrinology, women's and maternal health and hospitals (no children named); any other clinical specialty"}, {"code": "V11", "domain": "Diagnostic Imaging & Laboratory Medicine", "covers": "Radiology, nuclear medicine, ultrasound, medical imaging, medical physics; pathology, laboratory medicine, clinical chemistry, clinical biochemistry and microbiology, medical laboratory science and technology, transfusion"}, {"code": "V12", "domain": "Traditional & Integrative Medicine", "covers": "Traditional Chinese, Korean and Kampo medicine, Ayurveda, Unani; acupuncture; integrative and complementary medicine; hospitals, colleges and universities of traditional medicine (\"Chinese Medical\", not \"China Medical\")"}, {"code": "V13", "domain": "Nursing & Diabetes Education", "covers": "Nursing, midwifery, diabetes and patient education (diabetes education centers too)"}, {"code": "V14", "domain": "Nutrition & Dietetics", "covers": "Nutrition, dietetics, food science and food engineering, clinical nutrition"}, {"code": "V15", "domain": "Exercise, Rehabilitation & Lifestyle", "covers": "Kinesiology, exercise and sport science, sports medicine, physical activity, lifestyle medicine; non-cardiac rehabilitation, physiotherapy, occupational therapy, physical medicine; traumatology practices naming no surgery or orthopedics"}, {"code": "V16", "domain": "Behavioral & Mental Health", "covers": "Psychology, psychiatry, behavioral science and medicine, health behavior, mental health, addiction"}, {"code": "V17", "domain": "Pharmacy & Pharmacology", "covers": "Pharmacy (hospital and clinical pharmacy included), pharmaceutical sciences and technology, medicinal chemistry, drug discovery; pharmacology, toxicology, pharmacogenomics, including of traditional medicines"}, {"code": "V18", "domain": "Public Health, Epidemiology & Health Services", "covers": "Public health; epidemiology of any disease or exposure, clinical epidemiology included; preventive, social and community medicine; global, environmental and occupational health and medicine; food safety; health promotion; gerontology and ageing; health policy, management and economics, health technology assessment, implementation science, quality and safety (health services research is V19); public health agencies, ministries of health"}, {"code": "V19", "domain": "Clinical & Translational Research", "covers": "Research naming no specialty: clinical, translational, biomedical, applied, health services and clinical management research, clinical trials, evidence-based medicine, research methods; health or medical research in general, alone or joined by \"and\" to a theme no cover names (\"Health and Environment\"; global health research is V18); and cancer and oncology research (not cancer hospitals or centers)"}, {"code": "V20", "domain": "Basic & Life Sciences", "covers": "Biochemistry, molecular and cell biology, human genetics, genetics and genomics, physiology, anatomy, microbiology, the microbiome, virology, immunology, biophysics, biological physics, biology and life sciences, biomedical sciences"}, {"code": "V21", "domain": "Industry", "covers": "Commercial organizations and the other bodies rule 1 makes V21: pharmaceutical, device, biotechnology, digital health, technology and consulting companies"}, {"code": "V22", "domain": "Other Fields", "covers": "Business, management and economics outside health; social sciences and social work, humanities, law, education, communication; libraries, medical ones included; veterinary, animal and agricultural sciences when the unit itself is named for them; any field outside health, life and technical sciences"}, {"code": "V23", "domain": "Unit Not Specified", "covers": "Given by rules 5 to 7: an organization whose name states no field (general and research hospitals, health systems, universities, institutes, other agencies, funders), a unit rule 6 makes V23, and text naming no organization or field"}], "rules": ["DECISION RULES", "Apply rules 1 to 5 and 7 in order, after removing what \"Reading the text\" says to ignore; the first rule that decides a unit settles it. Rule 6 serves any rule that looks up a field.", "1. Company first. A commercial organization in the first affiliation is V21, whatever its department (\"Department of Biostatistics, [company] AG\"). It shows by a company legal form (Inc., Ltd., GmbH, AG, S.A. or an equivalent, not e.V.), even for a nonprofit; by an organization's own name made only of a proper or coined name and a business word (Technology, Solutions, Pharma), with no academic, research, care, foundation, society or government word in that name (\"Department of Pharmacy, [name] Technology\" is V21); or, for a widely known company, by general knowledge, which can add company status but never remove it.", "      - A company known only by general knowledge (no legal form or business word printed) is V21 only when no unit with a field, with or without a unit word, is printed before it; otherwise rules 2 to 7 decide (\"Clinical Pharmacology, [known company]\" is V17).", "      - Also V21, even where the next bullet would exclude it: a group or center with a coined, brand-style \"technologies\" name and no field, even in a university (\"X Technologies (XTech) Group\"); a body named as an alliance of health or medical services; a synchrotron or other radiation source, with its beamlines.", "      - Otherwise never V21, whatever their legal form, owner or operator: care providers (hospitals, clinics, practices), hospital groups, health systems, research networks and collaborations, societies, associations and foundations named as such, universities, public agencies, and research institutes and laboratories not owned by a company.", "2. One affiliation. An affiliation ends at its own address (a city, postal code or country standing alone between commas). If the text names more than one, the first decides.", "3. Most specific unit. The domain is the field of the most specific unit named: laboratory, group, unit, program, branch or core; then division or section; then department or service; then school, college, faculty, academy, institute or center. A hospital, medical center, hospital group, health system or university is the organization, not a unit. A Division of Endocrinology inside a Department of Medicine is V04.", "      - First set aside a unit that names no field: a proper name, a code, or a unit word alone or with \"research\" (\"Research Unit\", \"Clinical School\"), or only health, health sciences, allied health, applied sciences or science, which count only as qualifiers (the kinds of research V19 lists are fields). Set aside too a school, college, faculty, academy or institute that is medicine only: apart from those words, named only for medicine, medical or clinical sciences or clinical medicine, or, for a school, college or faculty, medicine with any field but public health or a behavioral science. If no unit is left, rule 5 decides.", "      - The unit's own name decides, not the field of the department, school, hospital or institute it sits in (a Department of Medicine in a heart institute is V08, a \"Clinical Research Center\" in a women's and children's hospital V19), unless a bullet below or a cover says otherwise.", "      - Two units of the same rank, or of which neither is part of the other (a research collaboration and a center; a department and a state, provincial or ministry key laboratory), are decided by the first named, even when a later one names a narrower field (\"Internal Medicine Unit, Diabetes Unit\" is V08; \"Department of Medicine, Diabetes Unit\" is V04, the unit being more specific). An institute or center printed before a department and named for a narrower field is part of it, and decides.", "      - Fields joined by commas and a final \"and\" form one unit name, its unit word before or after them (\"Physical Therapy, Speech and Occupational Therapy Dept.\"). A field with no unit word is a unit when printed first or right after an organization (\"Psychology, [university]\"), and otherwise part of the unit printed before it (\"School of Nursing, Public Health, [university]\" is V13).", "      - A Department of Surgery printed before one of its divisions decides (V09), even when a cover names the division's field (\"Department of Surgery, Division of Ophthalmology\" is V09; in the reverse order, V05). In a Department of Medicine or Internal Medicine, a division, section or unit first named for a V10 specialty is V08.", "      - A statistics or mathematics unit below a department, school or faculty of a V22 field is V22.", "4. First-named field. When one unit names several fields, the first named decides (\"Department of Endocrinology and Nutrition\" is V04, \"Department of Internal Medicine and Endocrinology\" V08), with these exceptions:", "      - A population qualifier yields to the specialty it qualifies (pediatric endocrinology V04, pediatric surgery V09, geriatric cardiology V06; reproductive endocrinology V10). A unit named only for a population takes its domain: children V07; older people V08 (ageing, aging and gerontology are V18); women, mothers, pregnancy or reproduction V10; children with women or mothers, in either order, V07.", "      - A traditional-medicine qualifier yields the same way (\"Surgery of TCM\" is V09). Acupuncture named with neurology or rehabilitation is V15; other fields joined by \"and\" follow the first-named rule. A unit named only for traditional or integrative medicine or its theory is V12; \"Western medicine\" is not a specialty.", "      - Statistics named with another field, in either order, takes the first of these that fits: bioinformatics (that word only) V02; epidemiology V03; public or population health V18; any informatics, data science or computational biology V03; mathematics or probability, whichever of it and statistics is named first (\"Mathematics and Statistics\" V01).", "      - Except for statistics, a biomedical, medical, clinical or health qualifier anywhere in the name of a unit first named for computing, engineering or technology makes it V02 (\"Department of AI and Health Data Science\").", "      - In either order, public health outranks medicine or a clinical field of V04 to V12 in any unit name, and a behavioral science outranks medicine in a school, college or faculty name (\"School of Medicine and Public Health\" is V18); behavioral science outranks social sciences.", "      - Surgery named for an organ, disease or population is V09 (gastrointestinal, endocrine, bariatric or metabolic surgery) unless a cover names it (ophthalmic V05, cardiac V06, oral V10).", "      - A research center, institute, laboratory or program named for a specialty or field takes it, even when a kind of research V19 lists comes first (\"Clinical Research Center for Precision Radiology\" is V11); cancer and oncology research are V19.", "5. Organization only. When no unit is left, code the most specific remaining name, counting units rule 3 set aside: a unit, institute, center or practice before a hospital, medical center or hospital group; these before a school, college or faculty; any of these before a university; otherwise the first named. Choose among a name's fields as rule 4 does. Take the first that fits:", "      - An organization named for a specialty or field takes it (a medicine-only school, college, faculty, academy, institute or university V08; women's and children's hospital V07; women's or maternity hospital V10; cancer center V10; technical university, polytechnic, or university or institute of (science and) technology V01). \"[Name] and Women's Hospital\" is a general hospital.", "      - A ministry of health, or an agency whose name says public health, disease control or prevention, is V18.", "      - V08 also: a medical center, and a hospital named with a medicine-only school, college or university; no other hospital.", "      - V19: a set-aside unit, institute or center whose name says research and no field (only a person, a place or a parent organization). A hospital whose name or designation mentions research is a hospital.", "      - V23: every other organization.", "6. Named boundaries. A unit named for materia medica with no traditional system in its own name is V23, whatever it belongs to; traditional materia medica is V12.", "7. No information. \"Independent researcher\", \"Lead contact\", a person's title or a city alone is V23.", "READING THE TEXT", "- The text is one affiliation as printed in PubMed, in any language and perhaps abbreviated. Ignore an address, postal code, person's name or title, or degree. A segment headed by a degree (\"Master's Degree in X\") is ignored even when it names a field; one headed by program (\"Postgraduate Program in X\") is a unit.", "- Judge only from the text. Use general knowledge only to translate, expand abbreviations, tell what type of body a name is (company, hospital group, practice, university, agency) and recognize a widely known company, and say so in the note when that decides the code; never to give an organization or unit a field its name does not state.", "- \"Unit Not Specified\" (V23) is a label, not a failure: give it whenever the rules assign it."]}</script>
+<script>
+const RATER = "A";
+const ITEMS_DOC = "fresh/rater_A";
+// False on a page the owner shares with the other rater: the owner then sees the items and the
+// count only, never that rater's labels, and can change nothing.
+const OWNER_IS_RATER = true;
+const CONTACT = "Claude";
+const CANT_SAVE = "This view can't save labels. Open the page in Claude, signed in as its owner, then reload it.";
+const HOWTO = [
+  "Fresh sample, codebook version 2.1: rater A.",
+  "Label each affiliation with one code from codebook version 2.1. The codes and what each covers are under Codebook; the decision rules, applied in order, are under Rules. They are the same rules the model is given.",
+  "Work alone. Do not discuss items with the other rater, and do not look up model labels, until both of you have finished.",
+  "Judge only from the text shown. Choose a code from the list.",
+  "If the text does not let you decide between codes, still give your best code and switch on Unresolved. Use the note for anything you want to record.",
+  "About 30 seconds an item; about an hour in all.",
+  "Every tap saves at once. You can stop and come back at any time, on the phone or the Mac; the page opens at the first item without a code. Next unlabeled skips to the next item that has no code yet. If an item could not be saved, a red line at the bottom names it: go back to it and tap your choice again."
+];
+const CB = JSON.parse(document.getElementById("codebook-data").textContent);
+const CODE_SET = new Set(CB.codes.map(c => c.code));
+const FATAL = ["quota_exceeded", "revoked", "not_granted", "capability_disabled", "capability_removed", "invalid_argument", "transform_error"];
+const els = id => document.getElementById(id);
+let ITEMS = null, answers = {}, idx = 0, view = "label";
+let db = null, loadedAnswers = false, confirmed = false, started = false, broken = false;
+let ownerPreview = false, readOnly = false, fatalMsg = "", loadFinal = false;
+let noteDirty = false, noteTimer = null;
+const queues = {}, pending = {}, unsaved = new Set();
+
+function docId(item) { return RATER + "-" + String(item).padStart(3, "0"); }
+function ans(item) { return answers[docId(item)] || null; }
+function coded(item) { const a = ans(item); return !!(a && CODE_SET.has(a.code)) && !unsaved.has(docId(item)); }
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+function buildReference() {
+  const cb = els("cb");
+  CB.codes.forEach(c => {
+    const d = document.createElement("div");
+    const id = document.createElement("span"); id.className = "cid"; id.textContent = c.code;
+    const body = document.createElement("p"); body.style.margin = "0";
+    const b = document.createElement("b"); b.textContent = c.domain;
+    const s = document.createElement("span"); s.textContent = c.covers;
+    body.append(b, s); d.append(id, body); cb.append(d);
+  });
+  const rules = els("rules"); let ul = null;
+  CB.rules.forEach(line => {
+    const sub = /^\s{4,}- /.test(line);
+    const text = sub ? line.replace(/^\s+- /, "") : line;
+    if (sub) {
+      if (!ul) { ul = document.createElement("ul"); rules.append(ul); }
+      const li = document.createElement("li"); li.textContent = text; ul.append(li); return;
+    }
+    ul = null;
+    if (text === text.toUpperCase() && /[A-Z]/.test(text)) {
+      const h = document.createElement("h2"); h.textContent = text; rules.append(h); return;
+    }
+    const p = document.createElement("p");
+    const m = text.match(/^(\d+\.\s[^.]+\.)(.*)$/);
+    if (m) { const sp = document.createElement("span"); sp.className = "rn"; sp.textContent = m[1]; p.append(sp, document.createTextNode(m[2])); }
+    else p.textContent = text;
+    rules.append(p);
+  });
+  const how = els("howto");
+  HOWTO.forEach((t, i) => { const p = document.createElement(i ? "p" : "h2"); p.textContent = t; how.append(p); });
+  const list = els("codes");
+  CB.codes.forEach(c => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "code"; b.setAttribute("role", "radio"); b.dataset.code = c.code;
+    b.setAttribute("aria-checked", "false");
+    const id = document.createElement("span"); id.className = "cid"; id.textContent = c.code;
+    const body = document.createElement("span");
+    const n = document.createElement("span"); n.className = "cname"; n.textContent = c.domain;
+    const cov = document.createElement("span"); cov.className = "ccov"; cov.textContent = c.covers;
+    body.append(n, cov); b.append(id, body);
+    b.onclick = () => chooseCode(c.code);
+    list.append(b);
+  });
+}
+
+function render() {
+  document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-selected", String(t.dataset.view === view)));
+  ["label", "codebook", "rules", "howto"].forEach(v => els("view-" + v).hidden = v !== view);
+  const warn = els("warn");
+  if (unsaved.size) {
+    const list = [...unsaved].map(id => String(parseInt(id.slice(2), 10))).sort((x, y) => x - y);
+    warn.textContent = `Not saved: item${list.length > 1 ? "s" : ""} ${list.join(", ")}. ` + (broken
+      ? "This view can't save labels."
+      : `Go back to ${list.length > 1 ? "each" : "it"} and tap your choice again.`);
+    warn.hidden = false;
+  } else warn.hidden = true;
+  const notice = els("notice");
+  notice.hidden = !(ownerPreview || readOnly || fatalMsg);
+  notice.textContent = ownerPreview
+    ? `Owner view of rater ${RATER}'s page. Rater ${RATER}'s labels stay hidden here and nothing can be changed, so the two ratings stay independent. You see the units and how many have a code.`
+    : fatalMsg ? fatalMsg
+    : readOnly ? `You can read this page but not save labels. Ask ${CONTACT} to share it with you as Editor, then reload it.` : "";
+  if (!ITEMS || !started) return;
+  const n = ITEMS.length;
+  const done = ITEMS.filter(it => coded(it.item)).length;
+  const flagged = ownerPreview ? 0 : ITEMS.filter(it => { const a = ans(it.item); return a && a.unresolved === true; }).length;
+  els("count").textContent = (ownerPreview ? `Rater ${RATER}: ` : "") + `${done} of ${n} labeled` + (flagged ? ` · ${flagged} unresolved` : "");
+  els("bar").style.width = (100 * done / n) + "%";
+  els("loading").hidden = true;
+  els("card").hidden = false;
+  const it = ITEMS[idx], a = ownerPreview ? null : ans(it.item), id = docId(it.item);
+  els("pos").textContent = `Item ${it.item} of ${n}`;
+  els("jump-to").max = String(n);
+  const st = els("state");
+  if (ownerPreview) { st.className = "state open"; st.textContent = "Label hidden"; }
+  else if (unsaved.has(id)) { st.className = "state err"; st.textContent = "Not saved"; }
+  else if (a && CODE_SET.has(a.code)) { st.className = "state " + (a.unresolved ? "flag" : "coded"); st.textContent = a.code + (a.unresolved ? " · unresolved" : ""); }
+  else { st.className = "state open"; st.textContent = a && a.unresolved ? "No code yet · unresolved" : "Not labeled"; }
+  els("affil").textContent = it.text;
+  const can = !!db && confirmed && !broken && !ownerPreview && !readOnly;
+  const un = els("unresolved"); un.checked = !!(a && a.unresolved); un.disabled = !can;
+  const note = els("note");
+  if (!noteDirty) note.value = (a && a.note) || "";
+  note.disabled = !can;
+  document.querySelectorAll(".code").forEach(b => { b.setAttribute("aria-checked", String(!!(a && a.code === b.dataset.code))); b.disabled = !can; });
+  els("prev").disabled = view === "label" && idx === 0;
+  els("next").disabled = view === "label" && idx >= n - 1;
+  els("next-open").disabled = view === "label" && (done === n || ownerPreview);
+  const ad = els("alldone");
+  ad.hidden = !(done === n && !unsaved.size);
+  ad.textContent = ownerPreview
+    ? `Rater ${RATER} has given all ${n} items a code.`
+    : `All ${n} items have a code` + (flagged ? ` (${flagged} marked unresolved)` : "") + `. Tell ${CONTACT} you're done; your labels are saved here.`;
+}
+
+function setStatus(text, err) { const s = els("status"); s.textContent = text; s.className = "status" + (err ? " err" : ""); }
+
+function save(item, patch, okText) {
+  if (ownerPreview || readOnly || !confirmed) return;
+  const id = docId(item), prev = answers[id] || {};
+  const body = { rater: RATER, item, code: prev.code || "", unresolved: prev.unresolved === true, note: prev.note || "", ...patch, at: new Date().toISOString() };
+  answers[id] = body;
+  pending[id] = (pending[id] || 0) + 1;
+  render();
+  setStatus("Saving…");
+  // One write at a time per document: a slow write is waited out, never overlapped.
+  const put = () => {
+    const t = setTimeout(() => setStatus(`Still saving item ${item}…`), 15000);
+    return db.doc("answers/" + id).set(body).finally(() => clearTimeout(t));
+  };
+  queues[id] = (queues[id] || Promise.resolve())
+    .then(put)
+    .catch(e => { if (FATAL.includes(e && e.code)) throw e; return sleep(300 + Math.random() * 1200).then(put); })
+    .then(() => { unsaved.delete(id); setStatus(okText || "Saved"); },
+      e => {
+        unsaved.add(id);
+        const code = e && e.code;
+        if (code === "quota_exceeded") { fatalMsg = `The page's store is full. Tell ${CONTACT}.`; setStatus(fatalMsg, true); }
+        else if (FATAL.includes(code)) { broken = true; fatalMsg = CANT_SAVE; setStatus(CANT_SAVE, true); }
+        else setStatus(`Item ${item} was not saved: the connection dropped.`, true);
+      })
+    .finally(() => { pending[id] -= 1; render(); });
+}
+
+function takeNote() { clearTimeout(noteTimer); noteDirty = false; return els("note").value.trim(); }
+function chooseCode(code) {
+  const it = ITEMS[idx]; const c = CB.codes.find(x => x.code === code);
+  save(it.item, { code, note: takeNote() }, `Saved · item ${it.item}: ${code} ${c.domain}`);
+}
+function flushNote() {
+  clearTimeout(noteTimer);
+  if (!noteDirty || !ITEMS || !db || !confirmed || broken || ownerPreview || readOnly) return;
+  const it = ITEMS[idx], a = ans(it.item) || {}, v = takeNote();
+  if (v !== (a.note || "")) save(it.item, { note: v });
+}
+function leaveItem() { flushNote(); noteDirty = false; els("note").blur(); }
+function go(i) {
+  if (!ITEMS) return;
+  if (view !== "label") { view = "label"; render(); window.scrollTo({ top: 0 }); return; }
+  leaveItem();
+  idx = Math.max(0, Math.min(ITEMS.length - 1, i));
+  setStatus(fatalMsg, !!fatalMsg); render(); window.scrollTo({ top: 0 });
+}
+function firstOpen() { const i = ITEMS.findIndex(it => !coded(it.item)); return i < 0 ? 0 : i; }
+function nextOpen() {
+  if (view !== "label") return go(idx);
+  const n = ITEMS.length;
+  for (let s = 1; s <= n; s++) { const i = (idx + s) % n; if (!coded(ITEMS[i].item)) return go(i); }
+}
+
+els("unresolved").onchange = e => { const it = ITEMS[idx]; save(it.item, { unresolved: e.target.checked, note: takeNote() }); };
+els("note").addEventListener("input", () => { noteDirty = true; clearTimeout(noteTimer); noteTimer = setTimeout(flushNote, 900); });
+els("note").addEventListener("blur", flushNote);
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") flushNote(); });
+window.addEventListener("pagehide", flushNote);
+els("prev").onclick = () => go(idx - 1);
+els("next").onclick = () => go(idx + 1);
+els("next-open").onclick = nextOpen;
+els("jump-go").onclick = () => {
+  const v = parseInt(els("jump-to").value, 10);
+  if (ITEMS && v >= 1 && v <= ITEMS.length) { els("jump-to").value = ""; els("jump-to").blur(); go(v - 1); }
+  else setStatus(`Enter an item number from 1 to ${ITEMS ? ITEMS.length : 100}.`, true);
+};
+els("jump-to").addEventListener("keydown", e => { if (e.key === "Enter") els("jump-go").click(); });
+document.querySelectorAll(".tab").forEach(t => t.onclick = () => { leaveItem(); view = t.dataset.view; render(); window.scrollTo({ top: 0 }); });
+document.addEventListener("keydown", e => {
+  if (["TEXTAREA", "INPUT"].includes(e.target.tagName) || view !== "label") return;
+  if (e.key === "ArrowRight") go(idx + 1);
+  else if (e.key === "ArrowLeft") go(idx - 1);
+});
+try { if (localStorage.getItem("freshFull") === "1") { els("full").checked = true; els("codes").classList.add("full"); } } catch (e) {}
+els("full").onchange = e => { els("codes").classList.toggle("full", e.target.checked); try { localStorage.setItem("freshFull", e.target.checked ? "1" : "0"); } catch (err) {} };
+
+function maybeStart() {
+  // Open only on the store's confirmed answers, so a copy cached on another visit never
+  // decides the start item or feeds a save.
+  if (started || !ITEMS || !confirmed) return;
+  started = true; idx = ownerPreview ? 0 : firstOpen(); setStatus("");
+}
+
+async function start() {
+  buildReference();
+  render();
+  const use = globalThis.claude && typeof globalThis.claude.use === "function" ? globalThis.claude.use.bind(globalThis.claude) : null;
+  const capable = use ? await use("db") : null;
+  if (!capable) {
+    els("loading").textContent = OWNER_IS_RATER
+      ? "Your units can't be loaded in this view. Open the page in Claude, signed in as its owner."
+      : "Your units can't be loaded in this view. Open the link signed in to claude.ai, with the access " + CONTACT + " gave you.";
+    return;
+  }
+  db = capable;
+  const user = await use("user");
+  if (!OWNER_IS_RATER) {
+    // Fail closed: on the other rater's page the owner must never get that rater's labels.
+    if (!user) { els("loading").textContent = "This page can't confirm who is viewing it. Reload it."; return; }
+    let seen = false;
+    try { seen = localStorage.getItem("freshOwner") === "1"; } catch (e) {}
+    const [isOwner, uid] = await Promise.all([user.isOwner(), user.id()]);
+    let ownerId = null;
+    try { const m = await db.doc("meta/owner").get(); ownerId = m.exists ? (m.data() || {}).id || null : null; } catch (e) {}
+    if (seen || isOwner || (uid && ownerId && uid === ownerId)) {
+      ownerPreview = true;
+      try { localStorage.setItem("freshOwner", "1"); } catch (e) {}
+      if (isOwner && uid && uid !== ownerId) db.doc("meta/owner").set({ id: uid }).catch(() => {});
+    }
+  }
+  if (!ownerPreview && user && (await user.can("data.write")) === false) readOnly = true;
+  render();
+  setTimeout(() => {
+    if (loadFinal) return;
+    if (!ITEMS) els("loading").textContent = "Your units haven't loaded yet; the connection may be slow. Keep the page open.";
+    else if (!confirmed) els("loading").textContent = "Your saved labels haven't loaded yet; the connection may be slow. Keep the page open.";
+  }, 10000);
+  setTimeout(() => {
+    // Fallback: if the store only ever answers from its cache, open anyway, with a warning.
+    if (!confirmed && loadedAnswers && ITEMS) {
+      confirmed = true; maybeStart();
+      setStatus("Your saved labels may be out of date: the store hasn't confirmed them. Check the item before you change it.", true);
+      render();
+    }
+  }, 25000);
+  db.doc(ITEMS_DOC).onSnapshot(snap => {
+    if (!snap.exists) {
+      if (!snap.metadata || !snap.metadata.fromCache) { loadFinal = true; els("loading").textContent = `Your units aren't in the page yet. Tell ${CONTACT}.`; }
+      return;
+    }
+    const d = snap.data();
+    if (!d || d.rater !== RATER || !Array.isArray(d.items) || d.items.length !== d.n) {
+      loadFinal = true;
+      els("loading").textContent = `The units stored in this page are not rater ${RATER}'s set. Tell ${CONTACT}.`;
+      return;
+    }
+    ITEMS = d.items;
+    if (idx >= ITEMS.length) idx = 0;
+    maybeStart(); render();
+  }, () => { loadFinal = true; els("loading").textContent = "Your units stopped loading. Reload the page."; });
+  db.collection("answers").onSnapshot(snap => {
+    // A document with a write still queued here, or one whose last write failed, keeps the
+    // newer local body, so a re-tap sends the rater's latest choice.
+    snap.docs.forEach(d => {
+      const v = d.data();
+      if (!v) return;
+      if (unsaved.has(d.id) && answers[d.id] && v.at === answers[d.id].at) unsaved.delete(d.id);
+      if (!pending[d.id] && !unsaved.has(d.id)) answers[d.id] = v;
+    });
+    loadedAnswers = true;
+    if (!snap.metadata || !snap.metadata.fromCache) confirmed = true;
+    maybeStart(); render();
+  }, () => {
+    broken = true; loadFinal = true; fatalMsg = "Labels stopped syncing. Reload the page to continue.";
+    if (!started) els("loading").textContent = fatalMsg;
+    setStatus(fatalMsg, true); render();
+  });
+}
+start();
+</script>

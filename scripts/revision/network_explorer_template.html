@@ -1,0 +1,2559 @@
+<title>Diabetes AI Collaboration Networks</title>
+<meta name="description" content="Interactive explorer of the collaboration networks in AI research on diabetes, 2016-2025, by institution and by unit, by period and funding stratum.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<style>
+/* Layout: a framed workspace. Control rail on the left, the network stage in the middle, a detail
+   column that opens when a node is selected; on phones the rail is a drawer and the details a
+   bottom sheet. Neutrals lean slightly green-gray; one deep teal accent for controls. Domain
+   groups, communities and routes share one categorical palette. */
+:root {
+  --bg: #e8eceb;
+  --surface: #f8faf9;
+  --stage: #fbfcfb;
+  --ink: #111619;
+  --ink-2: #44515a;
+  --muted: #687680;
+  --line: #d2d9d7;
+  --line-soft: #e2e7e5;
+  --accent: #0d5f7c;
+  --accent-soft: #d9eaf0;
+  --accent-ink: #ffffff;
+  --dim: #d3d8d7;
+  --edge: rgba(17, 22, 25, 0.24);      /* ties inside a community (or an institution) */
+  --edge-x: rgba(17, 22, 25, 0.07);    /* ties between communities: faint, so groups read apart */
+  --edge-hi: rgba(17, 22, 25, 0.62);
+  --halo: rgba(251, 252, 251, 0.92);
+  --g-a: #2a78d6; --g-b: #eb6834; --g-c: #1baf7a; --g-d: #eda100;
+  --g-e: #e87ba4; --g-f: #008300; --g-g: #6250d6; --g-h: #e34948; --g-none: #97a0a5;
+  --g-unres: #c3c9cc;
+  /* the 22 domain codes V01-V22 (Domain code coloring): chosen to be told apart, independent of
+     the group colors; validated with the dataviz palette checks (light: every pair at normal-vision
+     dE >= 15, CVD >= 6; dark: within every group dE >= 15, 41 cross-group pairs 11.7-15) */
+  --v01: #0091b7; --v02: #0035cd; --v03: #e29472; --v04: #ad6a00; --v05: #8f8af0; --v06: #ba027f;
+  --v07: #00c39c; --v08: #36d800; --v09: #129254; --v10: #21c0ff; --v11: #7a3550; --v12: #7101f8;
+  --v13: #eb8ed9; --v14: #7a009b; --v15: #bc46ff; --v16: #be0100; --v17: #a3a400; --v18: #b16b8f;
+  --v19: #ff2bc7; --v20: #036302; --v21: #5c5aa3; --v22: #fd0f5c;
+  --c-8: #0d8fa5; --c-9: #9a6b3f;
+  --r-amro: #2a78d6; --r-euro: #eb6834; --r-wpro: #1baf7a; --r-searo: #eda100;
+  --r-emro: #e87ba4; --r-afro: #008300; --r-none: #97a0a5;
+  --k-ror: #2a78d6; --k-local: #eb6834;
+  --o-direct: #6250d6; --o-first: #2a78d6; --o-offline: #1baf7a; --o-local: #eb6834; --o-none: #97a0a5;
+  --shadow: 0 1px 2px rgba(17, 22, 25, 0.06), 0 10px 28px rgba(17, 22, 25, 0.09);
+  --font-display: "IBM Plex Sans Condensed", "Arial Narrow", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --radius: 10px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0d1113; --surface: #151a1d; --stage: #101416; --ink: #e7ecee; --ink-2: #b2bcc3;
+    --muted: #84909a; --line: #2a3237; --line-soft: #20272b; --accent: #5db5d0;
+    --accent-soft: #15343e; --accent-ink: #04212b; --dim: #283035;
+    --edge: rgba(231, 236, 238, 0.22); --edge-x: rgba(231, 236, 238, 0.06); --edge-hi: rgba(231, 236, 238, 0.66);
+    --halo: rgba(16, 20, 22, 0.92);
+    --g-a: #3987e5; --g-b: #d95926; --g-c: #199e70; --g-d: #c98500;
+    --g-e: #d55181; --g-f: #0ca30c; --g-g: #9085e9; --g-h: #e66767; --g-none: #6f7a80;
+    --g-unres: #4a545a;
+    --v01: #3e6eb4; --v02: #0035fd; --v03: #a65576; --v04: #fb5300; --v05: #269c89; --v06: #a7271f;
+    --v07: #a152d5; --v08: #1d774f; --v09: #0085fd; --v10: #00b350; --v11: #c472b5; --v12: #71498e;
+    --v13: #f94294; --v14: #612dd6; --v15: #de30fe; --v16: #a60072; --v17: #9e5e00; --v18: #d70056;
+    --v19: #8f00b1; --v20: #858f00; --v21: #848ed8; --v22: #d018b1;
+    --c-8: #22a9c0; --c-9: #b78656;
+    --r-amro: #3987e5; --r-euro: #d95926; --r-wpro: #199e70; --r-searo: #c98500;
+    --r-emro: #d55181; --r-afro: #0ca30c; --r-none: #6f7a80;
+    --k-ror: #3987e5; --k-local: #d95926;
+    --o-direct: #9085e9; --o-first: #3987e5; --o-offline: #199e70; --o-local: #d95926; --o-none: #6f7a80;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 10px 28px rgba(0, 0, 0, 0.35);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0d1113; --surface: #151a1d; --stage: #101416; --ink: #e7ecee; --ink-2: #b2bcc3;
+  --muted: #84909a; --line: #2a3237; --line-soft: #20272b; --accent: #5db5d0;
+  --accent-soft: #15343e; --accent-ink: #04212b; --dim: #283035;
+  --edge: rgba(231, 236, 238, 0.22); --edge-x: rgba(231, 236, 238, 0.06); --edge-hi: rgba(231, 236, 238, 0.66);
+  --halo: rgba(16, 20, 22, 0.92);
+  --g-a: #3987e5; --g-b: #d95926; --g-c: #199e70; --g-d: #c98500;
+  --g-e: #d55181; --g-f: #0ca30c; --g-g: #9085e9; --g-h: #e66767; --g-none: #6f7a80;
+  --g-unres: #4a545a;
+  --v01: #3e6eb4; --v02: #0035fd; --v03: #a65576; --v04: #fb5300; --v05: #269c89; --v06: #a7271f;
+  --v07: #a152d5; --v08: #1d774f; --v09: #0085fd; --v10: #00b350; --v11: #c472b5; --v12: #71498e;
+  --v13: #f94294; --v14: #612dd6; --v15: #de30fe; --v16: #a60072; --v17: #9e5e00; --v18: #d70056;
+  --v19: #8f00b1; --v20: #858f00; --v21: #848ed8; --v22: #d018b1;
+  --c-8: #22a9c0; --c-9: #b78656;
+  --r-amro: #3987e5; --r-euro: #d95926; --r-wpro: #199e70; --r-searo: #c98500;
+  --r-emro: #d55181; --r-afro: #0ca30c; --r-none: #6f7a80;
+  --k-ror: #3987e5; --k-local: #d95926;
+  --o-direct: #9085e9; --o-first: #3987e5; --o-offline: #199e70; --o-local: #d95926; --o-none: #6f7a80;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 10px 28px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+[hidden] { display: none !important; }
+html, body { height: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 14px/1.45 var(--font-body); -webkit-font-smoothing: antialiased;
+}
+*, *::before, *::after { box-sizing: border-box; }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+a { color: var(--accent); }
+
+.app {
+  height: 100%; display: grid; grid-template-rows: auto auto minmax(0, 1fr); gap: 10px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 12px;
+}
+
+/* top bar */
+.topbar { display: flex; align-items: center; gap: 16px; min-width: 0; }
+.brand { min-width: 0; flex: 1 1 auto; }
+.brand h1 {
+  margin: 0; font: 600 22px/1.1 var(--font-display); letter-spacing: 0.005em; text-wrap: balance;
+}
+.brand .tagline { margin: 2px 0 0; color: var(--muted); font-size: 12.5px; max-width: 76ch; }
+.search { position: relative; flex: 0 1 360px; min-width: 0; order: 2; }
+.search input {
+  width: 100%; height: 36px; padding: 0 12px 0 34px; border-radius: 999px;
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+}
+.search::before {
+  content: ""; position: absolute; left: 12px; top: 50%; width: 12px; height: 12px;
+  margin-top: -7px; border: 2px solid var(--muted); border-radius: 50%; pointer-events: none;
+}
+.search::after {
+  content: ""; position: absolute; left: 23px; top: 50%; width: 6px; height: 2px; margin-top: 4px;
+  background: var(--muted); transform: rotate(45deg); pointer-events: none;
+}
+.q-list {
+  position: absolute; z-index: 30; top: 40px; left: 0; right: 0; margin: 0; padding: 4px;
+  list-style: none; background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--radius); box-shadow: var(--shadow); max-height: 60vh; overflow: auto;
+}
+.q-list li {
+  display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; padding: 7px 9px;
+  border-radius: 7px; cursor: pointer;
+}
+.q-list li.q-head { cursor: default; padding: 6px 9px 2px; font: 600 10.5px var(--font-display); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.q-list li[aria-selected="true"], .q-list li[data-k]:hover { background: var(--accent-soft); }
+.q-list .q-name { font-weight: 500; min-width: 0; overflow-wrap: anywhere; }
+.q-list .q-meta { grid-column: 1 / -1; color: var(--muted); font-size: 12px; overflow-wrap: anywhere; }
+.q-list .q-pubs { color: var(--ink-2); font: 12px var(--font-mono); white-space: nowrap; }
+.q-list .q-out { color: var(--muted); font-style: italic; }
+.actions { display: flex; gap: 6px; flex: 0 0 auto; order: 3; }
+.btn {
+  height: 34px; padding: 0 12px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--surface); color: var(--ink); cursor: pointer; white-space: nowrap;
+}
+.btn:hover { border-color: var(--accent); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn.ghost { background: transparent; border-color: transparent; }
+.btn.wide { width: 100%; }
+.btn.small { height: 28px; padding: 0 10px; font-size: 12.5px; }
+.btn.icon { width: 34px; padding: 0; display: inline-grid; place-items: center; }
+.btn svg { width: 16px; height: 16px; }
+.btn:disabled { opacity: 0.5; cursor: default; }
+.only-narrow { display: none; }
+
+/* view bar */
+.viewbar { display: flex; gap: 10px 18px; align-items: center; flex-wrap: wrap; min-width: 0; }
+.seg-wrap { display: flex; align-items: center; gap: 8px; min-width: 0; max-width: 100%; }
+.seg-label {
+  font: 600 11px var(--font-display); letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--muted); white-space: nowrap;
+}
+.seg {
+  display: flex; padding: 3px; gap: 2px; border-radius: 999px; background: var(--surface);
+  border: 1px solid var(--line); overflow-x: auto; max-width: 100%; scrollbar-width: none;
+}
+.seg::-webkit-scrollbar { display: none; }
+.seg button {
+  border: 0; background: transparent; height: 28px; padding: 0 12px; border-radius: 999px;
+  cursor: pointer; white-space: nowrap; color: var(--ink-2); font-variant-numeric: tabular-nums;
+}
+.seg button[aria-checked="true"] { background: var(--accent); color: var(--accent-ink); font-weight: 500; }
+.seg button:not([aria-checked="true"]):hover { background: var(--accent-soft); color: var(--ink); }
+.seg .sep { width: 1px; margin: 5px 4px; background: var(--line); flex: 0 0 auto; }
+.seg.net button { font-weight: 500; padding: 0 14px; }
+
+/* main grid */
+.main {
+  position: relative; display: grid; grid-template-columns: 268px minmax(0, 1fr); gap: 10px; min-height: 0;
+}
+.main.has-details { grid-template-columns: 268px minmax(0, 1fr) 372px; }
+.controls, .details {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  overflow: auto; min-height: 0; overscroll-behavior: contain;
+}
+.controls { padding: 14px 14px 18px; display: flex; flex-direction: column; gap: 14px; }
+.ctl-head { display: flex; align-items: center; justify-content: space-between; }
+.controls h2, .details h3 {
+  margin: 0; font: 600 11.5px var(--font-display); letter-spacing: 0.09em;
+  text-transform: uppercase; color: var(--muted);
+}
+.controls h2.sub { margin-top: 4px; padding-top: 12px; border-top: 1px solid var(--line-soft); }
+.ctl { border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.ctl legend, .ctl > label {
+  padding: 0; font-weight: 500; font-size: 13px; display: flex; justify-content: space-between;
+  gap: 8px; margin-bottom: 6px;
+}
+.ctl output { font: 12px var(--font-mono); color: var(--ink-2); }
+.ctl select {
+  width: 100%; height: 32px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--stage); padding: 0 8px; min-width: 0;
+}
+.ctl input[type="range"] { width: 100%; accent-color: var(--accent); }
+.chips { display: flex; gap: 5px; flex-wrap: wrap; }
+.chip {
+  display: inline-flex; align-items: center; gap: 6px; min-height: 28px; padding: 3px 10px;
+  border-radius: 999px; border: 1px solid var(--line); background: var(--stage); cursor: pointer;
+  font-size: 12.5px; color: var(--ink-2); max-width: 100%; text-align: left;
+}
+.chip[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); color: var(--ink); font-weight: 500; }
+.chip .sw { width: 10px; height: 10px; border-radius: 50%; flex: 0 0 auto; }
+.chip .x { font-size: 14px; line-height: 1; color: var(--muted); }
+.check { display: flex; gap: 8px; align-items: flex-start; font-size: 13px; cursor: pointer; }
+.check input { margin-top: 3px; accent-color: var(--accent); }
+.ctl-note { margin: 0; color: var(--muted); font-size: 12px; }
+.switch { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-weight: 500; font-size: 13px; cursor: pointer; }
+.switch input { appearance: none; -webkit-appearance: none; width: 36px; height: 20px; border-radius: 999px; background: var(--line); position: relative; cursor: pointer; flex: 0 0 auto; margin: 0; transition: background 0.15s; }
+.switch input::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--surface); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25); transition: transform 0.15s; }
+.switch input:checked { background: var(--accent); }
+.switch input:checked::after { transform: translateX(16px); }
+.phys-body { display: flex; flex-direction: column; gap: 10px; }
+.phys-body[aria-disabled="true"] .ctl { opacity: 0.55; }
+.phys-status { font: 12px var(--font-mono); color: var(--muted); font-weight: 400; }
+
+/* stage */
+.stage {
+  position: relative; min-height: 0; min-width: 0; border-radius: var(--radius);
+  background: var(--stage); border: 1px solid var(--line); overflow: hidden;
+}
+.sigma { position: absolute; inset: 0; }
+.float {
+  position: absolute; z-index: 5; background: color-mix(in srgb, var(--surface) 92%, transparent);
+  border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow);
+  backdrop-filter: blur(6px);
+}
+.summary { top: 10px; left: 10px; padding: 10px 12px; max-width: min(540px, calc(100% - 20px)); }
+.sum-title { font: 600 15px/1.2 var(--font-display); }
+.sum-title span { color: var(--muted); font-weight: 500; }
+.sum-stats { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 6px 0 0; }
+.sum-stats div { display: flex; flex-direction: column; }
+.sum-stats dt { font-size: 11px; color: var(--muted); }
+.sum-stats dd { margin: 0; font: 500 15px var(--font-mono); font-variant-numeric: tabular-nums; }
+.sum-note { margin: 6px 0 0; font-size: 12px; color: var(--ink-2); }
+.sum-note b { font-weight: 600; color: var(--ink); }
+.sum-actions { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.legend { left: 10px; bottom: 10px; padding: 7px 8px 8px; width: min(288px, calc(100% - 64px)); max-height: 52%; overflow: auto; }
+.legend h4 { margin: 0 0 4px; font: 600 11px var(--font-display); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); display: flex; justify-content: space-between; gap: 8px; }
+.legend h4 button { border: 0; background: none; color: var(--muted); cursor: pointer; padding: 0; font: inherit; text-transform: none; letter-spacing: 0; }
+.legend ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 1px; }
+.legend li.lg-group { margin-top: 4px; font: 600 10.5px var(--font-display); letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); padding: 2px 4px; }
+.legend li button {
+  width: 100%; display: grid; grid-template-columns: 12px 1fr auto; align-items: center; gap: 8px;
+  border: 0; background: transparent; text-align: left; padding: 3px 4px; border-radius: 6px;
+  cursor: pointer; color: var(--ink); font-size: 12px; line-height: 1.3;
+}
+.legend li button:hover { background: var(--accent-soft); }
+.legend li button[aria-pressed="true"] { background: var(--accent-soft); font-weight: 500; }
+.legend .sw { width: 11px; height: 11px; border-radius: 50%; }
+.legend .n { font: 11.5px var(--font-mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.legend .hint { margin: 5px 0 0; font-size: 11px; color: var(--muted); }
+.legend:not(.open) ul, .legend:not(.open) .hint { display: none; }
+.zoom { right: 10px; bottom: 10px; display: flex; flex-direction: column; padding: 3px; gap: 2px; }
+.zoom button {
+  width: 34px; height: 32px; border: 0; background: transparent; border-radius: 7px; cursor: pointer;
+  font: 500 16px var(--font-mono); color: var(--ink);
+}
+.zoom button:hover { background: var(--accent-soft); }
+.zoom .fit { font-size: 11px; font-family: var(--font-body); }
+.tooltip {
+  position: absolute; z-index: 20; pointer-events: none; padding: 8px 10px; max-width: 300px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 8px; box-shadow: var(--shadow);
+  font-size: 12.5px;
+}
+.tooltip .t-name { font-weight: 600; overflow-wrap: anywhere; }
+.tooltip .t-meta { color: var(--muted); overflow-wrap: anywhere; }
+.tooltip .t-stats { margin-top: 4px; font: 12px var(--font-mono); color: var(--ink-2); }
+.tooltip .t-dom { display: flex; gap: 6px; align-items: center; margin-top: 4px; }
+.tooltip .sw { width: 9px; height: 9px; border-radius: 50%; flex: 0 0 auto; }
+.loading { position: absolute; inset: 0; z-index: 40; display: grid; place-items: center; background: var(--stage); }
+.loading.soft { background: color-mix(in srgb, var(--stage) 70%, transparent); }
+.loading-card { text-align: center; padding: 20px; max-width: 440px; }
+.loading-title { margin: 0 0 6px; font: 600 18px var(--font-display); }
+.loading p { margin: 0; color: var(--ink-2); }
+.loading .bar { margin: 14px auto 0; width: 180px; height: 3px; border-radius: 3px; background: var(--line); overflow: hidden; }
+.loading .bar span { display: block; height: 100%; width: 40%; background: var(--accent); animation: slide 1.1s ease-in-out infinite; }
+@keyframes slide { from { transform: translateX(-100%); } to { transform: translateX(260%); } }
+.loading.error .bar { display: none; }
+
+/* details */
+.details { padding: 0; display: flex; flex-direction: column; }
+.d-head { position: sticky; top: 0; z-index: 2; background: var(--surface); padding: 14px 14px 10px; border-bottom: 1px solid var(--line-soft); }
+.d-kind { margin: 0 0 4px; font: 600 10.5px var(--font-display); letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); }
+.d-top { display: flex; align-items: flex-start; gap: 8px; }
+.d-name { margin: 0; flex: 1; font: 600 18px/1.2 var(--font-display); text-wrap: balance; overflow-wrap: anywhere; }
+.d-name.held { color: var(--muted); font-style: italic; }
+.d-close { flex: 0 0 auto; }
+.d-meta { margin: 4px 0 0; color: var(--ink-2); font-size: 13px; overflow-wrap: anywhere; }
+.d-ids { margin: 6px 0 0; display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 12.5px; color: var(--muted); }
+.d-ids code { font: 12px var(--font-mono); color: var(--ink-2); }
+.d-acts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.linkish { border: 0; background: none; padding: 0; color: var(--accent); cursor: pointer; text-align: left; font-weight: 500; text-decoration: underline; text-underline-offset: 2px; }
+.d-body { padding: 12px 14px 18px; display: flex; flex-direction: column; gap: 18px; }
+.d-sec { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.d-sec p.note { margin: 0; font-size: 12px; color: var(--muted); }
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin: 0; }
+.stats div { padding: 8px 10px; border-radius: 8px; background: var(--stage); border: 1px solid var(--line-soft); min-width: 0; }
+.stats dt { font-size: 11.5px; color: var(--muted); }
+.stats dd { margin: 2px 0 0; font: 500 17px var(--font-mono); font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.stats dd small { font: 12px var(--font-body); color: var(--muted); }
+.stats dd.txt { font: 500 13px/1.3 var(--font-body); }
+.appear { display: flex; flex-wrap: wrap; gap: 5px; }
+.appear button {
+  border: 1px solid var(--line); background: var(--stage); border-radius: 7px; padding: 4px 8px;
+  cursor: pointer; font-size: 12px; display: flex; flex-direction: column; align-items: flex-start; min-width: 64px;
+}
+.appear button b { font: 500 13px var(--font-mono); }
+.appear button[aria-current="true"] { border-color: var(--accent); background: var(--accent-soft); }
+.appear button:disabled { opacity: 0.45; cursor: default; }
+.mixbar { display: flex; height: 14px; border-radius: 4px; overflow: hidden; gap: 2px; background: var(--surface); }
+.mixbar span { display: block; height: 100%; min-width: 2px; }
+.mixlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 5px; }
+.mixlist li { display: grid; grid-template-columns: 11px 1fr auto; gap: 8px; align-items: baseline; font-size: 13px; }
+.mixlist .sw { width: 10px; height: 10px; border-radius: 3px; transform: translateY(1px); }
+.mixlist .n { font: 12.5px var(--font-mono); font-variant-numeric: tabular-nums; }
+.mixlist .codes { grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: 3px 10px; color: var(--muted); font-size: 12px; }
+.mixlist .codes .sw { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 4px; transform: none; }
+.mixlist .codes span { white-space: nowrap; }
+.plist { list-style: none; margin: 0; padding: 0; display: grid; }
+.plist li button {
+  width: 100%; display: grid; grid-template-columns: 1fr auto; gap: 0 10px; text-align: left;
+  border: 0; border-top: 1px solid var(--line-soft); background: none; padding: 6px 2px; cursor: pointer;
+}
+.plist li button:hover { background: var(--accent-soft); }
+.plist .pn { font-size: 13px; overflow-wrap: anywhere; min-width: 0; }
+.plist .pm { font-size: 11.5px; color: var(--muted); grid-column: 1; overflow-wrap: anywhere; }
+.plist .pw { font: 12.5px var(--font-mono); text-align: right; grid-row: 1 / span 2; grid-column: 2; align-self: center; font-variant-numeric: tabular-nums; }
+.plist .pw small { display: block; color: var(--muted); font-size: 11px; }
+.ulist { list-style: none; margin: 0; padding: 0; display: grid; }
+.ulist li button { width: 100%; display: grid; grid-template-columns: auto 1fr auto; gap: 8px; align-items: baseline; padding: 6px 2px; border: 0; border-top: 1px solid var(--line-soft); background: none; font-size: 12.5px; text-align: left; cursor: pointer; }
+.ulist li button:hover { background: var(--accent-soft); }
+.code {
+  display: inline-flex; align-items: center; gap: 5px; font: 500 11.5px var(--font-mono);
+  padding: 1px 6px 1px 5px; border-radius: 5px; background: var(--stage); border: 1px solid var(--line-soft); white-space: nowrap;
+}
+.code .sw { width: 8px; height: 8px; border-radius: 50%; }
+.ulist .ut { min-width: 0; overflow-wrap: anywhere; color: var(--ink); }
+.ulist .ut.held { color: var(--muted); font-style: italic; }
+.ulist .uc { font: 12px var(--font-mono); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.sec-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.more { align-self: flex-start; }
+.not-in { padding: 10px 12px; border-radius: 8px; background: var(--accent-soft); font-size: 13px; }
+
+/* about */
+.scrim { position: fixed; inset: 0; z-index: 50; background: rgba(8, 12, 14, 0.45); }
+.about {
+  position: fixed; z-index: 60; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: min(740px, calc(100% - 32px)); max-height: calc(100% - 48px); overflow: auto;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow);
+  padding: 22px 24px 24px;
+}
+.about h2 { margin: 0 0 4px; font: 600 22px var(--font-display); text-wrap: balance; }
+.about h3 { margin: 18px 0 6px; font: 600 14px var(--font-display); letter-spacing: 0.02em; }
+.about p, .about li { max-width: 68ch; color: var(--ink-2); }
+.about p { margin: 0 0 8px; }
+.about ul { margin: 0 0 8px; padding-left: 20px; }
+.about code { font: 12.5px var(--font-mono); overflow-wrap: anywhere; }
+.about .formula { font: 13px var(--font-mono); padding: 8px 10px; background: var(--stage); border: 1px solid var(--line-soft); border-radius: 8px; overflow-x: auto; }
+.about-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.about .sup { padding: 10px 12px; border-radius: 8px; background: var(--accent-soft); color: var(--ink); }
+.about dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 14px; margin: 0; font-size: 13px; }
+.about dt { color: var(--muted); }
+.about dd { margin: 0; overflow-wrap: anywhere; }
+
+/* narrower screens */
+@media (max-width: 1180px) {
+  .main, .main.has-details { grid-template-columns: minmax(0, 1fr); }
+  .only-narrow { display: inline-flex; align-items: center; }
+  .controls {
+    position: fixed; z-index: 55; top: 0; bottom: 0; left: 0; width: min(320px, 88vw);
+    border-radius: 0 var(--radius) var(--radius) 0; box-shadow: var(--shadow);
+    padding-top: calc(14px + env(safe-area-inset-top, 0px));
+    padding-left: max(14px, env(safe-area-inset-left, 0px));
+    padding-bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+    transform: translateX(-105%); transition: transform 0.2s ease;
+  }
+  .controls.open { transform: none; }
+  .details {
+    position: absolute; z-index: 45; right: 8px; top: 8px; bottom: 8px; width: min(380px, 70%);
+    box-shadow: var(--shadow);
+  }
+}
+@media (max-width: 760px) {
+  .topbar { flex-wrap: wrap; gap: 8px 10px; }
+  .brand { flex: 1 1 100%; }
+  .brand h1 { font-size: 19px; }
+  .brand .tagline { display: none; }
+  .search { flex: 1 1 100%; order: 3; }
+  .actions { order: 2; margin-left: auto; }
+  .actions .btn:not(.icon):not(#btn-filters) { padding: 0 9px; }
+  .viewbar { gap: 6px; flex-wrap: nowrap; flex-direction: column; align-items: stretch; }
+  .seg-label { display: none; }
+  .details {
+    position: fixed; left: 0; right: 0; top: auto; bottom: 0; width: auto; max-height: 58%;
+    border-radius: 14px 14px 0 0;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  .d-head { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .d-body { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+  .summary { padding: 8px 10px; }
+  .sum-stats { gap: 2px 12px; }
+  .sum-stats dd { font-size: 13px; }
+  .legend { max-height: 38%; }
+  .zoom { flex-direction: row; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .controls { transition: none; }
+  .loading .bar span { animation: none; }
+  .switch input, .switch input::after { transition: none; }
+}
+</style>
+<!--BODY-->
+<div class="app" id="app">
+  <header class="topbar">
+    <div class="brand">
+      <h1>Diabetes AI Collaboration Networks</h1>
+      <p class="tagline">Who collaborates with whom in AI research on diabetes, 2016&ndash;2025: institutions harmonized to the Research Organization Registry, or the departments, centers and hospitals themselves; ties weighted by shared publications.</p>
+    </div>
+    <div class="actions">
+      <button id="btn-filters" class="btn only-narrow" type="button" aria-controls="controls" aria-expanded="false">Filters</button>
+      <button id="btn-link" class="btn" type="button">Copy link</button>
+      <button id="btn-about" class="btn" type="button">About</button>
+      <button id="btn-theme" class="btn icon" type="button" aria-label="Color theme: follows the system" title="Color theme: follows the system">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg>
+      </button>
+    </div>
+    <div class="search" role="search">
+      <label for="q" class="sr-only">Search</label>
+      <input id="q" type="search" placeholder="Find an institution, acronym or ROR ID" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-controls="q-list" aria-expanded="false">
+      <ul id="q-list" class="q-list" role="listbox" hidden></ul>
+    </div>
+  </header>
+
+  <nav class="viewbar" aria-label="Network view">
+    <div class="seg-wrap"><span class="seg-label" id="lbl-net">Nodes</span><div class="seg net" id="seg-net" role="radiogroup" aria-labelledby="lbl-net"></div></div>
+    <div class="seg-wrap"><span class="seg-label" id="lbl-window">Period</span><div class="seg" id="seg-window" role="radiogroup" aria-labelledby="lbl-window"></div></div>
+    <div class="seg-wrap"><span class="seg-label" id="lbl-stratum">Funding</span><div class="seg" id="seg-stratum" role="radiogroup" aria-labelledby="lbl-stratum"></div></div>
+  </nav>
+
+  <main class="main" id="main">
+    <aside class="controls" id="controls" aria-label="Display and highlight">
+      <div class="ctl-head"><h2>Display</h2><button id="ctl-close" class="btn ghost only-narrow" type="button">Close</button></div>
+      <fieldset class="ctl"><legend id="lbl-color">Color institutions by</legend><div class="chips" id="color-mode"></div></fieldset>
+      <fieldset class="ctl"><legend id="lbl-size">Size institutions by</legend><div class="chips" id="size-mode"></div></fieldset>
+      <fieldset class="ctl" id="ctl-arrange" hidden><legend>Arrange units</legend><div class="chips" id="arrange-mode"></div></fieldset>
+
+      <h2 class="sub">Layout physics</h2>
+      <label class="switch" for="p-on"><span>Live physics <span class="phys-status" id="p-status"></span></span><input type="checkbox" id="p-on" role="switch"></label>
+      <div class="phys-body" id="p-body" aria-disabled="true">
+        <div class="ctl"><label for="p-kr">Repulsion <output id="o-kr" for="p-kr">2</output></label><input type="range" id="p-kr" min="0" max="40" step="1" value="20"></div>
+        <div class="ctl"><label for="p-kg">Gravity <output id="o-kg" for="p-kg">1</output></label><input type="range" id="p-kg" min="0" max="40" step="1" value="10"></div>
+        <label class="check"><input type="checkbox" id="p-linlog" checked> LinLog attraction (tighter clusters)</label>
+        <label class="check"><input type="checkbox" id="p-dissuade"> Dissuade hubs (pushes the less connected outward)</label>
+        <button id="p-reset" class="btn wide" type="button">Restore the computed layout</button>
+        <p class="ctl-note">ForceAtlas2 runs in the background from the computed positions, on the nodes and ties shown (the mean tie counts as weight 1). LinLog keeps communities apart; without it the network contracts into one mass.</p>
+      </div>
+
+      <h2 class="sub">Highlight</h2>
+      <fieldset class="ctl"><legend id="lbl-groups">Domain group (any unit)</legend><div class="chips" id="f-groups"></div></fieldset>
+      <div class="ctl">
+        <label for="f-code" id="lbl-code">Domain code (any unit)</label>
+        <select id="f-code"></select>
+        <div class="chips" id="f-codes"></div>
+      </div>
+      <fieldset class="ctl"><legend>WHO region</legend><div class="chips" id="f-regions"></div></fieldset>
+      <div class="ctl"><label for="f-country">Country</label><select id="f-country"></select></div>
+      <fieldset class="ctl" id="ctl-kinds"><legend>Registry</legend><div class="chips" id="f-kinds"></div></fieldset>
+      <fieldset class="ctl" id="ctl-routes" hidden><legend>Matching route</legend><div class="chips" id="f-routes"></div></fieldset>
+      <div class="ctl"><label for="f-minpubs">Minimum publications <output id="o-minpubs" for="f-minpubs">1</output></label><input type="range" id="f-minpubs" min="0" max="6" step="1" value="0"></div>
+      <div class="ctl"><label for="f-minw">Minimum tie weight <output id="o-minw" for="f-minw">0.1</output></label><input type="range" id="f-minw" min="0" max="7" step="1" value="2"></div>
+      <label class="check"><input type="checkbox" id="f-hide"> <span id="lbl-hide">Hide institutions outside the highlight</span></label>
+      <label class="check" id="row-cross"><input type="checkbox" id="f-cross"> <span>Show ties between communities (faint)</span></label>
+      <button id="btn-reset" class="btn wide" type="button">Reset view and filters</button>
+      <p class="ctl-note" id="ctl-note">A node is highlighted when it matches every filter set; within one filter, any choice matches. The tie-weight filter hides weaker ties only.</p>
+    </aside>
+
+    <section class="stage" id="stage" aria-label="Network">
+      <div id="sigma" class="sigma"></div>
+      <div class="float summary" id="summary" aria-live="polite"></div>
+      <div class="float legend" id="legend"></div>
+      <div class="float zoom" role="group" aria-label="Zoom">
+        <button id="z-in" type="button" aria-label="Zoom in">+</button>
+        <button id="z-out" type="button" aria-label="Zoom out">&minus;</button>
+        <button id="z-fit" class="fit" type="button" aria-label="Fit the network">Fit</button>
+      </div>
+      <div class="tooltip" id="tooltip" hidden></div>
+      <div class="loading" id="loading"><div class="loading-card"><p class="loading-title" id="loading-title">Loading the networks</p><p id="loading-msg">Unpacking the network views&hellip;</p><div class="bar"><span></span></div></div></div>
+    </section>
+
+    <aside class="details" id="details" hidden aria-label="Details"></aside>
+  </main>
+</div>
+<div class="scrim" id="scrim" hidden></div>
+<div class="about" id="about" role="dialog" aria-modal="true" aria-labelledby="about-title" hidden></div>
+
+<!--LIBS-->
+<script id="explorer-core">
+/* Data functions: decode the embedded blobs, select a view, compute each institution's domain
+   mix, the unit networks (as A13 counts unit pairs), components, the ego arrangement around an
+   institution, deep links. No DOM; check_network_explorer.mjs runs them. */
+(function (root) {
+  "use strict";
+  const T = { u1: Uint8Array, u2: Uint16Array, u4: Uint32Array, i2: Int16Array, f4: Float32Array };
+  const now = () => (typeof performance !== "undefined" ? performance.now() : Date.now());
+  const NONE = 65535;
+
+  function bytesFromB64(s) {
+    const bin = atob(s);
+    const out = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+  function arr(s, kind) {
+    const b = bytesFromB64(s);
+    const C = T[kind];
+    return new C(b.buffer, 0, b.byteLength / C.BYTES_PER_ELEMENT);
+  }
+  async function gunzip(bytes) {
+    if (typeof DecompressionStream === "undefined") {
+      throw new Error("This browser cannot unpack the embedded data (no DecompressionStream). Use a current version of Chrome, Edge, Firefox or Safari.");
+    }
+    const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+    return await new Response(stream).text();
+  }
+  async function decodeJSON(b64) {
+    const t0 = now();
+    const bytes = bytesFromB64(b64.replace(/\s+/g, ""));
+    const t1 = now();
+    const text = await gunzip(bytes);
+    const t2 = now();
+    const raw = JSON.parse(text);
+    const t3 = now();
+    return { raw: raw, timings: { base64_ms: t1 - t0, gunzip_ms: t2 - t1, parse_ms: t3 - t2, gzip_bytes: bytes.length, json_chars: text.length } };
+  }
+
+  async function decodeBlob(b64) {
+    const r = await decodeJSON(b64);
+    const t0 = now();
+    const D = prepare(r.raw);
+    r.timings.prepare_ms = now() - t0;
+    D.timings = r.timings;
+    return D;
+  }
+
+  function prepare(raw) {
+    if (raw.v !== 2) throw new Error("Unknown data version " + raw.v);
+    const D = {
+      meta: raw.meta, windows: raw.windows, strata: raw.strata, groups: raw.groups,
+      codes: raw.codes, regions: raw.regions, countries: raw.countries, routes: raw.routes,
+    };
+    const I = raw.inst;
+    D.inst = { id: I.id, nm: I.nm, kind: arr(I.k, "u1"), co: arr(I.co, "u2"), ci: I.ci, ad: I.ad, ty: I.ty, ac: I.ac, pa: I.pa, pn: I.pn };
+    D.nInst = I.id.length;
+    D.idIndex = new Map();
+    for (let i = 0; i < D.nInst; i++) D.idIndex.set(I.id[i], i);
+    D.views = raw.views.map(function (v, vi) {
+      const nd = arr(v.nd, "u2");
+      const local = new Int32Array(D.nInst).fill(-1);
+      for (let i = 0; i < nd.length; i++) local[nd[i]] = i;
+      return {
+        kind: "inst", vi: vi, w: v.w, s: v.s, m: v.m, n: nd.length, nd: nd, local: local, ul: v.ul,
+        x: arr(v.x, "i2"), y: arr(v.y, "i2"), p: arr(v.p, "u2"), st: arr(v.st, "f4"),
+        pt: arr(v.pt, "u2"), cp: arr(v.cp, "u2"), cm: arr(v.cm, "u2"), cn: v.cn, nc: v.nc, nc2: v.nc2,
+        ea: arr(v.ea, "u2"), eb: arr(v.eb, "u2"), ew: arr(v.ew, "f4"), en: arr(v.en, "u2"),
+      };
+    });
+    D.pubs = { w: arr(raw.pubs.w, "u1"), s: arr(raw.pubs.s, "u1"), f: arr(raw.pubs.f, "u1"), up: arr(raw.pubs.up, "u4"), u: arr(raw.pubs.u, "u4") };
+    D.nPubs = D.pubs.w.length;
+    let maxUnits = 0;
+    for (let p = 0; p < D.nPubs; p++) maxUnits = Math.max(maxUnits, D.pubs.up[p + 1] - D.pubs.up[p]);
+    D.maxUnitsPerPub = maxUnits;
+    const U = raw.units;
+    D.units = { inst: arr(U.i, "u2"), code: arr(U.c, "u1"), route: arr(U.r, "u1"), text: U.t, held: arr(U.h, "u1"), drop: arr(U.d, "u1"), id: U.id };
+    D.nUnits = D.units.text.length;
+    D.nIdent = U.n_ident;
+    D.unitStart = new Uint32Array(D.nInst + 1);
+    for (let u = 0; u < D.nUnits; u++) {
+      const g = D.units.inst[u];
+      if (u < D.nIdent) {
+        if (g === NONE || (u > 0 && g < D.units.inst[u - 1])) throw new Error("Units are not ordered by institution.");
+        D.unitStart[g + 1]++;
+      } else if (g !== NONE) throw new Error("A unit after the identified ones has an institution.");
+    }
+    for (let i = 0; i < D.nInst; i++) D.unitStart[i + 1] += D.unitStart[i];
+    D.unitIdIndex = new Map();
+    for (let u = 0; u < D.nUnits; u++) D.unitIdIndex.set(D.units.id[u], u);
+    D.groupOfCode = Int8Array.from(D.codes.map(function (c) { return c.g; }));
+    D.nDomainCodes = D.codes.filter(function (c) { return c.g >= 0; }).length;  // V01-V22, listed first
+    D.pooledWindow = D.windows.length - 1;
+    D.searchKey = new Array(D.nInst);
+    for (let i = 0; i < D.nInst; i++) {
+      D.searchKey[i] = fold(I.nm[i] + " | " + (I.ac[i] || "") + " | " + I.id[i]);
+    }
+    D.unitWin = new Array(D.windows.length).fill(null);
+    return D;
+  }
+
+  function fold(s) {
+    return String(s).normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  }
+
+  function viewIndex(D, w, s) {
+    for (let i = 0; i < D.views.length; i++) if (D.views[i].w === w && D.views[i].s === s) return i;
+    return -1;
+  }
+
+  /* For each institution of view V: per code and per group A-H, the number of the view's
+     publications in which it has a unit of that code or group; its dominant group (the group with
+     most such publications, ties to the earlier group; NG when it has no A-H unit) and dominant
+     domain code (the same over V01-V22; ND when it has none); and per unit,
+     the number of the view's publications that carry it. Publications outside the institution
+     networks (no identified institution) and units without an institution are skipped. */
+  function computeMix(D, V) {
+    const NC = D.codes.length, NG = D.groups.length;
+    const codeCnt = new Uint32Array(V.n * NC), grpCnt = new Uint32Array(V.n * NG);
+    const unitCnt = new Uint32Array(D.nUnits);
+    const P = D.pubs, U = D.units, gOf = D.groupOfCode;
+    const pooled = V.w === D.pooledWindow;
+    const entL = new Int32Array(D.maxUnitsPerPub + 1), entM = new Uint32Array(D.maxUnitsPerPub + 1);
+    let nPubs = 0, missing = 0;
+    for (let p = 0; p < D.nPubs; p++) {
+      if (!P.f[p]) continue;
+      if (!pooled && P.w[p] !== V.w) continue;
+      if (V.s > 0 && P.s[p] !== V.s - 1) continue;
+      nPubs++;
+      let m = 0;
+      for (let j = P.up[p]; j < P.up[p + 1]; j++) {
+        const u = P.u[j];
+        if (U.inst[u] === NONE) continue;
+        unitCnt[u]++;
+        const li = V.local[U.inst[u]];
+        if (li < 0) { missing++; continue; }
+        let e = 0;
+        while (e < m && entL[e] !== li) e++;
+        if (e === m) { entL[m] = li; entM[m] = 0; m++; }
+        entM[e] = (entM[e] | (1 << U.code[u])) >>> 0;
+      }
+      for (let e = 0; e < m; e++) {
+        const li = entL[e], mask = entM[e];
+        let gm = 0;
+        for (let c = 0; c < NC; c++) {
+          if ((mask >>> c) & 1) {
+            codeCnt[li * NC + c]++;
+            const g = gOf[c];
+            if (g >= 0) gm |= 1 << g;
+          }
+        }
+        for (let g = 0; g < NG; g++) if ((gm >>> g) & 1) grpCnt[li * NG + g]++;
+      }
+    }
+    /* dominant group and dominant domain code: the most publications, ties to the first; none
+       (NG, or ND for codes) without any. V23 and unresolved units never make a dominant code.
+       network_explorer.dominant applies the same rule when the page is built. */
+    const ND = D.nDomainCodes;
+    const dom = new Uint8Array(V.n), domc = new Uint8Array(V.n);
+    for (let i = 0; i < V.n; i++) {
+      let best = NG, bv = 0;
+      for (let g = 0; g < NG; g++) {
+        const c = grpCnt[i * NG + g];
+        if (c > bv) { bv = c; best = g; }
+      }
+      dom[i] = best;
+      let bc = ND, cv = 0;
+      for (let c = 0; c < ND; c++) {
+        const x = codeCnt[i * NC + c];
+        if (x > cv) { cv = x; bc = c; }
+      }
+      domc[i] = bc;
+    }
+    return { codeCnt: codeCnt, grpCnt: grpCnt, unitCnt: unitCnt, dom: dom, domc: domc, nPubs: nPubs, missing: missing };
+  }
+
+  function adjacency(V) {
+    const ptr = new Uint32Array(V.n + 1);
+    const E = V.ea.length;
+    for (let e = 0; e < E; e++) { ptr[V.ea[e] + 1]++; ptr[V.eb[e] + 1]++; }
+    for (let i = 0; i < V.n; i++) ptr[i + 1] += ptr[i];
+    const fill = ptr.slice(0, V.n);
+    const nb = new Uint32Array(2 * E), ed = new Uint32Array(2 * E);
+    for (let e = 0; e < E; e++) {
+      const a = V.ea[e], b = V.eb[e];
+      nb[fill[a]] = b; ed[fill[a]++] = e;
+      nb[fill[b]] = a; ed[fill[b]++] = e;
+    }
+    return { ptr: ptr, nb: nb, ed: ed };
+  }
+
+  /* Connected components (isolates count as components): each node's component rank (0 the
+     largest; ties to the component holding the smaller node index) and the sizes by rank. */
+  function componentRanks(n, ea, eb) {
+    const parent = new Int32Array(n);
+    for (let i = 0; i < n; i++) parent[i] = i;
+    function find(i) { while (parent[i] !== i) { parent[i] = parent[parent[i]]; i = parent[i]; } return i; }
+    for (let e = 0; e < ea.length; e++) {
+      const a = find(ea[e]), b = find(eb[e]);
+      if (a !== b) { if (a < b) parent[b] = a; else parent[a] = b; }
+    }
+    const size = new Uint32Array(n), first = new Int32Array(n).fill(-1);
+    for (let i = 0; i < n; i++) { const r = find(i); size[r]++; if (first[r] < 0) first[r] = i; }
+    const roots = [];
+    for (let i = 0; i < n; i++) if (parent[i] === i) roots.push(i);
+    roots.sort(function (a, b) { return size[b] - size[a] || first[a] - first[b]; });
+    const rankOf = new Int32Array(n);
+    roots.forEach(function (r, k) { rankOf[r] = k; });
+    const cp = new Uint32Array(n);
+    for (let i = 0; i < n; i++) cp[i] = rankOf[find(i)];
+    return { cp: cp, sizes: Uint32Array.from(roots.map(function (r) { return size[r]; })) };
+  }
+
+  function components(V) {
+    const c = componentRanks(V.n, V.ea, V.eb);
+    let weight = 0;
+    for (let e = 0; e < V.ew.length; e++) weight += V.ew[e];
+    const lcc = c.sizes.length ? c.sizes[0] : 0;
+    let iso = 0;
+    for (let k = 0; k < c.sizes.length; k++) if (c.sizes[k] === 1) iso++;
+    return { n_components: c.sizes.length, lcc_size: lcc, lcc_share: V.n ? lcc / V.n : NaN, n_nodes: V.n, n_edges: V.ea.length, total_weight: weight, n_isolates: iso };
+  }
+
+  /* ---------- the unit view ---------- */
+  async function decodeUnitWindow(D, w, b64) {
+    if (D.unitWin[w]) return D.unitWin[w];
+    const r = await decodeJSON(b64);
+    const t0 = now();
+    const x = r.raw;
+    if (x.v !== 2 || x.w !== w) throw new Error("The unit data for window " + w + " do not match.");
+    const UW = {
+      w: w, nd: arr(x.nd, "u4"), x: arr(x.x, "i2"), y: arr(x.y, "i2"), x2: arr(x.x2, "i2"), y2: arr(x.y2, "i2"),
+      ul: x.ul, ul2: x.ul2, cm: arr(x.cm, x.ck), cn: x.cn, nc: x.nc, nc2: x.nc2, m: x.m,
+    };
+    UW.local = new Int32Array(D.nUnits).fill(-1);
+    for (let i = 0; i < UW.nd.length; i++) UW.local[UW.nd[i]] = i;
+    r.timings.prepare_ms = now() - t0;
+    UW.timings = r.timings;
+    D.unitWin[w] = UW;
+    return UW;
+  }
+
+  /* The unit network of window UW.w and stratum s: nodes are the kept units (not dropped) on the
+     selected publications; every pair of distinct units on a publication with n units adds
+     1/(n - 1) to their tie (n counts every unit of the publication). Pair occurrences are
+     counted by kind over all pairs (as A13) and over the kept pairs. */
+  function unitNetwork(D, UW, s) {
+    const t0 = now();
+    const P = D.pubs, U = D.units;
+    const pooled = UW.w === D.pooledWindow;
+    const cnt = new Uint32Array(D.nUnits);
+    const sel = new Uint8Array(D.nPubs);
+    let nPubs = 0, nElig = 0;
+    for (let p = 0; p < D.nPubs; p++) {
+      if (!pooled && P.w[p] !== UW.w) continue;
+      if (s > 0 && P.s[p] !== s - 1) continue;
+      const k = P.up[p + 1] - P.up[p];
+      if (k < 1) continue;
+      sel[p] = 1; nPubs++;
+      if (k >= 2) nElig++;
+      for (let j = P.up[p]; j < P.up[p + 1]; j++) { const u = P.u[j]; if (!U.drop[u]) cnt[u]++; }
+    }
+    // nodes: the window's units present here, in the window's order (ascending global index)
+    const wl = [];
+    for (let i = 0; i < UW.nd.length; i++) if (cnt[UW.nd[i]] > 0) wl.push(i);
+    const n = wl.length;
+    const V = { kind: "unit", w: UW.w, s: s, n: n, UW: UW };
+    V.wl = Uint32Array.from(wl);
+    V.nd = new Uint32Array(n);
+    V.local = new Int32Array(D.nUnits).fill(-1);
+    V.p = new Uint32Array(n);
+    V.cm = new Uint32Array(n);
+    for (let i = 0; i < n; i++) {
+      const u = UW.nd[wl[i]];
+      V.nd[i] = u; V.local[u] = i; V.p[i] = cnt[u]; V.cm[i] = UW.cm[wl[i]];
+    }
+    let missing = 0;
+    for (let u = 0; u < D.nUnits; u++) if (cnt[u] > 0 && V.local[u] < 0) missing++;
+    // ties
+    const map = new Map();
+    const ea = [], eb = [], ew = [], en = [];
+    const all = { within: 0, between: 0, unknown: 0 }, kept = { within: 0, between: 0, unknown: 0 };
+    const buf = new Int32Array(D.maxUnitsPerPub + 1), gbuf = new Int32Array(D.maxUnitsPerPub + 1);
+    for (let p = 0; p < D.nPubs; p++) {
+      if (!sel[p]) continue;
+      const k = P.up[p + 1] - P.up[p];
+      if (k < 2) continue;
+      const wgt = 1 / (k - 1);
+      for (let j = 0; j < k; j++) { const u = P.u[P.up[p] + j]; buf[j] = U.drop[u] ? -1 : V.local[u]; gbuf[j] = U.inst[u]; }
+      for (let a = 0; a < k; a++) {
+        const ga = gbuf[a], la = buf[a];
+        for (let b = a + 1; b < k; b++) {
+          const gb = gbuf[b];
+          const kind = ga === NONE || gb === NONE ? "unknown" : ga === gb ? "within" : "between";
+          all[kind]++;
+          const lb = buf[b];
+          if (la < 0 || lb < 0) continue;
+          kept[kind]++;
+          const key = la * n + lb;
+          let e = map.get(key);
+          if (e === undefined) { e = ea.length; map.set(key, e); ea.push(la); eb.push(lb); ew.push(0); en.push(0); }
+          ew[e] += wgt; en[e]++;
+        }
+      }
+    }
+    V.ea = Uint32Array.from(ea); V.eb = Uint32Array.from(eb); V.ew = Float32Array.from(ew); V.en = Uint32Array.from(en);
+    let tw = 0;
+    for (let e = 0; e < ew.length; e++) tw += ew[e];
+    V.pt = new Uint32Array(n); V.st = new Float32Array(n);
+    const stD = new Float64Array(n);
+    for (let e = 0; e < ea.length; e++) { V.pt[ea[e]]++; V.pt[eb[e]]++; stD[ea[e]] += ew[e]; stD[eb[e]] += ew[e]; }
+    for (let i = 0; i < n; i++) V.st[i] = stD[i];
+    const c = componentRanks(n, V.ea, V.eb);
+    V.cp = c.cp; V.compSizes = c.sizes;
+    let iso = 0, unident = 0;
+    for (let k = 0; k < c.sizes.length; k++) if (c.sizes[k] === 1) iso++;
+    for (let i = 0; i < n; i++) if (U.inst[V.nd[i]] === NONE) unident++;
+    V.m = {
+      n_units: n, n_ties: ea.length, total_weight: tw, n_components: c.sizes.length,
+      lcc_size: c.sizes.length ? c.sizes[0] : 0, lcc_share: n ? (c.sizes.length ? c.sizes[0] : 0) / n : NaN,
+      n_isolates: iso, n_pubs: nPubs, n_eligible: nElig, pairs: kept, pairs_all: all,
+      n_units_unidentified: unident, missing: missing,
+    };
+    V.ms = now() - t0;
+    return V;
+  }
+
+  /* The units of institution F in unit view V and the units tied to them (tie weight >= minw).
+     mode "groups": F's units in a sunflower in the middle (more publications nearer the center),
+     the partner units grouped by institution (units without one together), each group a
+     sunflower on rings around it, the groups ordered by their summed tie weight to F's units.
+     mode "force" (the default): the same start, then ForceAtlas2 on these units and the ties
+     among them (LinLog attraction, firm gravity), so the units of one publication or one collaboration
+     gather into a visible clique; then scaled and pushed apart until no two overlap. Positions
+     in layout units (neighboring nodes about 1.4 apart). */
+  function egoLayout(D, V, adj, F, minw, mode) {
+    const U = D.units;
+    const role = new Uint8Array(V.n);
+    const center = [];
+    for (let i = 0; i < V.n; i++) if (U.inst[V.nd[i]] === F) { role[i] = 1; center.push(i); }
+    const gw = new Map(), members = new Map();
+    for (const c of center) {
+      for (let j = adj.ptr[c]; j < adj.ptr[c + 1]; j++) {
+        const e = adj.ed[j], o = adj.nb[j];
+        if (V.ew[e] < minw || role[o] === 1) continue;
+        const g = U.inst[V.nd[o]];
+        gw.set(g, (gw.get(g) || 0) + V.ew[e]);
+        if (role[o] !== 2) { role[o] = 2; if (!members.has(g)) members.set(g, []); members.get(g).push(o); }
+      }
+    }
+    const byPubs = function (a, b) { return V.p[b] - V.p[a] || a - b; };
+    center.sort(byPubs);
+    const groups = Array.from(members.keys()).sort(function (a, b) { return gw.get(b) - gw.get(a) || members.get(b).length - members.get(a).length || a - b; });
+    const x = new Float64Array(V.n).fill(NaN), y = new Float64Array(V.n).fill(NaN);
+    const golden = Math.PI * (3 - Math.sqrt(5));
+    function sunflower(list, cx, cy) {
+      for (let k = 0; k < list.length; k++) {
+        const r = list.length === 1 ? 0 : 0.62 * Math.sqrt(k + 0.5) * 1.6, a = k * golden;
+        x[list[k]] = cx + r * Math.cos(a); y[list[k]] = cy + r * Math.sin(a);
+      }
+    }
+    const rad = function (k) { return k <= 1 ? 0.5 : 0.62 * 1.6 * Math.sqrt(k) + 0.5; };
+    sunflower(center, 0, 0);
+    const radii = groups.map(function (g) { members.get(g).sort(byPubs); return rad(members.get(g).length); });
+    const centers = ringCenters(rad(center.length), radii, 1.6);
+    groups.forEach(function (g, k) { sunflower(members.get(g), centers[2 * k], centers[2 * k + 1]); });
+    let nPartners = 0;
+    for (const g of groups) nPartners += members.get(g).length;
+    const out = { role: role, x: x, y: y, nCenter: center.length, nPartners: nPartners, nGroups: groups.length, groups: groups, mode: mode === "groups" ? "groups" : "force" };
+    if (out.mode === "force") egoForce(V, role, minw, x, y);
+    return out;
+  }
+
+  /* ForceAtlas2 on the ego units (role > 0) and the ties of weight >= minw among them, from the
+     positions in x, y; then scaled so the median tie is 1.6 long, pushed apart until no two
+     nodes are closer than 1.35, and centered. In place. */
+  function egoForce(V, role, minw, x, y) {
+    const list = [];
+    const loc = new Int32Array(V.n).fill(-1);
+    for (let i = 0; i < V.n; i++) if (role[i]) { loc[i] = list.length; list.push(i); }
+    const n = list.length;
+    if (n < 2) return;
+    const ea = [], eb = [], ew = [];
+    for (let e = 0; e < V.ea.length; e++) {
+      const a = loc[V.ea[e]], b = loc[V.eb[e]];
+      if (a < 0 || b < 0 || V.ew[e] < minw) continue;
+      ea.push(a); eb.push(b); ew.push(V.ew[e]);
+    }
+    // fractional weights (1/(n - 1)) would leave the attraction far weaker than the repulsion
+    // and spread the nodes into an even disc: the mean tie gets weight 1
+    let wm = 0;
+    for (const w of ew) wm += w;
+    wm = ew.length ? wm / ew.length : 1;
+    for (let e = 0; e < ew.length; e++) ew[e] /= wm;
+    const px = new Float64Array(n), py = new Float64Array(n);
+    for (let k = 0; k < n; k++) { px[k] = x[list[k]]; py[k] = y[list[k]]; }
+    // LinLog attraction gathers each publication's units; a firm gravity keeps the separate
+    // cliques close to the middle instead of drifting off
+    forceAtlas2(n, ea, eb, ew, px, py, { iterations: n > 4000 ? 200 : n > 1200 ? 400 : 800, kr: 1, kg: 6, linlog: true, dissuade: false });
+    if (ea.length) {
+      const d = ea.map(function (a, e) { return Math.hypot(px[a] - px[eb[e]], py[a] - py[eb[e]]); }).filter(function (v) { return v > 0; }).sort(function (p, q) { return p - q; });
+      const med = d.length ? d[d.length >> 1] : 1;
+      if (med > 0) for (let k = 0; k < n; k++) { px[k] *= 1.6 / med; py[k] *= 1.6 / med; }
+    }
+    separateGrid(px, py, 1.35, 60);
+    let cx = 0, cy = 0;
+    for (let k = 0; k < n; k++) { cx += px[k]; cy += py[k]; }
+    cx /= n; cy /= n;
+    for (let k = 0; k < n; k++) { x[list[k]] = px[k] - cx; y[list[k]] = py[k] - cy; }
+  }
+
+  /* ForceAtlas2 (Barnes-Hut repulsion, linear or LinLog attraction, optional hub dissuasion,
+     gravity toward the origin, graphology's per-node speed, the last quarter cooling) on n nodes
+     from the given positions, in place and deterministic; mass = 1 + degree. The same forces as
+     the live-physics worker. */
+  function forceAtlas2(n, ea, eb, ew, X, Y, opt) {
+    const iters = opt.iterations || 400, kr = opt.kr == null ? 1 : opt.kr, kg = opt.kg == null ? 1 : opt.kg;
+    const linlog = !!opt.linlog, dissuade = !!opt.dissuade, theta2 = Math.pow(opt.theta || 1.2, 2);
+    const M = new Float64Array(n).fill(1);
+    for (let e = 0; e < ea.length; e++) { M[ea[e]]++; M[eb[e]]++; }
+    let mMean = 0;
+    for (let i = 0; i < n; i++) mMean += M[i];
+    mMean /= Math.max(n, 1);
+    const FX = new Float64Array(n), FY = new Float64Array(n), OFX = new Float64Array(n), OFY = new Float64Array(n);
+    const cap = 8 * n + 64;
+    const child = new Int32Array(cap * 4), cmass = new Float64Array(cap), cmx = new Float64Array(cap), cmy = new Float64Array(cap);
+    const ccx = new Float64Array(cap), ccy = new Float64Array(cap), chs = new Float64Array(cap), stack = new Int32Array(512);
+    const coolFrom = Math.floor(iters * 0.75);
+    for (let it = 0; it < iters; it++) {
+      let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+      for (let i = 0; i < n; i++) { if (X[i] < x0) x0 = X[i]; if (X[i] > x1) x1 = X[i]; if (Y[i] < y0) y0 = Y[i]; if (Y[i] > y1) y1 = Y[i]; }
+      child.fill(-1, 0, 4);
+      ccx[0] = 0.5 * (x0 + x1); ccy[0] = 0.5 * (y0 + y1); chs[0] = 0.5 * Math.max(x1 - x0, y1 - y0) + 1e-6;
+      cmass[0] = 0; cmx[0] = 0; cmy[0] = 0;
+      let ncell = 1;
+      for (let p = 0; p < n; p++) {
+        let cell = 0, depth = 0;
+        for (;;) {
+          cmass[cell] += M[p]; cmx[cell] += M[p] * X[p]; cmy[cell] += M[p] * Y[p];
+          const q = (X[p] >= ccx[cell] ? 1 : 0) + (Y[p] >= ccy[cell] ? 2 : 0);
+          const idx = cell * 4 + q, c = child[idx];
+          if (c === -1) { child[idx] = -(p + 2); break; }
+          if (c >= 0) { cell = c; depth++; continue; }
+          if (depth >= 40 || ncell >= cap) break;
+          const other = -c - 2, nc = ncell++, h = 0.5 * chs[cell];
+          ccx[nc] = ccx[cell] + (q & 1 ? h : -h); ccy[nc] = ccy[cell] + (q & 2 ? h : -h); chs[nc] = h;
+          child.fill(-1, nc * 4, nc * 4 + 4);
+          cmass[nc] = M[other]; cmx[nc] = M[other] * X[other]; cmy[nc] = M[other] * Y[other];
+          child[nc * 4 + (X[other] >= ccx[nc] ? 1 : 0) + (Y[other] >= ccy[nc] ? 2 : 0)] = -(other + 2);
+          child[idx] = nc; cell = nc; depth++;
+        }
+      }
+      for (let i = 0; i < n; i++) {
+        let sp = 1, fx = 0, fy = 0;
+        stack[0] = 0;
+        const xi = X[i], yi = Y[i], mi = M[i];
+        while (sp > 0) {
+          const cell = stack[--sp];
+          for (let q = 0; q < 4; q++) {
+            const c = child[cell * 4 + q];
+            if (c === -1) continue;
+            if (c <= -2) {
+              const j = -c - 2;
+              if (j === i) continue;
+              let dx = xi - X[j], dy = yi - Y[j], d2 = dx * dx + dy * dy;
+              if (d2 < 1e-9) { dx = 1e-3 * (1 + (i % 7)); dy = 1e-3 * (1 + (j % 5)); d2 = dx * dx + dy * dy; }
+              const f = kr * mi * M[j] / d2;
+              fx += dx * f; fy += dy * f;
+            } else {
+              const mass = cmass[c], dx = xi - cmx[c] / mass, dy = yi - cmy[c] / mass, d2 = dx * dx + dy * dy, w = 2 * chs[c];
+              if (w * w < theta2 * d2) { const f = kr * mi * mass / d2; fx += dx * f; fy += dy * f; }
+              else if (sp < stack.length - 4) stack[sp++] = c;
+            }
+          }
+        }
+        FX[i] = fx; FY[i] = fy;
+      }
+      for (let e = 0; e < ea.length; e++) {
+        const a = ea[e], b = eb[e], dx = X[a] - X[b], dy = Y[a] - Y[b];
+        let f;
+        if (linlog) { const d = Math.sqrt(dx * dx + dy * dy); if (d <= 0) continue; f = -ew[e] * Math.log(1 + d) / d; }
+        else f = -ew[e];
+        const fa = dissuade ? f * mMean / M[a] : f, fb = dissuade ? f * mMean / M[b] : f;
+        FX[a] += dx * fa; FY[a] += dy * fa; FX[b] -= dx * fb; FY[b] -= dy * fb;
+      }
+      if (kg > 0) for (let i = 0; i < n; i++) { const r = Math.sqrt(X[i] * X[i] + Y[i] * Y[i]); if (r > 0) { FX[i] -= kg * M[i] * X[i] / r; FY[i] -= kg * M[i] * Y[i] / r; } }
+      const slow = it >= coolFrom ? 1 + 9 * (it - coolFrom) / Math.max(1, iters - coolFrom) : 1;
+      for (let i = 0; i < n; i++) {
+        const sx = OFX[i] - FX[i], sy = OFY[i] - FY[i], swing = M[i] * Math.sqrt(sx * sx + sy * sy);
+        const tx = OFX[i] + FX[i], ty = OFY[i] + FY[i], traction = 0.5 * Math.sqrt(tx * tx + ty * ty);
+        const speed = 0.1 * Math.log(1 + traction) / (1 + Math.sqrt(swing)) / slow;
+        X[i] += FX[i] * speed; Y[i] += FY[i] * speed; OFX[i] = FX[i]; OFY[i] = FY[i];
+      }
+    }
+  }
+
+  /* Pushes points apart until no two are closer than dmin (a grid of cells dmin wide; at most
+     passes passes), in place; returns the passes that moved a point. */
+  function separateGrid(X, Y, dmin, passes) {
+    const n = X.length;
+    let used = 0;
+    for (let pass = 0; pass < passes; pass++) {
+      const grid = new Map();
+      for (let i = 0; i < n; i++) {
+        const k = Math.floor(X[i] / dmin) + "," + Math.floor(Y[i] / dmin);
+        let cellList = grid.get(k);
+        if (!cellList) { cellList = []; grid.set(k, cellList); }
+        cellList.push(i);
+      }
+      let moved = false;
+      for (let i = 0; i < n; i++) {
+        const gx = Math.floor(X[i] / dmin), gy = Math.floor(Y[i] / dmin);
+        for (let ox = -1; ox <= 1; ox++) for (let oy = -1; oy <= 1; oy++) {
+          const cellList = grid.get((gx + ox) + "," + (gy + oy));
+          if (!cellList) continue;
+          for (const j of cellList) {
+            if (j <= i) continue;
+            let dx = X[j] - X[i], dy = Y[j] - Y[i];
+            const d = Math.sqrt(dx * dx + dy * dy);
+            if (d >= dmin) continue;
+            if (d < 1e-9) { const a = 2.399963 * (i + 3 * j); dx = Math.cos(a); dy = Math.sin(a); }
+            else { dx /= d; dy /= d; }
+            const push = 0.5 * (dmin - d);
+            X[i] -= dx * push; Y[i] -= dy * push; X[j] += dx * push; Y[j] += dy * push;
+            moved = true;
+          }
+        }
+      }
+      if (!moved) break;
+      used++;
+    }
+    return used;
+  }
+
+  /* Port of network_explorer.ring_centers: discs on concentric rings around a central disc, each
+     ring as tight as its largest disc allows. */
+  function ringCenters(r0, radii, gap) {
+    const n = radii.length, out = new Float64Array(2 * n);
+    if (n === 1 && r0 <= 0) return out;
+    const width = function (r, big) { return 2 * Math.asin(Math.min(1, (r + 0.5 * gap) / Math.max(big, 1e-9))); };
+    let inner = r0 > 0 ? r0 + gap : 0, i = 0, ring = 0;
+    while (i < n) {
+      let rmax = radii[i], big = inner + rmax, total = width(radii[i], big), j = i + 1;
+      while (j < n) {
+        let rm, bg, t;
+        if (radii[j] > rmax) { rm = radii[j]; bg = inner + rm; t = 0; for (let k = i; k <= j; k++) t += width(radii[k], bg); }
+        else { rm = rmax; bg = big; t = total + width(radii[j], big); }
+        if (t > 2 * Math.PI) break;
+        rmax = rm; big = bg; total = t; j++;
+      }
+      const scale = total > 0 ? (2 * Math.PI) / total : 1;
+      let acc = 0;
+      for (let k = i; k < j; k++) {
+        const wk = width(radii[k], big), mid = (acc + 0.5 * wk) * scale + Math.PI / 2 + 0.5 * ring;
+        acc += wk;
+        out[2 * k] = big * Math.cos(mid); out[2 * k + 1] = big * Math.sin(mid);
+      }
+      inner = big + rmax + gap; i = j; ring++;
+    }
+    return out;
+  }
+
+  const REGION_CODE = { AFRO: "A", AMRO: "M", EMRO: "E", EURO: "U", SEARO: "S", WPRO: "W", "": "N" };
+  const CODE_REGION = { A: "AFRO", M: "AMRO", E: "EMRO", U: "EURO", S: "SEARO", W: "WPRO", N: "" };
+  const ROUTE_CODE = ["d", "f", "o", "l", "n"];
+  const COLOR_CODE = { region: "r", route: "k", comm: "m", code: "c" };
+  const CODE_COLOR = { r: "region", k: "route", m: "comm", c: "code" };
+
+  function instToken(D, g) { const id = D.inst.id[g]; return id.indexOf("LOC-") === 0 ? "l" + id.slice(4) : "i" + id; }
+  function parseInst(D, v) {
+    const k = v.charAt(0), rest = v.slice(1);
+    if (k === "i" && D.idIndex.has(rest)) return D.idIndex.get(rest);
+    if (k === "l" && D.idIndex.has("LOC-" + rest)) return D.idIndex.get("LOC-" + rest);
+    return null;
+  }
+
+  /* Deep links: tokens joined by "-", each a letter and a value (artifact hashes allow only
+     letters, digits and hyphens). minWDefault: the slider step written only when changed. */
+  function encodeHash(S, D, minWDefault) {
+    const parts = [];
+    if (S.net === "unit") parts.push("nu");
+    parts.push("w" + S.w, "s" + S.s);
+    if (S.net === "inst" && S.sel != null) parts.push(instToken(D, S.sel));
+    if (S.net === "unit" && S.usel != null) parts.push("t" + D.units.id[S.usel]);
+    if (S.net === "unit" && S.focus != null) parts.push("f" + instToken(D, S.focus));
+    if (S.net === "unit" && S.arrange === "inst") parts.push("ai");
+    if (S.color !== "group") parts.push("x" + COLOR_CODE[S.color]);
+    if (S.size !== "pubs") parts.push("zs");
+    if (S.groups.size) parts.push("g" + Array.from(S.groups).sort().join(""));
+    if (S.codes.size) parts.push("v" + Array.from(S.codes).sort().map(function (c) { return c === "UNRESOLVED" ? "XX" : c.slice(1); }).join(""));
+    if (S.regions.size) parts.push("r" + Array.from(S.regions).map(function (r) { return REGION_CODE[r]; }).sort().join(""));
+    if (S.kinds.size) parts.push("k" + Array.from(S.kinds).map(function (k) { return k === "ror" ? "r" : "l"; }).sort().join(""));
+    if (S.routes.size) parts.push("o" + Array.from(S.routes).map(function (r) { return ROUTE_CODE[r]; }).sort().join(""));
+    if (S.comms.size) parts.push("y" + Array.from(S.comms).map(function (c) { return c >= 10 ? "o" : String(c); }).sort().join(""));
+    if (S.country) parts.push("c" + S.country);
+    if (S.minPubs) parts.push("m" + S.minPubs);
+    if (S.minW !== minWDefault) parts.push("e" + S.minW);
+    if (S.hideDim) parts.push("h1");
+    if (S.cross) parts.push("b1");
+    return parts.join("-");
+  }
+
+  function parseHash(h, D) {
+    const out = {};
+    const s = String(h || "").replace(/^#/, "");
+    if (!s) return out;
+    for (const tok of s.split("-")) {
+      const k = tok.charAt(0), v = tok.slice(1);
+      if (k === "n") out.net = v === "u" ? "unit" : "inst";
+      else if (k === "w" && /^\d$/.test(v) && +v < D.windows.length) out.w = +v;
+      else if (k === "s" && /^\d$/.test(v) && +v < D.strata.length) out.s = +v;
+      else if ((k === "i" || k === "l") && parseInst(D, tok) != null) out.sel = parseInst(D, tok);
+      else if (k === "t" && D.unitIdIndex.has(v)) out.usel = D.unitIdIndex.get(v);
+      else if (k === "f" && parseInst(D, v) != null) out.focus = parseInst(D, v);
+      else if (k === "a") out.arrange = v === "i" ? "inst" : "comm";
+      else if (k === "u") out.units = v === "1";
+      else if (k === "x") out.color = CODE_COLOR[v] || "group";
+      else if (k === "z") out.size = v === "s" ? "strength" : "pubs";
+      else if (k === "g") out.groups = new Set(v.split("").filter(function (c) { return /[A-HN]/.test(c); }));
+      else if (k === "v") {
+        const codes = new Set();
+        for (let i = 0; i + 1 < v.length; i += 2) {
+          const c = v.slice(i, i + 2) === "XX" ? "UNRESOLVED" : "V" + v.slice(i, i + 2);
+          if (D.codes.some(function (x) { return x.k === c; })) codes.add(c);
+        }
+        out.codes = codes;
+      } else if (k === "r") out.regions = new Set(v.split("").filter(function (c) { return c in CODE_REGION; }).map(function (c) { return CODE_REGION[c]; }));
+      else if (k === "k") out.kinds = new Set(v.split("").filter(function (c) { return c === "r" || c === "l"; }).map(function (c) { return c === "r" ? "ror" : "local"; }));
+      else if (k === "o") out.routes = new Set(v.split("").map(function (c) { return ROUTE_CODE.indexOf(c); }).filter(function (i) { return i >= 0; }));
+      else if (k === "y") out.comms = new Set(v.split("").filter(function (c) { return /[0-9o]/.test(c); }).map(function (c) { return c === "o" ? 10 : +c; }));
+      else if (k === "c" && /^[A-Z]{2}$/.test(v)) out.country = v;
+      else if (k === "m" && /^\d$/.test(v)) out.minPubs = +v;
+      else if (k === "e" && /^\d$/.test(v)) out.minW = +v;
+      else if (k === "h") out.hideDim = v === "1";
+      else if (k === "b") out.cross = v === "1";
+    }
+    // links made before the unit view: "u1" opened an institution's units
+    if (out.units && out.sel != null && out.net == null) { out.net = "unit"; out.focus = out.sel; }
+    return out;
+  }
+
+  root.ExplorerCore = {
+    decodeBlob: decodeBlob, decodeJSON: decodeJSON, prepare: prepare, viewIndex: viewIndex,
+    computeMix: computeMix, adjacency: adjacency, components: components, componentRanks: componentRanks,
+    decodeUnitWindow: decodeUnitWindow, unitNetwork: unitNetwork, egoLayout: egoLayout, forceAtlas2: forceAtlas2, separateGrid: separateGrid,
+    ringCenters: ringCenters, encodeHash: encodeHash, parseHash: parseHash, fold: fold,
+    bytesFromB64: bytesFromB64, NONE: NONE,
+  };
+})(typeof window !== "undefined" ? window : globalThis);
+</script>
+
+<script id="explorer-physics" type="text/plain">
+/* ForceAtlas2 in a web worker: Barnes-Hut repulsion, linear or LinLog attraction, gravity toward
+   the origin, per-node adaptive speed; positions in layout units. */
+"use strict";
+let N = 0, X, Y, M, EA, EB, EW, FX, FY, OFX, OFY, running = false, waiting = false, iter = 0, mMean = 1;
+const opt = { kr: 2, kg: 1, linlog: true, dissuade: false, theta: 1.2 };
+let cap = 0, child, cmass, cmx, cmy, ccx, ccy, chs;
+const stack = new Int32Array(512);
+function ensure(n) {
+  const c = 8 * n + 64;
+  if (c <= cap) return;
+  cap = c; child = new Int32Array(cap * 4); cmass = new Float64Array(cap); cmx = new Float64Array(cap);
+  cmy = new Float64Array(cap); ccx = new Float64Array(cap); ccy = new Float64Array(cap); chs = new Float64Array(cap);
+}
+function build() {
+  let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+  for (let i = 0; i < N; i++) { if (X[i] < x0) x0 = X[i]; if (X[i] > x1) x1 = X[i]; if (Y[i] < y0) y0 = Y[i]; if (Y[i] > y1) y1 = Y[i]; }
+  child.fill(-1, 0, 4);
+  ccx[0] = 0.5 * (x0 + x1); ccy[0] = 0.5 * (y0 + y1); chs[0] = 0.5 * Math.max(x1 - x0, y1 - y0) + 1e-6;
+  cmass[0] = 0; cmx[0] = 0; cmy[0] = 0;
+  let ncell = 1;
+  for (let p = 0; p < N; p++) {
+    let cell = 0, depth = 0;
+    for (;;) {
+      cmass[cell] += M[p]; cmx[cell] += M[p] * X[p]; cmy[cell] += M[p] * Y[p];
+      const q = (X[p] >= ccx[cell] ? 1 : 0) + (Y[p] >= ccy[cell] ? 2 : 0);
+      const idx = cell * 4 + q, c = child[idx];
+      if (c === -1) { child[idx] = -(p + 2); break; }
+      if (c >= 0) { cell = c; depth++; continue; }
+      if (depth >= 40 || ncell >= cap) break;
+      const other = -c - 2, nc = ncell++;
+      const h = 0.5 * chs[cell];
+      ccx[nc] = ccx[cell] + (q & 1 ? h : -h); ccy[nc] = ccy[cell] + (q & 2 ? h : -h); chs[nc] = h;
+      child.fill(-1, nc * 4, nc * 4 + 4);
+      cmass[nc] = M[other]; cmx[nc] = M[other] * X[other]; cmy[nc] = M[other] * Y[other];
+      const q2 = (X[other] >= ccx[nc] ? 1 : 0) + (Y[other] >= ccy[nc] ? 2 : 0);
+      child[nc * 4 + q2] = -(other + 2);
+      child[idx] = nc; cell = nc; depth++;
+    }
+  }
+}
+function step() {
+  FX.fill(0); FY.fill(0);
+  build();
+  const kr = opt.kr, theta2 = opt.theta * opt.theta;
+  for (let i = 0; i < N; i++) {
+    let sp = 1; stack[0] = 0;
+    const xi = X[i], yi = Y[i], mi = M[i];
+    let fx = 0, fy = 0;
+    while (sp > 0) {
+      const cell = stack[--sp];
+      for (let q = 0; q < 4; q++) {
+        const c = child[cell * 4 + q];
+        if (c === -1) continue;
+        if (c <= -2) {
+          const j = -c - 2;
+          if (j === i) continue;
+          const dx = xi - X[j], dy = yi - Y[j], d2 = dx * dx + dy * dy;
+          if (d2 < 1e-9) continue;
+          const f = kr * mi * M[j] / d2;
+          fx += dx * f; fy += dy * f;
+        } else {
+          const mass = cmass[c], dx = xi - cmx[c] / mass, dy = yi - cmy[c] / mass, d2 = dx * dx + dy * dy, w = 2 * chs[c];
+          if (w * w < theta2 * d2) { const f = kr * mi * mass / d2; fx += dx * f; fy += dy * f; }
+          else if (sp < stack.length) stack[sp++] = c;
+        }
+      }
+    }
+    FX[i] = fx; FY[i] = fy;
+  }
+  for (let e = 0; e < EA.length; e++) {
+    const a = EA[e], b = EB[e], dx = X[a] - X[b], dy = Y[a] - Y[b];
+    let f;
+    if (opt.linlog) { const d = Math.sqrt(dx * dx + dy * dy); if (d <= 0) continue; f = -EW[e] * Math.log(1 + d) / d; }
+    else f = -EW[e];
+    // hub dissuasion: a node's pull is divided by its mass, so hubs sit in the middle and their
+    // less connected partners move outward
+    const fa = opt.dissuade ? f * mMean / M[a] : f, fb = opt.dissuade ? f * mMean / M[b] : f;
+    FX[a] += dx * fa; FY[a] += dy * fa; FX[b] -= dx * fb; FY[b] -= dy * fb;
+  }
+  if (opt.kg > 0) {
+    for (let i = 0; i < N; i++) { const r = Math.sqrt(X[i] * X[i] + Y[i] * Y[i]); if (r > 0) { FX[i] -= opt.kg * M[i] * X[i] / r; FY[i] -= opt.kg * M[i] * Y[i] / r; } }
+  }
+  for (let i = 0; i < N; i++) {
+    const sx = OFX[i] - FX[i], sy = OFY[i] - FY[i], swing = M[i] * Math.sqrt(sx * sx + sy * sy);
+    const tx = OFX[i] + FX[i], ty = OFY[i] + FY[i], traction = 0.5 * Math.sqrt(tx * tx + ty * ty);
+    const speed = 0.1 * Math.log(1 + traction) / (1 + Math.sqrt(swing));
+    X[i] += FX[i] * speed; Y[i] += FY[i] * speed; OFX[i] = FX[i]; OFY[i] = FY[i];
+  }
+  iter++;
+}
+function loop() {
+  if (!running) return;
+  const t0 = performance.now();
+  do { step(); } while (performance.now() - t0 < 14);
+  if (!waiting) { waiting = true; postMessage({ type: "pos", x: X.slice(), y: Y.slice(), iter: iter }); }
+  setTimeout(loop, 0);
+}
+onmessage = function (e) {
+  const d = e.data;
+  if (d.type === "start") {
+    N = d.x.length; X = d.x; Y = d.y; M = d.m; EA = d.ea; EB = d.eb; EW = d.ew;
+    FX = new Float64Array(N); FY = new Float64Array(N); OFX = new Float64Array(N); OFY = new Float64Array(N);
+    Object.assign(opt, d.opt || {}); ensure(N); iter = 0; waiting = false;
+    mMean = 0; for (let i = 0; i < N; i++) mMean += M[i]; mMean /= Math.max(N, 1);
+    if (!running) { running = true; loop(); }
+  } else if (d.type === "opt") Object.assign(opt, d.opt);
+  else if (d.type === "ack") waiting = false;
+  else if (d.type === "stop") running = false;
+};
+</script>
+
+<script id="explorer-app">
+(function () {
+  "use strict";
+  const core = window.ExplorerCore;
+  const LIB_URLS = __LIB_URLS__;
+  const NONE = core.NONE;
+  const MINPUBS = [1, 2, 3, 5, 10, 20, 50];
+  let MINW = [0, 0.05, 0.1, 0.25, 0.5, 1, 2, 5], MINW_DEFAULT = 2;
+  const NF = new Intl.NumberFormat("en-US");
+  const $ = function (id) { return document.getElementById(id); };
+  const esc = function (s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  };
+  const fmtW = function (w) { return w >= 10 ? w.toFixed(1) : w >= 1 ? w.toFixed(2) : w.toFixed(3); };
+  const pct = function (x) { return x == null || isNaN(x) ? "–" : (100 * x).toFixed(1) + "%"; };
+  const krOf = function (v) { return +(0.2 * Math.pow(10, v / 20)).toPrecision(2); };   // 0.2 .. 20
+  const kgOf = function (v) { return +(v / 10).toFixed(1); };                          // 0 .. 4
+  const timings = { start: performance.now() };
+  window.__explorer = { timings: timings };
+
+  let D = null, graph = null, renderer = null, GraphCtor = null, SigmaCtor = null;
+  const S = {
+    net: "inst", w: 0, s: 0, sel: null, usel: null, focus: null, arrange: "comm",
+    color: "group", size: "pubs",
+    groups: new Set(), codes: new Set(), regions: new Set(), kinds: new Set(), routes: new Set(), comms: new Set(),
+    country: "", minPubs: 0, minW: 2, hideDim: false, cross: false,
+  };
+  const PH = { on: false, worker: null, sim: null, kr: 20, kg: 10, linlog: true, dissuade: false, iter: 0, moved: false };
+  const cur = { V: null, mix: null, adj: null, state: null, match: null, colors: null, sizes: null, focus: -1, ego: null, ul: 1 };
+  let PAL = null;
+
+  /* ---------- palette from the CSS tokens ---------- */
+  function readPalette() {
+    const cs = getComputedStyle(document.documentElement);
+    const v = function (n) { return cs.getPropertyValue(n).trim(); };
+    const groups = ["--g-a", "--g-b", "--g-c", "--g-d", "--g-e", "--g-f", "--g-g", "--g-h"].map(v);
+    PAL = {
+      groups: groups,
+      none: v("--g-none"), unres: v("--g-unres"),
+      comm: groups.concat([v("--c-8"), v("--c-9")]),
+      regions: { AMRO: v("--r-amro"), EURO: v("--r-euro"), WPRO: v("--r-wpro"), SEARO: v("--r-searo"), EMRO: v("--r-emro"), AFRO: v("--r-afro"), "": v("--r-none") },
+      kinds: [v("--k-ror"), v("--k-local")],
+      routes: [v("--o-direct"), v("--o-first"), v("--o-offline"), v("--o-local"), v("--o-none")],
+      ink: v("--ink"), ink2: v("--ink-2"), muted: v("--muted"), surface: v("--surface"), stage: v("--stage"),
+      line: v("--line"), dim: v("--dim"), edge: premul(v("--edge")), edgeHi: premul(v("--edge-hi")), halo: v("--halo"),
+      edgeRaw: v("--edge"), edgeXRaw: v("--edge-x"), edgeHiRaw: v("--edge-hi"),
+      font: v("--font-body") || "system-ui, sans-serif",
+    };
+    /* the 22 domain codes: validated tokens --v01 ... --v22, chosen to be told apart and not tied
+       to the group colors (V23 and unresolved stay gray) */
+    PAL.code = D.codes.map(function (c, ci) {
+      if (c.g < 0) return ci === D.codes.length - 1 ? PAL.unres : PAL.none;
+      return v("--v" + c.k.slice(1)) || PAL.groups[c.g];
+    });
+  }
+  /* sigma blends with premultiplied alpha: rgba(r, g, b, a) must reach it as (ra, ga, ba, a) */
+  function premul(c) {
+    const m = /rgba?\(\s*([\d.]+)\s*,\s*([\d.]+)\s*,\s*([\d.]+)\s*(?:,\s*([\d.]+)\s*)?\)/.exec(c);
+    if (!m) return c;
+    const a = m[4] == null ? 1 : +m[4];
+    return "rgba(" + Math.round(m[1] * a) + "," + Math.round(m[2] * a) + "," + Math.round(m[3] * a) + "," + a + ")";
+  }
+  /* the default tie color, fainter when many ties are drawn, so dense regions do not merge into
+     one bright mass: alpha x min(1, sqrt(k / ties drawn)), at least floor of it */
+  function edgeColorFor(nDrawn, raw, k, floor) {
+    raw = raw || PAL.edgeRaw; k = k || 3000; floor = floor || 0.25;
+    const m = /rgba?\(\s*([\d.]+)\s*,\s*([\d.]+)\s*,\s*([\d.]+)\s*(?:,\s*([\d.]+)\s*)?\)/.exec(raw);
+    if (!m) return PAL.edge;
+    const f = Math.max(floor, Math.min(1, Math.sqrt(k / Math.max(1, nDrawn))));
+    const a = (m[4] == null ? 1 : +m[4]) * f;
+    return premul("rgba(" + m[1] + "," + m[2] + "," + m[3] + "," + a.toFixed(4) + ")");
+  }
+  /* a hex color as a premultiplied rgba of the given alpha */
+  function hexAlpha(hex, a) {
+    const m = /^#?([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(hex);
+    if (!m) return hex;
+    return premul("rgba(" + parseInt(m[1], 16) + "," + parseInt(m[2], 16) + "," + parseInt(m[3], 16) + "," + a.toFixed(4) + ")");
+  }
+  /* which ties join two nodes of one group: one community, or, when units are arranged by
+     institution, one identified institution. Ties inside a group are drawn clearly and ties
+     between groups faintly, so the groups read apart (between-group ties are few but long, and
+     would otherwise cover the drawing). */
+  function computeWithin() {
+    const V = cur.V, E = V.ea.length, w = new Uint8Array(E);
+    const byInst = isUnit() && S.arrange === "inst";
+    for (let e = 0; e < E; e++) {
+      const a = V.ea[e], b = V.eb[e];
+      if (byInst) { const ga = D.units.inst[V.nd[a]]; w[e] = ga !== NONE && ga === D.units.inst[V.nd[b]] ? 1 : 0; }
+      else w[e] = V.cm[a] === V.cm[b] ? 1 : 0;
+    }
+    cur.within = w;
+  }
+  function codeColor(ci) { return PAL.code[ci]; }
+  function groupColorOfCode(ci) { const g = D.codes[ci].g; return g >= 0 ? PAL.groups[g] : ci === D.codes.length - 1 ? PAL.unres : PAL.none; }
+  function regionOf(g) { if (g === NONE) return ""; const c = D.inst.co[g]; return c === 65535 ? "" : D.countries[c].r || ""; }
+  function countryOf(g) { if (g === NONE) return null; const c = D.inst.co[g]; return c === 65535 ? null : D.countries[c]; }
+  function isUnit() { return S.net === "unit"; }
+  function instOfNode(i) { return isUnit() ? D.units.inst[cur.V.nd[i]] : cur.V.nd[i]; }
+  function nodeKey(i) { return (isUnit() ? "u" : "i") + cur.V.nd[i]; }
+
+  /* ---------- libraries ---------- */
+  function loadScript(url) {
+    return new Promise(function (resolve, reject) {
+      const s = document.createElement("script");
+      s.src = url; s.async = false; s.crossOrigin = "anonymous";
+      s.onload = resolve; s.onerror = function () { reject(new Error(url)); };
+      document.head.appendChild(s);
+    });
+  }
+  async function tryUrls(urls) {
+    let last = null;
+    for (const u of urls) { try { await loadScript(u); return; } catch (e) { last = e; } }
+    throw last;
+  }
+  async function loadLibs() {
+    if (!window.graphology) await tryUrls(LIB_URLS.graphology);
+    if (!window.Sigma) await tryUrls(LIB_URLS.sigma);
+    const g = window.graphology;
+    GraphCtor = (g && (g.UndirectedGraph || g.Graph)) || g;
+    const sg = window.Sigma;
+    SigmaCtor = typeof sg === "function" ? sg : sg && (sg.Sigma || sg.default);
+    if (typeof GraphCtor !== "function" || typeof SigmaCtor !== "function") throw new Error("renderer globals missing");
+  }
+
+  /* ---------- per-node attributes ---------- */
+  function sizeOf(i) {
+    const V = cur.V;
+    const val = S.size === "strength" ? V.st[i] : V.p[i];
+    const k = Math.min(1, Math.pow(2000 / Math.max(V.n, 1), 0.3));
+    return k * (1.4 + 1.5 * Math.sqrt(Math.max(val, 0.3)));
+  }
+  function colorMode() { return S.color; }
+  function computeColors() {
+    const V = cur.V, n = V.n, mode = colorMode();
+    cur.colors = new Array(n);
+    cur.sizes = new Float32Array(n);
+    for (let i = 0; i < n; i++) {
+      let c;
+      if (mode === "comm") c = V.cm[i] < 10 ? PAL.comm[V.cm[i]] : PAL.none;
+      else if (mode === "region") c = PAL.regions[regionOf(instOfNode(i))] || PAL.regions[""];
+      else if (isUnit()) {
+        const u = V.nd[i];
+        if (mode === "route") c = PAL.routes[D.units.route[u]];
+        else if (mode === "code") c = codeColor(D.units.code[u]);
+        else c = groupColorOfCode(D.units.code[u]);
+      } else if (mode === "route") c = PAL.kinds[D.inst.kind[V.nd[i]]];
+      else if (mode === "code") { const d = cur.mix.domc[i]; c = d < D.nDomainCodes ? PAL.code[d] : PAL.none; }
+      else { const d = cur.mix.dom[i]; c = d < 8 ? PAL.groups[d] : PAL.none; }
+      cur.colors[i] = c;
+      cur.sizes[i] = sizeOf(i);
+    }
+  }
+  function filtersActive() {
+    const base = S.groups.size || S.codes.size || S.regions.size || S.country || S.minPubs || S.comms.size;
+    return !!(base || (isUnit() ? S.routes.size : S.kinds.size));
+  }
+  function passes(i) {
+    const V = cur.V, NG = D.groups.length, NC = D.codes.length;
+    if (S.minPubs && V.p[i] < MINPUBS[S.minPubs]) return false;
+    if (S.comms.size && !S.comms.has(Math.min(V.cm[i], 10))) return false;
+    const g = instOfNode(i);
+    if (S.regions.size && !S.regions.has(regionOf(g))) return false;
+    if (S.country) { const c = countryOf(g); if (!c || c.c !== S.country) return false; }
+    if (isUnit()) {
+      const u = V.nd[i], ci = D.units.code[u], gi = D.codes[ci].g;
+      if (S.groups.size && !S.groups.has(gi >= 0 ? D.groups[gi].k : "N")) return false;
+      if (S.codes.size && !S.codes.has(D.codes[ci].k)) return false;
+      if (S.routes.size && !S.routes.has(D.units.route[u])) return false;
+      return true;
+    }
+    const M = cur.mix;
+    if (S.groups.size) {
+      let ok = false;
+      for (const k of S.groups) {
+        if (k === "N") { if (M.dom[i] === NG) ok = true; }
+        else if (M.grpCnt[i * NG + (k.charCodeAt(0) - 65)] > 0) ok = true;
+        if (ok) break;
+      }
+      if (!ok) return false;
+    }
+    if (S.codes.size) {
+      let ok = false;
+      for (const c of S.codes) { const ci = D.codes.findIndex(function (x) { return x.k === c; }); if (ci >= 0 && M.codeCnt[i * NC + ci] > 0) { ok = true; break; } }
+      if (!ok) return false;
+    }
+    if (S.kinds.size && !S.kinds.has(D.inst.kind[g] === 0 ? "ror" : "local")) return false;
+    return true;
+  }
+  function selected() { return isUnit() ? S.usel : S.sel; }
+  /* state per node: 0 dimmed (or hidden), 1 shown, 2 neighbor of the selection, 3 selected */
+  function computeState() {
+    const V = cur.V, n = V.n, ego = cur.ego;
+    const st = new Uint8Array(n);
+    const fa = filtersActive();
+    let nMatch = 0;
+    for (let i = 0; i < n; i++) {
+      st[i] = (!ego || ego.role[i]) && (!fa || passes(i)) ? 1 : 0;
+      nMatch += st[i];
+    }
+    cur.match = st.slice();
+    cur.nMatch = nMatch;
+    const s = selected();
+    cur.focus = s != null ? V.local[s] : -1;
+    cur.nNeighbors = 0;
+    if (cur.focus >= 0) {
+      const f = cur.focus, A = cur.adj, minw = MINW[S.minW];
+      const keep = new Uint8Array(n);
+      keep[f] = 1;
+      for (let j = A.ptr[f]; j < A.ptr[f + 1]; j++) if (V.ew[A.ed[j]] >= minw) keep[A.nb[j]] = 2;
+      for (let i = 0; i < n; i++) {
+        const inEgo = !ego || ego.role[i];
+        st[i] = keep[i] === 1 ? 3 : keep[i] === 2 && st[i] && inEgo ? 2 : 0;
+        if (keep[i] === 2) cur.nNeighbors++;
+      }
+    }
+    cur.state = st;
+    let nIn = 0, nOut = 0;
+    const minw0 = MINW[S.minW];
+    for (let e = 0; e < V.ea.length; e++) {
+      if (V.ew[e] < minw0 || (ego && !(ego.role[V.ea[e]] && ego.role[V.eb[e]]))) continue;
+      if (cur.within[e]) nIn++; else if (showCross()) nOut++;
+    }
+    cur.nDrawn = nIn + nOut;
+    // inside groups: clear, fading a little when very many are drawn; between groups: faint
+    cur.edgeIn = edgeColorFor(nIn, PAL.edgeRaw, 12000, 0.6);
+    cur.edgeOut = edgeColorFor(nOut, PAL.edgeXRaw, 3000, 0.35);
+    const fin = Math.max(0.6, Math.min(1, Math.sqrt(12000 / Math.max(1, nIn))));
+    cur.commEdge = PAL.comm.map(function (c) { return hexAlpha(c, 0.42 * fin); });
+    let nTies = 0;
+    if (fa || ego) {
+      const minw = MINW[S.minW];
+      for (let e = 0; e < V.ea.length; e++) if (cur.match[V.ea[e]] && cur.match[V.eb[e]] && V.ew[e] >= minw) nTies++;
+    }
+    cur.nTies = nTies;
+  }
+  function isHidden(i) {
+    if (cur.ego && !cur.ego.role[i]) return true;
+    return cur.state[i] === 0 && S.hideDim;
+  }
+
+  function nodeReducer(node, data) {
+    const i = data.li, st = cur.state[i];
+    if (cur.ego && !cur.ego.role[i]) return Object.assign({}, data, { hidden: true });
+    if (st === 0) {
+      if (S.hideDim) return Object.assign({}, data, { hidden: true });
+      return Object.assign({}, data, { size: cur.sizes[i] * 0.85, color: PAL.dim, label: "", zIndex: 0 });
+    }
+    const r = Object.assign({}, data, { size: cur.sizes[i], color: cur.colors[i], zIndex: st });
+    if (cur.ego && cur.ego.role[i] === 2 && st !== 3) r.size = cur.sizes[i] * 0.78;
+    if (st === 3) { r.highlighted = true; r.forceLabel = true; r.size = cur.sizes[i] * 1.15; }
+    else if (st === 2 && cur.nNeighbors <= 40) r.forceLabel = true;
+    else if (cur.ego && cur.ego.role[i] === 1 && cur.ego.nCenter <= 30 && cur.focus < 0) r.forceLabel = true;
+    return r;
+  }
+  /* ties between communities are hidden unless asked for, so the communities read apart; with
+     units arranged by institution the ties between institutions are the point, drawn faintly */
+  function showCross() { return S.cross || (isUnit() && S.arrange === "inst"); }
+  function edgeReducer(edge, data) {
+    const V = cur.V, e = data.ei, a = V.ea[e], b = V.eb[e];
+    if (V.ew[e] < MINW[S.minW]) return Object.assign({}, data, { hidden: true });
+    if (cur.ego && (!cur.ego.role[a] || !cur.ego.role[b])) return Object.assign({}, data, { hidden: true });
+    const sa = cur.state[a], sb = cur.state[b];
+    if (cur.focus >= 0) {
+      if ((a === cur.focus || b === cur.focus) && sa && sb) return Object.assign({}, data, { color: PAL.edgeHi, size: data.size * 1.6 + 0.4, zIndex: 2 });
+      return Object.assign({}, data, { hidden: true });
+    }
+    if (filtersActive()) {
+      if (sa && sb) return Object.assign({}, data, { color: PAL.edgeHi, zIndex: 1 });
+      return Object.assign({}, data, { hidden: true });
+    }
+    if (!cur.within[e]) {
+      if (!showCross()) return Object.assign({}, data, { hidden: true });
+      return Object.assign({}, data, { color: cur.edgeOut, zIndex: 0 });
+    }
+    if (colorMode() === "comm" && !(isUnit() && S.arrange === "inst")) {
+      const c = V.cm[a];
+      if (c < 10) return Object.assign({}, data, { color: cur.commEdge[c], zIndex: 1 });
+    }
+    return Object.assign({}, data, { color: cur.edgeIn, zIndex: 1 });
+  }
+  function drawLabel(ctx, data, settings) {
+    if (!data.label) return;
+    const size = settings.labelSize;
+    ctx.font = settings.labelWeight + " " + size + "px " + settings.labelFont;
+    const x = data.x + data.size + 4, y = data.y + size / 3;
+    ctx.lineWidth = 3.5; ctx.lineJoin = "round"; ctx.strokeStyle = PAL.halo;
+    ctx.strokeText(data.label, x, y);
+    ctx.fillStyle = PAL.ink;
+    ctx.fillText(data.label, x, y);
+  }
+  function drawHover(ctx, data, settings) {
+    ctx.beginPath();
+    ctx.arc(data.x, data.y, data.size + 3, 0, Math.PI * 2);
+    ctx.lineWidth = 2; ctx.strokeStyle = PAL.ink; ctx.stroke();
+    if (!data.label) return;
+    const size = settings.labelSize + 1;
+    ctx.font = "600 " + size + "px " + settings.labelFont;
+    const w = ctx.measureText(data.label).width, x = data.x + data.size + 7, h = size + 8;
+    ctx.fillStyle = PAL.surface; ctx.strokeStyle = PAL.line; ctx.lineWidth = 1;
+    ctx.beginPath();
+    if (ctx.roundRect) ctx.roundRect(x - 5, data.y - h / 2, w + 10, h, 5); else ctx.rect(x - 5, data.y - h / 2, w + 10, h);
+    ctx.fill(); ctx.stroke();
+    ctx.fillStyle = PAL.ink;
+    ctx.fillText(data.label, x, data.y + size / 3);
+  }
+
+  function shortName(g) {
+    if (g === NONE) return "Institution not identified";
+    const n = D.inst.nm[g] || D.inst.id[g];
+    return n.length > 46 ? n.slice(0, 44) + "…" : n;
+  }
+  function unitText(u) { return D.units.held[u] ? "Text withheld" : D.units.text[u]; }
+  function unitShort(u, max) { const t = unitText(u); return t.length > max ? t.slice(0, max - 1) + "…" : t; }
+  function nodeLabel(i) { return isUnit() ? unitShort(cur.V.nd[i], 40) : shortName(cur.V.nd[i]); }
+
+  /* ---------- positions ---------- */
+  function mapPos(i) {
+    const V = cur.V;
+    if (!isUnit()) return [V.x[i], V.y[i]];
+    const w = V.wl[i], UW = V.UW;
+    return S.arrange === "inst" ? [UW.x2[w], UW.y2[w]] : [UW.x[w], UW.y[w]];
+  }
+  function posOf(i) {
+    if (cur.ego && cur.ego.role[i]) return [cur.ego.x[i] * cur.ul, cur.ego.y[i] * cur.ul];
+    return mapPos(i);
+  }
+  function layoutUnit() {
+    const V = cur.V;
+    if (!isUnit()) return V.ul;
+    return S.arrange === "inst" ? V.UW.ul2 : V.UW.ul;
+  }
+  function applyPositions() {
+    graph.updateEachNodeAttributes(function (key, a) { const p = posOf(a.li); a.x = p[0]; a.y = p[1]; return a; }, { attributes: ["x", "y"] });
+    if (renderer.setCustomBBox) renderer.setCustomBBox(null);
+    PH.moved = false;
+  }
+
+  /* ---------- views ---------- */
+  function unitScript(w) { const el = document.getElementById("unit-data-" + w); return el ? el.textContent : null; }
+  async function ensureUnitWindow(w) {
+    if (D.unitWin[w]) return D.unitWin[w];
+    const l = $("loading");
+    $("loading-title").textContent = "Loading the unit network";
+    $("loading-msg").textContent = "Unpacking the units of " + D.windows[w].l + "…";
+    l.classList.add("soft"); l.hidden = false;
+    await new Promise(function (r) { setTimeout(r, 20); });
+    const UW = await core.decodeUnitWindow(D, w, unitScript(w));
+    timings["unit_window_" + w + "_ms"] = UW.timings.base64_ms + UW.timings.gunzip_ms + UW.timings.parse_ms + UW.timings.prepare_ms;
+    l.hidden = true; l.classList.remove("soft");
+    return UW;
+  }
+
+  let viewToken = 0;
+  async function setView(w, s, keepCamera) {
+    const token = ++viewToken;
+    stopPhysics();
+    const t0 = performance.now();
+    let V;
+    if (isUnit()) {
+      const UW = await ensureUnitWindow(w);
+      if (token !== viewToken) return;
+      V = core.unitNetwork(D, UW, s);
+    } else {
+      V = D.views[core.viewIndex(D, w, s)];
+    }
+    S.w = w; S.s = s;
+    cur.V = V;
+    cur.mix = isUnit() ? null : core.computeMix(D, V);
+    cur.adj = core.adjacency(V);
+    computeWithin();
+    if (isUnit()) cur.compSizes = V.compSizes;
+    else { cur.compSizes = new Uint32Array(V.m.n_components + 1); for (let i = 0; i < V.n; i++) cur.compSizes[V.cp[i]]++; }
+    cur.ul = layoutUnit();
+    cur.ego = null;
+    if (isUnit() && S.focus != null) computeEgo();
+    computeColors();
+    computeState();
+    graph.clear();
+    if (renderer.setCustomBBox) renderer.setCustomBBox(null);
+    for (let i = 0; i < V.n; i++) {
+      const p = posOf(i);
+      graph.addNode(nodeKey(i), { x: p[0], y: p[1], size: cur.sizes[i], color: cur.colors[i], label: nodeLabel(i), li: i });
+    }
+    for (let e = 0; e < V.ea.length; e++) {
+      graph.addEdgeWithKey("e" + e, nodeKey(V.ea[e]), nodeKey(V.eb[e]), { size: 0.35 + 0.9 * Math.sqrt(V.ew[e]), ei: e });
+    }
+    renderer.setSetting("hideEdgesOnMove", V.ea.length > 60000);
+    renderer.refresh();
+    if (cur.ego) fitEgo();
+    else if (!keepCamera) renderer.getCamera().setState({ x: 0.5, y: 0.5, ratio: 1, angle: 0 });
+    timings.lastViewBuild_ms = performance.now() - t0;
+    timings["view_" + S.net + "_" + w + "_" + s + "_ms"] = timings.lastViewBuild_ms;
+    renderChrome();
+    renderSummary(); renderLegend(); renderCountryOptions();
+    if (selected() != null) renderDetails(); else hideDetails();
+    writeHash();
+  }
+  function renderChrome() {
+    renderSeg();
+    const u = isUnit();
+    $("lbl-color").textContent = u ? "Color units by" : "Color institutions by";
+    $("lbl-size").textContent = u ? "Size units by" : "Size institutions by";
+    $("lbl-hide").textContent = u ? "Hide units outside the highlight" : "Hide institutions outside the highlight";
+    $("lbl-groups").textContent = u ? "Domain group of the unit" : "Domain group (any unit)";
+    $("lbl-code").textContent = u ? "Domain code of the unit" : "Domain code (any unit)";
+    $("ctl-arrange").hidden = !u;
+    $("ctl-kinds").hidden = u;
+    $("ctl-routes").hidden = !u;
+    $("q").placeholder = u ? "Find a unit or an institution" : "Find an institution, acronym or ROR ID";
+    renderControls();
+  }
+
+  function refreshState() {
+    computeState();
+    renderer.refresh();
+    renderSummary(); renderLegend(); renderFilterChips();
+    writeHash();
+    if (PH.on) startPhysics();
+  }
+
+  /* ---------- the units of one institution (unit view) ---------- */
+  function computeEgo() {
+    const V = cur.V;
+    cur.ego = core.egoLayout(D, V, cur.adj, S.focus, MINW[S.minW], S.arrange === "inst" ? "groups" : "force");
+    cur.ul = layoutUnit();
+  }
+  function fitNodes(filter) {
+    let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity, k = 0;
+    for (let i = 0; i < cur.V.n; i++) {
+      if (!filter(i)) continue;
+      const d = renderer.getNodeDisplayData(nodeKey(i));
+      if (!d) continue;
+      k++;
+      if (d.x < x0) x0 = d.x; if (d.x > x1) x1 = d.x; if (d.y < y0) y0 = d.y; if (d.y > y1) y1 = d.y;
+    }
+    if (!k) return;
+    const span = Math.max(x1 - x0, y1 - y0);
+    renderer.getCamera().animate({ x: (x0 + x1) / 2, y: (y0 + y1) / 2, ratio: Math.max(0.01, span * 1.3) }, { duration: 500 });
+  }
+  function fitEgo() { fitNodes(function (i) { return cur.ego && cur.ego.role[i]; }); }
+  /* from anywhere: show institution g's units and their partners in the unit view */
+  async function showUnitsOf(g, unit) {
+    const wasUnit = isUnit();
+    S.net = "unit"; S.focus = g; S.usel = unit == null ? null : unit;
+    if (!wasUnit && S.color === "route") S.color = "group";
+    clearQuery();
+    await setView(S.w, S.s, true);
+  }
+  function exitFocus() {
+    if (S.focus == null) return;
+    stopPhysics();
+    S.focus = null; cur.ego = null; cur.ul = layoutUnit();
+    applyPositions();
+    computeState(); renderer.refresh();
+    if (S.usel != null && cur.V.local[S.usel] >= 0) centerOn(S.usel);
+    else renderer.getCamera().animate({ x: 0.5, y: 0.5, ratio: 1 }, { duration: 400 });
+    renderSummary(); renderLegend();
+    if (selected() != null) renderDetails();
+    writeHash();
+  }
+  function setArrange(a) {
+    if (S.arrange === a) return;
+    stopPhysics();
+    S.arrange = a; cur.ul = layoutUnit();
+    computeWithin();
+    if (cur.ego) computeEgo();
+    applyPositions(); computeState(); renderer.refresh();
+    if (cur.ego) fitEgo(); else renderer.getCamera().animate({ x: 0.5, y: 0.5, ratio: 1 }, { duration: 300 });
+    renderControls(); renderSummary(); renderLegend(); writeHash();
+  }
+  async function setNet(net) {
+    if (S.net === net) return;
+    if (net === "inst" && S.focus != null && S.sel == null) S.sel = S.focus;
+    if (S.color === "route") S.color = "group";
+    S.net = net;
+    if (net === "inst") S.focus = null;
+    clearQuery();
+    await setView(S.w, S.s, false);
+  }
+
+  /* ---------- selection ---------- */
+  function centerOn(gOrU) {
+    const li = cur.V.local[gOrU];
+    if (li < 0) return;
+    const d = renderer.getNodeDisplayData(nodeKey(li));
+    if (d) renderer.getCamera().animate({ x: d.x, y: d.y, ratio: Math.min(renderer.getCamera().ratio, isUnit() ? 0.12 : 0.28) }, { duration: 550 });
+  }
+  function select(id, center) {
+    if (isUnit()) S.usel = id; else S.sel = id;
+    computeState();
+    renderer.refresh();
+    renderDetails();
+    renderSummary();
+    if (center) centerOn(id);
+    writeHash();
+  }
+  function clearSelection() {
+    if (selected() == null) return;
+    if (isUnit()) S.usel = null; else S.sel = null;
+    computeState();
+    renderer.refresh();
+    hideDetails();
+    renderSummary();
+    writeHash();
+  }
+  function unitsOf(g) {
+    const out = [];
+    for (let u = D.unitStart[g]; u < D.unitStart[g + 1]; u++) if (cur.mix.unitCnt[u] > 0) out.push(u);
+    out.sort(function (a, b) { return cur.mix.unitCnt[b] - cur.mix.unitCnt[a] || a - b; });
+    return out;
+  }
+
+  /* ---------- live physics ---------- */
+  function workerSrc() { return $("explorer-physics").textContent; }
+  function ensureWorker() {
+    if (PH.worker) return PH.worker;
+    const url = URL.createObjectURL(new Blob([workerSrc()], { type: "text/javascript" }));
+    PH.worker = new Worker(url);
+    PH.worker.onmessage = function (e) {
+      const d = e.data;
+      if (d.type !== "pos" || !PH.on || !PH.sim || d.x.length !== PH.sim.n) { PH.worker.postMessage({ type: "ack" }); return; }
+      // the drawing keeps its place and size: the simulated positions are recentered on the
+      // starting centroid and scaled to the starting spread (root mean square radius)
+      const xs = d.x, ys = d.y, idx = PH.sim.idx, ul = cur.ul, m = xs.length;
+      let mx = 0, my = 0;
+      for (let k = 0; k < m; k++) { mx += xs[k]; my += ys[k]; }
+      mx /= Math.max(m, 1); my /= Math.max(m, 1);
+      let r2 = 0;
+      for (let k = 0; k < m; k++) r2 += (xs[k] - mx) * (xs[k] - mx) + (ys[k] - my) * (ys[k] - my);
+      const rms = Math.sqrt(r2 / Math.max(m, 1)), f = rms > 0 && PH.sim.rms0 > 0 ? PH.sim.rms0 / rms : 1;
+      const cx = PH.sim.cx, cy = PH.sim.cy;
+      graph.updateEachNodeAttributes(function (key, a) { const k = idx[a.li]; if (k >= 0) { a.x = (cx + (xs[k] - mx) * f) * ul; a.y = (cy + (ys[k] - my) * f) * ul; } return a; }, { attributes: ["x", "y"] });
+      PH.iter = d.iter; PH.moved = true;
+      $("p-status").textContent = "· " + NF.format(d.iter) + " steps";
+      PH.worker.postMessage({ type: "ack" });
+    };
+    return PH.worker;
+  }
+  function physicsOpt() { return { kr: krOf(PH.kr), kg: kgOf(PH.kg), linlog: PH.linlog, dissuade: PH.dissuade }; }
+  function startPhysics() {
+    const V = cur.V, n = V.n, minw = MINW[S.minW];
+    const idx = new Int32Array(n).fill(-1), list = [];
+    for (let i = 0; i < n; i++) if (!isHidden(i)) { idx[i] = list.length; list.push(i); }
+    const m = list.length;
+    const x = new Float64Array(m), y = new Float64Array(m), mass = new Float64Array(m).fill(1);
+    for (let k = 0; k < m; k++) {
+      const a = graph.getNodeAttributes(nodeKey(list[k]));
+      x[k] = a.x / cur.ul; y[k] = a.y / cur.ul;
+    }
+    const ea = [], eb = [], ew = [];
+    for (let e = 0; e < V.ea.length; e++) {
+      if (V.ew[e] < minw) continue;
+      const a = idx[V.ea[e]], b = idx[V.eb[e]];
+      if (a < 0 || b < 0) continue;
+      ea.push(a); eb.push(b); ew.push(V.ew[e]); mass[a]++; mass[b]++;
+    }
+    // the mean tie gets weight 1: with the raw fractional weights (1/(k - 1)) the attraction is
+    // far weaker than the repulsion and the nodes spread into an even disc
+    let wm = 0;
+    for (let e = 0; e < ew.length; e++) wm += ew[e];
+    wm = ew.length ? wm / ew.length : 1;
+    for (let e = 0; e < ew.length; e++) ew[e] /= wm;
+    // ForceAtlas2 pulls toward the origin: center the simulated nodes on it
+    let cx = 0, cy = 0;
+    for (let k = 0; k < m; k++) { cx += x[k]; cy += y[k]; }
+    cx /= Math.max(m, 1); cy /= Math.max(m, 1);
+    let r2 = 0;
+    for (let k = 0; k < m; k++) { x[k] -= cx; y[k] -= cy; r2 += x[k] * x[k] + y[k] * y[k]; }
+    PH.sim = { n: m, idx: idx, cx: cx, cy: cy, rms0: Math.sqrt(r2 / Math.max(m, 1)) };
+    if (renderer.setCustomBBox && renderer.getBBox) renderer.setCustomBBox(renderer.getBBox());
+    ensureWorker().postMessage({ type: "start", x: x, y: y, m: mass, ea: Uint32Array.from(ea), eb: Uint32Array.from(eb), ew: Float64Array.from(ew), opt: physicsOpt() });
+    PH.on = true;
+    $("p-on").checked = true; $("p-body").setAttribute("aria-disabled", "false");
+    $("p-status").textContent = "· starting";
+  }
+  function stopPhysics() {
+    if (PH.worker) PH.worker.postMessage({ type: "stop" });
+    PH.on = false; PH.sim = null;
+    $("p-on").checked = false; $("p-body").setAttribute("aria-disabled", "true");
+    $("p-status").textContent = PH.moved ? "· paused" : "";
+  }
+  function restoreLayout() {
+    stopPhysics();
+    applyPositions();
+    renderer.refresh();
+    if (cur.ego) fitEgo(); else renderer.getCamera().animate({ x: 0.5, y: 0.5, ratio: 1 }, { duration: 350 });
+    $("p-status").textContent = "";
+  }
+
+  /* ---------- rendering of panels ---------- */
+  function renderSeg() {
+    $("seg-net").innerHTML = [["inst", "Institutions"], ["unit", "Units"]].map(function (x) {
+      return "<button type='button' role='radio' aria-checked='" + (S.net === x[0]) + "' data-net='" + x[0] + "'>" + x[1] + "</button>";
+    }).join("");
+    $("seg-window").innerHTML = D.windows.map(function (w, i) {
+      const sep = i === D.windows.length - 1 ? "<span class='sep' aria-hidden='true'></span>" : "";
+      return sep + "<button type='button' role='radio' aria-checked='" + (i === S.w) + "' data-w='" + i + "'>" + esc(w.l) + "</button>";
+    }).join("");
+    $("seg-stratum").innerHTML = D.strata.map(function (s, i) {
+      return "<button type='button' role='radio' aria-checked='" + (i === S.s) + "' data-s='" + i + "'>" + esc(s.l) + "</button>";
+    }).join("");
+  }
+  function viewTitle() {
+    const w = D.windows[S.w], s = D.strata[S.s];
+    return (isUnit() ? "Units" : "Institutions") + " · " + esc(w.l) + " <span>· " + esc(s.l) + "</span>";
+  }
+  function renderSummary() {
+    const V = cur.V, m = V.m;
+    let html = "<div class='sum-title'>" + viewTitle() + "</div><dl class='sum-stats'>";
+    if (isUnit()) {
+      html += "<div><dt>Units</dt><dd>" + NF.format(m.n_units) + "</dd></div>" +
+        "<div><dt>Ties</dt><dd>" + NF.format(m.n_ties) + "</dd></div>" +
+        "<div><dt>Largest component</dt><dd>" + pct(m.lcc_share) + "</dd></div>" +
+        "<div><dt>Publications</dt><dd>" + NF.format(m.n_pubs) + "</dd></div>";
+    } else {
+      html += "<div><dt>Institutions</dt><dd>" + NF.format(m.n_institutions) + "</dd></div>" +
+        "<div><dt>Ties</dt><dd>" + NF.format(m.n_edges) + "</dd></div>" +
+        "<div><dt>Largest component</dt><dd>" + pct(m.lcc_share) + "</dd></div>" +
+        "<div><dt>Communities</dt><dd>" + NF.format(V.nc2) + "</dd></div>" +
+        "<div><dt>Publications</dt><dd>" + NF.format(m.n_rows) + "</dd></div>";
+    }
+    html += "</dl>";
+    const minw = MINW[S.minW];
+    if (cur.ego) {
+      const E = cur.ego;
+      html += "<p class='sum-note'><b>Units of " + esc(shortName(S.focus)) + "</b>: " + NF.format(E.nCenter) + " unit" + (E.nCenter === 1 ? "" : "s") + " and the " +
+        NF.format(E.nPartners) + " partner unit" + (E.nPartners === 1 ? "" : "s") + " at " + NF.format(E.nGroups) + " institution" + (E.nGroups === 1 ? "" : "s") + " tied to " + (E.nCenter === 1 ? "it" : "them") +
+        (E.mode === "groups" ? ", each institution's units drawn together around the middle" : ", laid out by their ties so each collaboration forms its own cluster (Arrange units by institution to group them)") + (minw ? "; ties of weight " + minw + " or more" : "") + ".</p>" +
+        "<div class='sum-actions'><button class='btn small' type='button' id='ego-exit'>Back to the full map</button><button class='btn small' type='button' id='ego-inst'>Open the institution</button></div>";
+      if (!E.nCenter) html += "<p class='sum-note'>This institution has no unit in this period and stratum.</p>";
+    } else if (selected() != null && cur.focus >= 0) {
+      const name = isUnit() ? unitShort(S.usel, 60) : shortName(S.sel);
+      html += "<p class='sum-note'><b>" + esc(name) + "</b>: " + NF.format(cur.V.pt[cur.focus]) + " partners" + (minw ? ", " + NF.format(cur.nNeighbors) + " with ties of weight " + minw + " or more" : "") + ".</p>";
+    } else if (filtersActive()) {
+      html += "<p class='sum-note'>Highlighted: <b>" + NF.format(cur.nMatch) + "</b> " + (isUnit() ? "units" : "institutions") + ", <b>" + NF.format(cur.nTies) + "</b> ties among them.</p>";
+    } else {
+      const notes = [];
+      if (S.minW) notes.push("ties below weight " + minw + " (Minimum tie weight)");
+      if (!showCross()) notes.push("ties between communities (Show ties between communities)");
+      if (notes.length) html += "<p class='sum-note'>Hidden: " + notes.join("; ") + ", under Highlight. Click a node to see all its ties.</p>";
+    }
+    $("summary").innerHTML = html;
+  }
+  function legendRows() {
+    const V = cur.V, mode = colorMode();
+    if (mode === "comm") {
+      const c = new Uint32Array(11);
+      for (let i = 0; i < V.n; i++) c[Math.min(V.cm[i], 10)]++;
+      const cn = isUnit() ? V.UW.cn : V.cn;
+      const rows = cn.map(function (x, k) {
+        return { key: String(k), label: (x[0] >= 0 ? D.inst.nm[x[0]] || D.inst.id[x[0]] : "Institution not identified"), color: PAL.comm[k], n: c[k], on: S.comms.has(k), kind: "comm" };
+      }).filter(function (r) { return r.n > 0; });
+      rows.push({ key: "10", label: "Smaller communities", color: PAL.none, n: c[10], on: S.comms.has(10), kind: "comm" });
+      return rows;
+    }
+    if (mode === "region") {
+      const counts = {};
+      for (let i = 0; i < V.n; i++) { const r = regionOf(instOfNode(i)); counts[r] = (counts[r] || 0) + 1; }
+      return D.regions.concat([""]).filter(function (r) { return counts[r]; }).map(function (r) {
+        return { key: r, label: r || "Region not assigned", color: PAL.regions[r], n: counts[r], on: S.regions.has(r), kind: "region" };
+      });
+    }
+    if (mode === "route") {
+      if (isUnit()) {
+        const c = new Uint32Array(D.routes.length);
+        for (let i = 0; i < V.n; i++) c[D.units.route[V.nd[i]]]++;
+        return D.routes.map(function (r, k) { return { key: String(k), label: r.l, color: PAL.routes[k], n: c[k], on: S.routes.has(k), kind: "route" }; }).filter(function (r) { return r.n; });
+      }
+      const c = [0, 0];
+      for (let i = 0; i < V.n; i++) c[D.inst.kind[V.nd[i]]]++;
+      return [
+        { key: "ror", label: "ROR registry", color: PAL.kinds[0], n: c[0], on: S.kinds.has("ror"), kind: "kind" },
+        { key: "local", label: "Local registry (no ROR record)", color: PAL.kinds[1], n: c[1], on: S.kinds.has("local"), kind: "kind" },
+      ];
+    }
+    if (mode === "code") {
+      const c = new Uint32Array(D.codes.length);
+      if (isUnit()) for (let i = 0; i < V.n; i++) c[D.units.code[V.nd[i]]]++;
+      else {
+        let none = 0;
+        for (let i = 0; i < V.n; i++) { const d = cur.mix.domc[i]; if (d < D.nDomainCodes) c[d]++; else none++; }
+        c[22] = none;  // shown as one gray row: no unit with a domain code (V23 or unresolved only)
+      }
+      const rows = [];
+      D.groups.forEach(function (g) {
+        const sub = g.c.filter(function (ci) { return c[ci]; });
+        if (!sub.length) return;
+        rows.push({ head: g.k + ". " + g.n });
+        sub.forEach(function (ci) { rows.push({ key: D.codes[ci].k, label: D.codes[ci].k + " " + D.codes[ci].n, color: PAL.code[ci], n: c[ci], on: S.codes.has(D.codes[ci].k), kind: "code" }); });
+      });
+      const rest = D.codes.map(function (x, ci) { return ci; }).filter(function (ci) { return D.codes[ci].g < 0 && c[ci]; });
+      if (!isUnit()) {
+        if (c[22]) rows.push({ head: "No domain code" }, { key: "N", label: "Only V23 or unresolved units", color: PAL.none, n: c[22], on: S.groups.has("N"), kind: "group" });
+      } else if (rest.length) {
+        rows.push({ head: "Not a domain" });
+        rest.forEach(function (ci) { rows.push({ key: D.codes[ci].k, label: D.codes[ci].k === "UNRESOLVED" ? "Unresolved" : D.codes[ci].k + " " + D.codes[ci].n, color: PAL.code[ci], n: c[ci], on: S.codes.has(D.codes[ci].k), kind: "code" }); });
+      }
+      return rows;
+    }
+    const c = new Array(9).fill(0);
+    if (isUnit()) for (let i = 0; i < V.n; i++) { const g = D.codes[D.units.code[V.nd[i]]].g; c[g >= 0 ? g : 8]++; }
+    else for (let i = 0; i < V.n; i++) c[cur.mix.dom[i]]++;
+    const rows = D.groups.map(function (g, i) {
+      return { key: g.k, label: g.k + ". " + g.n, color: PAL.groups[i], n: c[i], on: S.groups.has(g.k), kind: "group" };
+    });
+    rows.push({ key: "N", label: isUnit() ? "Unit not specified or unresolved" : "Unit not specified only", color: PAL.none, n: c[8], on: S.groups.has("N"), kind: "group" });
+    return rows;
+  }
+  function legendTitle() {
+    const mode = colorMode();
+    if (mode === "comm") return "Largest communities";
+    if (mode === "region") return "WHO region";
+    if (mode === "route") return isUnit() ? "Matching route" : "Identified by";
+    if (mode === "code") return isUnit() ? "Domain code" : "Dominant domain code";
+    return isUnit() ? "Domain group" : "Dominant domain group";
+  }
+  function legendHint() {
+    const mode = colorMode();
+    if (mode === "comm") return "Louvain communities of the " + (isUnit() ? "period's unit network" : "view") + ", named by their " + (isUnit() ? "institution with the most units" : "institution with the most publications") + ". Click one to highlight it.";
+    if (mode === "group" && !isUnit()) return "Counts are institutions by dominant group. Click a group to highlight every institution with a unit in it.";
+    if (mode === "code" && !isUnit()) return "Counts are institutions by dominant code: the code most of their publications here carry. Code colors are chosen to be told apart, not to match the group colors. Click a code to highlight every institution with a unit in it.";
+    return "Counts are " + (isUnit() ? "units" : "institutions") + " in this view. Click a row to highlight it.";
+  }
+  function renderLegend() {
+    const el = $("legend");
+    const open = el.classList.contains("open");
+    el.innerHTML = "<h4><span>" + legendTitle() + "</span><button type='button' id='legend-toggle' aria-expanded='" + open + "'>" + (open ? "Hide" : "Show") + "</button></h4><ul>" +
+      legendRows().map(function (r) {
+        if (r.head) return "<li class='lg-group'>" + esc(r.head) + "</li>";
+        return "<li><button type='button' aria-pressed='" + r.on + "' data-kind='" + r.kind + "' data-key='" + esc(r.key) + "'><span class='sw' style='background:" + r.color + "'></span><span>" + esc(r.label) + "</span><span class='n'>" + NF.format(r.n) + "</span></button></li>";
+      }).join("") + "</ul><p class='hint'>" + legendHint() + "</p>";
+  }
+  function renderCountryOptions() {
+    const V = cur.V, counts = new Map();
+    for (let i = 0; i < V.n; i++) { const c = countryOf(instOfNode(i)); if (c) counts.set(c.c, (counts.get(c.c) || 0) + 1); }
+    if (S.country && !counts.has(S.country)) counts.set(S.country, 0);
+    const opts = Array.from(counts.entries()).sort(function (a, b) { return b[1] - a[1] || a[0].localeCompare(b[0]); });
+    const name = function (code) { const c = D.countries.find(function (x) { return x.c === code; }); return c ? c.n : code; };
+    $("f-country").innerHTML = "<option value=''>Any country</option>" + opts.map(function (o) {
+      return "<option value='" + o[0] + "'" + (o[0] === S.country ? " selected" : "") + ">" + esc(name(o[0])) + " (" + NF.format(o[1]) + ")</option>";
+    }).join("");
+  }
+  function chip(attr, key, label, on, color) {
+    return "<button type='button' class='chip' aria-pressed='" + on + "' " + attr + "='" + esc(key) + "'>" + (color ? "<span class='sw' style='background:" + color + "'></span>" : "") + esc(label) + "</button>";
+  }
+  function renderControls() {
+    const modes = isUnit()
+      ? [["group", "Domain group"], ["code", "Domain code"], ["comm", "Community"], ["region", "WHO region"], ["route", "Matching route"]]
+      : [["group", "Domain group"], ["code", "Domain code"], ["comm", "Community"], ["region", "WHO region"], ["route", "Registry"]];
+    const cm = colorMode();
+    $("color-mode").innerHTML = modes.map(function (c) { return chip("data-color", c[0], c[1], cm === c[0]); }).join("");
+    $("size-mode").innerHTML = [["pubs", "Publications"], ["strength", "Tie strength"]].map(function (c) { return chip("data-size", c[0], c[1], S.size === c[0]); }).join("");
+    $("arrange-mode").innerHTML = [["comm", "By community"], ["inst", "By institution"]].map(function (c) { return chip("data-arrange", c[0], c[1], S.arrange === c[0]); }).join("");
+    $("f-groups").innerHTML = D.groups.map(function (g, i) { return chip("data-group", g.k, g.k + ". " + g.n, S.groups.has(g.k), PAL.groups[i]); }).join("") + chip("data-group", "N", isUnit() ? "Not specified or unresolved" : "Not specified only", S.groups.has("N"), PAL.none);
+    $("f-regions").innerHTML = D.regions.map(function (r) { return chip("data-region", r, r, S.regions.has(r), PAL.regions[r]); }).join("");
+    $("f-kinds").innerHTML = chip("data-kind", "ror", "ROR", S.kinds.has("ror")) + chip("data-kind", "local", "Local registry", S.kinds.has("local"));
+    $("f-routes").innerHTML = D.routes.map(function (r, k) { return chip("data-route", String(k), r.l, S.routes.has(k), PAL.routes[k]); }).join("");
+    const sel = $("f-code");
+    sel.innerHTML = "<option value=''>Add a code…</option>" + D.groups.map(function (g) {
+      return "<optgroup label='" + esc(g.k + ". " + g.n) + "'>" + g.c.map(function (ci) { const c = D.codes[ci]; return "<option value='" + c.k + "'>" + c.k + " " + esc(c.n) + "</option>"; }).join("") + "</optgroup>";
+    }).join("") + "<optgroup label='Not a domain'><option value='V23'>V23 " + esc(D.codes[22].n) + "</option>" + (isUnit() ? "<option value='UNRESOLVED'>Unresolved</option>" : "") + "</optgroup>";
+    $("f-minpubs").value = S.minPubs; $("o-minpubs").textContent = MINPUBS[S.minPubs];
+    $("f-minw").value = S.minW; $("o-minw").textContent = S.minW ? MINW[S.minW] : "any";
+    $("f-hide").checked = S.hideDim;
+    $("f-cross").checked = S.cross;
+    $("row-cross").hidden = isUnit() && S.arrange === "inst";
+    $("p-kr").value = PH.kr; $("o-kr").textContent = krOf(PH.kr);
+    $("p-kg").value = PH.kg; $("o-kg").textContent = kgOf(PH.kg);
+    $("p-linlog").checked = PH.linlog;
+    $("p-dissuade").checked = PH.dissuade;
+    renderFilterChips();
+  }
+  function renderFilterChips() {
+    $("f-codes").innerHTML = Array.from(S.codes).sort().map(function (c) {
+      const ci = D.codes.findIndex(function (x) { return x.k === c; });
+      return "<button type='button' class='chip' aria-pressed='true' data-rmcode='" + c + "' aria-label='Remove " + c + "'><span class='sw' style='background:" + codeColor(ci) + "'></span>" + (c === "UNRESOLVED" ? "Unresolved" : c + " " + esc(D.codes[ci].n)) + " <span class='x' aria-hidden='true'>×</span></button>";
+    }).join("");
+    document.querySelectorAll("#f-groups .chip").forEach(function (b) { b.setAttribute("aria-pressed", S.groups.has(b.dataset.group)); });
+    document.querySelectorAll("#f-regions .chip").forEach(function (b) { b.setAttribute("aria-pressed", S.regions.has(b.dataset.region)); });
+    document.querySelectorAll("#f-kinds .chip").forEach(function (b) { b.setAttribute("aria-pressed", S.kinds.has(b.dataset.kind)); });
+    document.querySelectorAll("#f-routes .chip").forEach(function (b) { b.setAttribute("aria-pressed", S.routes.has(+b.dataset.route)); });
+    document.querySelectorAll("#color-mode .chip").forEach(function (b) { b.setAttribute("aria-pressed", colorMode() === b.dataset.color); });
+    document.querySelectorAll("#size-mode .chip").forEach(function (b) { b.setAttribute("aria-pressed", S.size === b.dataset.size); });
+    document.querySelectorAll("#arrange-mode .chip").forEach(function (b) { b.setAttribute("aria-pressed", S.arrange === b.dataset.arrange); });
+  }
+
+  function hideDetails() {
+    $("details").hidden = true;
+    $("main").classList.remove("has-details");
+  }
+  function locationLine(g) {
+    if (g === NONE) return "";
+    const parts = [D.inst.ci[g], D.inst.ad[g]].filter(Boolean);
+    const c = countryOf(g);
+    if (c) parts.push(c.n);
+    const r = regionOf(g);
+    return esc(parts.join(", ")) + (r ? " · " + r : "");
+  }
+  function showDetails(h, key) {
+    const el = $("details");
+    const keepScroll = el.dataset.sel === key ? el.scrollTop : 0;
+    el.innerHTML = h;
+    el.dataset.sel = key;
+    el.hidden = false;
+    $("main").classList.add("has-details");
+    el.scrollTop = keepScroll;
+  }
+  function renderDetails() {
+    if (selected() == null) return hideDetails();
+    return isUnit() ? renderUnitDetails() : renderInstDetails();
+  }
+  function idsLine(g) {
+    const id = D.inst.id[g], ror = D.inst.kind[g] === 0;
+    return (ror ? "<span>ROR <a href='https://ror.org/" + esc(id) + "' target='_blank' rel='noopener'><code>" + esc(id) + "</code></a></span>" : "<span>Local registry <code>" + esc(id) + "</code></span>") +
+      (D.inst.ty[g] ? "<span>" + esc(D.inst.ty[g]) + "</span>" : "") +
+      (D.inst.ac[g] ? "<span>Also " + esc(D.inst.ac[g]) + "</span>" : "");
+  }
+  function communityLabel(cm, cn) {
+    if (cm < cn.length) {
+      const o = cn[cm][0];
+      return "No. " + (cm + 1) + ", named for " + esc(o >= 0 ? D.inst.nm[o] || D.inst.id[o] : "units without an institution");
+    }
+    return "A smaller community";
+  }
+  function renderInstDetails() {
+    const g = S.sel;
+    const V = cur.V, li = V.local[g];
+    let h = "<div class='d-head'><p class='d-kind'>Institution</p><div class='d-top'><h2 class='d-name'>" + esc(D.inst.nm[g] || D.inst.id[g]) + "</h2><button class='btn ghost d-close' type='button' id='d-close' aria-label='Close details'>Close</button></div>" +
+      "<p class='d-meta'>" + locationLine(g) + "</p><div class='d-ids'>" + idsLine(g) + "</div>" +
+      (D.inst.pa[g] ? "<div class='d-ids'><span>Part of " + (D.inst.pn[g] ? esc(D.inst.pn[g]) + " " : "") + "<a href='https://ror.org/" + esc(D.inst.pa[g]) + "' target='_blank' rel='noopener'><code>" + esc(D.inst.pa[g]) + "</code></a></span></div>" : "") +
+      "<div class='d-acts'><button type='button' class='btn primary' id='show-units' data-inst='" + g + "'>Show its units</button></div>" +
+      "</div><div class='d-body'>";
+    h += "<section class='d-sec'><h3>Appears in (" + esc(D.strata[S.s].l.toLowerCase()) + ")</h3><div class='appear'>" + D.windows.map(function (w, wi) {
+      const vi = core.viewIndex(D, wi, S.s), lv = D.views[vi].local[g];
+      const n = lv >= 0 ? D.views[vi].p[lv] : 0;
+      return "<button type='button' data-goto='" + wi + "'" + (wi === S.w ? " aria-current='true'" : "") + (lv < 0 ? " disabled" : "") + "><span>" + esc(w.l) + "</span><b>" + (lv >= 0 ? NF.format(n) : "–") + "</b></button>";
+    }).join("") + "</div><p class='note'>Publications per period with this institution.</p></section>";
+    if (li < 0) {
+      h += "<div class='not-in'>This institution has no publication in " + esc(D.windows[S.w].l) + " · " + esc(D.strata[S.s].l.toLowerCase()) + ". Pick a period above where it appears.</div></div>";
+      return showDetails(h, "i" + g);
+    }
+    const comp = V.cp[li], compSize = cur.compSizes[comp], cm = V.cm[li];
+    h += "<section class='d-sec'><h3>In this view</h3><dl class='stats'>" +
+      "<div><dt>Publications</dt><dd>" + NF.format(V.p[li]) + "</dd></div>" +
+      "<div><dt>Multi-institution publications</dt><dd>" + NF.format(Math.round(V.st[li])) + " <small>= tie strength</small></dd></div>" +
+      "<div><dt>Partners</dt><dd>" + NF.format(V.pt[li]) + "</dd></div>" +
+      "<div><dt>Component</dt><dd>" + (comp === 0 ? "Largest" : V.pt[li] === 0 ? "Isolate" : NF.format(compSize) + " <small>institutions</small>") + "</dd></div>" +
+      "<div><dt>Community</dt><dd class='txt'>" + communityLabel(cm, V.cn) + "</dd></div></dl></section>";
+    const NG = D.groups.length, NC = D.codes.length, M = cur.mix;
+    const gc = [];
+    let tot = 0;
+    for (let k = 0; k < NG; k++) { gc.push(M.grpCnt[li * NG + k]); tot += M.grpCnt[li * NG + k]; }
+    const v23 = M.codeCnt[li * NC + 22], unres = M.codeCnt[li * NC + 23];
+    const dg = M.dom[li], dc = M.domc[li];
+    h += "<section class='d-sec'><h3>Domain mix</h3>" +
+      "<p class='d-meta'>Dominant group <b>" + esc(dg < NG ? D.groups[dg].k + ". " + D.groups[dg].n : "none") + "</b> · dominant code <span class='code'><span class='sw' style='background:" + (dc < D.nDomainCodes ? PAL.code[dc] : PAL.none) + "'></span>" + esc(dc < D.nDomainCodes ? D.codes[dc].k : "none") + "</span> " + esc(dc < D.nDomainCodes ? D.codes[dc].n : "") + "</p>";
+    if (tot) {
+      h += "<div class='mixbar' role='img' aria-label='Domain mix'>" + gc.map(function (c, k) { return c ? "<span style='flex:" + c + ";background:" + PAL.groups[k] + "' title='" + esc(D.groups[k].n) + ": " + c + "'></span>" : ""; }).join("") + "</div>";
+    }
+    h += "<ul class='mixlist'>" + gc.map(function (c, k) {
+      if (!c) return "";
+      const codes = D.groups[k].c.map(function (ci) { const n = M.codeCnt[li * NC + ci]; return n ? "<span><i class='sw' style='background:" + PAL.code[ci] + "'></i>" + D.codes[ci].k + " " + esc(D.codes[ci].n) + " " + n + "</span>" : ""; }).join("");
+      return "<li><span class='sw' style='background:" + PAL.groups[k] + "'></span><span>" + esc(D.groups[k].k + ". " + D.groups[k].n) + "</span><span class='n'>" + NF.format(c) + "</span><span class='codes'>" + codes + "</span></li>";
+    }).join("") + (v23 ? "<li><span class='sw' style='background:" + PAL.none + "'></span><span>V23 Unit not specified</span><span class='n'>" + NF.format(v23) + "</span></li>" : "") +
+      (unres ? "<li><span class='sw' style='background:" + PAL.unres + "'></span><span>Unresolved</span><span class='n'>" + NF.format(unres) + "</span></li>" : "") + "</ul>" +
+      "<p class='note'>Publications in this view in which the institution has a unit of each group or code. A publication counts once per group, so the counts can add up to more than the publications.</p></section>";
+    const A = cur.adj, part = [];
+    for (let j = A.ptr[li]; j < A.ptr[li + 1]; j++) part.push([A.nb[j], V.ew[A.ed[j]], V.en[A.ed[j]]]);
+    part.sort(function (a, b) { return b[1] - a[1] || b[2] - a[2]; });
+    if (part.length) {
+      const top = part.slice(0, 30);
+      h += "<section class='d-sec'><div class='sec-head'><h3>Partners by tie weight</h3><span class='note'>" + NF.format(part.length) + " in all</span></div><ul class='plist'>" + top.map(function (p) {
+        const og = V.nd[p[0]], c = countryOf(og);
+        return "<li><button type='button' data-sel='" + og + "'><span class='pn'>" + esc(D.inst.nm[og] || D.inst.id[og]) + "</span><span class='pm'>" + esc(c ? c.n : "") + "</span><span class='pw'>" + fmtW(p[1]) + "<small>" + NF.format(p[2]) + " pub" + (p[2] === 1 ? "" : "s") + "</small></span></button></li>";
+      }).join("") + "</ul>" + (part.length > 30 ? "<p class='note'>The 30 strongest ties are listed.</p>" : "") + "</section>";
+    }
+    const units = unitsOf(g);
+    const el = $("details");
+    const limit = el.dataset.allUnits === String(g) ? units.length : 60;
+    h += "<section class='d-sec'><div class='sec-head'><h3>Units (" + NF.format(units.length) + ")</h3><button type='button' class='btn small' data-inst='" + g + "'>Show them as a network</button></div><ul class='ulist'>" +
+      units.slice(0, limit).map(function (u) {
+        const ci = D.units.code[u], held = D.units.held[u];
+        return "<li><button type='button' data-unit='" + u + "' data-inst='" + g + "'><span class='code'><span class='sw' style='background:" + codeColor(ci) + "'></span>" + D.codes[ci].k.replace("UNRESOLVED", "Unres.") + "</span><span class='ut" + (held ? " held" : "") + "'>" + (held ? "Text withheld" : esc(D.units.text[u])) + "</span><span class='uc' title='Publications in this view'>" + NF.format(cur.mix.unitCnt[u]) + "</span></button></li>";
+      }).join("") + "</ul>" + (units.length > limit ? "<button type='button' class='btn more' id='units-all'>Show all " + NF.format(units.length) + " units</button>" : "") +
+      "<p class='note'>Departments, centers, schools and hospitals as their affiliations name them, with the domain code each was labeled with and its publications in this view. Click one to open it in the unit network.</p></section>";
+    h += "</div>";
+    showDetails(h, "i" + g);
+  }
+  function unitAppearances(u) {
+    const P = D.pubs, out = new Uint32Array(D.windows.length);
+    for (let p = 0; p < D.nPubs; p++) {
+      if (S.s > 0 && P.s[p] !== S.s - 1) continue;
+      for (let j = P.up[p]; j < P.up[p + 1]; j++) if (P.u[j] === u) { out[P.w[p]]++; out[D.pooledWindow]++; break; }
+    }
+    return out;
+  }
+  function renderUnitDetails() {
+    const u = S.usel, V = cur.V, li = V.local[u];
+    const g = D.units.inst[u], ci = D.units.code[u], gi = D.codes[ci].g, held = D.units.held[u];
+    const codeName = D.codes[ci].k === "UNRESOLVED" ? "Unresolved" : D.codes[ci].n;
+    let h = "<div class='d-head'><p class='d-kind'>Unit</p><div class='d-top'><h2 class='d-name" + (held ? " held" : "") + "'>" + esc(unitText(u)) + "</h2><button class='btn ghost d-close' type='button' id='d-close' aria-label='Close details'>Close</button></div>" +
+      "<p class='d-meta'><span class='code'><span class='sw' style='background:" + codeColor(ci) + "'></span>" + esc(D.codes[ci].k === "UNRESOLVED" ? "Unres." : D.codes[ci].k) + "</span> " + esc(codeName) + (gi >= 0 ? " · group " + esc(D.groups[gi].k + ". " + D.groups[gi].n) : "") + "</p>" +
+      "<p class='d-meta'>" + (g === NONE ? "Institution not identified" : "<button type='button' class='linkish' data-open-inst='" + g + "'>" + esc(D.inst.nm[g] || D.inst.id[g]) + "</button>" + (locationLine(g) ? " · " + locationLine(g) : "")) + "</p>" +
+      "<div class='d-ids'><span>Matched by " + esc(D.routes[D.units.route[u]].l.toLowerCase()) + "</span>" + (g !== NONE ? idsLine(g) : "") + "<span>Unit <code>u" + esc(D.units.id[u]) + "</code></span></div>" +
+      "<div class='d-acts'>" + (g !== NONE ? "<button type='button' class='btn primary' data-inst='" + g + "'>" + (S.focus === g ? "Fit its units" : "All units of this institution") + "</button><button type='button' class='btn' data-open-inst='" + g + "'>Open the institution</button>" : "") + "</div>" +
+      "</div><div class='d-body'>";
+    const app = unitAppearances(u);
+    h += "<section class='d-sec'><h3>Appears in (" + esc(D.strata[S.s].l.toLowerCase()) + ")</h3><div class='appear'>" + D.windows.map(function (w, wi) {
+      return "<button type='button' data-goto='" + wi + "'" + (wi === S.w ? " aria-current='true'" : "") + (!app[wi] ? " disabled" : "") + "><span>" + esc(w.l) + "</span><b>" + (app[wi] ? NF.format(app[wi]) : "–") + "</b></button>";
+    }).join("") + "</div><p class='note'>Publications per period with this unit.</p></section>";
+    if (li < 0) {
+      h += "<div class='not-in'>This unit has no publication in " + esc(D.windows[S.w].l) + " · " + esc(D.strata[S.s].l.toLowerCase()) + ". Pick a period above where it appears.</div></div>";
+      return showDetails(h, "u" + u);
+    }
+    const comp = V.cp[li], compSize = cur.compSizes[comp];
+    h += "<section class='d-sec'><h3>In this view</h3><dl class='stats'>" +
+      "<div><dt>Publications</dt><dd>" + NF.format(V.p[li]) + "</dd></div>" +
+      "<div><dt>Multi-unit publications</dt><dd>" + NF.format(Math.round(V.st[li])) + " <small>= tie strength</small></dd></div>" +
+      "<div><dt>Partner units</dt><dd>" + NF.format(V.pt[li]) + "</dd></div>" +
+      "<div><dt>Component</dt><dd>" + (comp === 0 ? "Largest" : V.pt[li] === 0 ? "Isolate" : NF.format(compSize) + " <small>units</small>") + "</dd></div>" +
+      "<div><dt>Community</dt><dd class='txt'>" + communityLabel(V.cm[li], V.UW.cn) + "</dd></div></dl></section>";
+    const A = cur.adj, part = [];
+    for (let j = A.ptr[li]; j < A.ptr[li + 1]; j++) part.push([A.nb[j], V.ew[A.ed[j]], V.en[A.ed[j]]]);
+    part.sort(function (a, b) { return b[1] - a[1] || b[2] - a[2]; });
+    if (part.length) {
+      const top = part.slice(0, 30);
+      h += "<section class='d-sec'><div class='sec-head'><h3>Partner units by tie weight</h3><span class='note'>" + NF.format(part.length) + " in all</span></div><ul class='plist'>" + top.map(function (p) {
+        const ou = V.nd[p[0]], og = D.units.inst[ou];
+        return "<li><button type='button' data-usel='" + ou + "'><span class='pn'>" + esc(unitShort(ou, 90)) + "</span><span class='pm'>" + esc(og === NONE ? "Institution not identified" : (D.inst.nm[og] || D.inst.id[og]) + (og === g ? " (same institution)" : "")) + "</span><span class='pw'>" + fmtW(p[1]) + "<small>" + NF.format(p[2]) + " pub" + (p[2] === 1 ? "" : "s") + "</small></span></button></li>";
+      }).join("") + "</ul>" + (part.length > 30 ? "<p class='note'>The 30 strongest ties are listed.</p>" : "") + "</section>";
+    }
+    h += "</div>";
+    showDetails(h, "u" + u);
+  }
+
+  /* ---------- tooltip ---------- */
+  let mouse = { x: 0, y: 0 };
+  function showTooltip(node) {
+    const tip = $("tooltip"), V = cur.V;
+    const isU = node.charAt(0) === "u", id = +node.slice(1);
+    const li = V.local[id];
+    if (li == null || li < 0) return;
+    if (isU) {
+      const g = D.units.inst[id], ci = D.units.code[id];
+      tip.innerHTML = "<div class='t-name'>" + esc(unitText(id)) + "</div><div class='t-meta'>" + esc(shortName(g)) + (g !== NONE && countryOf(g) ? " · " + esc(countryOf(g).n) : "") + "</div>" +
+        "<div class='t-stats'>" + NF.format(V.p[li]) + " pubs · " + NF.format(V.pt[li]) + " partner units</div>" +
+        "<div class='t-dom'><span class='sw' style='background:" + codeColor(ci) + "'></span><span>" + esc(D.codes[ci].k === "UNRESOLVED" ? "Unresolved" : D.codes[ci].k + " " + D.codes[ci].n) + "</span></div>" +
+        "<div class='t-meta'>" + esc(D.routes[D.units.route[id]].l) + "</div>";
+    } else {
+      const d = cur.mix.dom[li], dc = cur.mix.domc[li], byCode = colorMode() === "code";
+      const dom = byCode
+        ? "<span class='sw' style='background:" + (dc < D.nDomainCodes ? PAL.code[dc] : PAL.none) + "'></span><span>" + esc(dc < D.nDomainCodes ? D.codes[dc].k + " " + D.codes[dc].n : "No domain code") + "</span>"
+        : "<span class='sw' style='background:" + (d < 8 ? PAL.groups[d] : PAL.none) + "'></span><span>" + esc(d < 8 ? D.groups[d].k + ". " + D.groups[d].n : "Unit not specified only") + "</span>";
+      tip.innerHTML = "<div class='t-name'>" + esc(D.inst.nm[id] || D.inst.id[id]) + "</div><div class='t-meta'>" + locationLine(id) + "</div><div class='t-stats'>" + NF.format(V.p[li]) + " pubs · " + NF.format(V.pt[li]) + " partners</div><div class='t-dom'>" + dom + "</div>";
+    }
+    tip.hidden = false;
+    placeTooltip();
+  }
+  function placeTooltip() {
+    const tip = $("tooltip"), st = $("stage");
+    if (tip.hidden) return;
+    const W = st.clientWidth, H = st.clientHeight, w = tip.offsetWidth, h = tip.offsetHeight;
+    let x = mouse.x + 14, y = mouse.y + 14;
+    if (x + w > W - 8) x = mouse.x - w - 14;
+    if (y + h > H - 8) y = mouse.y - h - 14;
+    tip.style.left = Math.max(8, x) + "px"; tip.style.top = Math.max(8, y) + "px";
+  }
+
+  /* ---------- search ---------- */
+  let qResults = [], qActive = -1, unitKeys = null;
+  function clearQuery() { $("q").value = ""; $("q-list").hidden = true; $("q").setAttribute("aria-expanded", "false"); qResults = []; }
+  function unitCountInView(g) {
+    let n = 0;
+    for (let u = D.unitStart[g]; u < D.unitStart[g + 1]; u++) if (cur.V.local[u] >= 0) n++;
+    return n;
+  }
+  function instHits(q, limit) {
+    const pooled = D.views[core.viewIndex(D, D.pooledWindow, 0)], hits = [];
+    for (let g = 0; g < D.nInst; g++) {
+      const k = D.searchKey[g], pos = k.indexOf(q);
+      if (pos < 0) continue;
+      const lp = pooled.local[g];
+      const inView = isUnit() ? unitCountInView(g) > 0 : cur.V.local[g] >= 0;
+      hits.push({ t: "i", g: g, starts: pos === 0 || k.charAt(pos - 1) === " " ? 0 : 1, inView: inView ? 0 : 1, pubs: lp >= 0 ? pooled.p[lp] : 0 });
+    }
+    hits.sort(function (a, b) { return a.inView - b.inView || a.starts - b.starts || b.pubs - a.pubs; });
+    return hits.slice(0, limit);
+  }
+  function unitHits(q, limit) {
+    if (!unitKeys) { unitKeys = new Array(D.nUnits); for (let u = 0; u < D.nUnits; u++) unitKeys[u] = D.units.held[u] ? "" : core.fold(D.units.text[u]); }
+    const hits = [];
+    for (let u = 0; u < D.nUnits; u++) {
+      if (D.units.drop[u]) continue;
+      const k = unitKeys[u], pos = k.indexOf(q);
+      if (pos < 0) continue;
+      const li = cur.V.local[u];
+      hits.push({ t: "u", u: u, starts: pos === 0 || /[\s,(]/.test(k.charAt(pos - 1)) ? 0 : 1, inView: li >= 0 ? 0 : 1, pubs: li >= 0 ? cur.V.p[li] : 0 });
+    }
+    hits.sort(function (a, b) { return a.inView - b.inView || a.starts - b.starts || b.pubs - a.pubs || a.u - b.u; });
+    return hits.slice(0, limit);
+  }
+  function runSearch() {
+    const q = core.fold($("q").value.trim());
+    const list = $("q-list");
+    if (q.length < 2) { list.hidden = true; $("q").setAttribute("aria-expanded", "false"); qResults = []; return; }
+    const V = cur.V;
+    let html = "";
+    if (isUnit()) {
+      const ih = instHits(q, 4), uh = unitHits(q, 10);
+      qResults = ih.concat(uh);
+      if (ih.length) html += "<li class='q-head' aria-disabled='true'>Institutions: show their units</li>" + ih.map(function (r, i) {
+        const n = unitCountInView(r.g), c = countryOf(r.g);
+        return "<li role='option' id='q-opt-" + i + "' aria-selected='" + (i === 0) + "' data-k='" + i + "'><span class='q-name'>" + esc(D.inst.nm[r.g] || D.inst.id[r.g]) + "</span><span class='q-pubs'>" + (n ? NF.format(n) + " units" : "<span class='q-out'>none here</span>") + "</span><span class='q-meta'>" + esc([c ? c.n : "", D.inst.ac[r.g]].filter(Boolean).join(" · ")) + "</span></li>";
+      }).join("");
+      if (uh.length) html += "<li class='q-head' aria-disabled='true'>Units</li>" + uh.map(function (r, j) {
+        const i = ih.length + j, li = V.local[r.u], g = D.units.inst[r.u];
+        return "<li role='option' id='q-opt-" + i + "' aria-selected='" + (i === 0) + "' data-k='" + i + "'><span class='q-name'>" + esc(unitShort(r.u, 110)) + "</span><span class='q-pubs'>" + (li >= 0 ? NF.format(V.p[li]) + " pubs" : "<span class='q-out'>not in view</span>") + "</span><span class='q-meta'>" + esc(shortName(g)) + "</span></li>";
+      }).join("");
+      if (!qResults.length) html = "<li aria-disabled='true'><span class='q-name'>No unit or institution matches</span></li>";
+    } else {
+      qResults = instHits(q, 12);
+      html = qResults.length ? qResults.map(function (r, i) {
+        const g = r.g, li = V.local[g], c = countryOf(g);
+        return "<li role='option' id='q-opt-" + i + "' aria-selected='" + (i === 0) + "' data-k='" + i + "'><span class='q-name'>" + esc(D.inst.nm[g] || D.inst.id[g]) + "</span><span class='q-pubs'>" + (li >= 0 ? NF.format(V.p[li]) + " pubs" : "<span class='q-out'>not in view</span>") + "</span><span class='q-meta'>" + esc([c ? c.n : "", D.inst.ac[g], D.inst.id[g]].filter(Boolean).join(" · ")) + "</span></li>";
+      }).join("") : "<li aria-disabled='true'><span class='q-name'>No institution matches</span></li>";
+    }
+    qActive = qResults.length ? 0 : -1;
+    list.innerHTML = html;
+    list.hidden = false;
+    $("q").setAttribute("aria-expanded", "true");
+  }
+  function pickResult(i) {
+    const r = qResults[i];
+    if (!r) return;
+    $("q-list").hidden = true; $("q").setAttribute("aria-expanded", "false");
+    if (r.t === "u") { $("q").value = unitShort(r.u, 80); select(r.u, true); }
+    else if (isUnit()) { $("q").value = ""; showUnitsOf(r.g, null); }
+    else { $("q").value = D.inst.nm[r.g] || D.inst.id[r.g]; select(r.g, true); }
+  }
+
+  /* ---------- deep links ---------- */
+  let lastHash = null, hashTimer = null;
+  function writeHash() {
+    clearTimeout(hashTimer);
+    hashTimer = setTimeout(function () {
+      const h = core.encodeHash(S, D, MINW_DEFAULT);
+      if (h === location.hash.slice(1)) return;
+      lastHash = h;
+      try { location.replace("#" + h); } catch (e) { /* the host may refuse; the page still works */ }
+    }, 120);
+  }
+  async function applyHash(initial) {
+    const p = core.parseHash(location.hash, D);
+    const w = p.w != null ? p.w : initial ? D.pooledWindow : S.w;
+    const s = p.s != null ? p.s : initial ? 0 : S.s;
+    S.net = p.net || "inst";
+    S.color = p.color || "group"; S.size = p.size || "pubs"; S.arrange = p.arrange || "comm";
+    S.groups = p.groups || new Set(); S.codes = p.codes || new Set(); S.regions = p.regions || new Set();
+    S.kinds = p.kinds || new Set(); S.routes = p.routes || new Set(); S.comms = p.comms || new Set();
+    S.country = p.country || ""; S.minPubs = p.minPubs || 0;
+    S.minW = p.minW != null ? p.minW : MINW_DEFAULT; S.hideDim = !!p.hideDim; S.cross = !!p.cross;
+    S.sel = p.sel != null ? p.sel : null;
+    S.usel = p.usel != null ? p.usel : null;
+    S.focus = S.net === "unit" && p.focus != null ? p.focus : null;
+    await setView(w, s, false);
+    if (selected() != null && !cur.ego) centerOn(selected());
+  }
+
+  /* ---------- about ---------- */
+  function renderAbout() {
+    const m = D.meta;
+    const short = String(m.commit || "").slice(0, 7);
+    const t = D.timings || {};
+    $("about").innerHTML =
+      "<div class='about-top'><h2 id='about-title'>About these networks</h2><button class='btn' type='button' id='about-close'>Close</button></div>" +
+      "<p>The page shows the same publications two ways: as a network of institutions and as a network of their units. Every view is rebuilt from the validated institution-level analysis run for the revised manuscript, and its counts are checked against that run when the page is built.</p>" +
+      "<h3>Institution view</h3><ul>" +
+      "<li><b>Node:</b> an institution, identified by its Research Organization Registry (ROR) record or, where ROR has none, by an entry in the project's local registry. It appears in a view when at least one network-series publication of that view lists a unit belonging to it.</li>" +
+      "<li><b>Tie:</b> two institutions that share at least one publication in the view. A publication with <i>k</i> institutions adds 1/(<i>k</i>&minus;1) to each of its ties, so it adds exactly 1 to each institution's total; an institution's tie strength equals its number of multi-institution publications.</li>" +
+      "<li><b>Color:</b> by default the institution's dominant analysis group: of the view's publications in which it has a unit coded in group A to H, the group most of them carry (ties go to the earlier letter). Units coded V23 (unit not specified) or unresolved do not count; institutions with only such units are gray. “Domain code” colors each institution by its dominant code instead, by the same rule over the 22 domain codes V01 to V22. The 22 code colors are chosen to be told apart rather than to match the group colors; in the light theme every pair of them clears the palette checks, while in the dark theme, whose range of usable lightness is narrower, some pairs from different groups are close, so click a code in the legend to highlight it.</li>" +
+      "<li><b>Show its units:</b> select an institution and choose “Show its units” to open the unit view with only that institution's units and the units they share publications with (ties of at least the minimum weight), laid out by ForceAtlas2 on their ties so that each publication's or collaboration's units form their own cluster. Arrange units by institution to draw each partner institution's units together instead.</li></ul>" +
+      "<h3>Unit view</h3><ul>" +
+      "<li><b>Node:</b> a labeling unit: a department, center, school or hospital as the cleaned affiliations name it, deduplicated across spellings. Units whose institution could not be identified are drawn too (route “not identifiable”).</li>" +
+      "<li><b>Tie:</b> two units on the same publication. A publication with <i>n</i> units adds 1/(<i>n</i>&minus;1) to each of its unit pairs, the rule the A13 analysis uses for unit pairs. For every period and funding stratum, the number of publications with two or more units and the unit pairs within one institution, between institutions and with an unidentified unit equal the run's A13 table (" + NF.format(m.a13_values_checked) + " values checked).</li>" +
+      "<li><b>Color:</b> the unit's own domain group or code (V23 and unresolved in gray), its community, its institution's WHO region, or how its institution was matched (ROR ID in the text, ROR affiliation match, ROR dump offline match, local registry, not identifiable).</li>" +
+      "<li><b>Arrange by institution:</b> draws each institution's units together, the institutions placed by their ties.</li></ul>" +
+      "<div class='formula'>weight(i, j) = Σ over shared publications p of 1 / (n<sub>p</sub> − 1)</div>" +
+      "<h3>Periods and funding strata</h3><p>The five periods (2016–2019, 2020–2021, 2022–2023, 2024, 2025) are count-balanced: each holds a similar number of network-series publications. The pooled view covers 2016–2025. The funding strata are the run’s three labels: US federal grant support, non-US or international grant support, and no grant recorded in PubMed.</p>" +
+      "<h3>Layout</h3><p>The positions are computed when the page is built so that groups of collaborators sit apart: " + esc(m.layout) + " Distance means nothing beyond that. Institution views each have their own layout; unit views have one per period, which the funding strata share. Ties below weight " + MINW[MINW_DEFAULT] + " are hidden at first (a single publication with more than 11 institutions or units gives weaker ties); set Minimum tie weight to “any” to draw them all.</p>" +
+      "<p>Ties inside a community are drawn clearly. Ties between communities are hidden at first (“Show ties between communities” draws them faintly): they are about a quarter of the ties but most of their length, and drawn they cover the groups. Clicking a node shows all its ties. With units arranged by institution, ties inside one institution are drawn clearly and ties between institutions faintly.</p>" +
+      "<p><b>Live physics</b> runs ForceAtlas2 from the computed positions on the nodes and ties shown, like the physics of the earlier interactive networks, with LinLog attraction so communities stay apart; Repulsion and Gravity change its forces, and “Restore the computed layout” brings the positions back.</p>" +
+      "<h3>Communities</h3><p>Communities are Louvain communities (weighted, resolution 1, fixed seed) of each institution view and of each period's unit network. The legend names the ten largest by their institution with the most publications (institution view) or the most units (unit view). Communities organize this display; they are not a result of the analysis.</p>" +
+      "<h3>Unit texts</h3><p>Units are listed by their cleaned affiliation text. Author tags and personal names that some affiliations carry were removed for display (" + NF.format(m.texts_edited) + " texts edited, " + NF.format(m.texts_withheld) + " withheld). A unit whose text holds an e-mail address is left out of the unit view (" + NF.format(m.units_dropped) + " in this run); no e-mail address is shown.</p>" +
+      "<h3>Source</h3><dl><dt>Run</dt><dd><code>" + esc(m.run) + "</code> (" + esc(m.run_label) + ")</dd><dt>Run commit</dt><dd><code>" + esc(short) + "</code>, created " + esc(String(m.run_created_at).slice(0, 10)) + "</dd><dt>Built by</dt><dd><code>" + esc(m.builder) + "</code> on " + esc(String(m.built_at).slice(0, 10)) + "</dd>" +
+      "<dt>Data load</dt><dd>" + (t.gzip_bytes ? (t.gzip_bytes / 1e6).toFixed(1) + " MB unpacked in " + Math.round(t.base64_ms + t.gunzip_ms + t.parse_ms + t.prepare_ms) + " ms; unit layouts unpacked when first opened" : "–") + "</dd></dl>" +
+      "<p class='sup'>The interactive networks submitted with the first version (<code>outputs/networks_html/</code> and <code>outputs/networks_html_funding/</code>) were drawn on raw affiliation strings, so one unit could appear as several nodes and one institution as many. They are superseded by this explorer, whose units are deduplicated and whose institutions are harmonized.</p>";
+  }
+  function openAbout() { renderAbout(); $("about").hidden = false; $("scrim").hidden = false; $("about-close").focus(); }
+  function closeAbout() { $("about").hidden = true; if (!$("controls").classList.contains("open")) $("scrim").hidden = true; $("btn-about").focus(); }
+
+  /* ---------- events ---------- */
+  function toggleSet(set, key) { if (set.has(key)) set.delete(key); else set.add(key); }
+  function setMinW(v) {
+    S.minW = v; $("o-minw").textContent = S.minW ? MINW[S.minW] : "any";
+    if (cur.ego) { stopPhysics(); computeEgo(); applyPositions(); computeState(); renderer.refresh(); fitEgo(); renderSummary(); writeHash(); }
+    else refreshState();
+    if (selected() != null) renderDetails();
+  }
+  function openInstitution(g) { S.sel = g; setNet("inst").then(function () { centerOn(g); }); }
+  function bind() {
+    $("seg-net").addEventListener("click", function (e) { const b = e.target.closest("button[data-net]"); if (b) setNet(b.dataset.net); });
+    $("seg-window").addEventListener("click", function (e) { const b = e.target.closest("button[data-w]"); if (b) setView(+b.dataset.w, S.s, true); });
+    $("seg-stratum").addEventListener("click", function (e) { const b = e.target.closest("button[data-s]"); if (b) setView(S.w, +b.dataset.s, true); });
+    $("controls").addEventListener("click", function (e) {
+      const b = e.target.closest("button");
+      if (!b) return;
+      if (b.dataset.color) { S.color = b.dataset.color; computeColors(); refreshState(); }
+      else if (b.dataset.size) { S.size = b.dataset.size; computeColors(); refreshState(); }
+      else if (b.dataset.arrange) setArrange(b.dataset.arrange);
+      else if (b.dataset.group) { toggleSet(S.groups, b.dataset.group); refreshState(); }
+      else if (b.dataset.region) { toggleSet(S.regions, b.dataset.region); refreshState(); }
+      else if (b.dataset.kind) { toggleSet(S.kinds, b.dataset.kind); refreshState(); }
+      else if (b.dataset.route) { toggleSet(S.routes, +b.dataset.route); refreshState(); }
+      else if (b.dataset.rmcode) { S.codes.delete(b.dataset.rmcode); refreshState(); }
+    });
+    $("f-code").addEventListener("change", function (e) { if (e.target.value) { S.codes.add(e.target.value); e.target.value = ""; refreshState(); } });
+    $("f-country").addEventListener("change", function (e) { S.country = e.target.value; refreshState(); });
+    $("f-minpubs").addEventListener("input", function (e) { S.minPubs = +e.target.value; $("o-minpubs").textContent = MINPUBS[S.minPubs]; refreshState(); });
+    $("f-minw").addEventListener("input", function (e) { setMinW(+e.target.value); });
+    $("f-hide").addEventListener("change", function (e) { S.hideDim = e.target.checked; refreshState(); });
+    $("f-cross").addEventListener("change", function (e) { S.cross = e.target.checked; refreshState(); });
+    $("p-on").addEventListener("change", function (e) { if (e.target.checked) startPhysics(); else stopPhysics(); });
+    $("p-kr").addEventListener("input", function (e) { PH.kr = +e.target.value; $("o-kr").textContent = krOf(PH.kr); if (PH.worker) PH.worker.postMessage({ type: "opt", opt: physicsOpt() }); });
+    $("p-kg").addEventListener("input", function (e) { PH.kg = +e.target.value; $("o-kg").textContent = kgOf(PH.kg); if (PH.worker) PH.worker.postMessage({ type: "opt", opt: physicsOpt() }); });
+    $("p-linlog").addEventListener("change", function (e) { PH.linlog = e.target.checked; if (PH.worker) PH.worker.postMessage({ type: "opt", opt: physicsOpt() }); });
+    $("p-dissuade").addEventListener("change", function (e) { PH.dissuade = e.target.checked; if (PH.worker) PH.worker.postMessage({ type: "opt", opt: physicsOpt() }); });
+    $("p-reset").addEventListener("click", restoreLayout);
+    $("btn-reset").addEventListener("click", function () {
+      stopPhysics();
+      S.sel = null; S.usel = null; S.focus = null; S.groups.clear(); S.codes.clear(); S.regions.clear(); S.kinds.clear(); S.routes.clear(); S.comms.clear();
+      S.country = ""; S.minPubs = 0; S.minW = MINW_DEFAULT; S.hideDim = false; S.cross = false; S.color = "group"; S.size = "pubs"; S.arrange = "comm";
+      setView(S.w, S.s, false);
+    });
+    $("legend").addEventListener("click", function (e) {
+      if (e.target.closest("#legend-toggle")) { $("legend").classList.toggle("open"); renderLegend(); return; }
+      const b = e.target.closest("button[data-kind]");
+      if (!b) return;
+      const k = b.dataset.key, kind = b.dataset.kind;
+      if (kind === "group") toggleSet(S.groups, k);
+      else if (kind === "region") toggleSet(S.regions, k);
+      else if (kind === "kind") toggleSet(S.kinds, k);
+      else if (kind === "route") toggleSet(S.routes, +k);
+      else if (kind === "code") toggleSet(S.codes, k);
+      else if (kind === "comm") toggleSet(S.comms, +k);
+      refreshState();
+    });
+    $("details").addEventListener("click", function (e) {
+      const b = e.target.closest("button");
+      if (!b) return;
+      if (b.id === "d-close") clearSelection();
+      else if (b.id === "units-all") { $("details").dataset.allUnits = String(S.sel); renderDetails(); }
+      else if (b.dataset.openInst != null) openInstitution(+b.dataset.openInst);
+      else if (b.dataset.unit != null) showUnitsOf(+b.dataset.inst, +b.dataset.unit);
+      else if (b.dataset.inst != null) { if (isUnit() && S.focus === +b.dataset.inst) fitEgo(); else showUnitsOf(+b.dataset.inst, isUnit() ? S.usel : null); }
+      else if (b.dataset.sel) select(+b.dataset.sel, true);
+      else if (b.dataset.usel) select(+b.dataset.usel, true);
+      else if (b.dataset.goto) setView(+b.dataset.goto, S.s, true);
+    });
+    $("summary").addEventListener("click", function (e) {
+      if (e.target.closest("#ego-exit")) exitFocus();
+      else if (e.target.closest("#ego-inst")) openInstitution(S.focus);
+    });
+    $("z-in").addEventListener("click", function () { renderer.getCamera().animatedZoom({ duration: 250 }); });
+    $("z-out").addEventListener("click", function () { renderer.getCamera().animatedUnzoom({ duration: 250 }); });
+    $("z-fit").addEventListener("click", function () { if (cur.ego) fitEgo(); else renderer.getCamera().animatedReset({ duration: 350 }); });
+    $("q").addEventListener("input", runSearch);
+    $("q").addEventListener("keydown", function (e) {
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        if (!qResults.length) return;
+        e.preventDefault();
+        qActive = (qActive + (e.key === "ArrowDown" ? 1 : qResults.length - 1)) % qResults.length;
+        document.querySelectorAll("#q-list li[data-k]").forEach(function (li) { li.setAttribute("aria-selected", +li.dataset.k === qActive); });
+        $("q").setAttribute("aria-activedescendant", "q-opt-" + qActive);
+      } else if (e.key === "Enter") { e.preventDefault(); pickResult(Math.max(0, qActive)); }
+      else if (e.key === "Escape") { $("q-list").hidden = true; $("q").setAttribute("aria-expanded", "false"); }
+    });
+    $("q-list").addEventListener("mousedown", function (e) { const li = e.target.closest("li[data-k]"); if (li) { e.preventDefault(); pickResult(+li.dataset.k); } });
+    $("q").addEventListener("blur", function () { setTimeout(function () { $("q-list").hidden = true; $("q").setAttribute("aria-expanded", "false"); }, 150); });
+    $("btn-about").addEventListener("click", openAbout);
+    $("about").addEventListener("click", function (e) { if (e.target.closest("#about-close")) closeAbout(); });
+    $("scrim").addEventListener("click", function () { if (!$("about").hidden) closeAbout(); closeControls(); });
+    $("btn-filters").addEventListener("click", function () { const c = $("controls"); if (c.classList.contains("open")) closeControls(); else { c.classList.add("open"); $("scrim").hidden = false; $("btn-filters").setAttribute("aria-expanded", "true"); } });
+    $("ctl-close").addEventListener("click", closeControls);
+    $("btn-link").addEventListener("click", function () {
+      const url = location.href.split("#")[0] + "#" + core.encodeHash(S, D, MINW_DEFAULT);
+      const done = function (ok) { const b = $("btn-link"); b.textContent = ok ? "Link copied" : "Copy failed"; setTimeout(function () { b.textContent = "Copy link"; }, 1600); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(function () { done(true); }, function () { fallbackCopy(url); done(true); });
+      else { fallbackCopy(url); done(true); }
+    });
+    $("btn-theme").addEventListener("click", function () {
+      const root = document.documentElement, curT = root.getAttribute("data-theme");
+      const next = curT === "light" ? "dark" : curT === "dark" ? null : "light";
+      if (next) root.setAttribute("data-theme", next); else root.removeAttribute("data-theme");
+      const label = "Color theme: " + (next ? next : "follows the system");
+      $("btn-theme").setAttribute("aria-label", label); $("btn-theme").title = label;
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Escape") return;
+      if (!$("about").hidden) closeAbout();
+      else if ($("controls").classList.contains("open")) closeControls();
+      else if (selected() != null) clearSelection();
+      else if (cur.ego) exitFocus();
+    });
+    $("stage").addEventListener("mousemove", function (e) { const r = $("stage").getBoundingClientRect(); mouse = { x: e.clientX - r.left, y: e.clientY - r.top }; placeTooltip(); });
+    window.addEventListener("hashchange", function () { if (location.hash.slice(1) !== lastHash) applyHash(false); });
+    const onTheme = function () { readPalette(); renderer.setSetting("labelFont", PAL.font); computeColors(); computeState(); renderer.refresh(); renderLegend(); renderControls(); if (selected() != null) renderDetails(); };
+    new MutationObserver(onTheme).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme", "class"] });
+    if (window.matchMedia) window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", onTheme);
+  }
+  function closeControls() { $("controls").classList.remove("open"); if ($("about").hidden) $("scrim").hidden = true; $("btn-filters").setAttribute("aria-expanded", "false"); }
+  function fallbackCopy(text) {
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); } catch (e) { /* nothing more to do */ }
+    document.body.removeChild(ta);
+  }
+
+  function fail(title, msg) {
+    const l = $("loading");
+    l.classList.add("error"); l.classList.remove("soft"); l.hidden = false;
+    $("loading-title").textContent = title;
+    $("loading-msg").textContent = msg;
+  }
+
+  async function boot() {
+    try {
+      const text = $("explorer-data").textContent;
+      const libs = loadLibs().then(function () { timings.libs_ms = performance.now() - timings.start; });
+      D = await core.decodeBlob(text);
+      if (D.meta.minw) MINW = D.meta.minw;
+      if (D.meta.minw_default != null) MINW_DEFAULT = D.meta.minw_default;
+      S.minW = MINW_DEFAULT;
+      timings.data_ms = performance.now() - timings.start;
+      Object.assign(timings, D.timings);
+      $("loading-msg").textContent = "Loading the graph renderer…";
+      try { await libs; } catch (e) {
+        fail("The graph renderer did not load", "The page draws the networks with sigma.js, loaded from cdnjs.cloudflare.com or cdn.jsdelivr.net. Connect to the internet and reload, or rebuild the page with the libraries embedded (build_network_explorer.py --vendor).");
+        return;
+      }
+      readPalette();
+      graph = new GraphCtor({ multi: false, allowSelfLoops: false });
+      renderer = new SigmaCtor(graph, $("sigma"), {
+        zIndex: true, renderEdgeLabels: false, allowInvalidContainer: true,
+        labelFont: PAL.font, labelSize: 12, labelWeight: "500", labelColor: { color: PAL.ink },
+        labelRenderedSizeThreshold: 8, labelDensity: 0.55, labelGridCellSize: 120,
+        defaultEdgeColor: PAL.edge, defaultNodeColor: PAL.none,
+        minCameraRatio: 0.002, maxCameraRatio: 4,
+        nodeReducer: nodeReducer, edgeReducer: edgeReducer,
+        labelRenderer: drawLabel, hoverRenderer: drawHover,
+      });
+      renderer.on("clickNode", function (e) { select(+e.node.slice(1), false); });
+      renderer.on("clickStage", function () { clearSelection(); });
+      renderer.on("enterNode", function (e) { showTooltip(e.node); $("stage").style.cursor = "pointer"; });
+      renderer.on("leaveNode", function () { $("tooltip").hidden = true; $("stage").style.cursor = ""; });
+      bind();
+      if (window.innerWidth > 760) $("legend").classList.add("open");
+      await applyHash(true);
+      $("loading").hidden = true;
+      requestAnimationFrame(function () { timings.firstFrame_ms = performance.now() - timings.start; });
+      Object.assign(window.__explorer, { D: D, S: S, cur: cur, PH: PH, renderer: renderer, graph: graph, setView: setView, setNet: setNet, showUnitsOf: showUnitsOf, exitFocus: exitFocus, ready: true });
+    } catch (err) {
+      console.error(err);
+      fail("The networks could not be shown", String(err && err.message ? err.message : err));
+    }
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
+  else boot();
+})();
+</script>
+<script id="explorer-data" type="application/octet-stream">__DATA_B64__</script>
+<!--UNIT_DATA-->

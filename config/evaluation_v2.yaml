@@ -1,0 +1,177 @@
+# Evaluation settings for the version 2 labels (plan L6, L7). Kept outside the frozen labeling
+# protocol (config/protocol_v2.yaml): they never change the labels, they decide how the labels are
+# judged. The gate's thresholds below are the ones committed on 25 Nov 2026 (8540a3a), before any
+# full-run label existed; they were agreed unchanged on 26 Nov 2026, before any model label was
+# compared with the gold set.
+
+audit:                 # L6 (proposed; superseded for v2.1 by human_audit_v2_1 below)
+  status: proposed
+  n: 200
+  seed: 20261128
+  exclude: gold
+
+validation_gate:                                       # L7d
+  status: agreed
+  agreed_on: 2026-11-26
+  agreed_by: Prof. Jiang (e-mail of 26 Nov 2026, replying to Uday's of the same day)
+  # On the 100 random gold units: the model's final label vs the locked gold label. Both
+  # thresholds must be met, applied to the point estimates; each is reported with its 95% CI.
+  sample: random
+  min_agreement: 0.90          # at least 90 exact matches of 100
+  min_kappa: 0.85              # unweighted Cohen's kappa
+  # Descriptive, not part of the gate (plan L7): a domain whose recall is below this is named in
+  # the Limitations and reported at its analysis-group level.
+  domain_recall_floor: 0.70
+  # The 154 enriched units are reported separately (agreement, kappa, confusion by code), to show
+  # which categories the model confuses.
+  enriched_reported_separately: true
+  if_missed: >-
+    Refine the instructions using the enriched units only, logging every change with its reason
+    (a new protocol version). The 100 random units are not used for refinement. Once the first
+    test result has been seen, the revised protocol is evaluated on a fresh random sample, not on
+    the 100 random gold units. (As agreed with Prof. Jiang; on 26 Nov 2026, after the first
+    test, Uday decided to refine on the whole gold set, random units included: fresh_sample.)
+  first_test: missed           # 26 Nov 2026: random 72/100, kappa 0.70 (outputs_v2/l7_validation/first_test)
+  fresh_sample:
+    # Decided by Uday (first author, the decision maker), 26 Nov 2026, after the first test:
+    # refine the codebook on the whole gold set (random and enriched) to match the gold labels
+    # (version 2.1); label a fresh random sample of 1,000 units with frozen version 2.1 (two
+    # Sonnet passes, Opus adjudication); draw 100 of the 1,000 at random for human gold labels.
+    # Drawn without replacement, excluding the gold, pilot and smoke-test units.
+    status: decided
+    n_ai: 1000
+    seed_ai: 20261130
+    n_gold: 100
+    seed_gold: 20261201
+    exclude: [gold, pilot, smoke]
+  final_gate:
+    # Uday, 26 Nov 2026: at least 90 of the 100 fresh units match the gold label; then the
+    # protocol is final and the whole frame is re-labeled with it. Kappa and both 95% CIs are
+    # reported; the gate Prof. Jiang agreed for the first test also required kappa >= 0.85.
+    sample: fresh_100
+    min_exact: 90
+    report_kappa_against: 0.85
+  final_test: missed           # 26 Nov 2026: 67/100, kappa 0.65 (outputs_v2/l7_fresh/final_test)
+  retest:
+    # Uday (first author, the decision maker), 26 Nov 2026, after the final test missed: draw
+    # another 100 at random from the 900 fresh units outside the fresh 100. They were labeled by
+    # frozen version 2.1 in run fresh, so nothing is labeled again and the protocol is unchanged.
+    # Rater A labels them by hand, blind to every model label, and they are scored the same way,
+    # with the same gate. Decided before the draw. Rater A had seen the final test's 33 misses and
+    # the rules behind them (no unit of this sample) before rating.
+    status: decided
+    sample: fresh2_100
+    draw_from: fresh_1000 less fresh_100
+    n_gold: 100
+    seed_gold: 20261203
+    seed_order: 20261204
+    raters: [A]
+    min_exact: 90
+    report_kappa_against: 0.85
+  retest_result: met          # 27 Nov 2026: 93/100, kappa 0.92 (outputs_v2/l7_fresh2/final_test); interim
+  final_validation_result: met  # 27 Nov 2026: random 94/100, kappa 0.94; enriched 143/154 (outputs_v2/l7_final/validation)
+  final_validation:
+    # Uday (first author, the decision maker), 27 Nov 2026, before the re-test was scored: the
+    # final test and the re-test become interim tests (the codebook has many rules, several of
+    # them hard to apply by hand); the final validation is a new set drawn like the gold set from
+    # every unit not yet used: 100 at random, plus an enriched draw that brings each keyword-tally
+    # domain to about 10 expected cases (about 150 units; strata from the T0 keyword tally, as in
+    # l7_draw_gold.py, never from a model label; inclusion probabilities kept for design weights).
+    # The AI labels them the same way (frozen version 2.1, two Sonnet passes, Opus adjudication);
+    # rater A labels them by hand, blind to every model label. All tests are reported.
+    status: decided
+    final_test_and_retest: interim
+    random_n: 100
+    enriched_expected_per_domain: 10
+    strata: t0_keyword_tally
+    # The review before the draw (27 Nov 2026) found units shown earlier with a model label (the
+    # May labels): the codebook decision examples and two T0 audit samples. Units whose text is in
+    # them are excluded too (exact text match), so the rater's labels stay blind.
+    exclude: [gold, pilot, smoke, fresh_1000, shown_with_labels]
+    shown_with_labels_files:
+      - outputs_v2/codebook_decision_examples/case_examples.csv
+      - outputs_v2/t0_codebook_audit/review_samples.csv
+      - outputs_v2/t0_codebook_audit/tagger_check_sample.csv
+    seed: 20261205
+    seed_order: 20261206
+    protocol: config/protocol_v2_1.yaml
+    run: final
+    raters: [A]
+    gate:
+      sample: random             # the 100 random units
+      min_exact: 90
+      report_kappa_against: 0.85
+    enriched_reported_separately: true
+    domain_recall_floor: 0.70    # descriptive, as in the first test
+
+human_audit_v2_1:                                      # L6, D4: human audit of adjudicated labels
+  # The adjudicated label is provisional; a human reviewer audits a prespecified subset of the
+  # adjudicated cases, blind to every model label and to the held-out gold labels (plan L6). Where
+  # the reviewer's code differs from the adjudicated one, the reviewer's code stands (written to
+  # the overrides file that a_run_v2_1.py --stage audited reads; config/analysis_v2_1.yaml,
+  # labels.human_audit). Supersedes the "audit" block above for the version 2.1 labels.
+  # l6_draw_audit.py refuses while this block, or any "status" inside it, is not "decided".
+  # Settled 27 Nov 2026, committed before the draw.
+  status: decided
+  decided_by: >-
+    Uday (first author), 27 Nov 2026: asked who would do the human audit of 200 adjudicated
+    labels that Prof. Jiang agreed in D4, he answered that he would, as rater A, and asked for the
+    rating page. The size (200), the pool (adjudicated units, outside the gold set) and the
+    override rule are those of plan L6 and D4. The exclusions and the flag rule follow the rules
+    Uday decided for the final validation the same day (rater A blind to every model label; a
+    unit he flags unresolved is scored with his code); recorded by the main session on his go.
+  reviewer:
+    status: decided
+    rater: A
+    decided_on: 2026-11-27
+  size_design_exclusions:
+    status: decided
+    # n = 200; simple random sampling without replacement from the pool; the six excluded sets
+    # below. The 100 units of outputs_v2/t0_codebook_audit/tagger_check_fresh100.csv (checked
+    # beside the T0 keyword tagger's suggested family) and the L2 hand-check sheets showed no
+    # model label, so they are not excluded, as in the final validation.
+  dry_run_before_commit: >-
+    Before these settings were committed, a read-only dry run of the draw's checks and the seeded
+    draw ran on run full with the seeds below (27 Nov 2026). Its reported outcome was aggregate
+    counts only (the pool size and the drawn units' split by route), no unit ID or text. The
+    seeds and n were not changed after it; the later edits (review of 27 Nov 2026) only mark
+    the items still to confirm. No more route information goes to rater A before rating.
+  protocol: config/protocol_v2_1.yaml
+  run: full                       # data/labels_v2/runs_v2_1/full, the whole-frame run
+  # Pool: units with status adjudicated in the run (disagreements and low-confidence agreements).
+  # The units the adjudicator left unresolved are not in the pool: they stay unresolved and are
+  # reported separately.
+  pool_status: adjudicated
+  # Every unit rater A has labeled or seen beside a model label is excluded: the gold, pilot and
+  # smoke-test units, the fresh 1,000 (both fresh 100s), the 254 final-validation units, and units
+  # whose text was shown beside a model label (exact text match, the final validation's files).
+  exclude: [gold, pilot, smoke, fresh_1000, final_validation, shown_with_labels]
+  shown_with_labels_files:
+    - outputs_v2/codebook_decision_examples/case_examples.csv
+    - outputs_v2/t0_codebook_audit/review_samples.csv
+    - outputs_v2/t0_codebook_audit/tagger_check_sample.csv
+  design: simple_random           # without replacement, from the pool sorted by unit ID
+  n: 200
+  seed: 20261220
+  seed_order: 20261221
+  raters: [A]
+  # Blind: the rater sees the unit text and the v2.1 codebook only; never the adjudicated code,
+  # either pass's code, a confidence, a note, or whether the unit was a disagreement or a
+  # low-confidence agreement (the route is kept in the draw, never shown).
+  shown_to_rater: [unit_text, codebook_v2_1]
+  # The rater gives one code (V01-V23) per unit and may switch on Unresolved and add a note, as
+  # on the final-validation page. Every unit needs a code.
+  override_rule:
+    status: decided               # plan L6's rule, agreed in D4
+    rule: rater_code_stands_where_it_differs
+  unresolved_flag_rule:
+    status: decided               # as in the final validation
+    rule: >-
+      A unit rater A flags unresolved still takes rater A's code; the flags are counted and
+      reported, with how many of them differ from the adjudicated code.
+  bootstrap:                      # Cohen's kappa 95% CI, as in the earlier tests
+    resamples: 2000
+    seed: 20261126
+  report: [agreement, agreement_wilson_ci95, kappa, kappa_bootstrap_ci95, by_route, by_code,
+           confusion, rater_vs_pass1, rater_vs_pass2, unresolved_flags,
+           unresolved_flags_differing, overrides]

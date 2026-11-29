@@ -1,0 +1,271 @@
+# Crosswalk from codebook version 2 (and 2.1) to the 13 version 1 labels, and the rules for the
+# historical anchor (plan step L7a): the May 2026 labels and the v2.1 labels collapsed to v1, both
+# scored against the 73 expert labels of the 100-string validation file.
+#
+# Read by scripts/revision/l7a_anchor.py. The script hashes everything below except the three
+# status fields (crosswalk.status, crosswalk.text_branches.status, anchor.status: the settings
+# hash in its manifest) and refuses a production run unless all three read decided.
+
+crosswalk:
+  # decided: the Section 5 table below (codes, v1 labels, display names, analysis groups), as
+  # signed off with codebook version 2 by all co-authors on 25 Nov 2026 (TASKS D3). The text
+  # branches' patterns are not part of that sign-off: they carry their own status below.
+  status: decided
+  source: >-
+    docs/revision/codebook_v2_draft.md, Section 5 "Crosswalk to v1 and analysis groups". The codes
+    and the 23 domain names are unchanged in version 2.1 (docs/revision/codebook_v2_1_changes.md:
+    "The code list and the 23 domain names are unchanged; only the covers, the decision rules and
+    the reading notes changed").
+  # The 13 v1 labels: config/protocol.yaml classification.categories plus its fallback_label.
+  v1_protocol: config/protocol.yaml
+  v1_labels:
+    - Technical_AI_Informatics
+    - Endocrinology_Diabetes
+    - Ophthalmology_Vision
+    - Complications_Cardiometabolic_Nephrology_Neurology
+    - Pediatrics_Maternal_Health
+    - General_Clinical_Medicine
+    - Public_Health_Epidemiology
+    - Nutrition
+    - Nursing_Diabetes_Education
+    - Behavioral_Psychological
+    - Exercise_Lifestyle
+    - Industry_Digital_Health_Device
+    - Other
+  # The display name of each v1 label in the validation file (sheet "Domain definitions", column
+  # "Domain"; the same 13 names fill the dropdown of the "Validation" sheet).
+  display_names:
+    Technical_AI_Informatics: "Technical / AI & informatics"
+    Endocrinology_Diabetes: "Endocrinology & diabetes"
+    Ophthalmology_Vision: "Ophthalmology & vision"
+    Complications_Cardiometabolic_Nephrology_Neurology: "Complications & cardiometabolic"
+    Pediatrics_Maternal_Health: "Pediatrics & maternal health"
+    General_Clinical_Medicine: "Clinical medicine"
+    Public_Health_Epidemiology: "Public health & epidemiology"
+    Nutrition: "Nutrition"
+    Nursing_Diabetes_Education: "Nursing & diabetes education"
+    Behavioral_Psychological: "Behavioral & psychological"
+    Exercise_Lifestyle: "Exercise & lifestyle"
+    Industry_Digital_Health_Device: "Industry / digital health / device"
+    Other: "Other"
+  # Section 5, row by row. V10 and V23 have a text branch below; V23 has no fixed label.
+  codes:
+    V01: Technical_AI_Informatics
+    V02: Technical_AI_Informatics
+    V03: Technical_AI_Informatics
+    V04: Endocrinology_Diabetes
+    V05: Ophthalmology_Vision
+    V06: Complications_Cardiometabolic_Nephrology_Neurology
+    V07: Pediatrics_Maternal_Health
+    V08: General_Clinical_Medicine
+    V09: General_Clinical_Medicine
+    V10: General_Clinical_Medicine
+    V11: General_Clinical_Medicine
+    V12: General_Clinical_Medicine
+    V13: Nursing_Diabetes_Education
+    V14: Nutrition
+    V15: Exercise_Lifestyle
+    V16: Behavioral_Psychological
+    V17: Other
+    V18: Public_Health_Epidemiology
+    V19: General_Clinical_Medicine
+    V20: Other
+    V21: Industry_Digital_Health_Device
+    V22: Other
+    V23: null
+  # Section 5's analysis groups (A-H), for the v1-resolution and group sensitivity analyses; V23
+  # has none. Not used by the anchor score.
+  analysis_groups:
+    V01: A
+    V02: A
+    V03: A
+    V04: B
+    V05: B
+    V06: B
+    V07: B
+    V08: C
+    V09: C
+    V10: C
+    V11: C
+    V12: C
+    V13: D
+    V14: D
+    V15: D
+    V16: D
+    V17: D
+    V18: E
+    V19: E
+    V20: F
+    V21: G
+    V22: H
+    V23: null
+  # The branches are Section 5's words: "V08, V09, V10, V11, V12 -> General_Clinical_Medicine
+  # (dentistry in V10: Other)" and "V23 -> General_Clinical_Medicine when the registry type is
+  # healthcare or the string names a medical school; otherwise Other". Section 5 gives no
+  # patterns; the patterns below are the L7a component's proposal (27 Nov 2026), fixed from the
+  # codebook's definitions and the full run's V10 and V23 units, not from the 73 expert labels.
+  # Each branch is read on one unit's text (the object the code was given), Unicode-folded to
+  # ASCII, casefolded, spacing collapsed.
+  text_branches:
+    status: decided               # Uday (first author), 27 Nov 2026: "Accept all" (the session's list)
+    V10_dentistry:
+      code: V10
+      v1_label: Other
+      patterns:
+        - '\b(?:dental|dentaire|dentari[ao]|dentistry|dentists?)\b'
+        - '\b(?:odonto|stomatolog|orthodont|periodont|endodont|prosthodont|pedodont|implantolog)\w*'
+        - '\bmaxillo[- ]?facial\b'
+        - '\bzahn\w*'
+        - '\boral (?:and [a-z-]+ )?(?:health\w*|medicine|surgery|biology|pathology|sciences?|diagnos\w*|radiology|diseases?|implantology|hygiene|rehabilitation|microbiology|care)\b'
+    # A school, college, faculty or university named for medicine, as codebook v2.1 reads
+    # "medicine only" (rule 3, changes C8 and C20): medicine, medical or clinical sciences or
+    # clinical medicine; joined in any order with qualifiers (health, health sciences, ...) or
+    # with another field, except public health or a behavioral science (C20: those outrank
+    # medicine). An academy counts only as a "medical academy" (a teaching academy, not an
+    # "academy of medical sciences"); a hospital, medical center, health system, health science
+    # center or institute is not a medical school (the registry branch decides those).
+    V23_medical_school:
+      code: V23
+      v1_label: General_Clinical_Medicine
+      # names that are a medical school as they stand
+      name_patterns:
+        - '\bmedical (?:school|college|faculty|university|academy)\b'
+        - '\bmedicine (?:school|college|university)\b'
+        - '\bmedizinische (?:fakultat|hochschule|universitat)\b'
+        - '\bfakultat fur medizin\b'
+        - '\bfaculteit (?:der )?geneeskunde\b'
+        - '\b(?:uniwersytet|akademia) medyczn[ay]\b'
+      # "<school> of <fields>" with medicine among the fields, in any order. The fields are a
+      # closed list: an unlisted word ends the list. "medical" alone counts only when another
+      # field follows it ("Medical and Health Sciences"), not as "Medical Technology".
+      of_fields:
+        - language: english
+          schools: [school, college, faculty, university]
+          name_word_before_join: false
+          joins: ['of', 'of the']
+          separators: [', and ', ' and ', ', ', ' & ']
+          medicine: [medicine, medical sciences, medical science, clinical medicine, clinical sciences, clinical science, osteopathic medicine]
+          medicine_before_separator: [medical]
+          other_fields: [health sciences, health science, health professions, allied health, health, applied sciences, life sciences, biomedical sciences, human sciences, sciences, science, surgery, dentistry, nursing, midwifery, pharmacy, pharmaceutical sciences, veterinary, rehabilitation sciences]
+          excluded_fields: [public health, behavioral sciences, behavioural sciences, behavioral science, behavioural science, psychology, psychological sciences]
+        - language: spanish, portuguese, italian, french
+          schools: [facultad, faculdade, facolta, faculte, escuela, escola, ecole, universidad, universidade, universita, universite]
+          # one name word may stand between the school and its preposition (Escola Paulista de
+          # Medicina, Escuela Superior de Medicina)
+          name_word_before_join: true
+          joins: [de, di, da, do, des, du, de la, della]
+          separators: [', ', ' y ', ' e ', ' et ', ' y de ', ' e de ', ' et de ', ' e di ']
+          medicine: [medicina, medecine, ciencias medicas, scienze mediche, sciences medicales]
+          medicine_before_separator: []
+          other_fields: [ciencias da saude, ciencias de la salud, ciencias de saude, scienze della salute, sciences de la sante, salud, saude, sante, chirurgia, cirugia, cirurgia, farmacia, pharmacie, odontologia, odontoiatria, enfermeria, enfermagem]
+          excluded_fields: [salud publica, saude publica, sante publique, sanita pubblica, psicologia, psychologie]
+    V23_registry_healthcare:
+      code: V23
+      v1_label: General_Clinical_Medicine
+      registry_types: [healthcare]       # ROR organization types (L3)
+      # false until L3's unit-institution table exists AND the script reads it; the script
+      # refuses true until then (it does not yet pass each unit's registry types)
+      applied: false
+    V23_otherwise: Other
+
+anchor:
+  # Proposed by the L7a component on 27 Nov 2026, before any v2.1 collapse was scored, from the
+  # plan (L7a: the blank-as-Other rule is retired) and the task's rules, and revised the same day
+  # after an adversarial review; Uday confirms them and this status is set to decided before the
+  # production run. Confirmed by Uday (first author) on 27 Nov 2026, "Accept all", answering
+  # the session's list: the 72 strings scorable now are the headline set, a failed May request
+  # counts as a miss, the text branches as written.
+  status: decided
+  validation_file: Reports/validation/AI_Diabetes_LLM_Classification_Validation_n100_labeled.xlsx
+  sheet: Validation
+  definitions_sheet: Domain definitions
+  columns:
+    item: "#"
+    string: "Affiliation (review this)"
+    expert: "Your domain (pick from dropdown)"
+    may_label: "AI domain (hidden)"
+    may_confidence: "AI confidence (hidden)"
+  n_items: 100
+  expected_expert_labels: 73
+  may_labels:
+    results: data/llm/results/affiliation_classifications.parquet
+    cache_dir: data/llm/cache           # each result row's response_path, re-rooted here
+    failed_status: failed               # a failed request recorded "Other" at confidence 0
+  v2_1_labels:
+    run: data/labels_v2/runs_v2_1/full/final_labels.parquet
+    protocol: config/protocol_v2_1.yaml
+    overrides: data/labels_v2/audit_v2_1/overrides.parquet
+    # the run and the overrides must be the ones the human audit drew from and wrote
+    audit_draw_manifest: outputs_v2/l6_audit/draw_manifest.json
+    audit_score: outputs_v2/l6_audit/score/results.json
+  # strings to units: the protocol's units.string_map (data/labels_v2/string_units.parquet) and
+  # units.table, read from v2_1_labels.protocol
+  # The rules as the script implements them: the script stops unless these values are exactly
+  # the ones it implements (a changed value here would otherwise be recorded but not applied).
+  rules:
+    expert_blank: not_scored
+    may_failed: miss
+    v2_1_unresolved: miss
+    string_to_units: exact_string_then_l2_rules
+    primary: single_unit_strings
+    secondary: all_units_must_match
+    multi_unit_shared_label: kept
+    v23_pending: registry_dependent_outcome
+    text_branches: per_unit
+    may_same_strings: same_strings
+  # The same rules in words, copied into results.json and the manifest.
+  rules_text:
+    expert_blank: the blank-as-Other rule is retired (plan L7a); a blank is not scored
+    may_failed: a failed May request is FAILED, its own category, never a match
+    v2_1_unresolved: a v2.1 UNRESOLVED code is never a match
+    string_to_units: >-
+      exact raw string in string_units; otherwise the L2 cleaning rules (units_v2.clean_string)
+      give the units, so a string with and without an e-mail suffix or trailing punctuation is
+      the same unit or units
+    primary: the scored strings with exactly one unit
+    secondary: >-
+      every scored string; a multi-unit string is correct only if all its units collapse to the
+      expert's v1 label; units collapsing to different labels are MIXED, a miss
+    multi_unit_shared_label: >-
+      a multi-unit string whose units all collapse to one label takes that label, a miss when it
+      is not the expert's; MIXED is kept for units that collapse to different labels. This
+      departs from the brief's wording ("else a miss, reported as mixed") to keep the label the
+      units share; no scored string is affected now (results.json counts them)
+    v23_pending: >-
+      a V23 unit that the medical-school branch does not decide waits on the registry branch (L3):
+      General_Clinical_Medicine if healthcare, else Other. A string is pending only when its match
+      depends on that outcome; a string that misses under every outcome is scored as a miss now,
+      with the label PENDING_REGISTRY while its label is still open. Pending strings are left out
+      of the headline (determinate) set and reported separately, with all-string bounds (pending
+      as a miss; pending as a match)
+    text_branches: >-
+      the dentistry and medical-school branches read the text of the unit the code was given
+      (Section 5's "the string names a medical school", with the unit as the labeled string)
+    may_same_strings: the May labels are scored on exactly the same strings in every set
+  bootstrap:
+    # as l7_validate.py, l7_final_score.py and l7_rater_agreement.py: percentile bootstrap of
+    # Cohen's kappa, 2,000 resamples, seed 20261126, from 10 strings; strings in item order. The
+    # paired difference in agreement (v2.1 minus May) is bootstrapped the same way.
+    resamples: 2000
+    seed: 20261126
+    min_n: 10
+  # What the submitted Supplementary Materials (v6.0, Method S2 and Table S9) reported from this
+  # file, for the reproduction check only (May labels as recorded, failed requests as "Other").
+  submitted:
+    blank_as_other_all_100: {agree: 84, n: 100, kappa: 0.81}
+    explicit_labels_73: {agree: 62, n: 73, kappa: 0.83}
+    model_labeled_72_blank_as_other: {agree: 65, n: 72, kappa: 0.89}
+    both_labeled_64: {agree: 62, n: 64, kappa: 0.96}
+  # Read with every result (copied into results.json).
+  notes:
+    not_held_out: >-
+      The 100 strings and their expert labels were read during codebook v2 development
+      (scripts/revision/t0_codebook_audit.py wrote gold100_v2_draft_mapping.csv from them), and
+      the crosswalk follows the plurality of the May labels for each type (Section 5). The anchor
+      is a historical comparison on strings seen during development, not a held-out test.
+    paired_difference: >-
+      The May and v2.1 labels are compared on the same strings with the paired difference in
+      agreement (bootstrap 95% interval) and the exact McNemar test on the discordant strings. A
+      difference is not claimed unless the interval excludes 0. The may_completed set conditions
+      on May's own success (its failures are not random; FINDINGS), so it does not separate
+      accuracy from coverage on its own.

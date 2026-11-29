@@ -1,0 +1,167 @@
+# Institution matching protocol for plan step L3 (units to ROR institutions).
+#
+# Written 27 Nov 2026, BEFORE any matching result: no ROR or OpenAlex request has been sent.
+# The plan (L3) asks for the branch, hospital and university rules to be written down before
+# matching; they are in `rules` below. Settled by Uday (first author) on 27 Nov 2026, before the
+# pilot draw: the five rules and the items first marked proposed here, with one change to rule 5
+# (no hand curation for now; see r5_unmatched). `scripts/revision/l3_ror.py`
+# refuses to draw the pilot or send a request until `status` reads `decided`, and refuses unless
+# this file and everything under scripts/revision, config and src is committed. The settings are
+# hashed at the pilot draw and at each match run; the hashes go in the manifests.
+#
+# Sources (read 27 Nov 2026; see docs/revision/RUNBOOK_ror.md):
+#   affiliation endpoint, fields, strategies: https://ror.readme.io/docs/api-affiliation
+#   rate limit:                               https://ror.readme.io/docs/rest-api
+#   client ID:                                https://ror.readme.io/docs/client-id
+#   single record by ID:                      https://ror.readme.io/docs/api-single
+#   record fields (schema 2.1):               https://ror.readme.io/docs/fields
+#   data dump:                                https://ror.readme.io/docs/data-dump,
+#                                             https://zenodo.org/records/6347574/latest
+
+status: decided
+written_on: 2026-11-27
+decided_by: >-
+  Uday (first author), 27 Nov 2026: "Please proceed with one change in Rule 5 - no hand
+  cleaning, because it is not scalable. Lets see after the first round how many remain, we will
+  decide then." This answered the main session's summary of the five rules, the pilot design
+  (400 random units, 100 common units, the units with a ROR ID in their text) and the download
+  of the v2.16 data dump.
+
+registry:
+  # decided (D2): ROR primary, OpenAlex a cross-check on a sample.
+  name: Research Organization Registry (ROR)
+  base_url: https://api.ror.org/v2
+  api_version: v2               # schema 2.1; v1 is retired
+  affiliation_path: /organizations          # GET {base_url}/organizations?affiliation=<text>
+  record_path: /organizations/{ror_id}      # GET {base_url}/organizations/<id>; also inactive
+  strategy: single_search       # decided (27 Nov 2026): sent as the bare flag "&single_search" so the strategy
+                                # is pinned even if ROR's default changes (default since 26 May
+                                # 2026); "multisearch" is the older alternative
+  client_id_env: ROR_CLIENT_ID  # read from the environment only, sent as the Client-Id header,
+                                # never printed, logged or archived; optional today
+  client_id_header: Client-Id
+  user_agent: ai-diabetology-revision-l3/1.0   # generic; no name or address
+
+release:
+  # The release the API serves is not exposed by the API (no version endpoint or header). The
+  # dump of the release current on 27 Nov 2026 is listed for archiving with the labels (plan L3);
+  # downloaded with Uday's permission on 27 Nov 2026 to dump_path, md5 checked (equal to the
+  # Zenodo record's) and made read-only. Each match manifest records the latest
+  # admin.last_modified.date among the records it received and counts records modified after
+  # the release date below, which shows whether the API moved to a newer release.
+  expected: v2.16
+  release_date: 2026-11-19
+  zenodo_record: https://zenodo.org/records/24378467
+  zenodo_doi: 10.5281/zenodo.24378467
+  zenodo_all_versions_doi: 10.5281/zenodo.6347574
+  dump_file: v2.16-2026-11-19-ror-data.zip   # 40.9 MB; md5 0769f596ca9e8ebf87224a1ad93a7722
+  dump_md5: 0769f596ca9e8ebf87224a1ad93a7722
+  dump_path: data/labels_v2/ror/dump/        # where it goes once downloaded
+
+acceptance:
+  # decided (ROR's own guidance: "use the chosen:true indicator", never the score).
+  accept: chosen_only           # the item ROR marks chosen is the match
+  not_chosen: unresolved        # items but none chosen: record the top candidate, accept nothing
+  no_items: no_candidates
+  more_than_one_chosen: error   # ROR says at most one item is chosen; anything else is an error
+  never_send_email: true        # a unit text holding an e-mail address is not sent (L2 removed
+                                # them; this is a guard)
+
+direct_match:
+  # decided (plan L2): a ROR ID found in a string goes to L3 as a direct match.
+  source: units.ror_ids_in_text  # one ID per unit in the current table (200 units)
+  rule: direct_wins              # the ID's record is the match; the affiliation result is kept
+                                 # beside it (affiliation_ror_id) for the agreement check
+  also_query_affiliation: true   # decided (27 Nov 2026): 200 extra requests, a known-answer check of ROR's
+                                 # matcher (approximate: the ID may name one of several
+                                 # organizations in the string)
+  id_not_found: fall_back_to_affiliation
+
+rate_limit:
+  # Documented: 2000 requests per 5 minutes (per IP; with a client ID once enforcement starts).
+  # Without a client ID ROR plans 50 per 5 minutes; "no rate limits are currently enforced based
+  # on the presence or absence of a client ID" and registration is paused (client-id page,
+  # read 27 Nov 2026). Both use 75% of the documented limit. If ROR starts enforcing the
+  # unidentified limit, the run stops on repeated 429s (stop_after_consecutive_failures) and
+  # without_client_id must drop to 40.
+  with_client_id: {requests: 1500, window_seconds: 300}
+  without_client_id: {requests: 1500, window_seconds: 300}
+
+retries:
+  max_attempts: 5               # per request, the first attempt included
+  retry_status: [429, 500, 502, 503, 504]
+  retry_network_errors: true    # connect and read timeouts, dropped connections
+  backoff_base_seconds: 2       # 2, 4, 8, 16 s ...
+  backoff_max_seconds: 120
+  honor_retry_after: true       # a Retry-After header wins, capped at retry_after_max_seconds
+  retry_after_max_seconds: 300
+  stop_after_consecutive_failures: 5   # units whose every attempt failed, in a row: stop the run
+
+timeouts:
+  connect_seconds: 10
+  read_seconds: 30
+
+archive:
+  # decided (plan L3): every request and response archived with the label tables.
+  dir: data/labels_v2/ror
+  file: archive_{set}.jsonl     # append-only, one JSON line per attempt: kind, key, url (no
+                                # client ID), sent_at, status_code, elapsed_s, attempt, error,
+                                # response headers (date, content-type, rate-limit headers),
+                                # response body. The pilot and the full run have separate archives;
+                                # the full run never reuses a pilot answer.
+  read_only_when_finished: true
+
+pilot:
+  # decided (plan L3): a pilot comes first, to measure the match rate and the curation task.
+  # decided (27 Nov 2026): the design. A plain random 500 holds about 2 of the 272 units on 5+ publications
+  # (272 / 61,610 x 500), too few for the plan's common-versus-rare audit, so 400 are drawn at
+  # random from every unit and 100 at random from the common units not already drawn, with
+  # inclusion probabilities kept. The frame estimates come from the random 400; the common 100
+  # are reported separately. Setting n_common to 0 and n_random to 500 gives a plain random 500.
+  n_random: 400
+  n_common: 100
+  common_min_pubs: 5            # "common" = the unit occurs on 5 or more publications (n_pubs)
+  include_direct: true          # decided (27 Nov 2026): also every unit with a ROR ID in its text, as the
+                                # known-answer check (outside the 500; reported on its own)
+  seed: 20261222                # unused elsewhere in config/, scripts/ and tests/ (checked by
+                                # tests/test_ror.py, which alone uses it, as a fixture)
+  audit:
+    n: 100                      # 25 in each of matched x unresolved x common x rare; a short
+    seed: 20261223              # cell is filled from the others; correctness check, not blind
+  # plan L3 Done-when: the full-run audit of 300 assignments (at least 95% correct, false merges
+  # and false splits apart) and the 100 most frequent institutions come after the full run.
+
+report:
+  periods_file: outputs_v2/analysis_v2_1/interim/a1_a2_counts/periods.csv
+  before_first_period: 1988-2015   # units first seen before the first count-balanced period
+  common_min_pubs: 5
+
+rules:
+  # decided by Uday, 27 Nov 2026, before matching (plan L3: written before matching, applied
+  # to every match and reported in the Methods); rule 5 changed at his decision. Each follows ROR's own record structure
+  # (relationships: parent, child, related, successor, predecessor; status: active, inactive,
+  # withdrawn).
+  r1_node: >-
+    decided: the matched ROR record is the institution, the node of the primary network. The
+    unit (department, division) stays beneath it as the second level with its domain label.
+  r2_hospitals: >-
+    decided: a hospital with its own ROR record is its own institution, also when it is a
+    university hospital or affiliated with a medical school. ROR "related" links are never
+    merged, so a hospital and its affiliated university stay two institutions.
+  r3_campuses_and_members: >-
+    decided: a campus, school or system member with its own ROR record that has a parent is its
+    own institution in the primary network, and is rolled up to its top-level parent in
+    sensitivity s03 (plan A11, main text). A record with more than one parent is not rolled up
+    (its top_parent_rule reads "several parents"); a cycle stops the walk.
+  r4_inactive_records: >-
+    decided: an inactive or withdrawn record is followed to its successor where ROR gives
+    exactly one; with several successors (a split) the record is kept and flagged. The
+    affiliation endpoint returns active records only, so in practice this touches the direct
+    ROR-ID matches (an ID written in a string may have been retired since).
+  r5_unmatched: >-
+    decided: a unit with no accepted match keeps its normalized name (the L2 unit_key) and a
+    flag. No hand curation for now (Uday, 27 Nov 2026: not scalable). After the first round of
+    matching, the number of unmatched units (and the publications they touch) is reported, and
+    Uday then decides what follows, for example the automatic second pass on sub-segments. This
+    departs from plan L3, which has every unmatched name with five or more mentions curated by
+    hand; it is recorded as a deviation.

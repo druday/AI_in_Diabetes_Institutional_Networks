@@ -1,0 +1,314 @@
+# Plan steps L3, L8 and L9 end with checks. Opus 5.5 reads every check item; Uday checks a
+# random 50 of each set on one phone page. This file holds the settings of that step: the
+# country draw, what the reader sees and how it answers, Uday's page, the import of his answers
+# and the scoring.
+#
+# Items marked "decided" quote or cite Uday's decision. Items marked "specified 28 Nov 2026,
+# before any check reading" fill in details the decision leaves open. They were written before
+# any check reading ran and before any verdict existed: the build's scratch dry runs read the
+# real items with a fake reader and fake page answers, and no model and no person gave a
+# verdict. The review of the build (28 Nov 2026, before any check reading) amended the masking,
+# the institution level rules, the similar names, the country rules and the scoring; those
+# amendments are specified too. The code
+# (src/ai_diabetology/checks_v2_1.py, PHRASES) refuses this file unless each block holds the
+# phrases the code implements; a test holds the same table as a literal, so neither side can
+# change alone. The L3 verdicts, strata and overall rule are decided in
+# config/institutions_l3b_v2_1.yaml local_resolution.validation; this file refers to them and
+# does not restate them.
+
+status: decided
+written_on: 2026-11-28
+
+decision:
+  status: decided
+  by: Uday (first author), 27 Nov 2026, 11:25 CST
+  record: >-
+    docs/revision/TASKS.md, log entry of 27 Nov 2026 (11:25 CST), item (5); config/
+    institutions_l3b_v2_1.yaml, block checks, and for L3 local_resolution.validation
+  words: >-
+    "Hand checks: Opus reads the 300 institution assignments, 200 country labels and 200 funder
+    labels; Uday checks a random 50 of each (deviation from the plan's hand checks; with 50,
+    the interval around the 95% L3 target is wide)." In Uday's own words (decided_by of
+    config/institutions_l3b_v2_1.yaml): "Please plan, random 50 human checks of AI outputs,
+    only Opus, best performance by AI".
+  deviation: >-
+    plan L3, L8 and L9 ask for hand checks of 300 institution assignments, 200 country labels
+    and 200 funder labels; Opus reads them all and Uday checks a random 50 of each set
+    (recorded as a deviation)
+  lean_path: >-
+    decided by Uday, 28 Nov 2026 (about 09:05 CST, "Yes, please take a lean path"), before any
+    check reading: Uday checks the 50 institution items only; his 50 country and 50 funder items
+    are dropped, and Opus still reads all 200 of each (a further deviation from the decision of
+    27 Nov 2026); the flagged country units are not read (the random 200 hold none of the 301
+    units with no country, an ambiguous label, a registry conflict or several sites, so the
+    country check says nothing about them)
+
+draws:
+  status: decided (config/institutions_l3b_v2_1.yaml, block checks)
+  institution: >-
+    local_resolution.validation: 300 items, 100 per route, seed 20261227, the 200 scratch-test
+    units left out; the human 50 drawn from them, 17, 17 and 16, seed 20261228; drawn once by
+    l3c_local.py validate-draw (outputs_v2/l3_local/validation_manifest.json)
+  country: checks.countries, n 200, seed 20261229, human_n 50, human_seed 20261230; drawn once
+    by this step (country_draw)
+  funder: >-
+    checks.funders, n 200, seed 20261231, human_n 50, human_seed 20261232; drawn once by
+    l9_funders.py (outputs_v2/l9_funders/check_items.jsonl and manifest.json)
+
+country_draw:
+  status: specified 28 Nov 2026, before any check reading
+  population: >-
+    simple random over all 61,610 units of data/labels_v2/countries_v2_1/unit_country_final.parquet,
+    every status included (resolved, ambiguous, none), as the label is per unit; no stratum and
+    no exclusion; the table is checked against outputs_v2/l8_countries/final/manifest.json
+  method: >-
+    the unit IDs sorted; numpy default_rng(20261229).choice of 200 of them without replacement,
+    the drawn units in unit ID order, then shuffled with the same generator for the item order
+    (items c001 to c200), as the L3 validation draw does; the human 50: default_rng(20261230)
+    .choice of 50 of the 200 sorted by unit ID, then shuffled (human items h01 to h50)
+  written_once: >-
+    data/labels_v2/checks_v2_1/countries/ (items_200.json, items_human_50.json, key.csv) and
+    outputs_v2/checks_v2_1/country_draw_manifest.json, read-only; the key (item, unit ID, human
+    item, status, country code) is for scoring only and is never shown to a reader
+
+reader:
+  status: >-
+    specified 28 Nov 2026, before any check reading; the model is decided
+    (checks.reader_model)
+  model: claude-opus-5-5
+  interface: claude_code_cli
+  billing: subscription
+  effort: high
+  tools: none
+  call: >-
+    the call of the L3 readings (local_institutions.reading_command): one headless claude -p
+    call per batch in a fresh session, --model claude-opus-5-5, --effort high, --tools "",
+    --json-schema, --max-budget-usd and the other flags of config/protocol_v2_1.yaml
+    labeling.cli; the sign-in and billing checks of l3c_local.py run before the calls, and a
+    sign-in that would bill an API key or a cloud provider is refused
+  batch_size: 25
+  concurrency: 4
+  seeds: {institution: 20261246, country: 20261247, funder: 20261248}
+  batches: >-
+    each set's items in its own seeded order (the labeling's make_batches order with the seed
+    above), dealt into ceil(n / 25) batches so that no two items of a batch share their first
+    30 characters (local_institutions.distinct_batches); items are numbered 1, 2, ... within a
+    batch, and the saved records carry the item
+  alignment: >-
+    each answer copies its item id and the first 40 characters of its item's text
+    (text_start): the unit text for institutions and countries, the first grant for funders;
+    a copy passes as in the L3 readings (local_institutions.start_matches: the start of the
+    item's text in the alignment form, at least 30 characters, the whole text when shorter); a
+    batch whose answers do not cover exactly its items, or in which any copy fails, fails the
+    output check
+  retries: >-
+    the labeling's rules (config/protocol_v2_1.yaml labeling.retry and infra_retry): a batch
+    that fails the output check is run again once; the run pauses when more than 1% of a set's
+    batches fail twice (with 8 to 12 batches a set, one batch failing twice pauses the set), on
+    a usage limit, or when the infra waits of 60, 120, 300, 600 and 900 seconds run out; run
+    again to resume; --retry-failed gives a failed batch two new attempts
+  model_check: >-
+    a call is accepted only when claude-opus-5-5 is among the models its usage records and it
+    made no web search or web fetch request, as in the L3 readings
+  archive: >-
+    every attempt's input, raw output and error stream under data/labels_v2/checks_v2_1/reader/
+    <set>/attempts/, the command once in call_spec.json, each call's models, time and usage in
+    log.jsonl; one run per set at a time (run.lock); resumable (done batches are kept)
+  masking: >-
+    every unit text sent to the model is masked as the L3 readings masked it
+    (local_institutions.mask_text: e-mail addresses, links, phone numbers, personal names and
+    initials), then for what that leaves (checks_v2_1.mask): an international phone number
+    with no "Tel" before it ("+(852) 3442 8868"), a name after "Corresponding author:",
+    "Correspondence to:" or "Contact:" unless it holds an organization term, and an initial
+    left before [name] (21 of the 61,610 units); the texts of items_300.json too (re-masking
+    changes 1 of the 300: a corresponding author's name); grant lines pass the same masking; a
+    message that still holds an e-mail address, such a phone number, such a name or such an
+    initial is never sent. A known limit, recorded before any reading: a phone number written
+    after the country name without a plus sign ("..., China, 86 18227387870"; about 64 units)
+    is not masked; the L3 readings sent the same public affiliation texts
+  written_once: >-
+    prepare writes each set's reader items and batches once; collect writes each set's
+    verdicts once (data/labels_v2/checks_v2_1/verdicts/<set>.parquet) after it has re-derived
+    every label file from its archived raw output, each with a manifest in outputs_v2/
+    checks_v2_1/
+
+institution:
+  status: >-
+    decided where local_resolution.validation decides (the 300 items, their fields, the
+    verdicts, the strata, the overall rule); the rest specified 28 Nov 2026, before any check
+    reading
+  items: >-
+    data/labels_v2/ror/local_v2_1/validation/items_300.json, checked against outputs_v2/
+    l3_local/validation_manifest.json: the unit text and the assigned institution's name,
+    country, city, types and parent names; never the route or the method
+  verdicts: local_resolution.validation.verdicts (correct, wrong_level, wrong_institution,
+    unsure), each with a short reason
+  verdict_meaning: >-
+    correct: the assigned institution is the organization the unit text names, at a level the
+    level rules allow, the right campus or branch included; wrong_level: the right organization
+    at a wrong level (a department, center, school or faculty where the rules give its host;
+    the university where the text names its hospital; a system, network or main record where
+    the text names a campus, branch or member of it); wrong_institution: another organization
+    (another university, hospital, campus or branch, a namesake elsewhere); unsure: the text
+    and what the reader knows for certain do not settle it. The level rules are the L3
+    readings' (prompt rules 1 to 6) and prompt rule 7, which joins them to the decided rules
+    r1 (the matched record is the institution) and r3 (a campus, school or system member with
+    its own ROR record that has a parent is its own institution) of config/
+    institutions_v2_1.yaml: a school, faculty, college, campus, center, institute or system
+    member that has its own registry record with a parent is its own institution; for a
+    school, faculty or college, its university is also correct (rule 4); for a center or
+    institute inside a university or hospital, its host is also correct (rule 3); for a
+    campus, a branch or a system member, its system or main record is not (rule 5): that is
+    wrong_level. Centers and institutes with their own record are read as members under r1 and
+    r3 (decided by Uday, 28 Nov 2026: "Correct"; the host is also correct). The prompt holds these rules word for word
+    (checks_v2_1.RULE_PHRASES)
+  false_merges: >-
+    every item shows up to 5 other units under the same institution ID (its ROR ID or local
+    ID), drawn at random with seed 20261245 from those units sorted by unit ID, masked as
+    above; the reader says whether every listed unit names the assigned institution
+    (merge_verdict: all_same, some_differ, none_listed, unsure; the numbers of the differing
+    units in merge_items). A false merge is a local key that covers different institutions
+    (local_resolution.validation.overall): local-route items with some_differ
+  false_splits: >-
+    every item shows up to 5 similar names in the assigned institution's country, among the
+    IDs that hold at least one unit in data/labels_v2/ror/unit_institution_all.parquet (so a
+    duplicate is one institution under two IDs in the data; decided with the lean path, 28 Nov 2026, the built option): active ROR records of the archived v2.16 dump and local IDs of data/labels_v2/
+    ror/local_registry_v2_1.parquet, its own ID left out, ranked by the best token-set Jaccard
+    of the normalized names (local_institutions.normalize) over every name of the assigned
+    record (its ror_display, label and alias names; the name shown for a local ID) and every
+    name of the listed record, each pair sharing at least one word that is not an organization
+    term, a generic word or a function word; shown by name and city only. The reader says
+    whether a listed name is the same institution (split_verdict: no_duplicate, duplicate,
+    none_listed, unsure; the letters in split_items). A false split is one institution under
+    two IDs: items with duplicate, by route, and each named duplicate by the kind of its pair
+    (local with ROR, local with local, ROR with ROR) from the context key, which records each
+    listed ID's kind and units
+  blind: >-
+    the two lists are shown for every item alike; they never say whether an ID is a ROR ID or
+    a local ID, and no ID, route, method, flag or lookup status is shown; the context key
+    (data/labels_v2/checks_v2_1/reader/institution/context_key.csv) records which units and IDs
+    were listed and is never shown. A known limit, recorded before any reading: the decided
+    fields and the lists partly reveal the kind of ID. A local ID has no registry parents and
+    its types are read from its name, so "types: (none)" appears on local-route items only;
+    most local IDs hold one unit, so an empty list of other units is more common on
+    local-route items; and the assigned city is more often in a local-route item's text. The
+    score report counts these by route (limits_of_the_l3_check)
+
+country:
+  status: specified 28 Nov 2026, before any check reading
+  items: >-
+    the 200 of country_draw: the unit text masked as reader.masking gives it and the assigned
+    label: the country's name and ISO code; "no country" when the status is none; "ambiguous"
+    with the countries the text leaves open when the status is ambiguous. Never the source,
+    the rule, the evidence, the registry country, the conflict flag or the multi-site flag
+  verdicts: [correct, wrong_country, should_be_none_or_ambiguous, unsure]
+  verdict_meaning: >-
+    correct: the label is the country of the reported site, as the rules give it; for an item
+    labeled no country or ambiguous, the text settles no single country (no country and
+    ambiguous count as one label, no single country); wrong_country: the right label is another
+    country, its ISO code in reader_label (for a no-country or ambiguous item, the text does
+    settle one country); should_be_none_or_ambiguous: the item names a country but the text
+    settles none (reader_label none or ambiguous); unsure. On a no-country or ambiguous item,
+    should_be_none_or_ambiguous counts as correct
+  rules: >-
+    the L8 rule as decided (l8_countries.py SETTINGS final_rule and usual_readings): the
+    country of the reported site, the last place the text names; the country of the
+    institution named where the text names no place; a territory named before its sovereign
+    ("Hong Kong, China") takes the territory's code (geography_v2.TERRITORY_OF); a name with
+    several readings takes the one the text settles, or an institution named settles, else its
+    usual reading where one is decided, else ambiguous. The prompt lists every decided usual
+    reading (geography_v2.AMBIGUOUS_NAMES, 31 names), checked by the code
+
+funder:
+  status: specified 28 Nov 2026, before any check reading
+  items: >-
+    the 200 of outputs_v2/l9_funders/check_items.jsonl (checked against its manifest): the
+    grants PubMed records for the publication, one per line as the rule reads them (wrapped
+    lines joined, exact copies once), and the assigned category. Never the matched agencies,
+    the rejected matches, the rule's decision, the award count or the category detail
+  verdicts: [correct, wrong_category, unsure]
+  categories: [US federal, non-US or international, no grant recorded in PubMed]
+  verdict_meaning: >-
+    correct: the category is the one the funder rule gives for these grants; wrong_category:
+    another category is right, named in reader_category; unsure. The rule: US federal when any
+    grant is from a US federal agency; non-US or international when the publication has grants
+    and none is US federal, US non-federal funders included (Uday, 27 Nov 2026, 13:19 CST:
+    "Accept all"); no grant recorded in PubMed when it has none
+
+human:
+  status: specified 28 Nov 2026, before any check reading; the 50 institution items are decided
+    (decision.lean_path)
+  page: >-
+    one page with the 50 institution items in the order of items_human_50.json (h01 to h50),
+    page items I01 to I50; the country and funder human orders (the country draw's, and
+    l9_funders.draw of the 200 PMIDs with human_seed 20261232) are kept in the prepare outputs
+    and not shown (decision.lean_path)
+  shows: >-
+    for each item what the reader sees, the same verdict choices as the reader for its section,
+    for Some differ and Duplicate the numbers or letters of the units or names (as the reader's
+    merge_items and split_items), and a short optional note; the same rules as the reader's
+    prompt for its section; never Opus's verdicts, routes, methods, flags or lookup status
+  store: >-
+    the page's own store: checks/rater_A holds the items, answers/A-<item> Uday's verdicts; the
+    page is built once (outputs_v2/checks_v2_1/page/), published as a new artifact with its own
+    store, and the items file written to checks/rater_A by the main session
+  time: about 1 hour in all (75 seconds an institution item)
+  import: >-
+    from the files ArtifactData saves with out_dir; it stops unless the stored items hash to
+    the page's items file and the draws, every answer is saved after the page was built, and
+    every item has a verdict (and, for an institution item with a list, a merge and a split
+    verdict, and for Some differ or Duplicate the units or names it picks, each one listed);
+    written once
+  use: >-
+    where Uday and Opus differ, Uday's verdict stands for that item, as in the L6 audit; every
+    estimate is given both ways: Opus alone, and Opus with Uday's verdicts on his 50
+
+scoring:
+  status: >-
+    specified 28 Nov 2026, before any check reading; the L3 overall rule is decided
+    (local_resolution.validation.overall)
+  correct_share: >-
+    per set, the items called correct over all items read, with the Wilson 95% interval;
+    unsure counts as not correct; the share among the items not called unsure is given beside it
+  institution: >-
+    per stratum (first_round, offline_ror, local) with Wilson 95% intervals, and overall
+    weighted by each route's share of units: each route's units over the units of the three
+    routes in data/labels_v2/ror/unit_institution_all.parquet; the direct_id and not
+    identifiable units lie outside the draw and are named apart; the weighted overall's 95%
+    interval is the Wilson interval at the effective sample size of Korn and Graubard,
+    p(1 - p) over the stratified variance, capped at the 300 items (the 300 when that variance
+    is 0)
+  false_merges: >-
+    local-route items with some_differ over local-route items with other units listed (the
+    local keys with more than one unit), with the Wilson 95% interval; beside it the same
+    count over all 100 local-route items (per local-route unit), and the share with unsure
+    merges counted as merges (the conservative bound); the same for each other route, reported
+    apart
+  false_splits: >-
+    items with duplicate over items with similar names listed, per route, with the Wilson 95%
+    interval, and the share with unsure counted as duplicate beside it; each named duplicate by
+    the kind of its pair (local with ROR, local with local, ROR with ROR; from the context key
+    and split_items), over the items that list a name of that kind; a duplicate whose other ID
+    holds no unit is reported apart (no split in the data); reported apart from correctness
+  human: >-
+    Opus against Uday on the 50 of each set: percent agreement with the Wilson 95% interval,
+    Cohen's kappa with its bootstrap 95% interval (2,000 resamples, seed 20261126, as the L6
+    audit), Gwet's AC1 with its bootstrap interval (the same resamples) beside it, the
+    confusion table of the verdicts and the items either side called other than correct;
+    kappa is named uninformative when one verdict makes up 90% or more of the two raters'
+    verdicts; for institutions also the merge and split verdicts, on the items whose list is
+    shown (none_listed left out, their n given)
+  limits: >-
+    the report names the limits of the L3 check with their counts by route
+    (limits_of_the_l3_check): items showing "types: (none)", items showing no parent, items
+    listing no other unit, items listing no similar name, and items whose text holds the
+    assigned city
+  gates: >-
+    L3: at least 95% correct (plan L3, proposed), on the point estimate of the weighted overall
+    with Uday's verdicts in place on his 50, unsure counted as not correct (decided by Uday, 28
+    Nov 2026: "With your 50"); Opus alone and the share with unsure left out are reported beside
+    it; a miss is named plainly in the report. L8 and L9: no
+    accuracy target is decided; the results are reported as they are
+  written_once: >-
+    outputs_v2/checks_v2_1/score/ (results.json, report.md and the tables; item IDs and
+    verdicts, no unit text), read-only; the import is refused once scoring has run

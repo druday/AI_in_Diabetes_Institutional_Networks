@@ -1,0 +1,23 @@
+{
+  "frozen_at": "2026-11-25T22:44:04+00:00",
+  "protocol_version": "2.0",
+  "hashes": {
+    "protocol_v2.yaml": "f2e7fd02454a51232e03daa56fbea953266200a9d20c3855d4ff0d4534b190fa",
+    "labeler_system_prompt": "c3895eee2cd0dcc7dbef2ae4258672d2806630a19335f00f1da88335d104a0e7",
+    "adjudicator_system_prompt": "c87ed02e9d2a5bd3b0a7598f56b5cd995eaf9e231fc44274a97c81b3395e5bcf",
+    "units_table": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+    "gold_unit_ids": "c74a7258f875f70bacdbbe32fa6d5417270d21138ad16997b02e37ec5b57298b"
+  },
+  "cli_version": "2.1.332 (Claude Code)",
+  "smoke_test": {
+    "pass1": {
+      "done": 1
+    },
+    "pass2": {
+      "done": 1
+    },
+    "adjudication": {
+      "done": 1
+    }
+  }
+}

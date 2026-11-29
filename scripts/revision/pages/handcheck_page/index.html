@@ -1,0 +1,327 @@
+<title>L2 Hand Checks</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one row at a time, a sticky progress bar on top, big yes/no targets at thumb height. */
+:root {
+  --bg: #f6f7f5;
+  --panel: #ffffff;
+  --ink: #1d2421;
+  --muted: #5d6963;
+  --line: #d9dfdb;
+  --accent: #0f6b5c;
+  --accent-soft: #e2f0ec;
+  --yes: #1c7a3e;
+  --yes-soft: #e3f3e8;
+  --no: #b3261e;
+  --no-soft: #fbe7e5;
+  --removed-bg: #fff1c7;
+  --removed-ink: #7a5300;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121614; --panel: #1b201e; --ink: #e5ebe8; --muted: #9aa8a1; --line: #2e3633;
+    --accent: #5cc3ac; --accent-soft: #1d3530; --yes: #6fd08f; --yes-soft: #1c3324;
+    --no: #ff8a80; --no-soft: #3a1f1d; --removed-bg: #4a3a10; --removed-ink: #ffd879;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121614; --panel: #1b201e; --ink: #e5ebe8; --muted: #9aa8a1; --line: #2e3633;
+  --accent: #5cc3ac; --accent-soft: #1d3530; --yes: #6fd08f; --yes-soft: #1c3324;
+  --no: #ff8a80; --no-soft: #3a1f1d; --removed-bg: #4a3a10; --removed-ink: #ffd879;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--panel); }
+.wrap { max-width: 720px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line); }
+header.bar .wrap { padding-block: 10px; display: grid; gap: 8px; }
+.titlerow { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+h1 { font-size: 17px; font-weight: 600; margin: 0; letter-spacing: 0.01em; }
+.count { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 13px; }
+.progress { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+.progress > i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .2s; }
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.tab { font: 500 13px var(--sans); border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 999px; padding: 6px 12px; cursor: pointer; font-variant-numeric: tabular-nums; }
+.tab[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--panel); }
+.tab:disabled { opacity: .45; cursor: not-allowed; }
+main .wrap { padding-block: 14px 120px; display: grid; gap: 12px; }
+details.help { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+details.help summary { cursor: pointer; font-weight: 600; font-size: 14px; }
+details.help p { margin: 8px 0 0; color: var(--muted); font-size: 14px; max-width: 65ch; }
+.meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+.meta b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip { font: 500 12px var(--mono); background: var(--accent-soft); color: var(--accent); padding: 2px 8px; border-radius: 4px; }
+.state { font: 600 12px var(--sans); padding: 2px 8px; border-radius: 4px; letter-spacing: .03em; text-transform: uppercase; }
+.state.yes { background: var(--yes-soft); color: var(--yes); }
+.state.no { background: var(--no-soft); color: var(--no); }
+.state.open { background: var(--line); color: var(--muted); }
+.block { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; min-width: 0; }
+.label { font: 600 11px var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 6px; }
+.text { font: 14px/1.6 var(--mono); overflow-wrap: anywhere; }
+.text mark { background: var(--removed-bg); color: var(--removed-ink); text-decoration: line-through; border-radius: 2px; padding: 0 1px; }
+.parts { display: grid; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.parts li { font: 14px/1.6 var(--mono); overflow-wrap: anywhere; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--line); color: var(--muted); }
+.parts li.current { border: 2px solid var(--accent); color: var(--ink); background: var(--accent-soft); }
+.parts li .pn { font: 600 11px var(--sans); display: block; letter-spacing: .06em; text-transform: uppercase; margin-bottom: 2px; }
+.legend { font-size: 12px; color: var(--muted); margin-top: 8px; }
+.legend mark { background: var(--removed-bg); color: var(--removed-ink); text-decoration: line-through; padding: 0 3px; border-radius: 2px; font-family: var(--mono); }
+textarea { width: 100%; min-height: 64px; font: 14px/1.5 var(--sans); color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; resize: vertical; }
+textarea:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.dock { position: fixed; left: 0; right: 0; bottom: 0; background: var(--panel); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom, 0px); z-index: 5; }
+.dock .wrap { padding-block: 10px; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.dock .nav { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1.4fr 1fr; gap: 8px; }
+.btn { font: 600 16px var(--sans); border-radius: 10px; padding: 13px 10px; border: 2px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.btn.yes { border-color: var(--yes); color: var(--yes); }
+.btn.no { border-color: var(--no); color: var(--no); }
+.btn.yes.on { background: var(--yes); color: var(--panel); }
+.btn.no.on { background: var(--no); color: var(--panel); }
+.btn.small { font-size: 14px; padding: 9px 8px; font-weight: 500; }
+.btn:disabled { opacity: .4; cursor: default; }
+.status { font-size: 12px; color: var(--muted); min-height: 18px; }
+.status.err { color: var(--no); }
+.empty { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px; color: var(--muted); }
+.done { background: var(--yes-soft); color: var(--yes); border-radius: 10px; padding: 14px; font-weight: 500; }
+@media (prefers-reduced-motion: reduce) { .progress > i { transition: none; } }
+</style>
+
+<header class="bar">
+  <div class="wrap">
+    <div class="titlerow">
+      <h1>L2 hand checks</h1>
+      <span class="count" id="count">Loading…</span>
+    </div>
+    <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" id="tab-mappings" data-sheet="mappings" aria-selected="true">Cleaned · 200</button>
+      <button class="tab" role="tab" id="tab-splits" data-sheet="splits" aria-selected="false">Splits · 100</button>
+      <button class="tab" role="tab" id="tab-recheck" data-sheet="recheck" aria-selected="false" disabled>Re-check · 3</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap" id="main">
+    <details class="help" id="help">
+      <summary>What to check</summary>
+      <p id="help-text"></p>
+    </details>
+    <div class="empty" id="loading">Loading the 444 rows and your saved answers…</div>
+    <div id="card" hidden>
+      <div class="meta">
+        <span><b id="pos"></b> <span id="partpos"></span></span>
+        <span class="state open" id="state">Not answered</span>
+      </div>
+      <div class="chips" id="rules"></div>
+      <div class="block">
+        <div class="label">Raw string from PubMed</div>
+        <div class="text" id="raw"></div>
+        <div class="legend"><mark>struck</mark> = removed by the cleaning</div>
+      </div>
+      <div class="block">
+        <div class="label" id="unit-label">Unit to check</div>
+        <ul class="parts" id="parts"></ul>
+      </div>
+      <div class="block">
+        <label class="label" for="note">Note (what is wrong, if anything)</label>
+        <textarea id="note" placeholder="e.g. department cut off from its hospital"></textarea>
+        <div class="status" id="status"></div>
+      </div>
+    </div>
+    <div class="done" id="alldone" hidden></div>
+  </div>
+</main>
+
+<div class="dock">
+  <div class="wrap">
+    <button class="btn yes" id="yes" disabled>Yes, OK</button>
+    <button class="btn no" id="no" disabled>No, wrong</button>
+    <div class="nav">
+      <button class="btn small" id="prev" disabled>‹ Back</button>
+      <button class="btn small" id="next-open" disabled>Next unanswered</button>
+      <button class="btn small" id="next" disabled>Next ›</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const HELP = {
+  mappings: "Each row is one cleaned unit. Compare the raw string with the unit. Yes if the unit keeps all of the affiliation (department, institution, city, country and so on) and the only things removed are e-mail addresses, the words that introduce them (such as “Electronic address:”), footnote markers, identifier tags (GRID, ISNI, Ringgold, ROR) and HTML codes. No if anything else was removed or changed, if one of those was left in, or if the row holds the wrong part of the string. A string split into parts has one row per part; the highlighted part is the one to judge.",
+  splits: "Each row is one part of a string that was split into several affiliations. Yes if the highlighted part is one complete affiliation and the split is in the right place. No if it is only a piece of an affiliation (for example a department cut off from its hospital), if it still holds two affiliations, or if text was lost at the split.",
+  recheck: "These three strings changed after a rule fix made today, once you had seen them in the Cleaned list: they are now split. Judge each new part as in the Cleaned list."
+};
+const els = id => document.getElementById(id);
+let DATA = null, answers = {}, sheet = "mappings", idx = { mappings: 0, splits: 0, recheck: 0 };
+let db = null, writable = true, loadedAnswers = false;
+const queues = {};
+
+function norm(w) { return w.toLowerCase().replace(/[^\p{L}\p{N}@]/gu, ""); }
+function words(s) { return s.split(/(\s+)/); }
+
+// Words of the raw string not found, in order, in the units: marked as removed.
+function markRemoved(raw, parts) {
+  const rt = words(raw), keep = new Array(rt.length).fill(false);
+  const ut = parts.join(" ").split(/\s+/).map(norm).filter(Boolean);
+  const rIdx = rt.map((w, i) => [norm(w), i]).filter(([w]) => w);
+  const n = rIdx.length, m = ut.length;
+  const L = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--)
+    L[i][j] = rIdx[i][0] === ut[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  let i = 0, j = 0;
+  while (i < n && j < m) {
+    if (rIdx[i][0] === ut[j]) { keep[rIdx[i][1]] = true; i++; j++; }
+    else if (L[i + 1][j] >= L[i][j + 1]) i++; else j++;
+  }
+  const frag = document.createDocumentFragment();
+  rt.forEach((w, k) => {
+    if (/^\s+$/.test(w) || !norm(w) || keep[k]) frag.append(document.createTextNode(w));
+    else { const mk = document.createElement("mark"); mk.textContent = w; frag.append(mk); }
+  });
+  return frag;
+}
+
+function rows() { return DATA ? DATA[sheet] : []; }
+function mainTotal() { return DATA.mappings.length + DATA.splits.length; }
+function answeredIn(list) { return list.filter(r => answers[r.k] && answers[r.k].ok).length; }
+
+function render() {
+  if (!DATA) return;
+  const done = answeredIn(DATA.mappings) + answeredIn(DATA.splits);
+  const total = mainTotal();
+  const rc = answeredIn(DATA.recheck);
+  els("count").textContent = `${done} of ${total} answered` + (done === total ? ` · re-check ${rc} of ${DATA.recheck.length}` : "");
+  els("bar").style.width = (100 * done / total) + "%";
+  els("tab-mappings").textContent = `Cleaned · ${answeredIn(DATA.mappings)}/${DATA.mappings.length}`;
+  els("tab-splits").textContent = `Splits · ${answeredIn(DATA.splits)}/${DATA.splits.length}`;
+  const unlocked = done === total;
+  els("tab-recheck").disabled = !unlocked;
+  els("tab-recheck").textContent = unlocked ? `Re-check · ${rc}/${DATA.recheck.length}` : "Re-check · after all 444";
+  document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-selected", String(t.dataset.sheet === sheet)));
+  els("help-text").textContent = HELP[sheet];
+
+  const list = rows(), r = list[idx[sheet]];
+  els("loading").hidden = true;
+  els("card").hidden = !r;
+  if (!r) return;
+  const nStrings = sheet === "mappings" ? 200 : sheet === "splits" ? 100 : 3;
+  els("pos").textContent = `String ${r.n} of ${nStrings}`;
+  els("partpos").textContent = r.parts.length > 1 ? `· part ${r.part + 1} of ${r.parts.length}` : "";
+  const a = answers[r.k];
+  const st = els("state");
+  st.className = "state " + (a && a.ok ? a.ok : "open");
+  st.textContent = a && a.ok === "yes" ? "Answered: yes" : a && a.ok === "no" ? "Answered: no" : "Not answered";
+  const chips = els("rules"); chips.replaceChildren();
+  (r.rules || "").split("|").filter(Boolean).forEach(x => { const c = document.createElement("span"); c.className = "chip"; c.textContent = x; chips.append(c); });
+  els("raw").replaceChildren(markRemoved(r.raw, r.parts));
+  els("unit-label").textContent = r.parts.length > 1 ? "Units (judge the highlighted one)" : "Unit to check";
+  const ul = els("parts"); ul.replaceChildren();
+  r.parts.forEach((p, i) => {
+    const li = document.createElement("li");
+    if (i === r.part) li.className = "current";
+    if (r.parts.length > 1) { const pn = document.createElement("span"); pn.className = "pn"; pn.textContent = `Part ${i + 1}` + (i === r.part ? " · this row" : ""); li.append(pn); }
+    li.append(document.createTextNode(p));
+    ul.append(li);
+  });
+  const note = els("note");
+  if (document.activeElement !== note) note.value = (a && a.note) || "";
+  els("yes").classList.toggle("on", !!(a && a.ok === "yes"));
+  els("no").classList.toggle("on", !!(a && a.ok === "no"));
+  const can = !!db && writable && loadedAnswers;
+  ["yes", "no"].forEach(b => els(b).disabled = !can);
+  note.disabled = !can;
+  els("prev").disabled = idx[sheet] === 0;
+  els("next").disabled = idx[sheet] >= list.length - 1;
+  els("next-open").disabled = !list.some(x => !(answers[x.k] && answers[x.k].ok));
+  const allMain = done === total;
+  const ad = els("alldone");
+  ad.hidden = !(allMain && rc === DATA.recheck.length);
+  ad.textContent = "All 444 rows and the re-check are answered. Tell Claude you're done; your answers are saved here.";
+}
+
+function setStatus(text, err) { const s = els("status"); s.textContent = text; s.className = "status" + (err ? " err" : ""); }
+
+function save(r, patch) {
+  const prev = answers[r.k] || {};
+  const body = { sheet: r.sheet, string_id: r.sid, part_index: r.part, ok: prev.ok || "", note: prev.note || "", ...patch, at: new Date().toISOString() };
+  answers[r.k] = body;
+  render();
+  setStatus("Saving…");
+  queues[r.k] = (queues[r.k] || Promise.resolve()).then(() => db.doc("answers/" + r.k).set(body))
+    .then(() => setStatus("Saved"))
+    .catch(e => {
+      if (e && e.code === "invalid_argument") { writable = false; setStatus("This view can't save answers. Open the page as its owner.", true); }
+      else if (e && e.code === "quota_exceeded") setStatus("The page's store is full; tell Claude.", true);
+      else setStatus("Not saved: the connection dropped. Tap your answer again.", true);
+      render();
+    });
+}
+
+function current() { return rows()[idx[sheet]]; }
+function go(i) { flushNote(); idx[sheet] = Math.max(0, Math.min(rows().length - 1, i)); setStatus(""); render(); window.scrollTo({ top: 0 }); }
+function nextOpen() {
+  const list = rows(), start = idx[sheet];
+  for (let s = 1; s <= list.length; s++) { const i = (start + s) % list.length; if (!(answers[list[i].k] && answers[list[i].k].ok)) return go(i); }
+}
+let noteTimer = null;
+function flushNote() {
+  clearTimeout(noteTimer);
+  const r = current(); if (!r || !db) return;
+  const v = els("note").value.trim(), a = answers[r.k] || {};
+  if (v !== (a.note || "")) save(r, { note: v });
+}
+
+els("yes").onclick = () => { const r = current(); save(r, { ok: "yes", note: els("note").value.trim() }); setTimeout(nextOpenAfterAnswer, 250); };
+els("no").onclick = () => { const r = current(); save(r, { ok: "no", note: els("note").value.trim() }); if (!els("note").value.trim()) { setStatus("Saved as no. Add a note on what is wrong, then tap Next."); els("note").focus(); } };
+function nextOpenAfterAnswer() { if (idx[sheet] < rows().length - 1) go(idx[sheet] + 1); }
+els("prev").onclick = () => go(idx[sheet] - 1);
+els("next").onclick = () => go(idx[sheet] + 1);
+els("next-open").onclick = nextOpen;
+els("note").addEventListener("input", () => { clearTimeout(noteTimer); noteTimer = setTimeout(flushNote, 900); });
+els("note").addEventListener("blur", flushNote);
+document.querySelectorAll(".tab").forEach(t => t.onclick = () => { if (t.disabled) return; flushNote(); sheet = t.dataset.sheet; setStatus(""); render(); });
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "TEXTAREA") return;
+  if (e.key === "y" && !els("yes").disabled) els("yes").click();
+  else if (e.key === "n" && !els("no").disabled) els("no").click();
+  else if (e.key === "ArrowRight") go(idx[sheet] + 1);
+  else if (e.key === "ArrowLeft") go(idx[sheet] - 1);
+});
+
+function firstOpen(list) { const i = list.findIndex(r => !(answers[r.k] && answers[r.k].ok)); return i < 0 ? 0 : i; }
+
+async function start() {
+  try {
+    const res = await fetch("rows.json");
+    DATA = await res.json();
+  } catch (e) {
+    els("loading").textContent = "The rows didn't load. Reload the page.";
+    return;
+  }
+  render();
+  const capable = window.claude && typeof window.claude.use === "function" ? await window.claude.use("db") : null;
+  if (!capable) {
+    els("loading").hidden = true;
+    setStatus("Answers can't be saved in this view. Open the page in Claude, signed in as its owner.", true);
+    render();
+    return;
+  }
+  db = capable;
+  const timer = setTimeout(() => setStatus("Your saved answers haven't loaded yet; the connection may be slow.", true), 10000);
+  let first = true;
+  db.collection("answers").onSnapshot(snap => {
+    snap.docs.forEach(d => { const v = d.data(); if (v) answers[d.id] = v; });
+    if (!snap.metadata.fromCache) { clearTimeout(timer); }
+    loadedAnswers = true;
+    if (first) { first = false; idx.mappings = firstOpen(DATA.mappings); idx.splits = firstOpen(DATA.splits); idx.recheck = firstOpen(DATA.recheck);
+      if (answeredIn(DATA.mappings) === DATA.mappings.length && answeredIn(DATA.splits) < DATA.splits.length) sheet = "splits"; }
+    render();
+  }, e => { clearTimeout(timer); setStatus("Answers stopped syncing. Reload the page to continue.", true); });
+}
+start();
+</script>
