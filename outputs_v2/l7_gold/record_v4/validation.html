@@ -1,0 +1,159 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Gold Record: Validation</title><style>
+:root {
+  --bg: #f6f7f9; --panel: #ffffff; --ink: #1a1e27; --muted: #5a6172; --line: #dcdfe6;
+  --accent: #2f4a8a; --accent-soft: #e4e9f5; --flag: #8a5a00; --flag-soft: #fbf0d6;
+  --good: #1c7a3e; --good-soft: #e3f3e8;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121419; --panel: #1b1e25; --ink: #e6e8ee; --muted: #9aa0b0; --line: #2e323c;
+    --accent: #93abe6; --accent-soft: #232b41; --flag: #ffd27a; --flag-soft: #3b2f15;
+    --good: #6fd08f; --good-soft: #1c3324; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121419; --panel: #1b1e25; --ink: #e6e8ee; --muted: #9aa0b0; --line: #2e323c;
+  --accent: #93abe6; --accent-soft: #232b41; --flag: #ffd27a; --flag-soft: #3b2f15;
+  --good: #6fd08f; --good-soft: #1c3324; color-scheme: dark;
+}
+[hidden] { display: none !important; }
+* { box-sizing: border-box; }
+html { scroll-padding-top: 64px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 var(--sans); }
+.wrap { max-width: 1100px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.top { background: var(--panel); border-bottom: 1px solid var(--line); }
+header.top .wrap { padding-block: 22px 16px; display: grid; gap: 6px; }
+h1 { font-size: 26px; line-height: 1.2; margin: 0; letter-spacing: .005em; text-wrap: balance; }
+.sub { color: var(--muted); font-size: 14px; }
+nav.sections { position: sticky; top: 0; z-index: 3; background: var(--panel); border-bottom: 1px solid var(--line); }
+nav.sections .wrap { padding-block: 8px; display: flex; gap: 6px; flex-wrap: wrap; }
+nav.sections a { font: 500 13px var(--sans); color: var(--ink); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; background: var(--bg); }
+nav.sections a:hover, nav.sections a:focus-visible { border-color: var(--accent); color: var(--accent); }
+main .wrap { padding-block: 20px 60px; display: grid; gap: 28px; }
+section.part { display: grid; gap: 14px; min-width: 0; }
+section.part + section.part { border-top: 2px solid var(--line); padding-top: 24px; }
+h2 { font-size: 21px; margin: 0; text-wrap: balance; }
+h3 { font-size: 16px; margin: 6px 0 0; }
+p, li { max-width: 80ch; margin: 0; }
+ul.plain { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.rules { display: grid; gap: 8px; }
+.rules ul { margin: 0; padding-left: 22px; display: grid; gap: 4px; }
+.kicker { font: 600 11px var(--sans); text-transform: uppercase; letter-spacing: .09em; color: var(--muted); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: grid; gap: 2px; align-content: start; min-width: 0; }
+.card .big { font-size: 24px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.card .small { font-size: 13px; color: var(--muted); }
+.note { background: var(--flag-soft); border-left: 3px solid var(--flag); border-radius: 6px; padding: 10px 12px; max-width: 90ch; }
+.tablewrap { overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+th, td { text-align: left; vertical-align: top; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+th { font: 600 11px var(--sans); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); white-space: nowrap; background: var(--panel); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.txt { min-width: 22ch; max-width: 60ch; overflow-wrap: anywhere; }
+.code { font: 600 12.5px var(--mono); color: var(--accent); white-space: nowrap; }
+.dom { display: block; font-size: 12px; color: var(--muted); }
+.tag { display: inline-block; font: 600 11px var(--sans); padding: 1px 6px; border-radius: 4px; background: var(--flag-soft); color: var(--flag); white-space: nowrap; }
+tr.diff td { background: var(--flag-soft); }
+.filter { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+.filter input { font: 15px var(--sans); padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); width: min(360px, 100%); }
+a { color: var(--accent); }
+a:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+footer { color: var(--muted); font-size: 13px; }
+code { font: 12.5px var(--mono); overflow-wrap: anywhere; }
+@media print { nav.sections, .filter { display: none; } }
+
+ol.toc { margin: 0; padding-left: 22px; columns: 2 220px; column-gap: 28px; }
+ol.toc li { margin: 0 0 4px; break-inside: avoid; }
+@media (max-width: 720px) {
+  nav.sections .wrap { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+  nav.sections a { flex: none; }
+}
+</style></head><body><header class="top"><div class="wrap"><span class="kicker">Supplementary record · labeling, validation and analysis protocol of the revision</span><h1>Gold Record: Validation</h1><span class="sub">Version 4 · 28 November 2026 · labels built; checks scored; institution-level analysis run, not shown</span></div></header><nav class="sections" aria-label="Sections"><div class="wrap"><a href="summary.html#summary">Summary</a><a href="inputs.html#cohort">Cohort</a><a href="inputs.html#units">Units</a><a href="cleaning.html#cleaning">Cleaning</a><a href="gold_standard_record.html#overview">Gold standard</a><a href="rater_A.html#rater-a">Rater A</a><a href="rater_B.html#rater-b">Rater B</a><a href="settlement.html#settlement">Settlement</a><a href="revision.html#revision">Codebook revision</a><a href="#practice">Practice rounds</a><a href="#validation">Final validation</a><a href="#labeling">AI labeling</a><a href="domain_labels.html#domain">Whole-frame labels</a><a href="institutions.html#institutions">Institutions</a><a href="countries_funders.html#countries">Countries</a><a href="countries_funders.html#funders">Funders</a><a href="checks_analysis.html#checks">Checks</a><a href="checks_analysis.html#analysis">Analysis protocol</a><a href="settlement.html#codebook">Codebook 2.0</a><a href="revision.html#codebook21">Codebook 2.1</a><a href="gold_standard_record.html#files">Files</a></div></nav><main><div class="wrap">
+<section class="part" id="practice">
+  <h2>Practice rounds (rater A, version 2.1)</h2>
+  <p>Rater A applied the frozen version 2.1 rules in two rounds of 100 units each, drawn at random
+  without replacement from a separate random sample of 1,000 units (drawn 26 Nov 2026, 17:04 CST
+  from the 60,850 units outside the gold, pilot and smoke-test units). The AI labeled
+  the 1,000 units under version 2.1. Round 1 was planned as the final test of version 2.1, with the
+  gate at least 90 of 100; it gave 67 of 100. Rater A then decided on a second round
+  with the same gate (26 Nov 2026, 23:52 CST). After labeling it, and before it was
+  scored, rater A made both rounds practice and added the final validation set
+  (27 Nov 2026, 00:39 CST).</p>
+  <p>Rater A saw no AI label of a round's units before labeling them. Between the rounds, rater A
+  saw round 1's 33 disagreements with the AI's codes, the written rules behind
+  them, and a blind AI reading of them against the codebook (no unit of round 2). Units shown earlier
+  beside a May 2026 AI label, excluded later from the final validation set, were not excluded here:
+  4 in round 1 and 1 in round 2. Flags: round 1: 4 units flagged unresolved by rater A and scored with the code given (3 of them disagreed); round 2: none. Last saves of the labels: round 1, 26 Nov 2026, 20:22 CST to 26 Nov 2026, 23:30 CST; round 2, 27 Nov 2026, 00:08 CST to 27 Nov 2026, 00:34 CST.</p>
+  <div class="tablewrap"><table id="t-practice"><thead><tr><th scope="col">Comparison</th><th scope="col" class=num>n</th><th scope="col" class=num>Agree</th><th scope="col" class=num>%</th><th scope="col" class=num>95% CI</th><th scope="col" class=num>Kappa</th><th scope="col" class=num>Kappa 95% CI</th></tr></thead><tbody><tr><td class=txt>Round 1: AI vs rater A</td><td class=num>100</td><td class=num>67</td><td class=num>67.0%</td><td class=num>57.3–75.4</td><td class=num>0.65</td><td class=num>0.55–0.74</td></tr><tr><td class=txt>Round 1: first Sonnet pass alone vs rater A</td><td class=num>100</td><td class=num>71</td><td class=num>71.0%</td><td class=num>61.5–79.0</td><td class=num>0.69</td><td class=num>0.59–0.78</td></tr><tr><td class=txt>Round 1: second Sonnet pass alone vs rater A</td><td class=num>100</td><td class=num>70</td><td class=num>70.0%</td><td class=num>60.4–78.1</td><td class=num>0.68</td><td class=num>0.58–0.77</td></tr><tr><td class=txt>Round 2: AI vs rater A</td><td class=num>100</td><td class=num>93</td><td class=num>93.0%</td><td class=num>86.3–96.6</td><td class=num>0.92</td><td class=num>0.87–0.98</td></tr><tr><td class=txt>Round 2: first Sonnet pass alone vs rater A</td><td class=num>100</td><td class=num>87</td><td class=num>87.0%</td><td class=num>79.0–92.2</td><td class=num>0.86</td><td class=num>0.78–0.92</td></tr><tr><td class=txt>Round 2: second Sonnet pass alone vs rater A</td><td class=num>100</td><td class=num>86</td><td class=num>86.0%</td><td class=num>77.9–91.5</td><td class=num>0.85</td><td class=num>0.77–0.91</td></tr></tbody></table></div>
+</section>
+<section class="part" id="validation">
+  <h2>Final validation (version 2.1)</h2>
+  <p>The final validation set was drawn like the gold set (27 Nov 2026, 00:52 CST) from the
+  58,586 units used nowhere before: the 61,610 units of the unit table less
+  3,024, namely the 254 gold, 500 pilot and 6 smoke-test
+  units, the 1,000 units of the practice sample, and 1,264 more units shown
+  earlier beside an AI label (1,304 such units in all). It holds 100
+  units drawn at random and 154 more drawn to bring each keyword-tally domain to about 10
+  expected units; the strata came from the keyword tally, never from an AI label, and inclusion
+  probabilities are kept for design-weighted estimates. The AI labeled the set under the frozen
+  version 2.1. Rater A labeled all 254 units in one random order, with no stratum and no AI
+  label shown (last saves 27 Nov 2026, 00:58 CST to
+  27 Nov 2026, 01:41 CST). The gate, fixed before the draw: at least 90
+  exact matches among the 100 random units, with κ reported against 0.85. Result:
+  <b>met</b>.</p>
+  <div class="tablewrap"><table id="t-final"><thead><tr><th scope="col">Comparison</th><th scope="col" class=num>n</th><th scope="col" class=num>Agree</th><th scope="col" class=num>%</th><th scope="col" class=num>95% CI</th><th scope="col" class=num>Kappa</th><th scope="col" class=num>Kappa 95% CI</th></tr></thead><tbody><tr><td class=txt>Random units (the gate)<span class="dom">at least 90 of 100</span></td><td class=num>100</td><td class=num>94</td><td class=num>94.0%</td><td class=num>87.5–97.2</td><td class=num>0.94</td><td class=num>0.88–0.98</td></tr><tr><td class=txt>Enriched units</td><td class=num>154</td><td class=num>143</td><td class=num>92.9%</td><td class=num>87.7–96.0</td><td class=num>0.92</td><td class=num>0.88–0.97</td></tr><tr><td class=txt>All units</td><td class=num>254</td><td class=num>237</td><td class=num>93.3%</td><td class=num>89.5–95.8</td><td class=num>0.93</td><td class=num>0.90–0.96</td></tr><tr><td class=txt>Random units: first Sonnet pass alone</td><td class=num>100</td><td class=num>92</td><td class=num>92.0%</td><td class=num>85.0–95.9</td><td class=num>0.91</td><td class=num>0.85–0.97</td></tr><tr><td class=txt>Random units: second Sonnet pass alone</td><td class=num>100</td><td class=num>86</td><td class=num>86.0%</td><td class=num>77.9–91.5</td><td class=num>0.85</td><td class=num>0.77–0.91</td></tr></tbody></table></div>
+  <p>By how the AI's label was reached (all units, correct of n): adjudicated: 41 of 49; agreed: 196 of 205. By the AI's final
+  confidence: 0.0–0.6: 12 of 19; 0.6–0.8: 38 of 42; 0.8–0.9: 54 of 57; 0.9–1.0: 133 of 136. Disagreements, random units: V03 → V18 (1), V08 → V12 (1), V13 → V08 (1), V21 → V01 (1), V22 → V18 (1), V22 → V20 (1); enriched units:
+  V08 → V12 (2), V19 → V21 (2), V03 → V23 (1), V07 → V02 (1), V08 → V18 (1), V08 → V23 (1), V09 → V10 (1), V18 → V17 (1), V19 → V10 (1) (rater A → AI).</p>
+  <h3>Agreement by code (all 254 units)</h3>
+  <p>Recall is the share of rater A's units in a code that the AI gave the same code (Wilson 95%
+  interval); precision is the share of the AI's units in a code that rater A gave that code. The
+  unweighted figures pool the random and enriched units; the design-weighted ones weight each unit by
+  the inverse of its inclusion probability, as estimates for the whole frame. No code fell below the
+  descriptive recall floor of 0.70 in unweighted recall. Design-weighted (by inclusion probability), V03 (0.55; 2 random units), V22 (0.61; 3 random units) fall below it; these weighted figures rest on very few random units.</p>
+  <div class="tablewrap"><table id="t-final-code"><thead><tr><th scope="col">Code</th><th scope="col" class=num>Rater A, random</th><th scope="col" class=num>Rater A, enriched</th><th scope="col" class=num>AI agreed</th><th scope="col" class=num>Rater A, all</th><th scope="col" class=num>Recall</th><th scope="col" class=num>Recall 95% CI</th><th scope="col" class=num>Precision</th><th scope="col" class=num>Recall, weighted</th><th scope="col" class=num>Precision, weighted</th></tr></thead><tbody><tr><td><span class="code">V01</span><span class="dom">Computing, AI &amp; Engineering</span></td><td class=num>9</td><td class=num>3</td><td class=num>12</td><td class=num>12</td><td class=num>1.00</td><td class=num>0.76–1.00</td><td class=num>0.92</td><td class=num>1.00</td><td class=num>0.98</td></tr><tr><td><span class="code">V02</span><span class="dom">Biomedical &amp; Health Informatics</span></td><td class=num>9</td><td class=num>7</td><td class=num>16</td><td class=num>16</td><td class=num>1.00</td><td class=num>0.81–1.00</td><td class=num>0.94</td><td class=num>1.00</td><td class=num>0.98</td></tr><tr><td><span class="code">V03</span><span class="dom">Statistics &amp; Biostatistics</span></td><td class=num>2</td><td class=num>9</td><td class=num>9</td><td class=num>11</td><td class=num>0.82</td><td class=num>0.52–0.95</td><td class=num>1.00</td><td class=num>0.55</td><td class=num>1.00</td></tr><tr><td><span class="code">V04</span><span class="dom">Endocrinology, Diabetes &amp; Metabolism</span></td><td class=num>4</td><td class=num>5</td><td class=num>9</td><td class=num>9</td><td class=num>1.00</td><td class=num>0.70–1.00</td><td class=num>1.00</td><td class=num>1.00</td><td class=num>1.00</td></tr><tr><td><span class="code">V05</span><span class="dom">Ophthalmology &amp; Vision</span></td><td class=num>7</td><td class=num>5</td><td class=num>12</td><td class=num>12</td><td class=num>1.00</td><td class=num>0.76–1.00</td><td class=num>1.00</td><td class=num>1.00</td><td class=num>1.00</td></tr><tr><td><span class="code">V06</span><span class="dom">Diabetes Complications Specialties</span></td><td class=num>6</td><td class=num>3</td><td class=num>9</td><td class=num>9</td><td class=num>1.00</td><td class=num>0.70–1.00</td><td class=num>1.00</td><td class=num>1.00</td><td class=num>1.00</td></tr><tr><td><span class="code">V07</span><span class="dom">Pediatrics &amp; Maternal Health</span></td><td class=num>2</td><td class=num>6</td><td class=num>7</td><td class=num>8</td><td class=num>0.88</td><td class=num>0.53–0.98</td><td class=num>1.00</td><td class=num>0.91</td><td class=num>1.00</td></tr><tr><td><span class="code">V08</span><span class="dom">General &amp; Internal Medicine, Primary Care</span></td><td class=num>10</td><td class=num>10</td><td class=num>15</td><td class=num>20</td><td class=num>0.75</td><td class=num>0.53–0.89</td><td class=num>0.94</td><td class=num>0.82</td><td class=num>0.98</td></tr><tr><td><span class="code">V09</span><span class="dom">Surgery, Anesthesia &amp; Critical Care</span></td><td class=num>6</td><td class=num>9</td><td class=num>14</td><td class=num>15</td><td class=num>0.93</td><td class=num>0.70–0.99</td><td class=num>1.00</td><td class=num>0.93</td><td class=num>1.00</td></tr><tr><td><span class="code">V10</span><span class="dom">Other Medical Specialties</span></td><td class=num>2</td><td class=num>7</td><td class=num>9</td><td class=num>9</td><td class=num>1.00</td><td class=num>0.70–1.00</td><td class=num>0.82</td><td class=num>1.00</td><td class=num>0.85</td></tr><tr><td><span class="code">V11</span><span class="dom">Diagnostic Imaging &amp; Laboratory Medicine</span></td><td class=num>4</td><td class=num>8</td><td class=num>12</td><td class=num>12</td><td class=num>1.00</td><td class=num>0.76–1.00</td><td class=num>1.00</td><td class=num>1.00</td><td class=num>1.00</td></tr><tr><td><span class="code">V12</span><span class="dom">Traditional &amp; Integrative Medicine</span></td><td class=num>0</td><td class=num>8</td><td class=num>8</td><td class=num>8</td><td class=num>1.00</td><td class=num>0.68–1.00</td><td class=num>0.73</td><td class=num>1.00</td><td class=num>0.34</td></tr><tr><td><span class="code">V13</span><span class="dom">Nursing &amp; Diabetes Education</span></td><td class=num>4</td><td class=num>8</td><td class=num>11</td><td class=num>12</td><td class=num>0.92</td><td class=num>0.65–0.99</td><td class=num>1.00</td><td class=num>0.92</td><td class=num>1.00</td></tr><tr><td><span class="code">V14</span><span class="dom">Nutrition &amp; Dietetics</span></td><td class=num>0</td><td class=num>9</td><td class=num>9</td><td class=num>9</td><td class=num>1.00</td><td class=num>0.70–1.00</td><td class=num>1.00</td><td class=num>1.00</td><td class=num>1.00</td></tr><tr><td><span class="code">V15</span><span class="dom">Exercise, Rehabilitation &amp; Lifestyle</span></td><td class=num>0</td><td class=num>7</td><td class=num>7</td><td class=num>7</td><td class=num>1.00</td><td class=num>0.65–1.00</td><td class=num>1.00</td><td class=num>1.00</td><td class=num>1.00</td></tr><tr><td><span class="code">V16</span><span class="dom">Behavioral &amp; Mental Health</span></td><td class=num>2</td><td class=num>8</td><td class=num>10</td><td class=num>10</td><td class=num>1.00</td><td class=num>0.72–1.00</td><td class=num>1.00</td><td class=num>1.00</td><td class=num>1.00</td></tr><tr><td><span class="code">V17</span><span class="dom">Pharmacy &amp; Pharmacology</span></td><td class=num>3</td><td class=num>6</td><td class=num>9</td><td class=num>9</td><td class=num>1.00</td><td class=num>0.70–1.00</td><td class=num>0.90</td><td class=num>1.00</td><td class=num>0.90</td></tr><tr><td><span class="code">V18</span><span class="dom">Public Health, Epidemiology &amp; Health Services</span></td><td class=num>2</td><td class=num>5</td><td class=num>6</td><td class=num>7</td><td class=num>0.86</td><td class=num>0.49–0.97</td><td class=num>0.67</td><td class=num>0.94</td><td class=num>0.61</td></tr><tr><td><span class="code">V19</span><span class="dom">Clinical &amp; Translational Research</span></td><td class=num>4</td><td class=num>12</td><td class=num>13</td><td class=num>16</td><td class=num>0.81</td><td class=num>0.57–0.93</td><td class=num>1.00</td><td class=num>0.91</td><td class=num>1.00</td></tr><tr><td><span class="code">V20</span><span class="dom">Basic &amp; Life Sciences</span></td><td class=num>4</td><td class=num>6</td><td class=num>10</td><td class=num>10</td><td class=num>1.00</td><td class=num>0.72–1.00</td><td class=num>0.91</td><td class=num>1.00</td><td class=num>0.90</td></tr><tr><td><span class="code">V21</span><span class="dom">Industry</span></td><td class=num>5</td><td class=num>7</td><td class=num>11</td><td class=num>12</td><td class=num>0.92</td><td class=num>0.65–0.99</td><td class=num>0.85</td><td class=num>0.95</td><td class=num>0.94</td></tr><tr><td><span class="code">V22</span><span class="dom">Other Fields</span></td><td class=num>3</td><td class=num>6</td><td class=num>7</td><td class=num>9</td><td class=num>0.78</td><td class=num>0.45–0.94</td><td class=num>1.00</td><td class=num>0.61</td><td class=num>1.00</td></tr><tr><td><span class="code">V23</span><span class="dom">Unit Not Specified</span></td><td class=num>12</td><td class=num>0</td><td class=num>12</td><td class=num>12</td><td class=num>1.00</td><td class=num>0.76–1.00</td><td class=num>0.86</td><td class=num>1.00</td><td class=num>0.97</td></tr></tbody></table></div>
+</section>
+<section class="part" id="labeling">
+  <h2>AI labeling (version 2.1)</h2>
+  <ul class="plain">
+    <li><b>Labelers</b>: two independent passes by claude-sonnet-5-5 (effort
+    medium), 200 units a batch, each pass in its
+    own batches and order (seeds 101 and
+    202); one fresh headless Claude Code session per batch, with no
+    tools, no memory between calls and a fixed output schema.</li>
+    <li><b>Adjudicator</b>: claude-opus-5-5 (effort
+    high), 50 units a batch, for every
+    unit where the passes disagree or either pass's confidence is below
+    0.70. It sees the text and both passes' codes,
+    confidences and notes, and gives the final code, which may be either pass's or another.</li>
+    <li><b>Models</b>: a batch is accepted only if the requested model answered. Each call's usage
+    record also lists a small internal call that Claude Code makes to claude-haiku-5-5; the labels
+    and decisions come from the requested model.</li>
+    <li><b>Checks</b>: a batch whose output fails the schema is re-run once; the run pauses if more
+    than 1% of batches fail twice.
+    Rate limits and network errors are retried after five waits of up to 15 minutes and are not counted as failures;
+    after that, or at a usage limit, the run pauses.</li>
+    <li><b>Frozen protocol</b>: version 2.1 frozen 26 Nov 2026, 19:20 CST. Every run
+    checks against the lock, before labeling, the protocol file, the labeler and adjudicator system
+    prompts as sent (each template with the version 2.1 codebook inserted), the unit table and the
+    gold unit IDs (SHA-256: protocol <code>183e1931152fb3c2…</code>,
+    labeler prompt <code>db9c89c8c3e4ac84…</code>, adjudicator
+    prompt <code>18b9383f29288280…</code>).</li>
+    <li><b>Practice sample</b>: 1,000 units; both passes labeled 1,000; they agreed on 929 (92.9%, κ 0.92); final labels: agreed 811, adjudicated 189. Batches failed twice: 0.</li>
+    <li><b>Final validation set</b>: 254 units; both passes labeled 254; they agreed on 237 (93.3%, κ 0.93); final labels: agreed 205, adjudicated 49. Batches failed twice: 0.</li>
+    <li><b>Whole frame</b>: 61,610 units; both passes labeled 61,610; they agreed on 57,244 (92.9%, κ 0.92); final labels: agreed 49,861, adjudicated 11,731, unresolved 18. Batches failed twice: 0.</li>
+  </ul>
+</section><footer>Revision of the temporal institutional network analysis of AI research in diabetes: supplementary record of the labeling, its validation and the analysis protocol.</footer></div></main><script>
+document.querySelectorAll("input[data-filter]").forEach(function (inp) {
+  var t = document.getElementById(inp.getAttribute("data-filter"));
+  var out = inp.parentNode.querySelector(".count");
+  var rows = Array.prototype.slice.call(t.tBodies[0].rows);
+  inp.addEventListener("input", function () {
+    var q = inp.value.trim().toLowerCase(), shown = 0;
+    rows.forEach(function (tr) { var ok = !q || tr.textContent.toLowerCase().indexOf(q) >= 0; tr.hidden = !ok; if (ok) shown++; });
+    out.textContent = shown + " of " + rows.length + " rows shown";
+  });
+});
+</script></body></html>

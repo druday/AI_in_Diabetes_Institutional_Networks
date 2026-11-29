@@ -1,0 +1,124 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Revision Record: Domain Labels</title><style>
+:root {
+  --bg: #f6f7f9; --panel: #ffffff; --ink: #1a1e27; --muted: #5a6172; --line: #dcdfe6;
+  --accent: #2f4a8a; --accent-soft: #e4e9f5; --flag: #8a5a00; --flag-soft: #fbf0d6;
+  --good: #1c7a3e; --good-soft: #e3f3e8;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121419; --panel: #1b1e25; --ink: #e6e8ee; --muted: #9aa0b0; --line: #2e323c;
+    --accent: #93abe6; --accent-soft: #232b41; --flag: #ffd27a; --flag-soft: #3b2f15;
+    --good: #6fd08f; --good-soft: #1c3324; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121419; --panel: #1b1e25; --ink: #e6e8ee; --muted: #9aa0b0; --line: #2e323c;
+  --accent: #93abe6; --accent-soft: #232b41; --flag: #ffd27a; --flag-soft: #3b2f15;
+  --good: #6fd08f; --good-soft: #1c3324; color-scheme: dark;
+}
+[hidden] { display: none !important; }
+* { box-sizing: border-box; }
+html { scroll-padding-top: 64px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 var(--sans); }
+.wrap { max-width: 1100px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.top { background: var(--panel); border-bottom: 1px solid var(--line); }
+header.top .wrap { padding-block: 22px 16px; display: grid; gap: 6px; }
+h1 { font-size: 26px; line-height: 1.2; margin: 0; letter-spacing: .005em; text-wrap: balance; }
+.sub { color: var(--muted); font-size: 14px; }
+nav.sections { position: sticky; top: 0; z-index: 3; background: var(--panel); border-bottom: 1px solid var(--line); }
+nav.sections .wrap { padding-block: 8px; display: flex; gap: 6px; flex-wrap: wrap; }
+nav.sections a { font: 500 13px var(--sans); color: var(--ink); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; background: var(--bg); }
+nav.sections a:hover, nav.sections a:focus-visible { border-color: var(--accent); color: var(--accent); }
+main .wrap { padding-block: 20px 60px; display: grid; gap: 28px; }
+section.part { display: grid; gap: 14px; min-width: 0; }
+section.part + section.part { border-top: 2px solid var(--line); padding-top: 24px; }
+h2 { font-size: 21px; margin: 0; text-wrap: balance; }
+h3 { font-size: 16px; margin: 6px 0 0; }
+p, li { max-width: 80ch; margin: 0; }
+ul.plain { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.rules { display: grid; gap: 8px; }
+.rules ul { margin: 0; padding-left: 22px; display: grid; gap: 4px; }
+.kicker { font: 600 11px var(--sans); text-transform: uppercase; letter-spacing: .09em; color: var(--muted); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: grid; gap: 2px; align-content: start; min-width: 0; }
+.card .big { font-size: 24px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.card .small { font-size: 13px; color: var(--muted); }
+.note { background: var(--flag-soft); border-left: 3px solid var(--flag); border-radius: 6px; padding: 10px 12px; max-width: 90ch; }
+.tablewrap { overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+th, td { text-align: left; vertical-align: top; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+th { font: 600 11px var(--sans); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); white-space: nowrap; background: var(--panel); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.txt { min-width: 22ch; max-width: 60ch; overflow-wrap: anywhere; }
+.code { font: 600 12.5px var(--mono); color: var(--accent); white-space: nowrap; }
+.dom { display: block; font-size: 12px; color: var(--muted); }
+.tag { display: inline-block; font: 600 11px var(--sans); padding: 1px 6px; border-radius: 4px; background: var(--flag-soft); color: var(--flag); white-space: nowrap; }
+tr.diff td { background: var(--flag-soft); }
+.filter { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+.filter input { font: 15px var(--sans); padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); width: min(360px, 100%); }
+a { color: var(--accent); }
+a:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+footer { color: var(--muted); font-size: 13px; }
+code { font: 12.5px var(--mono); overflow-wrap: anywhere; }
+@media print { nav.sections, .filter { display: none; } }
+
+ol.toc { margin: 0; padding-left: 22px; columns: 2 220px; column-gap: 28px; }
+ol.toc li { margin: 0 0 4px; break-inside: avoid; }
+@media (max-width: 720px) {
+  nav.sections .wrap { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+  nav.sections a { flex: none; }
+}
+</style></head><body><header class="top"><div class="wrap"><span class="kicker">Supplementary record · labeling, validation and analysis protocol of the revision</span><h1>Revision Record: Domain Labels</h1><span class="sub">Version 4 · 28 November 2026 · labels built; checks scored; institution-level analysis run, not shown</span></div></header><nav class="sections" aria-label="Sections"><div class="wrap"><a href="summary.html#summary">Summary</a><a href="inputs.html#cohort">Cohort</a><a href="inputs.html#units">Units</a><a href="cleaning.html#cleaning">Cleaning</a><a href="gold_standard_record.html#overview">Gold standard</a><a href="rater_A.html#rater-a">Rater A</a><a href="rater_B.html#rater-b">Rater B</a><a href="settlement.html#settlement">Settlement</a><a href="revision.html#revision">Codebook revision</a><a href="validation.html#practice">Practice rounds</a><a href="validation.html#validation">Final validation</a><a href="validation.html#labeling">AI labeling</a><a href="#domain">Whole-frame labels</a><a href="institutions.html#institutions">Institutions</a><a href="countries_funders.html#countries">Countries</a><a href="countries_funders.html#funders">Funders</a><a href="checks_analysis.html#checks">Checks</a><a href="checks_analysis.html#analysis">Analysis protocol</a><a href="settlement.html#codebook">Codebook 2.0</a><a href="revision.html#codebook21">Codebook 2.1</a><a href="gold_standard_record.html#files">Files</a></div></nav><main><div class="wrap">
+<section class="part" id="domain">
+  <h2>Whole-frame domain labels and their audit (L5, L6, L7a)</h2>
+  <p>Every unit was labeled under the frozen protocol version 2.1: two independent Claude Sonnet 5.5
+  passes, each in its own batches and order, and Claude Opus 5.5 adjudication of every unit where
+  the passes disagreed or either was unsure. The passes agreed on 57,244 of
+  61,610 units (92.9%, κ
+  0.924); 11,731 units were adjudicated and
+  18 left unresolved (finished 27 Nov 2026, 05:48 CST). A
+  human audit of 200 adjudicated units, drawn at random outside every set used before,
+  found rater A in agreement with the adjudicated label on 165
+  (82.5%); rater A's code replaced the
+  adjudicated one on the 35 others in the audited analysis.</p>
+  <h3>Labeling run, whole frame</h3>
+  <p>Batches are re-run once when the output fails the schema; none failed twice. Units below the
+  confidence threshold in either pass: 11,070. Final labels:
+  agreed 49,861, adjudicated 11,731, unresolved 18.</p>
+  <div class="tablewrap"><table id="t-full-run"><thead><tr><th scope="col">Stage</th><th scope="col" class=num>Batches</th><th scope="col" class=num>Done</th><th scope="col" class=num>Calls</th><th scope="col" class=num>Schema retries</th><th scope="col" class=num>Infrastructure errors</th><th scope="col" class=num>Failed twice</th><th scope="col">Models recorded</th><th scope="col" class=num>Median s a batch</th></tr></thead><tbody><tr><td>Pass1</td><td class=num>309</td><td class=num>309</td><td class=num>313</td><td class=num>4</td><td class=num>0</td><td class=num>0</td><td>claude-haiku-5-5, claude-sonnet-5-5</td><td class=num>55</td></tr><tr><td>Pass2</td><td class=num>309</td><td class=num>309</td><td class=num>312</td><td class=num>3</td><td class=num>0</td><td class=num>0</td><td>claude-haiku-5-5, claude-sonnet-5-5</td><td class=num>54</td></tr><tr><td>Adjudication</td><td class=num>235</td><td class=num>235</td><td class=num>237</td><td class=num>2</td><td class=num>0</td><td class=num>0</td><td>claude-haiku-5-5, claude-opus-5-5</td><td class=num>111</td></tr></tbody></table></div>
+  <h3>Agreement of the two passes by code</h3>
+  <p>Units each pass gave the code, units both gave it, and units either gave it; agreement within
+  either is both over either.</p>
+  <div class="tablewrap"><table id="t-full-code"><thead><tr><th scope="col">Code</th><th scope="col" class=num>Pass 1</th><th scope="col" class=num>Pass 2</th><th scope="col" class=num>Both</th><th scope="col" class=num>Either</th><th scope="col" class=num>Agreement within either</th></tr></thead><tbody><tr><td class=txt>V01</td><td class=num>6,917</td><td class=num>6,918</td><td class=num>6,637</td><td class=num>7,198</td><td class=num>92.2%</td></tr><tr><td class=txt>V02</td><td class=num>3,046</td><td class=num>3,027</td><td class=num>2,774</td><td class=num>3,299</td><td class=num>84.1%</td></tr><tr><td class=txt>V03</td><td class=num>968</td><td class=num>985</td><td class=num>878</td><td class=num>1,075</td><td class=num>81.7%</td></tr><tr><td class=txt>V04</td><td class=num>4,680</td><td class=num>4,649</td><td class=num>4,537</td><td class=num>4,792</td><td class=num>94.7%</td></tr><tr><td class=txt>V05</td><td class=num>3,018</td><td class=num>3,038</td><td class=num>2,979</td><td class=num>3,077</td><td class=num>96.8%</td></tr><tr><td class=txt>V06</td><td class=num>4,419</td><td class=num>4,423</td><td class=num>4,274</td><td class=num>4,568</td><td class=num>93.6%</td></tr><tr><td class=txt>V07</td><td class=num>1,052</td><td class=num>1,080</td><td class=num>995</td><td class=num>1,137</td><td class=num>87.5%</td></tr><tr><td class=txt>V08</td><td class=num>6,147</td><td class=num>6,113</td><td class=num>5,655</td><td class=num>6,605</td><td class=num>85.6%</td></tr><tr><td class=txt>V09</td><td class=num>2,408</td><td class=num>2,400</td><td class=num>2,305</td><td class=num>2,503</td><td class=num>92.1%</td></tr><tr><td class=txt>V10</td><td class=num>2,860</td><td class=num>2,818</td><td class=num>2,588</td><td class=num>3,090</td><td class=num>83.8%</td></tr><tr><td class=txt>V11</td><td class=num>1,602</td><td class=num>1,629</td><td class=num>1,545</td><td class=num>1,686</td><td class=num>91.6%</td></tr><tr><td class=txt>V12</td><td class=num>559</td><td class=num>557</td><td class=num>525</td><td class=num>591</td><td class=num>88.8%</td></tr><tr><td class=txt>V13</td><td class=num>1,081</td><td class=num>1,086</td><td class=num>1,041</td><td class=num>1,126</td><td class=num>92.5%</td></tr><tr><td class=txt>V14</td><td class=num>535</td><td class=num>542</td><td class=num>506</td><td class=num>571</td><td class=num>88.6%</td></tr><tr><td class=txt>V15</td><td class=num>718</td><td class=num>718</td><td class=num>683</td><td class=num>753</td><td class=num>90.7%</td></tr><tr><td class=txt>V16</td><td class=num>998</td><td class=num>996</td><td class=num>955</td><td class=num>1,039</td><td class=num>91.9%</td></tr><tr><td class=txt>V17</td><td class=num>1,465</td><td class=num>1,472</td><td class=num>1,412</td><td class=num>1,525</td><td class=num>92.6%</td></tr><tr><td class=txt>V18</td><td class=num>4,731</td><td class=num>4,755</td><td class=num>4,291</td><td class=num>5,195</td><td class=num>82.6%</td></tr><tr><td class=txt>V19</td><td class=num>2,178</td><td class=num>2,165</td><td class=num>1,704</td><td class=num>2,639</td><td class=num>64.6%</td></tr><tr><td class=txt>V20</td><td class=num>2,743</td><td class=num>2,770</td><td class=num>2,491</td><td class=num>3,022</td><td class=num>82.4%</td></tr><tr><td class=txt>V21</td><td class=num>2,439</td><td class=num>2,437</td><td class=num>2,315</td><td class=num>2,561</td><td class=num>90.4%</td></tr><tr><td class=txt>V22</td><td class=num>1,306</td><td class=num>1,313</td><td class=num>1,174</td><td class=num>1,445</td><td class=num>81.2%</td></tr><tr><td class=txt>V23</td><td class=num>5,740</td><td class=num>5,719</td><td class=num>4,980</td><td class=num>6,479</td><td class=num>76.9%</td></tr></tbody></table></div>
+  <h3 id="audit">Human audit of adjudicated labels (D4)</h3>
+  <p>Drawn 27 Nov 2026, 09:33 CST (seed 20261220): 200 simple random
+  units from a pool of 11,083 of the 11,731 adjudicated units (gold,
+  pilot, smoke-test, practice, final-validation units and units shown beside a model label left out).
+  Rater A labeled them blind to every model label and to why the unit was adjudicated; rater A's
+  code stands where it differs. The 18 units the adjudicator
+  left unresolved were not audited and are reported separately. Bootstrap κ intervals:
+  2,000 resamples, seed 20261126.</p>
+  <div class="tablewrap"><table id="t-audit"><thead><tr><th scope="col">Comparison</th><th scope="col" class=num>n</th><th scope="col" class=num>Agree</th><th scope="col" class=num>%</th><th scope="col" class=num>95% CI</th><th scope="col" class=num>Kappa</th><th scope="col" class=num>Kappa 95% CI</th></tr></thead><tbody><tr><td class=txt>Rater A vs the adjudicated label</td><td class=num>200</td><td class=num>165</td><td class=num>82.5%</td><td class=num>76.6–87.1</td><td class=num>0.81</td><td class=num>0.74–0.86</td></tr><tr><td class=txt>Units sent for disagreement</td><td class=num>73</td><td class=num>57</td><td class=num>78.1%</td><td class=num>67.3–86.0</td><td class=num>0.76</td><td class=num>0.65–0.85</td></tr><tr><td class=txt>Units sent for low confidence agreement</td><td class=num>127</td><td class=num>108</td><td class=num>85.0%</td><td class=num>77.8–90.2</td><td class=num>0.84</td><td class=num>0.77–0.90</td></tr><tr><td class=txt>Rater A vs Sonnet pass 1 alone</td><td class=num>200</td><td class=num>132</td><td class=num>66.0%</td><td class=num>59.2–72.2</td><td class=num>0.63</td><td class=num>0.55–0.70</td></tr><tr><td class=txt>Rater A vs Sonnet pass 2 alone</td><td class=num>200</td><td class=num>121</td><td class=num>60.5%</td><td class=num>53.6–67.0</td><td class=num>0.57</td><td class=num>0.49–0.64</td></tr></tbody></table></div>
+  <h3>Historical anchor (L7a)</h3>
+  <p>The May 2026 labels and the version 2.1 labels, collapsed to the version 1 domains through the
+  signed-off crosswalk, were scored against the 100-string expert labels of the
+  submission (73 labeled, 27 blank and not scored; a failed
+  May request counts as a miss). Paired difference on single-unit strings, version 2.1 minus May:
+  +2.9 points (95% CI -5.7 to
+  +12.9), exact McNemar p = 0.75: no
+  detectable difference. The 100 strings and their expert labels were read during codebook v2 development (scripts/revision/t0_codebook_audit.py wrote gold100_v2_draft_mapping.csv from them), and the crosswalk follows the plurality of the May labels for each type (Section 5). The anchor is a historical comparison on strings seen during development, not a held-out test.</p>
+  <div class="tablewrap"><table id="t-anchor"><thead><tr><th scope="col">Set and labels</th><th scope="col" class=num>n</th><th scope="col" class=num>Agree</th><th scope="col" class=num>%</th><th scope="col" class=num>95% CI</th><th scope="col" class=num>Kappa</th><th scope="col" class=num>Kappa 95% CI</th></tr></thead><tbody><tr><td class=txt>Single-unit strings (headline): version 2.1 collapsed to version 1</td><td class=num>70</td><td class=num>62</td><td class=num>88.6%</td><td class=num>79.0–94.1</td><td class=num>0.87</td><td class=num>0.78–0.95</td></tr><tr><td class=txt>Single-unit strings (headline): May 2026 labels</td><td class=num>70</td><td class=num>60</td><td class=num>85.7%</td><td class=num>75.7–92.1</td><td class=num>0.84</td><td class=num>0.74–0.92</td></tr><tr><td class=txt>All determinate strings: version 2.1 collapsed to version 1</td><td class=num>72</td><td class=num>63</td><td class=num>87.5%</td><td class=num>77.9–93.3</td><td class=num>0.86</td><td class=num>0.76–0.94</td></tr><tr><td class=txt>All determinate strings: May 2026 labels</td><td class=num>72</td><td class=num>61</td><td class=num>84.7%</td><td class=num>74.7–91.2</td><td class=num>0.83</td><td class=num>0.73–0.92</td></tr></tbody></table></div>
+</section><footer>Revision of the temporal institutional network analysis of AI research in diabetes: supplementary record of the labeling, its validation and the analysis protocol.</footer></div></main><script>
+document.querySelectorAll("input[data-filter]").forEach(function (inp) {
+  var t = document.getElementById(inp.getAttribute("data-filter"));
+  var out = inp.parentNode.querySelector(".count");
+  var rows = Array.prototype.slice.call(t.tBodies[0].rows);
+  inp.addEventListener("input", function () {
+    var q = inp.value.trim().toLowerCase(), shown = 0;
+    rows.forEach(function (tr) { var ok = !q || tr.textContent.toLowerCase().indexOf(q) >= 0; tr.hidden = !ok; if (ok) shown++; });
+    out.textContent = shown + " of " + rows.length + " rows shown";
+  });
+});
+</script></body></html>

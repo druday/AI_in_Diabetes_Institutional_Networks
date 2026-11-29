@@ -11,11 +11,30 @@ geography and funding.
 
 ## Status
 
-This first push holds the **code**: the revision pipeline (`src/ai_diabetology/`,
-`scripts/revision/`), its configuration and protocol files (`config/`), and the test suite
-(`tests/`). The label tables, the final run's outputs, the figures and tables, the interactive
-network explorer, the labeling pages and the supplementary materials follow in release
-**v2.0.0**, with a Zenodo data record for the large files.
+Here so far:
+
+- **Code**: the revision pipeline (`src/ai_diabetology/`, `scripts/revision/`), its
+  configuration and protocol files (`config/`), and the test suite (`tests/`).
+- **Figures**: `manuscript_v7/figures/`. Main-text Figs. 1–4 and Supplementary Figs. 1–5 as
+  PDF and PNG, their source data (`source_data/`), and `manifest.json`, which names the run and
+  the checksum of every input each figure was drawn from.
+- **Network explorer** (Supplementary Data 13):
+  `manuscript_v7/network_explorer/network_explorer.html`. It shows the institution networks of
+  each period and funding stratum, and the labeling-unit networks. Download the file and open
+  it in a browser. It loads sigma.js 2.4.0 and graphology 0.25.4 from cdnjs, so it needs an
+  internet connection. `check_report.json` records the check of every view against the
+  analysis tables.
+- **Labeling pages**:
+  - `outputs_v2/l7_gold/record_v4/gold_standard_record.html` (Supplementary Data 1): the
+    revision record, covering the reference standard, both raters' labels (pseudonymous, as
+    rater A and rater B), their settlement, and the checks of institutions, countries and
+    funders. Its data files are in `data/`.
+  - `outputs_v2/l6_audit/page/rater_A.html`: the labeling page used for the human audit,
+    without data.
+
+Still to come in release **v2.0.0**: the label tables, the final run's outputs, the tables, the
+Supplementary Information, a map of every supplement, and a Zenodo data record for the large
+files.
 
 ## Earlier version
 

@@ -1,0 +1,150 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Revision Record: Checks and Protocol</title><style>
+:root {
+  --bg: #f6f7f9; --panel: #ffffff; --ink: #1a1e27; --muted: #5a6172; --line: #dcdfe6;
+  --accent: #2f4a8a; --accent-soft: #e4e9f5; --flag: #8a5a00; --flag-soft: #fbf0d6;
+  --good: #1c7a3e; --good-soft: #e3f3e8;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121419; --panel: #1b1e25; --ink: #e6e8ee; --muted: #9aa0b0; --line: #2e323c;
+    --accent: #93abe6; --accent-soft: #232b41; --flag: #ffd27a; --flag-soft: #3b2f15;
+    --good: #6fd08f; --good-soft: #1c3324; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121419; --panel: #1b1e25; --ink: #e6e8ee; --muted: #9aa0b0; --line: #2e323c;
+  --accent: #93abe6; --accent-soft: #232b41; --flag: #ffd27a; --flag-soft: #3b2f15;
+  --good: #6fd08f; --good-soft: #1c3324; color-scheme: dark;
+}
+[hidden] { display: none !important; }
+* { box-sizing: border-box; }
+html { scroll-padding-top: 64px; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.55 var(--sans); }
+.wrap { max-width: 1100px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.top { background: var(--panel); border-bottom: 1px solid var(--line); }
+header.top .wrap { padding-block: 22px 16px; display: grid; gap: 6px; }
+h1 { font-size: 26px; line-height: 1.2; margin: 0; letter-spacing: .005em; text-wrap: balance; }
+.sub { color: var(--muted); font-size: 14px; }
+nav.sections { position: sticky; top: 0; z-index: 3; background: var(--panel); border-bottom: 1px solid var(--line); }
+nav.sections .wrap { padding-block: 8px; display: flex; gap: 6px; flex-wrap: wrap; }
+nav.sections a { font: 500 13px var(--sans); color: var(--ink); text-decoration: none; border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; background: var(--bg); }
+nav.sections a:hover, nav.sections a:focus-visible { border-color: var(--accent); color: var(--accent); }
+main .wrap { padding-block: 20px 60px; display: grid; gap: 28px; }
+section.part { display: grid; gap: 14px; min-width: 0; }
+section.part + section.part { border-top: 2px solid var(--line); padding-top: 24px; }
+h2 { font-size: 21px; margin: 0; text-wrap: balance; }
+h3 { font-size: 16px; margin: 6px 0 0; }
+p, li { max-width: 80ch; margin: 0; }
+ul.plain { margin: 0; padding-left: 20px; display: grid; gap: 6px; }
+.rules { display: grid; gap: 8px; }
+.rules ul { margin: 0; padding-left: 22px; display: grid; gap: 4px; }
+.kicker { font: 600 11px var(--sans); text-transform: uppercase; letter-spacing: .09em; color: var(--muted); }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; display: grid; gap: 2px; align-content: start; min-width: 0; }
+.card .big { font-size: 24px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.card .small { font-size: 13px; color: var(--muted); }
+.note { background: var(--flag-soft); border-left: 3px solid var(--flag); border-radius: 6px; padding: 10px 12px; max-width: 90ch; }
+.tablewrap { overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+th, td { text-align: left; vertical-align: top; padding: 7px 10px; border-bottom: 1px solid var(--line); }
+th { font: 600 11px var(--sans); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); white-space: nowrap; background: var(--panel); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.txt { min-width: 22ch; max-width: 60ch; overflow-wrap: anywhere; }
+.code { font: 600 12.5px var(--mono); color: var(--accent); white-space: nowrap; }
+.dom { display: block; font-size: 12px; color: var(--muted); }
+.tag { display: inline-block; font: 600 11px var(--sans); padding: 1px 6px; border-radius: 4px; background: var(--flag-soft); color: var(--flag); white-space: nowrap; }
+tr.diff td { background: var(--flag-soft); }
+.filter { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+.filter input { font: 15px var(--sans); padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); width: min(360px, 100%); }
+a { color: var(--accent); }
+a:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+footer { color: var(--muted); font-size: 13px; }
+code { font: 12.5px var(--mono); overflow-wrap: anywhere; }
+@media print { nav.sections, .filter { display: none; } }
+
+ol.toc { margin: 0; padding-left: 22px; columns: 2 220px; column-gap: 28px; }
+ol.toc li { margin: 0 0 4px; break-inside: avoid; }
+@media (max-width: 720px) {
+  nav.sections .wrap { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: thin; }
+  nav.sections a { flex: none; }
+}
+</style></head><body><header class="top"><div class="wrap"><span class="kicker">Supplementary record · labeling, validation and analysis protocol of the revision</span><h1>Revision Record: Checks and Protocol</h1><span class="sub">Version 4 · 28 November 2026 · labels built; checks scored; institution-level analysis run, not shown</span></div></header><nav class="sections" aria-label="Sections"><div class="wrap"><a href="summary.html#summary">Summary</a><a href="inputs.html#cohort">Cohort</a><a href="inputs.html#units">Units</a><a href="cleaning.html#cleaning">Cleaning</a><a href="gold_standard_record.html#overview">Gold standard</a><a href="rater_A.html#rater-a">Rater A</a><a href="rater_B.html#rater-b">Rater B</a><a href="settlement.html#settlement">Settlement</a><a href="revision.html#revision">Codebook revision</a><a href="validation.html#practice">Practice rounds</a><a href="validation.html#validation">Final validation</a><a href="validation.html#labeling">AI labeling</a><a href="domain_labels.html#domain">Whole-frame labels</a><a href="institutions.html#institutions">Institutions</a><a href="countries_funders.html#countries">Countries</a><a href="countries_funders.html#funders">Funders</a><a href="#checks">Checks</a><a href="#analysis">Analysis protocol</a><a href="settlement.html#codebook">Codebook 2.0</a><a href="revision.html#codebook21">Codebook 2.1</a><a href="gold_standard_record.html#files">Files</a></div></nav><main><div class="wrap">
+<section class="part" id="checks">
+  <h2>The checks step and its results</h2>
+  <p>Plan steps L3, L8 and L9 end with checks of the labels. Opus (claude-opus-5-5) reads every
+  check item without tools, blind to how the label was reached, and gives a verdict with a short
+  reason; the first author checks a random 50 of the institution items on a private page, and his
+  verdict stands where the two differ. On the lean path the first author's 50 country and 50 funder
+  items and the separate reading of the flagged country units were cut, so Opus alone reads those
+  sets (a deviation from the plan's hand checks and from the decision of 27 November). Settings:
+  <code>config/checks_v2_1.yaml</code> (status decided).</p>
+  <div class="tablewrap"><table id="t-checks-sets"><thead><tr><th scope="col">Set</th><th scope="col" class=num>Items Opus reads</th><th scope="col">Draw</th><th scope="col">First author checks</th><th scope="col">Verdicts</th></tr></thead><tbody><tr><td>Institution assignments</td><td class=num>300</td><td>by route: first round 100, offline ror 100, local 100</td><td>50</td><td>correct, wrong_level, wrong_institution, unsure</td></tr><tr><td>Country labels</td><td class=num>200</td><td>simple random over all units</td><td>none (cut on the lean path)</td><td>correct, wrong_country, should_be_none_or_ambiguous, unsure</td></tr><tr><td>Funder categories</td><td class=num>200</td><td>simple random over grant-bearing publications</td><td>none (cut on the lean path)</td><td>correct, wrong_category, unsure</td></tr></tbody></table></div>
+  <ul class="plain">
+    <li><b>Reader</b>: claude-opus-5-5, effort high, tools none, 25 items a batch, 4 at a time; billed to the subscription.</li>
+    <li><b>Alignment</b>: each answer copies its item id and the first 40 characters of its item&#x27;s text (text_start): the unit text for institutions and countries, the first grant for funders; a copy passes as in the L3 readings (local_institutions.start_matches: the start of the item&#x27;s text in the alignment form, at least 30 characters, the whole text when shorter); a batch whose answers do not cover exactly its items, or in which any copy fails, fails the output check</li><li><b>Masking</b>: every unit text sent to the model is masked as the L3 readings masked it (local_institutions.mask_text: e-mail addresses, links, phone numbers, personal names and initials), then for what that leaves (checks_v2_1.mask): an international phone number with no &quot;Tel&quot; before it (&quot;+(852) 3442 8868&quot;), a name after &quot;Corresponding author:&quot;, &quot;Correspondence to:&quot; or &quot;Contact:&quot; unless it holds an organization term, and an initial left before [name] (21 of the 61,610 units); the texts of items_300.json too (re-masking changes 1 of the 300: a corresponding author&#x27;s name); grant lines pass the same masking; a message that still holds an e-mail address, such a phone number, such a name or such an initial is never sent. A known limit, recorded before any reading: a phone number written after the country name without a plus sign (&quot;..., China, 86 18227387870&quot;; about 64 units) is not masked; the L3 readings sent the same public affiliation texts</li><li><b>Institution verdicts</b>: correct: the assigned institution is the organization the unit text names, at a level the level rules allow, the right campus or branch included; wrong_level: the right organization at a wrong level (a department, center, school or faculty where the rules give its host; the university where the text names its hospital; a system, network or main record where the text names a campus, branch or member of it); wrong_institution: another organization (another university, hospital, campus or branch, a namesake elsewhere); unsure: the text and what the reader knows for certain do not settle it. The level rules are the L3 readings&#x27; (prompt rules 1 to 6) and prompt rule 7, which joins them to the decided rules r1 (the matched record is the institution) and r3 (a campus, school or system member with its own ROR record that has a parent is its own institution) of config/ institutions_v2_1.yaml: a school, faculty, college, campus, center, institute or system member that has its own registry record with a parent is its own institution; for a school, faculty or college, its university is also correct (rule 4); for a center or institute inside a university or hospital, its host is also correct (rule 3); for a campus, a branch or a system member, its system or main record is not (rule 5): that is wrong_level. Centers and institutes with their own record are read as members under r1 and r3 (decided by the first author, 28 Nov 2026: &quot;Correct&quot;; the host is also correct). The prompt holds these rules word for word (checks_v2_1.RULE_PHRASES)</li><li><b>False merges and splits</b> (as designed; not reported, by the first author&#x27;s decision, project log, 28 Nov 2026, 10:52 CST): local-route items with some_differ over local-route items with other units listed (the local keys with more than one unit), with the Wilson 95% interval; beside it the same count over all 100 local-route items (per local-route unit), and the share with unsure merges counted as merges (the conservative bound); the same for each other route, reported apart items with duplicate over items with similar names listed, per route, with the Wilson 95% interval, and the share with unsure counted as duplicate beside it; each named duplicate by the kind of its pair (local with ROR, local with local, ROR with ROR; from the context key and split_items), over the items that list a name of that kind; a duplicate whose other ID holds no unit is reported apart (no split in the data); reported apart from correctness</li><li><b>Scoring</b>: per set, the items called correct over all items read, with the Wilson 95% interval; unsure counts as not correct; the share among the items not called unsure is given beside it per stratum (first_round, offline_ror, local) with Wilson 95% intervals, and overall weighted by each route&#x27;s share of units: each route&#x27;s units over the units of the three routes in data/labels_v2/ror/unit_institution_all.parquet; the direct_id and not identifiable units lie outside the draw and are named apart; the weighted overall&#x27;s 95% interval is the Wilson interval at the effective sample size of Korn and Graubard, p(1 - p) over the stratified variance, capped at the 300 items (the 300 when that variance is 0)</li><li><b>Gates</b>: L3: at least 95% correct (plan L3, proposed), on the point estimate of the weighted overall with the first author&#x27;s verdicts in place on his 50, unsure counted as not correct (decided by the first author, 28 Nov 2026: &quot;With your 50&quot;); Opus alone and the share with unsure left out are reported beside it; a miss is named plainly in the report. L8 and L9: no accuracy target is decided; the results are reported as they are</li><li><b>Use of the human check</b>: where the first author and Opus differ, the first author&#x27;s verdict stands for that item, as in the L6 audit; every estimate is given both ways: Opus alone, and Opus with the first author&#x27;s verdicts on his 50</li>
+  </ul>
+  <h3>Lean-path entries in the settings</h3><ul class="plain"><li><b>decision.lean_path</b>: decided by the first author, 28 Nov 2026 (about 09:05 CST, &quot;Yes, please take a lean path&quot;), before any check reading: the first author checks the 50 institution items only; his 50 country and 50 funder items are dropped, and Opus still reads all 200 of each (a further deviation from the decision of 27 Nov 2026); the flagged country units are not read (the random 200 hold none of the 301 units with no country, an ambiguous label, a registry conflict or several sites, so the country check says nothing about them)</li></ul>
+  
+  
+  <h3>Results</h3>
+  <p>Scored 28 Nov 2026, 12:10 CST; every figure below is read from
+  <code>outputs_v2/checks_v2_1/score/results.json</code>, whose import manifest and collect manifests equal the hashes it
+  records. The merge and duplicate checks are not reported, by the first author's decision
+  (project log, 28 Nov 2026, 10:52 CST).</p>
+  <h3>Institution assignments (L3)</h3>
+  <p class="note"><b>85.1% correct (weighted): below the 95% target; the target is missed.</b> Target: at least 95% correct (plan L3, proposed), on the weighted
+  share with the first author&#x27;s verdicts in place on his 50: 85.1% (95% CI 78.5–90.0).</p>
+  <p>Each route's share is weighted by its share of units; the weighted share's 95% interval is the
+  Wilson interval at the effective sample size (145.8 of
+  300 items, with the first author&#x27;s verdicts in place on his 50). With the first author's blind verdicts, before his
+  review, the weighted share is 86.3% (95% CI 79.8–90.9).</p>
+  <div class="tablewrap"><table id="t-checks-l3"><thead><tr><th scope="col">Route</th><th scope="col" class=num>Units (weight)</th><th scope="col" class=num>Opus alone: correct (share; 95% CI)</th><th scope="col" class=num>With the first author&#x27;s verdicts on his 50 (share; 95% CI)</th></tr></thead><tbody><tr><td>first round</td><td class=num>45,254 (74.7%)</td><td class=num>80 of 100 (80.0%; 71.1–86.7)</td><td class=num>81 of 100 (81.0%; 72.2–87.5)</td></tr><tr><td>offline ROR</td><td class=num>7,142 (11.8%)</td><td class=num>99 of 100 (99.0%; 94.6–99.8)</td><td class=num>99 of 100 (99.0%; 94.6–99.8)</td></tr><tr><td>local</td><td class=num>8,175 (13.5%)</td><td class=num>97 of 100 (97.0%; 91.5–99.0)</td><td class=num>96 of 100 (96.0%; 90.2–98.4)</td></tr><tr><td><b>Weighted by route</b></td><td class=num>60,571</td><td class=num>84.5% (77.8–89.5)</td><td class=num>85.1% (78.5–90.0)</td></tr></tbody></table></div>
+  <p>Units outside the draw, not in the weights: not identifiable 839, direct id 200.</p>
+  <p>The first author read 50 of the items blind. He then reviewed the items where he and Opus
+  differed after seeing the AI verdicts, and revised 5 (I04, I13, I34, I35, I50).
+  The blind agreement is the primary one; the shares with his verdicts use the reviewed ones.</p>
+  <div class="tablewrap"><table id="t-checks-agree"><thead><tr><th scope="col">Opus against the first author</th><th scope="col" class=num>Agree</th><th scope="col" class=num>Share (95% CI)</th><th scope="col">Gwet&#x27;s AC1 (95% CI)</th><th scope="col">Cohen&#x27;s κ (95% CI)</th></tr></thead><tbody><tr><td>Blind (the primary agreement)</td><td class=num>43 of 50</td><td class=num>86.0% (73.8–93.0)</td><td>0.85 (0.74–0.94)</td><td>-0.05 (-0.10 to 0.00), uninformative (correct makes up 93.0% of the verdicts)</td></tr><tr><td>After his review of the disagreements</td><td class=num>48 of 50</td><td class=num>96.0% (86.5–98.9)</td><td>0.96 (0.89–1.00)</td><td>0.65 (-0.01 to 1.00), uninformative (correct makes up 94.0% of the verdicts)</td></tr></tbody></table></div>
+  <h3>Country labels (L8) and funder categories (L9)</h3>
+  <p>Opus read every item of these sets alone: no human check was made (lean path); no accuracy target was decided, and the results are reported as they are.</p>
+  <div class="tablewrap"><table id="t-checks-sets-score"><thead><tr><th scope="col">Set</th><th scope="col" class=num>Opus alone: correct (share; 95% CI)</th><th scope="col">By label</th><th scope="col">Human check</th><th scope="col">Target</th></tr></thead><tbody><tr><td>Country labels (L8)</td><td class=num>200 of 200 (100.0%; 98.1–100.0)</td><td>a country 200 of 200</td><td>no human check, on the lean path</td><td>no accuracy target is decided; reported as it is</td></tr><tr><td>Funder categories (L9)</td><td class=num>200 of 200 (100.0%; 98.1–100.0)</td><td>US federal 104 of 104; non-US or international 96 of 96</td><td>no human check, on the lean path</td><td>no accuracy target is decided; reported as it is</td></tr></tbody></table></div>
+</section>
+<section class="part" id="analysis">
+  <h2>Analysis protocol and the stages run</h2>
+  <p>The analysis reads only the frozen label tables, under a protocol committed before any result
+  it governs (<code>config/analysis_v2_1.yaml</code>, status committed_before_results). The cohort rules, the
+  windows, interdisciplinarity and its size adjustment, uncertainty, domain mixing and the
+  sensitivity analyses were decided on 2026-11-27 by the first author. The
+  institution-level block (network, null model, within- and between-institution measures,
+  participation, geography, funding) was written on 2026-11-28, reviewed, and accepted
+  on the lean path before any institution-level result (in the first author's words,
+  &quot;Yes, please take a lean path&quot;). The domain-level stages have run on the version 2.1
+  labels; their results are not restated here, and the institution-level stage's results are not shown in this version.</p>
+  <h3>Domain-level protocol</h3>
+  <div class="tablewrap"><table id="t-an-blocks"><thead><tr><th scope="col">Block</th><th scope="col">Status</th><th scope="col">Decided on</th></tr></thead><tbody><tr><td>labels</td><td>decided</td><td>2026-11-27</td></tr><tr><td>cohort</td><td>decided</td><td>2026-11-27</td></tr><tr><td>windows</td><td>decided</td><td>2026-11-27</td></tr><tr><td>units</td><td>decided</td><td>2026-11-27</td></tr><tr><td>interdisciplinarity</td><td>decided</td><td>2026-11-27</td></tr><tr><td>size adjustment</td><td>decided</td><td>2026-11-27</td></tr><tr><td>uncertainty</td><td>decided</td><td>2026-11-27</td></tr><tr><td>domain mixing</td><td>decided</td><td>2026-11-27</td></tr><tr><td>groups</td><td>decided</td><td>2026-11-27</td></tr><tr><td>sensitivity</td><td>decided</td><td>2026-11-27</td></tr><tr><td>outputs</td><td>decided</td><td>2026-11-27</td></tr></tbody></table></div>
+  <h3>Institution-level block (status decided_before_results)</h3>
+  <p>Items marked proposed in the file were accepted as written on the lean path; the acceptance
+  list below stands where an item says otherwise.</p>
+  <div class="tablewrap"><table id="t-an-il"><thead><tr><th scope="col">Block</th><th scope="col" class=num>Items</th><th scope="col" class=num>Marked decided</th><th scope="col" class=num>Marked proposed (accepted)</th></tr></thead><tbody><tr><td>inputs</td><td class=num>1</td><td class=num>1</td><td class=num>0</td></tr><tr><td>a3 network</td><td class=num>12</td><td class=num>5</td><td class=num>7</td></tr><tr><td>a2 structural</td><td class=num>12</td><td class=num>4</td><td class=num>8</td></tr><tr><td>a4 null</td><td class=num>10</td><td class=num>4</td><td class=num>6</td></tr><tr><td>a5 within between</td><td class=num>7</td><td class=num>2</td><td class=num>5</td></tr><tr><td>a6 institutions term</td><td class=num>6</td><td class=num>1</td><td class=num>5</td></tr><tr><td>a7 participation</td><td class=num>6</td><td class=num>0</td><td class=num>6</td></tr><tr><td>a8 uncertainty</td><td class=num>8</td><td class=num>3</td><td class=num>5</td></tr><tr><td>a9 geography</td><td class=num>16</td><td class=num>3</td><td class=num>13</td></tr><tr><td>a10 funding</td><td class=num>11</td><td class=num>7</td><td class=num>4</td></tr><tr><td>a13 within between</td><td class=num>13</td><td class=num>5</td><td class=num>8</td></tr><tr><td>a11 deferred</td><td class=num>19</td><td class=num>7</td><td class=num>12</td></tr><tr><td>a12 stage</td><td class=num>1</td><td class=num>0</td><td class=num>1</td></tr><tr><td>compute</td><td class=num>1</td><td class=num>0</td><td class=num>1</td></tr></tbody></table></div>
+  <ul class="plain"><li><b>l3 gate</b>: run now, labeled provisional, and re-run as validated once the institution check is scored; if the 95% gate is missed, keep every route in the main network, move the ROR-only check (s06) into the main text beside every network result, and name the miss in the Limitations (question 2, the recommended option)</li><li><b>fig2</b>: rebuild Fig. 2 as two panels: tier shares by period on size-matched windows with 95% intervals, and retention and entry between consecutive periods; the alluvial chart moves to the supplement (question 1, the recommended option)</li><li><b>hub</b>: the hub test treats group C (V08-V12) as clinical medicine; V08 alone and v1 General Clinical Medicine are reported as checks (question 3, the recommended option)</li><li><b>s05 code</b>: a &quot;Unit not specified&quot; unit at a healthcare organization takes V08 (question 4, the recommended option)</li><li><b>s08 crosswalk</b>: an obstetrics and women&#x27;s health text branch maps those V10 units to Pediatrics_Maternal_ Health for s08 only; the signed-off crosswalk file and the L7a anchor stay as they are (question 5, the recommended option)</li><li><b>s12 corresponding author</b>: cut (lean path): not run; the e-mail proxy covers about 35% of publications, so the 80% threshold could not be met; the Methods and Limitations say so, and that PubMed has no corresponding-author field (question 6 superseded by the cut)</li><li><b>a4 null windows</b>: cut (lean path): the null is computed for the five count-balanced periods and the s01 windows only, not for the single years or the two-year rolling windows; the structural checks on years, rolling windows and size-matched subsamples still run without a null</li></ul>
+  <h3>Stages run (<code>outputs_v2/analysis_v2_1/runs.log</code>)</h3>
+  <p>Each stage is written once with a manifest of its inputs, seeds and library versions; the
+  audited stage applies the human audit's overrides and is otherwise identical to the interim one.
+  Deferred until the institution labels: s03_parent_rollup, s05_healthcare_v23, s06_registry_matched, s07_string_network, s08_v1_crosswalk, s12_corresponding_author. The D8 preview folder
+  exists (a preview, not a result).</p>
+  <div class="tablewrap"><table id="t-an-runs"><thead><tr><th scope="col">Stage</th><th scope="col">Written</th><th scope="col">Commit</th><th scope="col">Label</th><th scope="col">Steps</th><th scope="col">Sensitivities</th><th scope="col">Overrides applied</th></tr></thead><tbody><tr><td>interim</td><td>27 Nov 2026, 08:32 CST</td><td><code>95d8773</code></td><td class=txt>interim: before the human audit (D4); proposed protocol items as written</td><td>a11_sensitivity, a1_a2_counts, a5_mixing, a5_span, a6_size, domain_composition</td><td>s01_2019_2025, s02_large_records_excluded, s04_v23_and_unclassified_excluded, s09_eight_groups, s10_merged_specialties, s11_retracted_excluded</td><td>0</td></tr><tr><td>audited</td><td>27 Nov 2026, 10:56 CST</td><td><code>7b7ae84</code></td><td class=txt>audited: human audit overrides applied; otherwise identical to interim</td><td>a11_sensitivity, a1_a2_counts, a5_mixing, a5_span, a6_size, domain_composition</td><td>s01_2019_2025, s02_large_records_excluded, s04_v23_and_unclassified_excluded, s09_eight_groups, s10_merged_specialties, s11_retracted_excluded</td><td>35</td></tr><tr><td>institutions</td><td>28 Nov 2026, 12:28 CST</td><td><code>4a8931a</code></td><td class=txt>validated</td><td>a10_funding, a11_sensitivity, a13_within_between, a1_a2_counts, a2_structure, a3_network, a4_null, a5_hub, a5_mixing, a5_mixing_reference, a5_span, a5_within_between, a6_size, a6_size_units_only, a7_participation, a9_geography, domain_composition</td><td>s01_2019_2025, s02_large_records_excluded, s04_v23_and_unclassified_excluded, s05_healthcare_v23, s08_v1_crosswalk, s09_eight_groups, s10_merged_specialties, s11_retracted_excluded, s12_corresponding_author</td><td>35</td></tr></tbody></table></div>
+  <h3>Count-balanced periods (A2), network series</h3>
+  <div class="tablewrap"><table id="t-periods"><thead><tr><th scope="col">Period</th><th scope="col" class=num>From</th><th scope="col" class=num>To</th><th scope="col" class=num>Network series</th><th scope="col" class=num>Publication series</th></tr></thead><tbody><tr><td class=txt>2016-2019</td><td class=num>2016</td><td class=num>2019</td><td class=num>2,353</td><td class=num>2,362</td></tr><tr><td class=txt>2020-2021</td><td class=num>2020</td><td class=num>2021</td><td class=num>2,688</td><td class=num>2,693</td></tr><tr><td class=txt>2022-2023</td><td class=num>2022</td><td class=num>2023</td><td class=num>3,646</td><td class=num>3,662</td></tr><tr><td class=txt>2024-2024</td><td class=num>2024</td><td class=num>2024</td><td class=num>2,266</td><td class=num>2,276</td></tr><tr><td class=txt>2025-2025</td><td class=num>2025</td><td class=num>2025</td><td class=num>3,503</td><td class=num>3,542</td></tr></tbody></table></div>
+</section><footer>Revision of the temporal institutional network analysis of AI research in diabetes: supplementary record of the labeling, its validation and the analysis protocol.</footer></div></main><script>
+document.querySelectorAll("input[data-filter]").forEach(function (inp) {
+  var t = document.getElementById(inp.getAttribute("data-filter"));
+  var out = inp.parentNode.querySelector(".count");
+  var rows = Array.prototype.slice.call(t.tBodies[0].rows);
+  inp.addEventListener("input", function () {
+    var q = inp.value.trim().toLowerCase(), shown = 0;
+    rows.forEach(function (tr) { var ok = !q || tr.textContent.toLowerCase().indexOf(q) >= 0; tr.hidden = !ok; if (ok) shown++; });
+    out.textContent = shown + " of " + rows.length + " rows shown";
+  });
+});
+</script></body></html>

@@ -1,0 +1,17 @@
+{
+  "built_at": "2026-11-27T15:33:59+00:00",
+  "store_document": "audit/rater_A",
+  "units": 200,
+  "codebook_prompt": "config/prompts/codebook_v2_1_prompt.md",
+  "codebook_prompt_sha256": "1bbefdcf46d3b27a46d3c1db56c78ecc9bbf84a1915e591f237552295c40db52",
+  "workbooks_record_sha256": "f4a3d7dd0baea897613410dc53e25bce346240ede30234865ad97f1c18b6630f",
+  "files_sha256": {
+    "codebook_v2_1.json": "4719dd41dfcf9ae619020978806329cdebcc06795bfb566e2bf15382ae7ee3e1",
+    "rater_A.html": "c65a1b51e47a36cc6b23902f61258fb1473a3886d9bd3177c86d7421968ac5c2"
+  },
+  "sources_sha256": {
+    "scripts/revision/l6_audit_page.py": "1e8b333c615a720e4c253390a06f0ec91ad795bea17e415d11f75f988d262b03",
+    "scripts/revision/l6_audit_page/template.html": "af349851bf65553341dbdbde482720b93b9b8529a7396531cc1b3adb5a2810b2",
+    "scripts/revision/l6_audit_page/script_v2.js": "a21e65933d84370533e6dc72037ac730ca1a87e97c84bec8bc1a1e27894f342c"
+  }
+}
