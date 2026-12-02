@@ -1,3 +1,5 @@
+> Written by the v12 layer of the table builder (run through `build_si_tables_v13.py`); its rows are those of Table 4 of the paper (`table4_sensitivity.csv`), which was main Table 6 in manuscript version 11.
+
 # Main-text Table 4: sources
 
 Written by `scripts/revision/build_si_tables_v12.py`. Every value is computed as v11's main Table 6 computed it (`scripts/revision/build_si_tables_v11.py`, `main_table6`, which reads the v8 builder's `table6_sensitivity` and the unit-level runs) and is written without the plus sign of positive numbers. Two values were not cells of v11's Table 6: the change at the standardized-unit level on 2019–2025 only ("Standardized units, 2019–2025 only"), read from the unit-level run as the other unit-level rows are, and the row "Adjusted for units per publication only", which v11 gave in the legend. The Supplementary Table of settings and full results (`tables_si/`, name `sensitivity`) holds every row with its settings.

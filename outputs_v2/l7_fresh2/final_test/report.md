@@ -1,3 +1,5 @@
+> **Practice round 2 in the paper's terms** (planned as a re-test). The paper's validation is the final validation set (`outputs_v2/l7_final/validation/`; plan deviations, rows 22–24).
+
 # Re-test: frozen version 2.1 on a second fresh 100
 
 Scored 2026-11-27T06:39:27+00:00. Human labels blind to every model label of these units.

@@ -19,7 +19,7 @@ figures:
 	$(PYTHON) scripts/revision/make_figures_v12.py --out manuscript_v13
 
 # The network explorer. Needs the ROR dump v2.16 (doi:10.5281/zenodo.24378467) at
-# data/labels_v2/ror/dump/ and the PubMed records in data/raw/ (scripts/fetch_pubmed.py)
+# data/labels_v2/ror/dump/v2.16-2026-11-19-ror-data.zip and the PubMed records in data/raw/
 explorer:
 	$(PYTHON) scripts/revision/build_network_explorer.py --no-artifact-page --out manuscript_v13/network_explorer
 

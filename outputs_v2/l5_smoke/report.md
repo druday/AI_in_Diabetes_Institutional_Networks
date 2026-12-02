@@ -1,3 +1,5 @@
+> Run under codebook version 2.0 (the draft), before version 2.1 was frozen; the paper's labels come from run `full` under version 2.1 (`outputs_v2/v2_1/l5_full/`). Claude Code makes a small auxiliary call to claude-haiku-5-5 with each request, so it is listed below; every label comes from Claude Sonnet 5.5 or Claude Opus 5.5.
+
 # Labeling run `smoke`: report
 
 Generated 2026-11-25T22:36:23+00:00 from data/labels_v2/runs/smoke.

@@ -1,3 +1,5 @@
+> **Not used.** This second ROR pass was rejected at its pilot gate (`pass2_pilot_gate.json`); the paper states that it was piloted and not used. `reader_A` and `reader_B` in its files are two model readings, not the human raters.
+
 # L3 second ROR pass: pilot report
 
 Written 2026-11-27T21:15:39+00:00 by scripts/revision/l3b_ror_pass2.py from matches_pass2_pilot.parquet (sha256 35b45d617922), commit 1e0ccac412. Settings: config/institutions_l3b_v2_1.yaml (second_pass); API settings: config/institutions_v2_1.yaml.

@@ -1,3 +1,5 @@
+> Only the 50 institution items were read by rater A. By a recorded deviation, the country and funding checks were made by the checking model alone, so their sections below show no human verdicts (plan deviations, row 5). The 95% target was set in the protocol; it was missed (plan deviations, row 26).
+
 # Checks of L3 institutions, L8 countries and L9 funders
 
 Scored 2026-11-28T18:10:29+00:00. Opus 5.5 read every item; rater A checked 50 of each set. Where they differ, rater A's verdict stands for that item; each estimate is given both ways.

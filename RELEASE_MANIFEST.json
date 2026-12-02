@@ -1,14 +1,14 @@
 {
  "release": "v2.0.0",
  "repository": "https://github.com/druday/AI_in_Diabetes_Institutional_Networks",
- "source_commit": "5bce06104b3083b7b6acae077b5a9c46e97222f9",
+ "source_commit": "6b381fe92585ab9074ecff53f0f074d4c883631f",
  "source_dirty": [],
- "written_at": "2026-12-02T04:53:26+00:00",
+ "written_at": "2026-12-02T13:17:36+00:00",
  "script": "scripts/release/export_public_v13.py (layered on export_public.py)",
  "masking": {
   "e-mail": "src/ai_diabetology/deidentify.py EMAIL (the union of the L2 rule and the standard address regex), each address replaced by '[e-mail address]'",
   "account ids": "the settling account's claude.ai ID in data/labels_v2/gold replaced by 'rater A'",
-  "names": "the first author's given name replaced by 'rater A' in scripts/revision/pages/, in rater A's notes (data/labels_v2/checks_v2_1/human/rater_A_answers.csv, data/labels_v2/checks_v2_1/human/revised_answers_2026-11-28/answers/A-I21.json) and in the checks report (outputs_v2/checks_v2_1/score/report.md); in scripts/revision/pages/ the senior author and the co-authors named after 'Prof.' replaced by their role. Rater B is never named; the authors are named in the author lists and, as decision makers or (the first author, who is rater A) as rater and checker, in the protocol files, stage records, code and documentation. The file of hashed_files_with_an_absolute_path keeps the user-folder name of the machine the final run was made on",
+  "names": "the first author's given name replaced by 'rater A' in scripts/revision/pages/, in rater A's notes (data/labels_v2/checks_v2_1/human/rater_A_answers.csv, data/labels_v2/checks_v2_1/human/revised_answers_2026-11-28/answers/A-I21.json) and in the checks report (outputs_v2/checks_v2_1/score/report.md); in scripts/revision/pages/ the senior author and the co-authors named after 'Prof.' replaced by their role. Rater B is not named in this repository; the authors are named in the author lists and, as decision makers or (the first author, who is rater A) as rater and checker, in the protocol files, stage records, code and documentation. The file of hashed_files_with_an_absolute_path keeps the user-folder name of the machine the final run was made on",
   "folder checksums": "a SHA256SUMS inside a shipped folder gets the released SHA-256 of the files changed in that folder: data/labels_v2/checks_v2_1/human/revised_answers_2026-11-28/SHA256SUMS",
   "office files": "docProps/core.xml creator and lastModifiedBy emptied",
   "paths": "absolute project paths replaced by '<project-root>' in copies no manifest hashes"
@@ -16,7 +16,7 @@
  "release_date": "2026-12-02",
  "supplementary_information": {
   "source": "release/pinned_si/v13/01_Supplementary_Information.docx",
-  "sha256": "92efc39ad37e25e56f81258fd1f0da3455124538aee78b40629d4e0b3bbb1c0b",
+  "sha256": "88182819ff9457c25cca76049ced70fbf7a3849eb61a6024a5aeeb0dfda6ff38",
   "note": "the pinned copy of the v13 Word file; the live Word file under manuscript_v13/ is not read"
  },
  "source_commit_note": "source_commit, the run MANIFEST's commit and the explorer's builder_commit are commits of the private working repository; they are not in this repository's history",
@@ -26,12 +26,12 @@
  "files": {
   ".env.example": {
    "source": ".env.example",
-   "sha256": "dad7c4fe6aff9011eb22e7709e2791d3c8093e30cbc6b9fed0ddc286b67c20e3",
+   "sha256": "44578859f441f6bbad6300df8e44ce872d6002fba2e52b3f86db9d340929d82b",
    "source_sha256": "dad7c4fe6aff9011eb22e7709e2791d3c8093e30cbc6b9fed0ddc286b67c20e3",
-   "changed": false,
-   "why": "",
+   "changed": true,
+   "why": "a status note added at the top (review of 2 Dec 2026)",
    "rule": "copy",
-   "bytes": 331
+   "bytes": 600
   },
   ".github/workflows/ci.yml": {
    "source": "scripts/release/templates_v13/.github/workflows/ci.yml",
@@ -44,12 +44,12 @@
   },
   ".gitignore": {
    "source": "scripts/release/templates_v13/gitignore",
-   "sha256": "a48b46f50ad510c6c48b1042684e9c20a2b934588307f3e93c2d43835a14c4d4",
-   "source_sha256": "a48b46f50ad510c6c48b1042684e9c20a2b934588307f3e93c2d43835a14c4d4",
+   "sha256": "734c7ce93c7e3d1497a5c217e2d4b30d8f2c1ec3ae5acabd89ce6baaf6014832",
+   "source_sha256": "734c7ce93c7e3d1497a5c217e2d4b30d8f2c1ec3ae5acabd89ce6baaf6014832",
    "changed": false,
    "why": "",
    "rule": "template",
-   "bytes": 1568
+   "bytes": 1596
   },
   ".zenodo.json": {
    "source": "scripts/release/templates_v13/.zenodo.json",
@@ -62,21 +62,21 @@
   },
   "CHANGELOG.md": {
    "source": "scripts/release/templates_v13/CHANGELOG.md",
-   "sha256": "846ec9470566437bca2e8554843f82e0c69bf79d76c9090e15c08e15133ff09e",
-   "source_sha256": "afd353bcdbf33f14058fb43d4db1b9b42d66fc68da2251806b45f3853c55d9c0",
+   "sha256": "683c98c5c6e5f0e317d0a1ef88789c3d4884efa572be39463c83093db39d59aa",
+   "source_sha256": "889c3889af2b706f22603988690952ca504ba5c87440ffa2310bb98dbd46a8aa",
    "changed": true,
    "why": "the release date (2026-12-02) filled in",
    "rule": "template",
-   "bytes": 2267
+   "bytes": 2558
   },
   "CITATION.cff": {
    "source": "scripts/release/templates_v13/CITATION.cff",
-   "sha256": "38163165d0927aba626490a3a4ed6d0ad10ead2bd884c4613ef5bea976252680",
-   "source_sha256": "ea2fd57c8002f807641204bf44c54aa7c8f29f7b4655e07706d0ed28cf4ff6cd",
+   "sha256": "b86ff3bb6a5b3d12d20844dcc11a7ed372988e00495537104e2c0be56fa9d773",
+   "source_sha256": "5fb824e852708cbc7a59a25a601a64dc843bb3f78535fbe3ae468cd5b2061f1f",
    "changed": true,
    "why": "the release date (2026-12-02) filled in",
    "rule": "template",
-   "bytes": 3947
+   "bytes": 3965
   },
   "LICENSE": {
    "source": "scripts/release/templates_v13/LICENSE",
@@ -98,12 +98,12 @@
   },
   "Makefile": {
    "source": "scripts/release/templates_v13/Makefile",
-   "sha256": "31ea89cba26bbb4fd2b95ca926160f48ed3cfef26d0265341fbe3908cc163bf6",
-   "source_sha256": "31ea89cba26bbb4fd2b95ca926160f48ed3cfef26d0265341fbe3908cc163bf6",
+   "sha256": "335c907d230997a88761f4c11899f3b83afb79b2a7e1dd78a576d647752a6cc0",
+   "source_sha256": "335c907d230997a88761f4c11899f3b83afb79b2a7e1dd78a576d647752a6cc0",
    "changed": false,
    "why": "",
    "rule": "template",
-   "bytes": 1018
+   "bytes": 1021
   },
   "NOTICE": {
    "source": "scripts/release/templates_v13/NOTICE",
@@ -116,12 +116,12 @@
   },
   "README.md": {
    "source": "scripts/release/templates_v13/README.md",
-   "sha256": "fc49e9c4710b2d29186bb1bd0c2a16dbc59abb9fd606402f567129fcec08f7ce",
-   "source_sha256": "fc49e9c4710b2d29186bb1bd0c2a16dbc59abb9fd606402f567129fcec08f7ce",
+   "sha256": "888f36186d8ef168dd727e1e3dce7822d5dbacf2271c7c981fbad6dd6e740b5f",
+   "source_sha256": "888f36186d8ef168dd727e1e3dce7822d5dbacf2271c7c981fbad6dd6e740b5f",
    "changed": false,
    "why": "",
    "rule": "template",
-   "bytes": 12469
+   "bytes": 15564
   },
   "Reports/Draft Three/merge_v5.0_supplementary/block2_missing_69_pmids.txt": {
    "source": "Reports/Draft Three/merge_v5.0_supplementary/block2_missing_69_pmids.txt",
@@ -134,12 +134,12 @@
   },
   "Reports/README.md": {
    "source": "scripts/release/templates_v13/Reports/README.md",
-   "sha256": "d9d5916f678b08310dcd2cfd44c10a1575b70737198ada9ead1b8ea7b5abc611",
-   "source_sha256": "d9d5916f678b08310dcd2cfd44c10a1575b70737198ada9ead1b8ea7b5abc611",
+   "sha256": "2b3f2fcab501a24f8615f5b8d4cb7a1f969635582956aedd154961dc5f3df1b1",
+   "source_sha256": "2b3f2fcab501a24f8615f5b8d4cb7a1f969635582956aedd154961dc5f3df1b1",
    "changed": false,
    "why": "",
    "rule": "template",
-   "bytes": 855
+   "bytes": 963
   },
   "Reports/validation/AI_Diabetes_LLM_Classification_Validation_n100_labeled.xlsx": {
    "source": "Reports/validation/AI_Diabetes_LLM_Classification_Validation_n100_labeled.xlsx",
@@ -149,6 +149,15 @@
    "why": "16 e-mail addresses masked; document properties (creator, lastModifiedBy, the saved-from folder) emptied",
    "rule": "mask",
    "bytes": 16972
+  },
+  "config/README.md": {
+   "source": "scripts/release/templates_v13/config/README.md",
+   "sha256": "3a3859efbbdcd7d9348f0c25f32e25057850c89edb85b7710126c1136ca63c5e",
+   "source_sha256": "3a3859efbbdcd7d9348f0c25f32e25057850c89edb85b7710126c1136ca63c5e",
+   "changed": false,
+   "why": "",
+   "rule": "template",
+   "bytes": 7889
   },
   "config/analysis_v2_1.yaml": {
    "source": "config/analysis_v2_1.yaml",
@@ -422,12 +431,12 @@
   },
   "data/README.md": {
    "source": "scripts/release/templates_v13/data/README.md",
-   "sha256": "2013ac5df8f4b912195fb250f6b0e1ed71ff02ba321aecb40e14e3aebdab234f",
-   "source_sha256": "ecb40ac71b8b9881a5a7562b4c066ff47574821cdfb36dcea4f73acf6788cde6",
+   "sha256": "55113d0311212f419b66d0d0a00cb70a75ea8e389f9ba32fecc6d44fa8f28dce",
+   "source_sha256": "bd1280fa178ab574008cb46fd71c1b8308ba6dbc337d2469ff8064cf74b6c5b9",
    "changed": true,
    "why": "the table of the Zenodo data parts filled in from release/zenodo_data/",
    "rule": "template",
-   "bytes": 12350
+   "bytes": 17127
   },
   "data/labels_v2/audit_v2_1/audit_ids.txt": {
    "source": "data/labels_v2/audit_v2_1/audit_ids.txt",
@@ -8405,48 +8414,57 @@
   },
   "docs/revision/ANALYSIS_NETWORK_SPEC.md": {
    "source": "docs/revision/ANALYSIS_NETWORK_SPEC.md",
-   "sha256": "13df45df619707a0a6b2b3108f2be4f423e7072dea1e65b941fae638f86a8f54",
+   "sha256": "c38e973484fb21c9ae49aca650a232f9d1590f4499e3a213071ac31aa23e6e81",
    "source_sha256": "13df45df619707a0a6b2b3108f2be4f423e7072dea1e65b941fae638f86a8f54",
-   "changed": false,
-   "why": "",
+   "changed": true,
+   "why": "a status note added at the top (review of 2 Dec 2026)",
    "rule": "copy",
-   "bytes": 43803
+   "bytes": 44603
   },
   "docs/revision/README.md": {
    "source": "scripts/release/templates_v13/docs/revision/README.md",
-   "sha256": "fdd8ab89ae157adbc37765d0e3da7773d7a844613aba51e0048fe58cdb5ece66",
-   "source_sha256": "fdd8ab89ae157adbc37765d0e3da7773d7a844613aba51e0048fe58cdb5ece66",
+   "sha256": "a2bbf3e5d074121d25e36f77e8524cdb40898b59d2629a8363f6b3abd25682c9",
+   "source_sha256": "a2bbf3e5d074121d25e36f77e8524cdb40898b59d2629a8363f6b3abd25682c9",
    "changed": false,
    "why": "",
    "rule": "template",
-   "bytes": 1228
+   "bytes": 1762
   },
   "docs/revision/codebook_v2_1_changes.md": {
    "source": "docs/revision/codebook_v2_1_changes.md",
-   "sha256": "4e36e89ab8f58d4bc9d9f172fcb67473e855115636d1bdad61ec623f67360075",
+   "sha256": "f6a492fe97a5cef87929579454867fac750db93d9a59dd6beda683bca2b227b6",
    "source_sha256": "4e36e89ab8f58d4bc9d9f172fcb67473e855115636d1bdad61ec623f67360075",
-   "changed": false,
-   "why": "",
+   "changed": true,
+   "why": "a status note added at the top (review of 2 Dec 2026)",
    "rule": "copy",
-   "bytes": 49711
+   "bytes": 50500
   },
   "docs/revision/codebook_v2_draft.md": {
    "source": "docs/revision/codebook_v2_draft.md",
-   "sha256": "ecdb625f96314a0ff238f7061a0b1e5ebfffd2a9e5721366fc00c70857d502d0",
+   "sha256": "cec147366d06adbc8c07896c634fc4790432301aa07df9f4feaa775ffa631db7",
    "source_sha256": "ecdb625f96314a0ff238f7061a0b1e5ebfffd2a9e5721366fc00c70857d502d0",
-   "changed": false,
-   "why": "",
+   "changed": true,
+   "why": "a status note added at the top (review of 2 Dec 2026)",
    "rule": "copy",
-   "bytes": 22821
+   "bytes": 23445
   },
   "docs/revision/other_domain_review.md": {
    "source": "docs/revision/other_domain_review.md",
-   "sha256": "701d4276d50e401a8ada3a8a4ae143d8e5d12beaa0d113948512b28afba541d2",
+   "sha256": "4af058b33aa0f703f17a45ab679919ec53535663ce3378314fa6721873f3127a",
    "source_sha256": "701d4276d50e401a8ada3a8a4ae143d8e5d12beaa0d113948512b28afba541d2",
+   "changed": true,
+   "why": "a status note added at the top (review of 2 Dec 2026)",
+   "rule": "copy",
+   "bytes": 8516
+  },
+  "manuscript_v13/README.md": {
+   "source": "scripts/release/templates_v13/manuscript_v13/README.md",
+   "sha256": "5e282c14f6a56bb856ad13391dfd7c5ca03f6bde8fef759daf8851c445a4cd85",
+   "source_sha256": "5e282c14f6a56bb856ad13391dfd7c5ca03f6bde8fef759daf8851c445a4cd85",
    "changed": false,
    "why": "",
-   "rule": "copy",
-   "bytes": 8209
+   "rule": "template",
+   "bytes": 2836
   },
   "manuscript_v13/figures/fig1.pdf": {
    "source": "manuscript_v13/figures/fig1.pdf",
@@ -9017,12 +9035,12 @@
   },
   "manuscript_v13/tables_main/table4_sensitivity_sources.md": {
    "source": "manuscript_v13/tables_main/table4_sensitivity_sources.md",
-   "sha256": "14fb73469359e25c53fc21870de6c56fb51fdfed2fcc7f9fb519cd4f0ebf9ba7",
+   "sha256": "a6c54560b44c2538473b79442335c4d94f9ec43055c9417c5ec895d3abadf9e3",
    "source_sha256": "14fb73469359e25c53fc21870de6c56fb51fdfed2fcc7f9fb519cd4f0ebf9ba7",
-   "changed": false,
-   "why": "",
+   "changed": true,
+   "why": "a status note added at the top (review of 2 Dec 2026)",
    "rule": "copy",
-   "bytes": 7516
+   "bytes": 7725
   },
   "manuscript_v13/tables_si/build_manifest.json": {
    "source": "manuscript_v13/tables_si/build_manifest.json",
@@ -9032,24 +9050,6 @@
    "why": "",
    "rule": "copy",
    "bytes": 15274
-  },
-  "manuscript_v13/tables_si/references.md": {
-   "source": "manuscript_v13/tables_si/references.md",
-   "sha256": "e660ee9660c21020a805e216ee9f90fa565a6b4df2269166d13f94b13bf11cd8",
-   "source_sha256": "e660ee9660c21020a805e216ee9f90fa565a6b4df2269166d13f94b13bf11cd8",
-   "changed": false,
-   "why": "",
-   "rule": "copy",
-   "bytes": 828
-  },
-  "manuscript_v13/tables_si/renumbering.json": {
-   "source": "manuscript_v13/tables_si/renumbering.json",
-   "sha256": "41993528ca08d495afb4f33f38b2c3e25ff0625f3cac95ff076cdc2cc89fb377",
-   "source_sha256": "41993528ca08d495afb4f33f38b2c3e25ff0625f3cac95ff076cdc2cc89fb377",
-   "changed": false,
-   "why": "",
-   "rule": "copy",
-   "bytes": 3644
   },
   "manuscript_v13/tables_si/table1.md": {
    "source": "manuscript_v13/tables_si/table1.md",
@@ -9159,6 +9159,15 @@
    "rule": "copy",
    "bytes": 4823
   },
+  "manuscript_v7/README.md": {
+   "source": "scripts/release/templates_v13/manuscript_v7/README.md",
+   "sha256": "28e8f7dbf84b78b3a8ea620a8a6c5bc2df2dc25958f04161024bad9455e74877",
+   "source_sha256": "28e8f7dbf84b78b3a8ea620a8a6c5bc2df2dc25958f04161024bad9455e74877",
+   "changed": false,
+   "why": "",
+   "rule": "template",
+   "bytes": 409
+  },
   "manuscript_v7/tables/build_si_tables.py": {
    "source": "manuscript_v7/tables/build_si_tables.py",
    "sha256": "4de83dce560034338821761d4eb7ff82cd373a06675b437c8bcace8c9e90641b",
@@ -9167,6 +9176,15 @@
    "why": "",
    "rule": "copy",
    "bytes": 134710
+  },
+  "outputs_v2/README.md": {
+   "source": "scripts/release/templates_v13/outputs_v2/README.md",
+   "sha256": "2ddcaa428d243862426fb11ed40b7d9ecd0dd691d82410d2f0ad13c2cbc3de2b",
+   "source_sha256": "2ddcaa428d243862426fb11ed40b7d9ecd0dd691d82410d2f0ad13c2cbc3de2b",
+   "changed": false,
+   "why": "",
+   "rule": "template",
+   "bytes": 8678
   },
   "outputs_v2/analysis_v2_1/audited/MANIFEST.json": {
    "source": "outputs_v2/analysis_v2_1/audited/MANIFEST.json",
@@ -12050,12 +12068,12 @@
   },
   "outputs_v2/checks_v2_1/score/report.md": {
    "source": "outputs_v2/checks_v2_1/score/report.md",
-   "sha256": "a128f8b964cb03dbbc9cd4508aeb9c75c4f548530f4e87e78450f5903ed7945f",
+   "sha256": "9fb3aa68b07a10a680d96eb4eb17e568f789605c66cbd66a282c0babc2653607",
    "source_sha256": "2e55b092f73dcc97c9a9f4b42fdf9f28b52250887b52510dce29ca61fd287d11",
    "changed": true,
-   "why": "15 mentions of the first author's given name in the checks report replaced by 'rater A'",
+   "why": "15 mentions of the first author's given name in the checks report replaced by 'rater A'; a status note added at the top (review of 2 Dec 2026)",
    "rule": "rater_a",
-   "bytes": 3191
+   "bytes": 3495
   },
   "outputs_v2/checks_v2_1/score/results.json": {
    "source": "outputs_v2/checks_v2_1/score/results.json",
@@ -12086,12 +12104,12 @@
   },
   "outputs_v2/l10_release/data_dictionary.md": {
    "source": "outputs_v2/l10_release/data_dictionary.md",
-   "sha256": "f2ac78c61e2147d43c858ae82507c2b59a42d11732848a060dee208b198be66c",
+   "sha256": "49b937206de1c5e927af6d535629660c5985969a745cf9eb6909fa5d4c949cd2",
    "source_sha256": "f2ac78c61e2147d43c858ae82507c2b59a42d11732848a060dee208b198be66c",
-   "changed": false,
-   "why": "",
+   "changed": true,
+   "why": "a status note added at the top (review of 2 Dec 2026)",
    "rule": "copy",
-   "bytes": 7590
+   "bytes": 8214
   },
   "outputs_v2/l10_release/manifest.json": {
    "source": "outputs_v2/l10_release/manifest.json",
@@ -13004,12 +13022,12 @@
   },
   "outputs_v2/l3_ror/pass2_pilot_report.md": {
    "source": "outputs_v2/l3_ror/pass2_pilot_report.md",
-   "sha256": "03a16cf07718f716c334e89ba4fd03702afc7ff71d0c7857f51400dc7aa80ff4",
+   "sha256": "f19838e1a97dcdfd8de9e3ce61af13887a1c1d053839c48950dd0053f0c8e35c",
    "source_sha256": "03a16cf07718f716c334e89ba4fd03702afc7ff71d0c7857f51400dc7aa80ff4",
-   "changed": false,
-   "why": "",
+   "changed": true,
+   "why": "a status note added at the top (review of 2 Dec 2026)",
    "rule": "copy",
-   "bytes": 8130
+   "bytes": 8362
   },
   "outputs_v2/l3_ror/pass2_pilot_settling.csv": {
    "source": "outputs_v2/l3_ror/pass2_pilot_settling.csv",
@@ -13175,12 +13193,12 @@
   },
   "outputs_v2/l5_pilot/report.md": {
    "source": "outputs_v2/l5_pilot/report.md",
-   "sha256": "0b0abdb3a61d489d6eff0c0d2469dd5419a1f65e2968dc1507fd103d544aba81",
+   "sha256": "ce8bf512158588e263ec71781fa447831fe1da3dae9c9ba85527d0ca521195ce",
    "source_sha256": "0b0abdb3a61d489d6eff0c0d2469dd5419a1f65e2968dc1507fd103d544aba81",
-   "changed": false,
-   "why": "",
+   "changed": true,
+   "why": "a status note added at the top (review of 2 Dec 2026)",
    "rule": "copy",
-   "bytes": 1866
+   "bytes": 2196
   },
   "outputs_v2/l5_smoke/agreement_by_code.csv": {
    "source": "outputs_v2/l5_smoke/agreement_by_code.csv",
@@ -13211,12 +13229,12 @@
   },
   "outputs_v2/l5_smoke/report.md": {
    "source": "outputs_v2/l5_smoke/report.md",
-   "sha256": "5ec51cdb658bed8eca0526e80c4a58191eeb32f381c16bb7ede34e15cfb04683",
+   "sha256": "9b4df02d72c6e083bd4df225215d71f204471bfa72aafd9efd3cc4eda30833da",
    "source_sha256": "5ec51cdb658bed8eca0526e80c4a58191eeb32f381c16bb7ede34e15cfb04683",
-   "changed": false,
-   "why": "",
+   "changed": true,
+   "why": "a status note added at the top (review of 2 Dec 2026)",
    "rule": "copy",
-   "bytes": 1585
+   "bytes": 1915
   },
   "outputs_v2/l6_audit/audit_draw.parquet": {
    "source": "outputs_v2/l6_audit/audit_draw.parquet",
@@ -13445,12 +13463,12 @@
   },
   "outputs_v2/l7_fresh/final_test/report.md": {
    "source": "outputs_v2/l7_fresh/final_test/report.md",
-   "sha256": "5ab95703f95865533ef5969a40c85103b12614c5bd7cab78b8c985ffdd79f859",
+   "sha256": "9e139acc7b6895acc24458f0c923da85d5f484b55748029c2ba12e3f926dabcb",
    "source_sha256": "5ab95703f95865533ef5969a40c85103b12614c5bd7cab78b8c985ffdd79f859",
-   "changed": false,
-   "why": "",
+   "changed": true,
+   "why": "a status note added at the top (review of 2 Dec 2026)",
    "rule": "copy",
-   "bytes": 1383
+   "bytes": 1693
   },
   "outputs_v2/l7_fresh/final_test/result.json": {
    "source": "outputs_v2/l7_fresh/final_test/result.json",
@@ -13562,12 +13580,12 @@
   },
   "outputs_v2/l7_fresh2/final_test/report.md": {
    "source": "outputs_v2/l7_fresh2/final_test/report.md",
-   "sha256": "d0ee152138461b3b6a813ba01c1e10fe8f449faae57bfa6f674476a9d5b3f64e",
+   "sha256": "f3533d57cd7fe751a0defdbfcb0180f689ec9d51e17c287e2a2ded1bf3be7d3c",
    "source_sha256": "d0ee152138461b3b6a813ba01c1e10fe8f449faae57bfa6f674476a9d5b3f64e",
-   "changed": false,
-   "why": "",
+   "changed": true,
+   "why": "a status note added at the top (review of 2 Dec 2026)",
    "rule": "copy",
-   "bytes": 1309
+   "bytes": 1497
   },
   "outputs_v2/l7_fresh2/final_test/result.json": {
    "source": "outputs_v2/l7_fresh2/final_test/result.json",
@@ -14057,12 +14075,12 @@
   },
   "outputs_v2/l9_funders/report.md": {
    "source": "outputs_v2/l9_funders/report.md",
-   "sha256": "9e85d1ecfb6b05b1d8ddf21b4b46d45be82d339cab9269629ba31810fb54a261",
+   "sha256": "8445a473d0d5859921c0aee0432d6c171b7f46f677e294464c9ff039380d92a0",
    "source_sha256": "9e85d1ecfb6b05b1d8ddf21b4b46d45be82d339cab9269629ba31810fb54a261",
-   "changed": false,
-   "why": "",
+   "changed": true,
+   "why": "a status note added at the top (review of 2 Dec 2026)",
    "rule": "copy",
-   "bytes": 4139
+   "bytes": 4369
   },
   "outputs_v2/may_run/by_period_country.csv": {
    "source": "outputs_v2/may_run/by_period_country.csv",
@@ -14099,6 +14117,15 @@
    "why": "",
    "rule": "copy",
    "bytes": 1303
+  },
+  "outputs_v2/plan_deviations_v11/README.md": {
+   "source": "scripts/release/templates_v13/outputs_v2/plan_deviations_v11/README.md",
+   "sha256": "d538fe5ce5617fb4d011f0a0b5ba2d18c98c29943f174f94673c263d0161a6e9",
+   "source_sha256": "d538fe5ce5617fb4d011f0a0b5ba2d18c98c29943f174f94673c263d0161a6e9",
+   "changed": false,
+   "why": "",
+   "rule": "template",
+   "bytes": 1607
   },
   "outputs_v2/plan_deviations_v11/manifest.json": {
    "source": "outputs_v2/plan_deviations_v11/manifest.json",
@@ -14667,6 +14694,15 @@
    "rule": "copy",
    "bytes": 468
   },
+  "scripts/README.md": {
+   "source": "scripts/release/templates_v13/scripts/README.md",
+   "sha256": "3480bad4b7fa764252255baa37abbc90d67b92d56e09963aee640a6ade6f4f2e",
+   "source_sha256": "3480bad4b7fa764252255baa37abbc90d67b92d56e09963aee640a6ade6f4f2e",
+   "changed": false,
+   "why": "",
+   "rule": "template",
+   "bytes": 7057
+  },
   "scripts/fetch_pubmed.py": {
    "source": "scripts/fetch_pubmed.py",
    "sha256": "f3cd40056efcd8e68795acfec781a7a38e428864ea01fd17b744e34c13bb5c46",
@@ -14831,12 +14867,12 @@
   },
   "scripts/release/export_public_v13.py": {
    "source": "scripts/release/export_public_v13.py",
-   "sha256": "2338076c6ae0708a354bc06c5c39ff9916a10b8ba8ed224b06b6e134a4787a8f",
-   "source_sha256": "2338076c6ae0708a354bc06c5c39ff9916a10b8ba8ed224b06b6e134a4787a8f",
+   "sha256": "de2ccdec9f3694ea53784ec8e7212cb5c1f93db15f8b6e9bc88c5b23c0b511bb",
+   "source_sha256": "de2ccdec9f3694ea53784ec8e7212cb5c1f93db15f8b6e9bc88c5b23c0b511bb",
    "changed": false,
    "why": "",
    "rule": "copy",
-   "bytes": 22280
+   "bytes": 32083
   },
   "scripts/release/verify_release.py": {
    "source": "scripts/release/verify_release.py",
@@ -15803,12 +15839,12 @@
   },
   "sidecars/llm_affiliation_classification/README.md": {
    "source": "sidecars/llm_affiliation_classification/README.md",
-   "sha256": "6d42a32464bc8339bc54acbc007de01614ea87cf0fb899c76fe8989765d6de80",
+   "sha256": "1da749011765cc6655e4b92300aa6a36f3260ab9de07b398ac4e98745c39572b",
    "source_sha256": "6d42a32464bc8339bc54acbc007de01614ea87cf0fb899c76fe8989765d6de80",
-   "changed": false,
-   "why": "",
+   "changed": true,
+   "why": "a status note added at the top (review of 2 Dec 2026)",
    "rule": "copy",
-   "bytes": 4855
+   "bytes": 5546
   },
   "sidecars/llm_affiliation_classification/config/sidecar.yaml": {
    "source": "sidecars/llm_affiliation_classification/config/sidecar.yaml",
@@ -15845,6 +15881,15 @@
    "why": "",
    "rule": "copy",
    "bytes": 2658
+  },
+  "src/README.md": {
+   "source": "scripts/release/templates_v13/src/README.md",
+   "sha256": "9176f4b5393e57abe104325c4ee102f194df66b9ddf5d95298100a6f62e8a942",
+   "source_sha256": "9176f4b5393e57abe104325c4ee102f194df66b9ddf5d95298100a6f62e8a942",
+   "changed": false,
+   "why": "",
+   "rule": "template",
+   "bytes": 3388
   },
   "src/ai_diabetology/__init__.py": {
    "source": "src/ai_diabetology/__init__.py",
@@ -16163,8 +16208,8 @@
   },
   "supplements/01_Supplementary_Information.docx": {
    "source": "release/pinned_si/v13/01_Supplementary_Information.docx",
-   "sha256": "4978772592f780397dd003b841a04e76500e11db50a9944c0dd0dd70fb99c524",
-   "source_sha256": "92efc39ad37e25e56f81258fd1f0da3455124538aee78b40629d4e0b3bbb1c0b",
+   "sha256": "af00749eabadf9eddbcb31fddbf027794a96a37b846b6c179e60a5731cb81565",
+   "source_sha256": "88182819ff9457c25cca76049ced70fbf7a3849eb61a6024a5aeeb0dfda6ff38",
    "changed": true,
    "why": "document properties (creator, lastModifiedBy, the saved-from folder) emptied",
    "rule": "copy",
@@ -16523,12 +16568,12 @@
   },
   "tests/test_release_v13.py": {
    "source": "tests/test_release_v13.py",
-   "sha256": "978768d43909342b1e809115abab53df0ce3229f21851a21d8aa1047e536d61d",
-   "source_sha256": "978768d43909342b1e809115abab53df0ce3229f21851a21d8aa1047e536d61d",
+   "sha256": "07fe10098987dac3e3f52ae11119a3bf13e0623fa2da7274e24cea122a185dbe",
+   "source_sha256": "07fe10098987dac3e3f52ae11119a3bf13e0623fa2da7274e24cea122a185dbe",
    "changed": false,
    "why": "",
    "rule": "copy",
-   "bytes": 8514
+   "bytes": 10131
   },
   "tests/test_renumber_refs_v10.py": {
    "source": "tests/test_renumber_refs_v10.py",
@@ -16640,7 +16685,7 @@
   },
   "supplements/README.md": {
    "source": "scripts/revision/assemble_supplements.py (repo_index)",
-   "sha256": "be9ce029fff3d8267516cc5f9b8d7f771db13aff0ceee2f87f14367f4dcccb2c",
+   "sha256": "0d83909314b5a09008407fcec9597741ed07f302f935adede75cb59e16351e94",
    "changed": false,
    "why": "",
    "rule": "generated",
@@ -16985,6 +17030,15 @@
   }
  ],
  "manifests_naming_changed_files": {
+  "docs/revision/codebook_v2_draft.md": [
+   "manuscript_v13/tables_main/manifest.json"
+  ],
+  "docs/revision/codebook_v2_1_changes.md": [
+   "manuscript_v13/tables_si/build_manifest.json"
+  ],
+  "manuscript_v13/tables_main/table4_sensitivity_sources.md": [
+   "manuscript_v13/tables_si/build_manifest.json"
+  ],
   "data/labels_v2/string_removals.parquet": [
    "outputs_v2/analysis_v2_1/institutions_validated/MANIFEST.json",
    "outputs_v2/analysis_v2_1/s12_corresponding_author/manifest.json",
@@ -17011,6 +17065,9 @@
   ],
   "Reports/validation/AI_Diabetes_LLM_Classification_Validation_n100_labeled.xlsx": [
    "outputs_v2/l7a_anchor/manifest.json"
+  ],
+  "outputs_v2/l9_funders/report.md": [
+   "outputs_v2/l9_funders/manifest.json"
   ]
  },
  "zenodo_members_naming_changed_files": {},
@@ -17479,7 +17536,7 @@
   }
  ],
  "scan": {
-  "files": 1847,
+  "files": 1852,
   "problems": 0
  }
 }

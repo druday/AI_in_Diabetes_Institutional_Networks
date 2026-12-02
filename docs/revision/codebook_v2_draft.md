@@ -1,3 +1,5 @@
+> **Historical record: codebook version 2.0 (24 Nov 2026), superseded.** The paper uses version 2.1 (`config/prompts/codebook_v2_1_prompt.md`, Supplementary Data 2), refined from this draft by the changes in `codebook_v2_1_changes.md`; for example, obstetrics and gynecology moved from V07 to V10. Statements below about sign-off, gates and the contents of the Supplementary Materials describe the plan of that day; the crosswalk to the 13 earlier labels is `config/crosswalk_v2_to_v1.yaml`. Files named below outside this repository are the authors' internal records. A given name in decision notes is the first author's.
+
 # Domain codebook, version 2 (draft for sign-off)
 
 *Status: decisions settled by Uday on 24 November 2026 and sent to the co-authors as final unless they suggest changes (Section 7). Prof. Jiang's gate before the full run still applies (plan Section 5). Evidence: `docs/revision/other_domain_review.md`. Numbers: `outputs_v2/t0_codebook_audit/`, produced by `scripts/revision/t0_codebook_audit.py`.*

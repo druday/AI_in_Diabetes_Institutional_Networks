@@ -1,3 +1,5 @@
+> Columns are listed with their types; `data/README.md` describes each table, and defines the columns of the standardized-unit tables. The SHA-256 values below of the two string tables are those of the unmasked originals; the copies here have e-mail addresses masked (`RELEASE_MANIFEST.json`). `final_code` in `final_labels.parquet` is the labeling protocol's code before the audit: for the 35 listed units in `data/labels_v2/audit_v2_1/overrides.parquet`, the analysis uses rater A's code (as in `data/labels_v2/units_std/v2/std_units.parquet`, column `code`). Step codes (L1–L10) are decoded in `outputs_v2/README.md`.
+
 # Data dictionary of the revision's label tables
 
 ## data/labels_v2/cohort.parquet

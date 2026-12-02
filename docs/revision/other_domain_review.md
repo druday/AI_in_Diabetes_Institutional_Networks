@@ -1,3 +1,5 @@
+> **Historical record (23 Nov 2026):** the audit that led to codebook version 2. Counts are those of that day (the final frame has 61,610 listed units). `TASKS.md` and the plan steps named below are the authors' internal records and are not published. A given name in decision notes is the first author's.
+
 # T0. Does the domain codebook need new domains?
 
 *23 November 2026. Answers task T0 in `TASKS.md`. Script: `scripts/revision/t0_codebook_audit.py`. Outputs: `outputs_v2/t0_codebook_audit/`. The proposal it leads to is `codebook_v2_draft.md`.*

@@ -1,3 +1,5 @@
+> **Practice round 1 in the paper's terms.** This round was planned as the final test of codebook version 2.1; after it missed its criterion, it became the first of two practice rounds, and the paper's validation is the final validation set (`outputs_v2/l7_final/validation/`; plan deviations, rows 22–24).
+
 # Final test: frozen version 2.1 on the fresh 100
 
 Scored 2026-11-27T05:31:24+00:00. Human labels blind to every model label.

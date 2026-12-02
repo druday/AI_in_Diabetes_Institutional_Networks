@@ -23,8 +23,12 @@ script imports it, never edits it, and changes only what version 13 changes (Uda
   the data record no longer holds; the explorer files, shipped under manuscript_v13/ although its
   build manifest names manuscript_v11/, are not listed as absent; the inputs of the table
   builders that the release lacks (the revision record, the draft's reference list) are listed
-  as absent; the masking statement says that rater B is never named and that the authors are
-  named as decision makers in the protocol files and stage records;
+  as absent; the masking statement says that rater B is not named in this repository and that
+  the authors are named as decision makers in the protocol files and stage records;
+- after the full-repository review of 2 Dec 2026: folder guides (config/, src/, scripts/,
+  outputs_v2/, manuscript_v13/, manuscript_v7/, the deviation log) from templates_v13/; a status
+  note at the top of each released copy in BANNERS (superseded or provenance material presented
+  as current); the v12 leftovers renumbering.json and references.md left out of tables_si/;
 - the repository's own files come from scripts/release/templates_v13/ (README, Makefile,
   citation files for v13 and the data record's DOI), and supplements/README.md is the v13
   supplement map (supplement_map below): every item of the paper's Data availability statement
@@ -103,7 +107,18 @@ UNIT_RUNS = [
     "units_std_v2_null_check_2019",
     "derived_v12",
 ]
-TEMPLATE_FILES = [*ex.TEMPLATE_FILES, "Makefile"]
+TEMPLATE_FILES = [
+    *ex.TEMPLATE_FILES,
+    "Makefile",
+    # folder guides added after the full-repository review of 2 Dec 2026
+    "config/README.md",
+    "src/README.md",
+    "scripts/README.md",
+    "outputs_v2/README.md",
+    "outputs_v2/plan_deviations_v11/README.md",
+    "manuscript_v13/README.md",
+    "manuscript_v7/README.md",
+]
 RUNS_LOG = "outputs_v2/analysis_v2_1/runs.log"
 # the table builders' manifests: their inputs that the release lacks are listed as absent
 TABLE_MANIFESTS = (f"{MS}/tables_si/build_manifest.json",)
@@ -134,6 +149,140 @@ PUBMED_RECORDS = (
     "reads the author names); retrieved from PubMed by scripts/fetch_pubmed.py"
 )
 _ALLOWLIST_V7 = ex.allowlist  # captured before configure() replaces it
+
+
+# Status notes added at the top of released copies (full-repository review of 2 Dec 2026: these
+# files present superseded or provenance material as current, or use the words of an earlier
+# day). The project's own files are unchanged; each released copy is listed as changed, with the
+# reason, in RELEASE_MANIFEST.json.
+NOTE_WHY = "a status note added at the top (review of 2 Dec 2026)"
+BANNERS = {
+    "sidecars/llm_affiliation_classification/README.md": (
+        "> **Provenance only; not the method of the revised paper.** This folder is the "
+        "affiliation classifier of the submitted analysis (May 2026): OpenAI gpt-5-mini, 13 "
+        "labels, one label per raw affiliation string. It is kept so the submitted results can "
+        "be traced. The revised paper labels each listed unit with Claude Sonnet 5.5 (two "
+        "independent passes) and Claude Opus 5.5 (adjudication) under codebook version 2.1 "
+        "(`config/prompts/codebook_v2_1_prompt.md`; `scripts/revision/l5_label.py` with "
+        "`config/protocol_v2_1.yaml`). The instructions below were not re-run for this release: "
+        "they need `data/processed/publications.parquet` and `data/llm/`, which are not "
+        "published, and an OpenAI API key.\n\n"
+    ),
+    "docs/revision/codebook_v2_draft.md": (
+        "> **Historical record: codebook version 2.0 (24 Nov 2026), superseded.** The paper uses "
+        "version 2.1 (`config/prompts/codebook_v2_1_prompt.md`, Supplementary Data 2), refined "
+        "from this draft by the changes in `codebook_v2_1_changes.md`; for example, obstetrics "
+        "and gynecology moved from V07 to V10. Statements below about sign-off, gates and the "
+        "contents of the Supplementary Materials describe the plan of that day; the crosswalk to "
+        "the 13 earlier labels is `config/crosswalk_v2_to_v1.yaml`. Files named below outside "
+        "this repository are the authors' internal records. A given name in decision notes is "
+        "the first author's.\n\n"
+    ),
+    "docs/revision/codebook_v2_1_changes.md": (
+        '> **Historical record (26–27 Nov 2026).** "The validation" below meant the planned '
+        "fresh sample. That test missed its criterion (67 of 100) and, with a second fresh "
+        "sample (93 of 100), became the two practice rounds of the paper "
+        "(`outputs_v2/l7_fresh/`, `outputs_v2/l7_fresh2/`; plan deviations, rows 22–24). The "
+        "validation reported in the paper is the final validation set drawn on 27 Nov 2026 (94 "
+        "of 100 random listed units, κ 0.94; `outputs_v2/l7_final/validation/`). The 23 codes "
+        'are 22 domains and "unit not specified". The final text of version 2.1, after the '
+        "round-2 clarifications, is `config/prompts/codebook_v2_1_prompt.md`. A given name in "
+        'decision notes is the first author\'s; workflow identifiers and "I" refer to the AI '
+        "agents (Claude Opus 5.5) that drafted the edits.\n\n"
+    ),
+    "docs/revision/other_domain_review.md": (
+        "> **Historical record (23 Nov 2026):** the audit that led to codebook version 2. Counts "
+        "are those of that day (the final frame has 61,610 listed units). `TASKS.md` and the "
+        "plan steps named below are the authors' internal records and are not published. A given "
+        "name in decision notes is the first author's.\n\n"
+    ),
+    "docs/revision/ANALYSIS_NETWORK_SPEC.md": (
+        "> **Historical build specification, written on 28 Nov 2026 before any result, as "
+        "instructions to the AI agents that built the analysis code.** Its proposed items and "
+        "the questions of section 11 were settled on 28 Nov 2026 as recorded in "
+        "`config/analysis_v2_1.yaml`; later changes are in "
+        "`outputs_v2/plan_deviations_v11/plan_deviations.csv`. Where it differs from the paper, "
+        "the paper and the outputs hold: for example, the null model was computed for the five "
+        "periods and the windows of the 2019–2025 analysis, not for single years, and the "
+        "corresponding author was identified by OpenAlex's corresponding-author flag, not by the "
+        "e-mail proxy. Table and figure numbers in section 10 are those of a planning draft. "
+        "`CLAUDE.md` and the Python path named below belong to the authors' private project.\n\n"
+    ),
+    "outputs_v2/l7_fresh/final_test/report.md": (
+        "> **Practice round 1 in the paper's terms.** This round was planned as the final test "
+        "of codebook version 2.1; after it missed its criterion, it became the first of two "
+        "practice rounds, and the paper's validation is the final validation set "
+        "(`outputs_v2/l7_final/validation/`; plan deviations, rows 22–24).\n\n"
+    ),
+    "outputs_v2/l7_fresh2/final_test/report.md": (
+        "> **Practice round 2 in the paper's terms** (planned as a re-test). The paper's "
+        "validation is the final validation set (`outputs_v2/l7_final/validation/`; plan "
+        "deviations, rows 22–24).\n\n"
+    ),
+    "outputs_v2/checks_v2_1/score/report.md": (
+        "> Only the 50 institution items were read by rater A. By a recorded deviation, the "
+        "country and funding checks were made by the checking model alone, so their sections "
+        "below show no human verdicts (plan deviations, row 5). The 95% target was set in the "
+        "protocol; it was missed (plan deviations, row 26).\n\n"
+    ),
+    "outputs_v2/l3_ror/pass2_pilot_report.md": (
+        "> **Not used.** This second ROR pass was rejected at its pilot gate "
+        "(`pass2_pilot_gate.json`); the paper states that it was piloted and not used. "
+        "`reader_A` and `reader_B` in its files are two model readings, not the human raters.\n\n"
+    ),
+    "outputs_v2/l5_smoke/report.md": (
+        "> Run under codebook version 2.0 (the draft), before version 2.1 was frozen; the "
+        "paper's labels come from run `full` under version 2.1 (`outputs_v2/v2_1/l5_full/`). "
+        "Claude Code makes a small auxiliary call to claude-haiku-5-5 with each request, so it "
+        "is listed below; every label comes from Claude Sonnet 5.5 or Claude Opus 5.5.\n\n"
+    ),
+    "outputs_v2/l5_pilot/report.md": (
+        "> Run under codebook version 2.0 (the draft), before version 2.1 was frozen; the "
+        "paper's labels come from run `full` under version 2.1 (`outputs_v2/v2_1/l5_full/`). "
+        "Claude Code makes a small auxiliary call to claude-haiku-5-5 with each request, so it "
+        "is listed below; every label comes from Claude Sonnet 5.5 or Claude Opus 5.5.\n\n"
+    ),
+    "outputs_v2/l9_funders/report.md": (
+        "> The release keeps this report (decided at the freeze of the label tables). The 50 "
+        "items marked below for a human check were not read by a person: the funding check was "
+        "made by the checking model alone (plan deviations, row 5).\n\n"
+    ),
+    "outputs_v2/l10_release/data_dictionary.md": (
+        "> Columns are listed with their types; `data/README.md` describes each table, and "
+        "defines the columns of the standardized-unit tables. The SHA-256 values below of the "
+        "two string tables are those of the unmasked originals; the copies here have e-mail "
+        "addresses masked (`RELEASE_MANIFEST.json`). "
+        "`final_code` in `final_labels.parquet` is the labeling protocol's code before the "
+        "audit: for the 35 listed units in `data/labels_v2/audit_v2_1/overrides.parquet`, the "
+        "analysis uses rater A's code (as in `data/labels_v2/units_std/v2/std_units.parquet`, "
+        "column `code`). Step codes (L1–L10) are decoded in `outputs_v2/README.md`.\n\n"
+    ),
+    "manuscript_v13/tables_main/table4_sensitivity_sources.md": (
+        "> Written by the v12 layer of the table builder (run through `build_si_tables_v13.py`); "
+        "its rows are those of Table 4 of the paper (`table4_sensitivity.csv`), which was main "
+        "Table 6 in manuscript version 11.\n\n"
+    ),
+    ".env.example": (
+        "# NCBI_* are read by the PubMed retrieval (scripts/fetch_pubmed.py).\n# OPENAI_API_KEY "
+        "is used only by the submitted analysis's classifier (sidecars/; provenance,\n# not used "
+        "by the revision). ROR_CLIENT_ID is optional for the ROR matching "
+        "(scripts/revision/l3_ror.py).\n\n"
+    ),
+}
+_TRANSFORM_V7 = ex.transform
+
+
+def transform(src, rule, roles, root=ROOT):
+    """export_public.transform, then the status note of BANNERS at the top of the copy."""
+    data, why = _TRANSFORM_V7(src, rule, roles, root)
+    try:
+        rel = src.relative_to(root).as_posix()
+    except ValueError:
+        return data, why
+    if rel in BANNERS:
+        data = BANNERS[rel].encode("utf-8") + data
+        why = "; ".join(x for x in (why, NOTE_WHY) if x)
+    return data, why
 
 
 def allowlist() -> list[ex.Entry]:
@@ -176,7 +325,13 @@ def allowlist() -> list[ex.Entry]:
     out += [ex.Entry(f"outputs_v2/analysis_v2_1/{d}") for d in UNIT_RUNS]
     out.append(ex.Entry(f"{MS}/figures"))
     out.append(ex.Entry(f"{MS}/tables_main", exclude=TABLES_MAIN_EXCLUDED))
-    out.append(ex.Entry(f"{MS}/tables_si", exclude=("before_renumber/*",)))
+    # renumbering.json and references.md are leftovers of the v12 build (review of 2 Dec 2026)
+    out.append(
+        ex.Entry(
+            f"{MS}/tables_si",
+            exclude=("before_renumber/*", "renumbering.json", "references.md"),
+        )
+    )
     out += ex._files(*(f"{MS}/network_explorer/{n}" for n in ex.EXPLORER_FILES))
     out.append(ex.Entry(f"{MS}/network_explorer/data"))
     out.append(ex.Entry(SI_SOURCE, dst=ex.SI_REPO))
@@ -316,6 +471,7 @@ def configure(si_sha: str) -> None:
     ex.STAGING, ex.ZENODO = STAGING, ZENODO
     ex.TEMPLATES = ROOT / TEMPLATES
     ex.allowlist = allowlist
+    ex.transform = transform
     ex.HASHED_WITH_PATH = {k: v for k, v in ex.HASHED_WITH_PATH.items() if k != RUNS_LOG}
     retarget(
         "where_to_check",
@@ -377,12 +533,13 @@ def configure(si_sha: str) -> None:
                 '"script": "scripts/release/export_public_v13.py (layered on export_public.py)"',
             ),
             (
-                '"author and the co-authors named after \'Prof.\' replaced by their role; no "\n'
+                "\"author and the co-authors named after 'Prof.' replaced by their role; no \"\n"
                 '                     "rater is named in any file, except that the two files of "\n'
                 '                     "hashed_files_with_an_absolute_path keep the user-folder '
                 'name of the "',
-                '"author and the co-authors named after \'Prof.\' replaced by their role. Rater "'
-                '\n                     "B is never named; the authors are named in the author "'
+                "\"author and the co-authors named after 'Prof.' replaced by their role. Rater \""
+                '\n                     "B is not named in this repository; the authors are "'
+                '\n                     "named in the author "'
                 '\n                     "lists and, as decision makers or (the first author, "'
                 '\n                     "who is rater A) as rater and checker, in the protocol "'
                 '\n                     "files, stage "'

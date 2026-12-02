@@ -1,3 +1,5 @@
+> **Historical build specification, written on 28 Nov 2026 before any result, as instructions to the AI agents that built the analysis code.** Its proposed items and the questions of section 11 were settled on 28 Nov 2026 as recorded in `config/analysis_v2_1.yaml`; later changes are in `outputs_v2/plan_deviations_v11/plan_deviations.csv`. Where it differs from the paper, the paper and the outputs hold: for example, the null model was computed for the five periods and the windows of the 2019–2025 analysis, not for single years, and the corresponding author was identified by OpenAlex's corresponding-author flag, not by the e-mail proxy. Table and figure numbers in section 10 are those of a planning draft. `CLAUDE.md` and the Python path named below belong to the authors' private project.
+
 # Build spec: the institution-level steps of the re-analysis
 
 Plan section 3: steps A2 (structural checks), A3, A4, A5 (within and between institutions), A6 (institutions term), A7, A8, A9, A10, A11 (deferred sensitivities), A12 and A13.

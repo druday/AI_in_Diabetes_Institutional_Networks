@@ -1,3 +1,5 @@
+> The release keeps this report (decided at the freeze of the label tables). The 50 items marked below for a human check were not read by a person: the funding check was made by the checking model alone (plan deviations, row 5).
+
 # L9 funder labels (rule l9-v2.1)
 
 Written 2026-11-27T21:11:43+00:00 by scripts/revision/l9_funders.py, commit 1e0ccac412; production run; tree clean under scripts/revision, config, src. Rule fingerprint bf6e0923dbc0.

@@ -1,3 +1,5 @@
+> **Provenance only; not the method of the revised paper.** This folder is the affiliation classifier of the submitted analysis (May 2026): OpenAI gpt-5-mini, 13 labels, one label per raw affiliation string. It is kept so the submitted results can be traced. The revised paper labels each listed unit with Claude Sonnet 5.5 (two independent passes) and Claude Opus 5.5 (adjudication) under codebook version 2.1 (`config/prompts/codebook_v2_1_prompt.md`; `scripts/revision/l5_label.py` with `config/protocol_v2_1.yaml`). The instructions below were not re-run for this release: they need `data/processed/publications.parquet` and `data/llm/`, which are not published, and an OpenAI API key.
+
 # LLM Affiliation Classification Sidecar
 
 This sidecar adds a reproducible OpenAI-based affiliation classifier on top of the completed AI-in-Diabetology pipeline.

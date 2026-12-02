@@ -24,6 +24,7 @@ Thumbs.db
 
 # Not published: PubMed records and the submitted analysis's data (see data/README.md)
 /data/raw/
+data/raw_v2/pubmed_records*
 /data/processed/
 /data/llm/
 /outputs/

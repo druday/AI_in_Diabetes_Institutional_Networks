@@ -4,7 +4,9 @@ type: software
 title: "Temporal Institutional Network Analysis of the Global Evolution of Artificial Intelligence Research in Diabetes: code and data"
 version: 2.0.0
 date-released: 2026-12-02
-license: MIT
+license:
+  - MIT
+  - CC-BY-4.0
 repository-code: "https://github.com/druday/AI_in_Diabetes_Institutional_Networks"
 abstract: >-
   Code, frozen label tables, human labels, outputs and supplementary materials of the revised
