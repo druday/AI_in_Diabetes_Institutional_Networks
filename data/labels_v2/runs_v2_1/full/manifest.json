@@ -1,0 +1,36 @@
+{
+  "run": "full",
+  "prepared_at": "2026-11-27T07:49:59+00:00",
+  "protocol_status": "frozen",
+  "hashes": {
+    "protocol_v2_1.yaml": "183e1931152fb3c2bbce684bfdc38ca81295768c3bc79b4bacb679c173e189e0",
+    "labeler_system_prompt": "db9c89c8c3e4ac84a60f1f9b300b647c3865355f4793eabd0052c82c24ee935b",
+    "adjudicator_system_prompt": "18b9383f29288280f92016e698a7ab9b2fb6400d16f56d5b523a44aca3e6a73e"
+  },
+  "units": 61610,
+  "units_table_sha256": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+  "gold_excluded": 0,
+  "gold_units_in_run": 254,
+  "units_file": null,
+  "batch_size": 200,
+  "labeler": {
+    "model": "claude-sonnet-5-5",
+    "effort": "medium",
+    "prompt": "config/prompts/label_v2_1_system.md",
+    "batch_size": 200
+  },
+  "adjudicator": {
+    "model": "claude-opus-5-5",
+    "effort": "high",
+    "prompt": "config/prompts/adjudicate_v2_1_system.md",
+    "batch_size": 50
+  },
+  "passes": {
+    "pass1": {
+      "seed": 101
+    },
+    "pass2": {
+      "seed": 202
+    }
+  }
+}
