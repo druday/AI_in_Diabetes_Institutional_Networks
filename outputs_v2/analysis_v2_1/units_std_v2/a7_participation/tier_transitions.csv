@@ -1,0 +1,97 @@
+pair_index,window_from,window_to,state_from,state_to,n_nodes
+0,2016-2019,2020-2021,no partner,no partner,4
+0,2016-2019,2020-2021,no partner,1-2 partners,6
+0,2016-2019,2020-2021,no partner,3-9 partners,21
+0,2016-2019,2020-2021,no partner,10 or more partners,8
+0,2016-2019,2020-2021,no partner,Absent,322
+0,2016-2019,2020-2021,1-2 partners,no partner,8
+0,2016-2019,2020-2021,1-2 partners,1-2 partners,57
+0,2016-2019,2020-2021,1-2 partners,3-9 partners,114
+0,2016-2019,2020-2021,1-2 partners,10 or more partners,58
+0,2016-2019,2020-2021,1-2 partners,Absent,1542
+0,2016-2019,2020-2021,3-9 partners,no partner,10
+0,2016-2019,2020-2021,3-9 partners,1-2 partners,92
+0,2016-2019,2020-2021,3-9 partners,3-9 partners,318
+0,2016-2019,2020-2021,3-9 partners,10 or more partners,154
+0,2016-2019,2020-2021,3-9 partners,Absent,2829
+0,2016-2019,2020-2021,10 or more partners,no partner,3
+0,2016-2019,2020-2021,10 or more partners,1-2 partners,17
+0,2016-2019,2020-2021,10 or more partners,3-9 partners,98
+0,2016-2019,2020-2021,10 or more partners,10 or more partners,131
+0,2016-2019,2020-2021,10 or more partners,Absent,539
+0,2016-2019,2020-2021,Absent,no partner,276
+0,2016-2019,2020-2021,Absent,1-2 partners,1725
+0,2016-2019,2020-2021,Absent,3-9 partners,4190
+0,2016-2019,2020-2021,Absent,10 or more partners,1361
+1,2020-2021,2022-2023,no partner,no partner,9
+1,2020-2021,2022-2023,no partner,1-2 partners,8
+1,2020-2021,2022-2023,no partner,3-9 partners,18
+1,2020-2021,2022-2023,no partner,10 or more partners,5
+1,2020-2021,2022-2023,no partner,Absent,261
+1,2020-2021,2022-2023,1-2 partners,no partner,11
+1,2020-2021,2022-2023,1-2 partners,1-2 partners,86
+1,2020-2021,2022-2023,1-2 partners,3-9 partners,168
+1,2020-2021,2022-2023,1-2 partners,10 or more partners,54
+1,2020-2021,2022-2023,1-2 partners,Absent,1578
+1,2020-2021,2022-2023,3-9 partners,no partner,9
+1,2020-2021,2022-2023,3-9 partners,1-2 partners,103
+1,2020-2021,2022-2023,3-9 partners,3-9 partners,564
+1,2020-2021,2022-2023,3-9 partners,10 or more partners,264
+1,2020-2021,2022-2023,3-9 partners,Absent,3801
+1,2020-2021,2022-2023,10 or more partners,no partner,5
+1,2020-2021,2022-2023,10 or more partners,1-2 partners,36
+1,2020-2021,2022-2023,10 or more partners,3-9 partners,208
+1,2020-2021,2022-2023,10 or more partners,10 or more partners,265
+1,2020-2021,2022-2023,10 or more partners,Absent,1198
+1,2020-2021,2022-2023,Absent,no partner,327
+1,2020-2021,2022-2023,Absent,1-2 partners,2225
+1,2020-2021,2022-2023,Absent,3-9 partners,6046
+1,2020-2021,2022-2023,Absent,10 or more partners,1772
+2,2022-2023,2024-2024,no partner,no partner,8
+2,2022-2023,2024-2024,no partner,1-2 partners,8
+2,2022-2023,2024-2024,no partner,3-9 partners,15
+2,2022-2023,2024-2024,no partner,10 or more partners,6
+2,2022-2023,2024-2024,no partner,Absent,324
+2,2022-2023,2024-2024,1-2 partners,no partner,11
+2,2022-2023,2024-2024,1-2 partners,1-2 partners,84
+2,2022-2023,2024-2024,1-2 partners,3-9 partners,106
+2,2022-2023,2024-2024,1-2 partners,10 or more partners,17
+2,2022-2023,2024-2024,1-2 partners,Absent,2240
+2,2022-2023,2024-2024,3-9 partners,no partner,20
+2,2022-2023,2024-2024,3-9 partners,1-2 partners,129
+2,2022-2023,2024-2024,3-9 partners,3-9 partners,491
+2,2022-2023,2024-2024,3-9 partners,10 or more partners,203
+2,2022-2023,2024-2024,3-9 partners,Absent,6161
+2,2022-2023,2024-2024,10 or more partners,no partner,5
+2,2022-2023,2024-2024,10 or more partners,1-2 partners,41
+2,2022-2023,2024-2024,10 or more partners,3-9 partners,248
+2,2022-2023,2024-2024,10 or more partners,10 or more partners,233
+2,2022-2023,2024-2024,10 or more partners,Absent,1833
+2,2022-2023,2024-2024,Absent,no partner,223
+2,2022-2023,2024-2024,Absent,1-2 partners,1475
+2,2022-2023,2024-2024,Absent,3-9 partners,3670
+2,2022-2023,2024-2024,Absent,10 or more partners,985
+3,2024-2024,2025-2025,no partner,no partner,7
+3,2024-2024,2025-2025,no partner,1-2 partners,17
+3,2024-2024,2025-2025,no partner,3-9 partners,21
+3,2024-2024,2025-2025,no partner,10 or more partners,5
+3,2024-2024,2025-2025,no partner,Absent,217
+3,2024-2024,2025-2025,1-2 partners,no partner,9
+3,2024-2024,2025-2025,1-2 partners,1-2 partners,68
+3,2024-2024,2025-2025,1-2 partners,3-9 partners,108
+3,2024-2024,2025-2025,1-2 partners,10 or more partners,33
+3,2024-2024,2025-2025,1-2 partners,Absent,1519
+3,2024-2024,2025-2025,3-9 partners,no partner,10
+3,2024-2024,2025-2025,3-9 partners,1-2 partners,96
+3,2024-2024,2025-2025,3-9 partners,3-9 partners,541
+3,2024-2024,2025-2025,3-9 partners,10 or more partners,192
+3,2024-2024,2025-2025,3-9 partners,Absent,3691
+3,2024-2024,2025-2025,10 or more partners,no partner,2
+3,2024-2024,2025-2025,10 or more partners,1-2 partners,31
+3,2024-2024,2025-2025,10 or more partners,3-9 partners,161
+3,2024-2024,2025-2025,10 or more partners,10 or more partners,260
+3,2024-2024,2025-2025,10 or more partners,Absent,990
+3,2024-2024,2025-2025,Absent,no partner,383
+3,2024-2024,2025-2025,Absent,1-2 partners,2428
+3,2024-2024,2025-2025,Absent,3-9 partners,5844
+3,2024-2024,2025-2025,Absent,10 or more partners,1509
