@@ -1,0 +1,582 @@
+{
+ "page": "manuscript_v11/network_explorer/network_explorer.html",
+ "page_bytes": 6543228,
+ "ok": true,
+ "problems": [],
+ "n_problems": 0,
+ "timings_ms": {
+  "read_and_extract": 16.6,
+  "decode_total": 99.9,
+  "base64_ms": 14,
+  "gunzip_ms": 44.7,
+  "parse_ms": 13.7,
+  "gzip_bytes": 3776845,
+  "json_chars": 12652202,
+  "prepare_ms": 27.3,
+  "slowest_institution_view_mix_and_adjacency": 3.8,
+  "unit_windows": {
+   "2024": {
+    "decode_ms": 1.6,
+    "gzip_bytes": 95967
+   },
+   "2025": {
+    "decode_ms": 1.7,
+    "gzip_bytes": 141879
+   },
+   "2016–2019": {
+    "decode_ms": 1.7,
+    "gzip_bytes": 77077
+   },
+   "2020–2021": {
+    "decode_ms": 2,
+    "gzip_bytes": 104327
+   },
+   "2022–2023": {
+    "decode_ms": 1.9,
+    "gzip_bytes": 146358
+   },
+   "2016–2025 pooled": {
+    "decode_ms": 5,
+    "gzip_bytes": 443617
+   }
+  },
+  "slowest_unit_view": {
+   "view": "units 2016–2025 pooled / All publications",
+   "network_ms": 18.6
+  }
+ },
+ "institutions": 12956,
+ "units": 38006,
+ "units_merged": 7178,
+ "units_with_two_or_more_written_forms": 1361,
+ "written_forms_listed": 2882,
+ "author_names": {
+  "digests": 90650,
+  "spans_checked": 41197,
+  "hits": 9,
+  "kept_as_listed": 9,
+  "shown": 0
+ },
+ "cleaned_units_for_the_domain_mix": 56404,
+ "publications": 14454,
+ "views": [
+  {
+   "view": "institutions 2016–2019 / All publications",
+   "nodes": 3213,
+   "ties": 11638,
+   "lcc_share": 0.8039,
+   "publications": 2345,
+   "communities": 352
+  },
+  {
+   "view": "institutions 2016–2019 / US federal",
+   "nodes": 545,
+   "ties": 1932,
+   "lcc_share": 0.9339,
+   "publications": 404,
+   "communities": 35
+  },
+  {
+   "view": "institutions 2016–2019 / Non-US or international",
+   "nodes": 366,
+   "ties": 1206,
+   "lcc_share": 0.4344,
+   "publications": 139,
+   "communities": 73
+  },
+  {
+   "view": "institutions 2016–2019 / No grant recorded",
+   "nodes": 2804,
+   "ties": 9163,
+   "lcc_share": 0.7543,
+   "publications": 1802,
+   "communities": 374
+  },
+  {
+   "view": "institutions 2020–2021 / All publications",
+   "nodes": 4230,
+   "ties": 22914,
+   "lcc_share": 0.8683,
+   "publications": 2688,
+   "communities": 332
+  },
+  {
+   "view": "institutions 2020–2021 / US federal",
+   "nodes": 729,
+   "ties": 4747,
+   "lcc_share": 0.9643,
+   "publications": 420,
+   "communities": 29
+  },
+  {
+   "view": "institutions 2020–2021 / Non-US or international",
+   "nodes": 861,
+   "ties": 3377,
+   "lcc_share": 0.6806,
+   "publications": 305,
+   "communities": 111
+  },
+  {
+   "view": "institutions 2020–2021 / No grant recorded",
+   "nodes": 3525,
+   "ties": 15287,
+   "lcc_share": 0.8082,
+   "publications": 1963,
+   "communities": 365
+  },
+  {
+   "view": "institutions 2022–2023 / All publications",
+   "nodes": 5445,
+   "ties": 32934,
+   "lcc_share": 0.8781,
+   "publications": 3641,
+   "communities": 374
+  },
+  {
+   "view": "institutions 2022–2023 / US federal",
+   "nodes": 778,
+   "ties": 4537,
+   "lcc_share": 0.9524,
+   "publications": 467,
+   "communities": 38
+  },
+  {
+   "view": "institutions 2022–2023 / Non-US or international",
+   "nodes": 1257,
+   "ties": 5640,
+   "lcc_share": 0.7192,
+   "publications": 463,
+   "communities": 135
+  },
+  {
+   "view": "institutions 2022–2023 / No grant recorded",
+   "nodes": 4546,
+   "ties": 23616,
+   "lcc_share": 0.8372,
+   "publications": 2711,
+   "communities": 402
+  },
+  {
+   "view": "institutions 2024 / All publications",
+   "nodes": 3827,
+   "ties": 17105,
+   "lcc_share": 0.8338,
+   "publications": 2266,
+   "communities": 337
+  },
+  {
+   "view": "institutions 2024 / US federal",
+   "nodes": 562,
+   "ties": 3957,
+   "lcc_share": 0.9039,
+   "publications": 224,
+   "communities": 40
+  },
+  {
+   "view": "institutions 2024 / Non-US or international",
+   "nodes": 952,
+   "ties": 3246,
+   "lcc_share": 0.6418,
+   "publications": 365,
+   "communities": 125
+  },
+  {
+   "view": "institutions 2024 / No grant recorded",
+   "nodes": 3090,
+   "ties": 10490,
+   "lcc_share": 0.7735,
+   "publications": 1677,
+   "communities": 349
+  },
+  {
+   "view": "institutions 2025 / All publications",
+   "nodes": 5279,
+   "ties": 25828,
+   "lcc_share": 0.8683,
+   "publications": 3502,
+   "communities": 397
+  },
+  {
+   "view": "institutions 2025 / US federal",
+   "nodes": 494,
+   "ties": 2828,
+   "lcc_share": 0.9352,
+   "publications": 259,
+   "communities": 32
+  },
+  {
+   "view": "institutions 2025 / Non-US or international",
+   "nodes": 1317,
+   "ties": 5143,
+   "lcc_share": 0.7304,
+   "publications": 602,
+   "communities": 159
+  },
+  {
+   "view": "institutions 2025 / No grant recorded",
+   "nodes": 4507,
+   "ties": 18472,
+   "lcc_share": 0.828,
+   "publications": 2641,
+   "communities": 429
+  },
+  {
+   "view": "institutions 2016–2025 pooled / All publications",
+   "nodes": 12956,
+   "ties": 98472,
+   "lcc_share": 0.9322,
+   "publications": 14442,
+   "communities": 582
+  },
+  {
+   "view": "institutions 2016–2025 pooled / US federal",
+   "nodes": 1859,
+   "ties": 16228,
+   "lcc_share": 0.9774,
+   "publications": 1774,
+   "communities": 43
+  },
+  {
+   "view": "institutions 2016–2025 pooled / Non-US or international",
+   "nodes": 3228,
+   "ties": 17529,
+   "lcc_share": 0.8959,
+   "publications": 1874,
+   "communities": 196
+  },
+  {
+   "view": "institutions 2016–2025 pooled / No grant recorded",
+   "nodes": 11250,
+   "ties": 70893,
+   "lcc_share": 0.9154,
+   "publications": 10794,
+   "communities": 629
+  },
+  {
+   "view": "units 2016–2019 / All publications",
+   "nodes": 6331,
+   "network_nodes": 6331,
+   "ties": 16167,
+   "lcc_share": 0.2758,
+   "publications": 2293,
+   "pairs": {
+    "within": 2552,
+    "between": 14835
+   },
+   "compute_ms": 8.1
+  },
+  {
+   "view": "units 2016–2019 / US federal",
+   "nodes": 1250,
+   "network_nodes": 1250,
+   "ties": 3294,
+   "lcc_share": 0.1128,
+   "publications": 395,
+   "pairs": {
+    "within": 820,
+    "between": 2612
+   },
+   "compute_ms": 1.3
+  },
+  {
+   "view": "units 2016–2019 / Non-US or international",
+   "nodes": 512,
+   "network_nodes": 512,
+   "ties": 1657,
+   "lcc_share": 0.0684,
+   "publications": 138,
+   "pairs": {
+    "within": 140,
+    "between": 1533
+   },
+   "compute_ms": 0.4
+  },
+  {
+   "view": "units 2016–2019 / No grant recorded",
+   "nodes": 4877,
+   "network_nodes": 4877,
+   "ties": 11696,
+   "lcc_share": 0.0406,
+   "publications": 1760,
+   "pairs": {
+    "within": 1592,
+    "between": 10690
+   },
+   "compute_ms": 1.9
+  },
+  {
+   "view": "units 2020–2021 / All publications",
+   "nodes": 8651,
+   "network_nodes": 8651,
+   "ties": 29945,
+   "lcc_share": 0.4119,
+   "publications": 2636,
+   "pairs": {
+    "within": 3645,
+    "between": 27294
+   },
+   "compute_ms": 3.8
+  },
+  {
+   "view": "units 2020–2021 / US federal",
+   "nodes": 1649,
+   "network_nodes": 1649,
+   "ties": 7251,
+   "lcc_share": 0.3984,
+   "publications": 415,
+   "pairs": {
+    "within": 1018,
+    "between": 6377
+   },
+   "compute_ms": 1
+  },
+  {
+   "view": "units 2020–2021 / Non-US or international",
+   "nodes": 1312,
+   "network_nodes": 1312,
+   "ties": 4354,
+   "lcc_share": 0.0922,
+   "publications": 305,
+   "pairs": {
+    "within": 517,
+    "between": 3898
+   },
+   "compute_ms": 0.7
+  },
+  {
+   "view": "units 2020–2021 / No grant recorded",
+   "nodes": 6207,
+   "network_nodes": 6207,
+   "ties": 18552,
+   "lcc_share": 0.1614,
+   "publications": 1916,
+   "pairs": {
+    "within": 2110,
+    "between": 17019
+   },
+   "compute_ms": 2.6
+  },
+  {
+   "view": "units 2022–2023 / All publications",
+   "nodes": 12183,
+   "network_nodes": 12183,
+   "ties": 46181,
+   "lcc_share": 0.4339,
+   "publications": 3602,
+   "pairs": {
+    "within": 5950,
+    "between": 41785
+   },
+   "compute_ms": 5.6
+  },
+  {
+   "view": "units 2022–2023 / US federal",
+   "nodes": 1887,
+   "network_nodes": 1887,
+   "ties": 7308,
+   "lcc_share": 0.5734,
+   "publications": 462,
+   "pairs": {
+    "within": 1460,
+    "between": 6072
+   },
+   "compute_ms": 0.9
+  },
+  {
+   "view": "units 2022–2023 / Non-US or international",
+   "nodes": 2021,
+   "network_nodes": 2021,
+   "ties": 7914,
+   "lcc_share": 0.143,
+   "publications": 461,
+   "pairs": {
+    "within": 835,
+    "between": 7278
+   },
+   "compute_ms": 1
+  },
+  {
+   "view": "units 2022–2023 / No grant recorded",
+   "nodes": 8968,
+   "network_nodes": 8968,
+   "ties": 31271,
+   "lcc_share": 0.2183,
+   "publications": 2679,
+   "pairs": {
+    "within": 3655,
+    "between": 28435
+   },
+   "compute_ms": 3.5
+  },
+  {
+   "view": "units 2024 / All publications",
+   "nodes": 7978,
+   "network_nodes": 7978,
+   "ties": 27551,
+   "lcc_share": 0.26,
+   "publications": 2234,
+   "pairs": {
+    "within": 3925,
+    "between": 24509
+   },
+   "compute_ms": 3.1
+  },
+  {
+   "view": "units 2024 / US federal",
+   "nodes": 1113,
+   "network_nodes": 1113,
+   "ties": 6926,
+   "lcc_share": 0.168,
+   "publications": 221,
+   "pairs": {
+    "within": 766,
+    "between": 6278
+   },
+   "compute_ms": 0.7
+  },
+  {
+   "view": "units 2024 / Non-US or international",
+   "nodes": 1570,
+   "network_nodes": 1570,
+   "ties": 5272,
+   "lcc_share": 0.0503,
+   "publications": 363,
+   "pairs": {
+    "within": 703,
+    "between": 4642
+   },
+   "compute_ms": 0.7
+  },
+  {
+   "view": "units 2024 / No grant recorded",
+   "nodes": 5685,
+   "network_nodes": 5685,
+   "ties": 15676,
+   "lcc_share": 0.1135,
+   "publications": 1650,
+   "pairs": {
+    "within": 2456,
+    "between": 13589
+   },
+   "compute_ms": 2.2
+  },
+  {
+   "view": "units 2025 / All publications",
+   "nodes": 11725,
+   "network_nodes": 11725,
+   "ties": 37629,
+   "lcc_share": 0.3168,
+   "publications": 3451,
+   "pairs": {
+    "within": 5452,
+    "between": 33230
+   },
+   "compute_ms": 4.6
+  },
+  {
+   "view": "units 2025 / US federal",
+   "nodes": 1114,
+   "network_nodes": 1114,
+   "ties": 4570,
+   "lcc_share": 0.386,
+   "publications": 257,
+   "pairs": {
+    "within": 984,
+    "between": 3722
+   },
+   "compute_ms": 0.6
+  },
+  {
+   "view": "units 2025 / Non-US or international",
+   "nodes": 2431,
+   "network_nodes": 2431,
+   "ties": 7840,
+   "lcc_share": 0.0276,
+   "publications": 598,
+   "pairs": {
+    "within": 1086,
+    "between": 6784
+   },
+   "compute_ms": 0.9
+  },
+  {
+   "view": "units 2025 / No grant recorded",
+   "nodes": 8746,
+   "network_nodes": 8746,
+   "ties": 25412,
+   "lcc_share": 0.1796,
+   "publications": 2596,
+   "pairs": {
+    "within": 3382,
+    "between": 22724
+   },
+   "compute_ms": 3
+  },
+  {
+   "view": "units 2016–2025 pooled / All publications",
+   "nodes": 38006,
+   "network_nodes": 38006,
+   "ties": 151565,
+   "lcc_share": 0.6121,
+   "publications": 14216,
+   "pairs": {
+    "within": 21524,
+    "between": 141653
+   },
+   "compute_ms": 18.6
+  },
+  {
+   "view": "units 2016–2025 pooled / US federal",
+   "nodes": 5472,
+   "network_nodes": 5472,
+   "ties": 28446,
+   "lcc_share": 0.8035,
+   "publications": 1750,
+   "pairs": {
+    "within": 5048,
+    "between": 25061
+   },
+   "compute_ms": 3.2
+  },
+  {
+   "view": "units 2016–2025 pooled / Non-US or international",
+   "nodes": 7122,
+   "network_nodes": 7122,
+   "ties": 26588,
+   "lcc_share": 0.3128,
+   "publications": 1865,
+   "pairs": {
+    "within": 3281,
+    "between": 24135
+   },
+   "compute_ms": 3.1
+  },
+  {
+   "view": "units 2016–2025 pooled / No grant recorded",
+   "nodes": 29269,
+   "network_nodes": 29269,
+   "ties": 99651,
+   "lcc_share": 0.5042,
+   "publications": 10601,
+   "pairs": {
+    "within": 13195,
+    "between": 92457
+   },
+   "compute_ms": 11.6
+  },
+  {
+   "view": "ego Shanghai Jiao Tong University (pooled)",
+   "center_units": 176,
+   "partner_units": 437,
+   "partner_institutions": 264,
+   "force_layout_ms": 738.3,
+   "same_publication_distance_ratio": 0.258
+  }
+ ],
+ "dominance_checked": {
+  "views": 24,
+  "institution_nodes": 77620,
+  "rule": "most publications with a unit of the group or domain code, ties to the first, none without any; V23 and unresolved never dominate"
+ },
+ "deep_link_example": "nu-w2-s3-tc4be1306ff42-fi00046xj93-ai-xc-zs-gAN-vXX0423-rNU-kl-odn-y03o-cUS-m3-e4-h1"
+}

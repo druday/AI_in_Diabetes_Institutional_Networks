@@ -1,0 +1,73 @@
+measure,stratum,window,n,mean,mean_lo,mean_hi,median,interval
+n_institutions,US federal,2016-2019,404,2.9207920792079207,2.7252475247524752,3.133663366336634,2.0,percentile bootstrap over publications
+n_institutions,US federal,2020-2021,420,3.6880952380952383,3.3355952380952383,4.050059523809524,3.0,percentile bootstrap over publications
+n_institutions,US federal,2022-2023,467,3.8008565310492504,3.509528907922912,4.100695931477516,3.0,percentile bootstrap over publications
+n_institutions,US federal,2024-2024,224,4.21875,3.656026785714286,4.8886160714285705,3.0,percentile bootstrap over publications
+n_institutions,US federal,2025-2025,259,3.9150579150579152,3.501833976833977,4.370656370656371,3.0,percentile bootstrap over publications
+n_institutions,US federal,2016-2025,1774,3.6431792559188274,3.485315670800451,3.79935174746336,3.0,percentile bootstrap over publications
+n_institutions,non-US or international,2016-2019,139,3.41726618705036,2.971043165467626,3.964028776978417,3.0,percentile bootstrap over publications
+n_institutions,non-US or international,2020-2021,305,3.960655737704918,3.619672131147541,4.324672131147541,3.0,percentile bootstrap over publications
+n_institutions,non-US or international,2022-2023,463,4.032397408207343,3.714902807775378,4.39109071274298,3.0,percentile bootstrap over publications
+n_institutions,non-US or international,2024-2024,365,3.6191780821917807,3.3123287671232875,3.9452054794520546,3.0,percentile bootstrap over publications
+n_institutions,non-US or international,2025-2025,602,3.3122923588039868,3.091237541528239,3.563205980066445,3.0,percentile bootstrap over publications
+n_institutions,non-US or international,2016-2025,1874,3.663287086446105,3.520811099252935,3.825,3.0,percentile bootstrap over publications
+n_institutions,no grant recorded in PubMed,2016-2019,1802,2.9128745837957823,2.8035377358490567,3.0238762486126523,2.0,percentile bootstrap over publications
+n_institutions,no grant recorded in PubMed,2020-2021,1963,3.2557310239429444,3.132437595517066,3.3912506367804385,3.0,percentile bootstrap over publications
+n_institutions,no grant recorded in PubMed,2022-2023,2711,3.281445960900037,3.1641368498708964,3.422731464404279,3.0,percentile bootstrap over publications
+n_institutions,no grant recorded in PubMed,2024-2024,1677,3.1806797853309483,3.063804412641622,3.306514609421586,3.0,percentile bootstrap over publications
+n_institutions,no grant recorded in PubMed,2025-2025,2641,3.2211283604695193,3.116991669822037,3.330575539568345,2.0,percentile bootstrap over publications
+n_institutions,no grant recorded in PubMed,2016-2025,10794,3.184824902723735,3.129977302204929,3.2485709653511208,2.0,percentile bootstrap over publications
+n_units,US federal,2016-2019,406,4.197044334975369,3.9358990147783257,4.472906403940887,4.0,percentile bootstrap over publications
+n_units,US federal,2020-2021,420,5.20952380952381,4.811904761904762,5.700119047619047,4.0,percentile bootstrap over publications
+n_units,US federal,2022-2023,469,5.59275053304904,5.253571428571429,5.957356076759062,5.0,percentile bootstrap over publications
+n_units,US federal,2024-2024,224,6.214285714285714,5.5445312499999995,7.187834821428571,5.0,percentile bootstrap over publications
+n_units,US federal,2025-2025,259,5.667953667953668,5.104150579150579,6.2626447876447875,5.0,percentile bootstrap over publications
+n_units,US federal,2016-2025,1778,5.272778402699663,5.082086614173228,5.478065241844769,4.0,percentile bootstrap over publications
+n_units,non-US or international,2016-2019,139,4.316546762589928,3.726618705035971,5.014388489208633,4.0,percentile bootstrap over publications
+n_units,non-US or international,2020-2021,305,5.173770491803278,4.754098360655738,5.639508196721311,4.0,percentile bootstrap over publications
+n_units,non-US or international,2022-2023,464,5.362068965517241,4.967618534482758,5.793157327586207,4.0,percentile bootstrap over publications
+n_units,non-US or international,2024-2024,365,4.931506849315069,4.553356164383561,5.3508219178082195,4.0,percentile bootstrap over publications
+n_units,non-US or international,2025-2025,602,4.589700996677741,4.320598006644518,4.8887043189368775,4.0,percentile bootstrap over publications
+n_units,non-US or international,2016-2025,1875,4.922133333333333,4.742933333333333,5.1168,4.0,percentile bootstrap over publications
+n_units,no grant recorded in PubMed,2016-2019,1808,3.6432522123893807,3.502212389380531,3.7766316371681414,3.0,percentile bootstrap over publications
+n_units,no grant recorded in PubMed,2020-2021,1963,4.118186449312277,3.9769612837493633,4.269498217014774,3.0,percentile bootstrap over publications
+n_units,no grant recorded in PubMed,2022-2023,2713,4.259859933652783,4.116052340582382,4.403243641725028,3.0,percentile bootstrap over publications
+n_units,no grant recorded in PubMed,2024-2024,1677,4.221824686940966,4.074508050089445,4.382901013714967,3.0,percentile bootstrap over publications
+n_units,no grant recorded in PubMed,2025-2025,2642,4.161241483724451,4.035172218016654,4.2854087812263435,3.0,percentile bootstrap over publications
+n_units,no grant recorded in PubMed,2016-2025,10803,4.100897898731834,4.041097380357308,4.165342960288808,3.0,percentile bootstrap over publications
+n_countries,US federal,2016-2019,405,1.2641975308641975,1.2098765432098766,1.328395061728395,1.0,percentile bootstrap over publications
+n_countries,US federal,2020-2021,420,1.473809523809524,1.3738095238095238,1.5952380952380951,1.0,percentile bootstrap over publications
+n_countries,US federal,2022-2023,469,1.4584221748400852,1.3773987206823028,1.5415778251599148,1.0,percentile bootstrap over publications
+n_countries,US federal,2024-2024,224,1.5848214285714286,1.4107142857142858,1.7723214285714286,1.0,percentile bootstrap over publications
+n_countries,US federal,2025-2025,259,1.4401544401544402,1.3436293436293436,1.5522200772200772,1.0,percentile bootstrap over publications
+n_countries,US federal,2016-2025,1777,1.4310635903207654,1.3860298255486776,1.479473832301632,1.0,percentile bootstrap over publications
+n_countries,non-US or international,2016-2019,139,1.6258992805755397,1.4388489208633093,1.8345323741007191,1.0,percentile bootstrap over publications
+n_countries,non-US or international,2020-2021,305,1.7934426229508196,1.6491803278688524,1.9509016393442624,1.0,percentile bootstrap over publications
+n_countries,non-US or international,2022-2023,464,1.7456896551724137,1.618480603448276,1.896605603448276,1.0,percentile bootstrap over publications
+n_countries,non-US or international,2024-2024,365,1.5835616438356164,1.471164383561644,1.7123972602739723,1.0,percentile bootstrap over publications
+n_countries,non-US or international,2025-2025,602,1.4036544850498338,1.3272425249169435,1.4784468438538203,1.0,percentile bootstrap over publications
+n_countries,non-US or international,2016-2025,1875,1.6032,1.5509333333333333,1.6634666666666666,1.0,percentile bootstrap over publications
+n_countries,no grant recorded in PubMed,2016-2019,1806,1.419158361018826,1.3754014396456256,1.4640088593576963,1.0,percentile bootstrap over publications
+n_countries,no grant recorded in PubMed,2020-2021,1963,1.4824248599083036,1.4274070300560366,1.5374554253693329,1.0,percentile bootstrap over publications
+n_countries,no grant recorded in PubMed,2022-2023,2713,1.4810173239955768,1.4356708440840398,1.527838186509399,1.0,percentile bootstrap over publications
+n_countries,no grant recorded in PubMed,2024-2024,1677,1.469886702444842,1.4233601669648182,1.5176058437686344,1.0,percentile bootstrap over publications
+n_countries,no grant recorded in PubMed,2025-2025,2642,1.4526873580620745,1.4136922785768358,1.4931964420893262,1.0,percentile bootstrap over publications
+n_countries,no grant recorded in PubMed,2016-2025,10801,1.4622720118507546,1.4426395704101471,1.482455328210351,1.0,percentile bootstrap over publications
+span,US federal,2016-2019,352,3.0454545454545454,2.894815340909091,3.198863636363636,3.0,percentile bootstrap over publications
+span,US federal,2020-2021,391,3.3554987212276215,3.194309462915601,3.537148337595908,3.0,percentile bootstrap over publications
+span,US federal,2022-2023,433,3.535796766743649,3.3833718244803697,3.7020785219399537,3.0,percentile bootstrap over publications
+span,US federal,2024-2024,211,3.6161137440758298,3.4028436018957344,3.8105450236966822,3.0,percentile bootstrap over publications
+span,US federal,2025-2025,242,3.5082644628099175,3.272623966942149,3.756198347107438,3.0,percentile bootstrap over publications
+span,US federal,2016-2025,1629,3.392879066912216,3.3136740331491716,3.471454880294659,3.0,percentile bootstrap over publications
+span,non-US or international,2016-2019,120,3.0166666666666666,2.75,3.3,3.0,percentile bootstrap over publications
+span,non-US or international,2020-2021,278,3.133093525179856,2.931564748201439,3.341726618705036,3.0,percentile bootstrap over publications
+span,non-US or international,2022-2023,420,3.121428571428571,2.9498809523809526,3.2904761904761903,3.0,percentile bootstrap over publications
+span,non-US or international,2024-2024,338,3.029585798816568,2.834319526627219,3.2041420118343193,3.0,percentile bootstrap over publications
+span,non-US or international,2025-2025,554,2.947653429602888,2.8176895306859207,3.0704873646209387,3.0,percentile bootstrap over publications
+span,non-US or international,2016-2025,1710,3.0415204678362575,2.960219298245614,3.1205116959064325,3.0,percentile bootstrap over publications
+span,no grant recorded in PubMed,2016-2019,1452,2.5612947658402203,2.493784435261708,2.628805096418733,2.0,percentile bootstrap over publications
+span,no grant recorded in PubMed,2020-2021,1683,2.6369578134284017,2.570395127748069,2.7017379679144384,2.0,percentile bootstrap over publications
+span,no grant recorded in PubMed,2022-2023,2376,2.6914983164983166,2.6346590909090906,2.755061026936027,2.0,percentile bootstrap over publications
+span,no grant recorded in PubMed,2024-2024,1436,2.715181058495822,2.636472841225627,2.791817548746518,2.0,percentile bootstrap over publications
+span,no grant recorded in PubMed,2025-2025,2260,2.669026548672566,2.6101769911504427,2.73141592920354,2.0,percentile bootstrap over publications
+span,no grant recorded in PubMed,2016-2025,9207,2.6591723688497884,2.63179917454111,2.687862495927012,2.0,percentile bootstrap over publications

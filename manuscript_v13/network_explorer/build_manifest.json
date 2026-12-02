@@ -1,0 +1,902 @@
+{
+ "script": "scripts/revision/build_network_explorer.py",
+ "built_at": "2026-11-30T17:27:33+00:00",
+ "builder_commit": "7d8d2fc2de8d874a2dd5caddbf3618832e7360ea",
+ "source": {
+  "run": "outputs_v2/analysis_v2_1/institutions_validated",
+  "manifest_sha256": "2c31eca305341ef7733273d622e0aef38b265795e4d908427b0d9e698dd042cb",
+  "commit": "4a8931af22c95e7e0904b23de2dd8fdda1a8679d",
+  "created_at": "2026-11-28T18:28:50+00:00",
+  "label": "validated",
+  "inputs_sha256": {
+   "data/labels_v2/runs_v2_1/full/final_labels.parquet": "e983d7f99c48257cae5a0382e0084055ab37c43eacdf7b8193866bd849c1912c",
+   "data/labels_v2/audit_v2_1/overrides.parquet": "1eddce7754049242ea70c52b564a74885b1931e8689b42b1e75347aecc830fcf",
+   "data/labels_v2/units.parquet": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+   "data/labels_v2/unit_occurrences.parquet": "4cb2e26ad43e3110d867b88cff14c4815e8cffb9013efe6b03ac84b4afb24caa",
+   "data/labels_v2/cohort.parquet": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+   "data/labels_v2/ror/unit_institution_all.parquet": "421d451ea6c837376d99f40256997d12d2a5b45a36473b91f122f1cbc9b6380c",
+   "data/labels_v2/ror/local_registry_v2_1.parquet": "e12dfaa425549e75417d33a4ca8f11e869d77c9e8f6d924dfdf4ea82daa97446",
+   "data/labels_v2/ror/dump/v2.16-2026-11-19-ror-data.zip": "40bdfe53bcf8c5216ce9f1af35ab07b4851aa6083738654ac6c570834f98136b",
+   "data/labels_v2/funders_v2_1/publication_funding.parquet": "448e274361c3afa71223d13c80a2fdb0a9bb414a715f9290652ab70df95e350d"
+  },
+  "run_tables_sha256": {
+   "a1_a2_counts/periods.csv": "dd6d21ec2ef76f0b51dba99d547613b4889df140d2f0a5f2a2674768b6c84604",
+   "a3_network/network_by_window.csv": "2a8f1185431e82e577f505fd7864b1324bece73f69b8596b711bd03d2cef243b",
+   "a10_funding/network_by_stratum.csv": "4ff32f09049796d90171514ddfa7211239eef1248ce561d75bdd5d9fdec08ad8",
+   "a3_network/institutions_by_period.csv": "4efc5fe393c0fb61eda31354609071dcaf957229b5d7c69cbc68bb1856fe46a0",
+   "a13_within_between/pairs_by_window.csv": "5178fa45a6e220a7e389f1db62b123994a1734d0a5872a9a728251b317471509"
+  }
+ },
+ "standardized_units": {
+  "manifest": "outputs_v2/unit_std/v2/manifest.json",
+  "manifest_sha256": "349e0d59da917196e8847c37aa8e758f4e8a6ab82c2d682f76c4b95ac2c17ef5",
+  "rules": "config/units_std_v2.yaml",
+  "rules_sha256": "ca149522fd62024fe51df68eb7357b9c1b70e84d443cd3dfbd3a10716362ebcf",
+  "lock": "config/units_std_v2.lock.json",
+  "lock_sha256": "cbf8c40640f6afce5ed5758fea058ccddd2e788e1e86c58521f2dd4ca1ec25d8",
+  "build_commit": "5752c3639c93206677bd7629f0dbd26f7777b3ff",
+  "tables_sha256": {
+   "data/labels_v2/units_std/v2/std_units.parquet": "72e5fc8928223c2865af540abf9d3d7fc8faba6dce889a7cc8210a79f5595e2c",
+   "data/labels_v2/units_std/v2/std_unit_table.parquet": "b48bdf928ccc6dd1512fa419c7078a8782abe441f83ad777213f39b4ad071aa4"
+  },
+  "inputs_shared_with_run": [
+   "data/labels_v2/audit_v2_1/overrides.parquet",
+   "data/labels_v2/cohort.parquet",
+   "data/labels_v2/ror/dump/v2.16-2026-11-19-ror-data.zip",
+   "data/labels_v2/ror/local_registry_v2_1.parquet",
+   "data/labels_v2/ror/unit_institution_all.parquet",
+   "data/labels_v2/runs_v2_1/full/final_labels.parquet",
+   "data/labels_v2/unit_occurrences.parquet",
+   "data/labels_v2/units.parquet"
+  ]
+ },
+ "author_names": {
+  "files_sha256": {
+   "data/raw/pubmed_records_ai_diabetes_1972_2012.jsonl": "ded2779ab0ec77363c7c81021d0903796a15805cfd8ac0c742192e0262117038",
+   "data/raw/pubmed_records_ai_diabetes_2022_2025.jsonl": "972dc4618a5ace2e75fc3264e92cdbee20be2807d880fae0f993e31388210672"
+  },
+  "records": 18133,
+  "full_names": 90650,
+  "publications_without_a_record": [
+   32208983,
+   34016902
+  ]
+ },
+ "units_run": {
+  "run": "outputs_v2/analysis_v2_1/units_std_v2",
+  "manifest_sha256": "9d635762af6e315851a474729105b8e5c1d2169af1e3d0f90791b68c4fda8d11",
+  "commit": "495752d235287b6dfc6087f007f0ea4d7de81f33",
+  "tables": [
+   "a10_funding/network_by_stratum.csv",
+   "a3_network/network_by_window.csv"
+  ]
+ },
+ "libraries": {
+  "graphology": "https://cdnjs.cloudflare.com/ajax/libs/graphology/0.25.4/graphology.umd.min.js",
+  "sigma": "https://cdnjs.cloudflare.com/ajax/libs/sigma.js/2.4.0/sigma.min.js"
+ },
+ "libraries_inlined": false,
+ "page": "manuscript_v11/network_explorer/network_explorer.html",
+ "page_bytes": 6543235,
+ "data_json_bytes": 12654959,
+ "data_gzip_bytes": 3776845,
+ "unit_data_json_bytes": [
+  119613,
+  162952,
+  228872,
+  150381,
+  220331,
+  710961
+ ],
+ "unit_data_gzip_bytes": [
+  77077,
+  104327,
+  146358,
+  95967,
+  141879,
+  443617
+ ],
+ "values_checked_against_run": 768,
+ "unit_views_checked_against_network": 24,
+ "unit_values_checked_against_units_run": 768,
+ "layout": "Louvain communities (networkx, weighted, resolution 1); each connected component laid out on its own, those of more than 160 nodes in two levels: every community in its own disc, laid out by ForceAtlas2 (large communities split again, up to three levels), the discs placed by a LinLog ForceAtlas2 with hub dissuasion on the graph of communities and pushed apart until none overlap. Institution views: the largest component in the middle, the other components and the isolates on rings around it. Unit views: the components in a grid, largest first, left to right and top to bottom (most are the clique of one publication's units). Seed 20261128.",
+ "views": [
+  {
+   "window": "2016-2019",
+   "stratum": "All publications",
+   "n_institutions": 3213,
+   "n_edges": 11638,
+   "lcc_share": 0.803921568627451,
+   "n_publications": 2345,
+   "n_communities": 352,
+   "n_communities_2plus": 191
+  },
+  {
+   "window": "2016-2019",
+   "stratum": "US federal",
+   "n_institutions": 545,
+   "n_edges": 1932,
+   "lcc_share": 0.9339449541284404,
+   "n_publications": 404,
+   "n_communities": 35,
+   "n_communities_2plus": 26
+  },
+  {
+   "window": "2016-2019",
+   "stratum": "Non-US or international",
+   "n_institutions": 366,
+   "n_edges": 1206,
+   "lcc_share": 0.4344262295081967,
+   "n_publications": 139,
+   "n_communities": 73,
+   "n_communities_2plus": 54
+  },
+  {
+   "window": "2016-2019",
+   "stratum": "No grant recorded",
+   "n_institutions": 2804,
+   "n_edges": 9163,
+   "lcc_share": 0.7542796005706134,
+   "n_publications": 1802,
+   "n_communities": 374,
+   "n_communities_2plus": 205
+  },
+  {
+   "window": "2020-2021",
+   "stratum": "All publications",
+   "n_institutions": 4230,
+   "n_edges": 22914,
+   "lcc_share": 0.868321513002364,
+   "n_publications": 2688,
+   "n_communities": 332,
+   "n_communities_2plus": 172
+  },
+  {
+   "window": "2020-2021",
+   "stratum": "US federal",
+   "n_institutions": 729,
+   "n_edges": 4747,
+   "lcc_share": 0.9643347050754458,
+   "n_publications": 420,
+   "n_communities": 29,
+   "n_communities_2plus": 24
+  },
+  {
+   "window": "2020-2021",
+   "stratum": "Non-US or international",
+   "n_institutions": 861,
+   "n_edges": 3377,
+   "lcc_share": 0.6806039488966318,
+   "n_publications": 305,
+   "n_communities": 111,
+   "n_communities_2plus": 79
+  },
+  {
+   "window": "2020-2021",
+   "stratum": "No grant recorded",
+   "n_institutions": 3525,
+   "n_edges": 15287,
+   "lcc_share": 0.8082269503546099,
+   "n_publications": 1963,
+   "n_communities": 365,
+   "n_communities_2plus": 200
+  },
+  {
+   "window": "2022-2023",
+   "stratum": "All publications",
+   "n_institutions": 5445,
+   "n_edges": 32934,
+   "lcc_share": 0.8780532598714417,
+   "n_publications": 3641,
+   "n_communities": 374,
+   "n_communities_2plus": 205
+  },
+  {
+   "window": "2022-2023",
+   "stratum": "US federal",
+   "n_institutions": 778,
+   "n_edges": 4537,
+   "lcc_share": 0.9524421593830334,
+   "n_publications": 467,
+   "n_communities": 38,
+   "n_communities_2plus": 29
+  },
+  {
+   "window": "2022-2023",
+   "stratum": "Non-US or international",
+   "n_institutions": 1257,
+   "n_edges": 5640,
+   "lcc_share": 0.7191726332537789,
+   "n_publications": 463,
+   "n_communities": 135,
+   "n_communities_2plus": 96
+  },
+  {
+   "window": "2022-2023",
+   "stratum": "No grant recorded",
+   "n_institutions": 4546,
+   "n_edges": 23616,
+   "lcc_share": 0.8372195336559612,
+   "n_publications": 2711,
+   "n_communities": 402,
+   "n_communities_2plus": 228
+  },
+  {
+   "window": "2024-2024",
+   "stratum": "All publications",
+   "n_institutions": 3827,
+   "n_edges": 17105,
+   "lcc_share": 0.8338123856806898,
+   "n_publications": 2266,
+   "n_communities": 337,
+   "n_communities_2plus": 193
+  },
+  {
+   "window": "2024-2024",
+   "stratum": "US federal",
+   "n_institutions": 562,
+   "n_edges": 3957,
+   "lcc_share": 0.9039145907473309,
+   "n_publications": 224,
+   "n_communities": 40,
+   "n_communities_2plus": 31
+  },
+  {
+   "window": "2024-2024",
+   "stratum": "Non-US or international",
+   "n_institutions": 952,
+   "n_edges": 3246,
+   "lcc_share": 0.6418067226890757,
+   "n_publications": 365,
+   "n_communities": 125,
+   "n_communities_2plus": 98
+  },
+  {
+   "window": "2024-2024",
+   "stratum": "No grant recorded",
+   "n_institutions": 3090,
+   "n_edges": 10490,
+   "lcc_share": 0.7734627831715211,
+   "n_publications": 1677,
+   "n_communities": 349,
+   "n_communities_2plus": 207
+  },
+  {
+   "window": "2025-2025",
+   "stratum": "All publications",
+   "n_institutions": 5279,
+   "n_edges": 25828,
+   "lcc_share": 0.8683462777041107,
+   "n_publications": 3502,
+   "n_communities": 397,
+   "n_communities_2plus": 217
+  },
+  {
+   "window": "2025-2025",
+   "stratum": "US federal",
+   "n_institutions": 494,
+   "n_edges": 2828,
+   "lcc_share": 0.9352226720647774,
+   "n_publications": 259,
+   "n_communities": 32,
+   "n_communities_2plus": 25
+  },
+  {
+   "window": "2025-2025",
+   "stratum": "Non-US or international",
+   "n_institutions": 1317,
+   "n_edges": 5143,
+   "lcc_share": 0.7304479878511769,
+   "n_publications": 602,
+   "n_communities": 159,
+   "n_communities_2plus": 110
+  },
+  {
+   "window": "2025-2025",
+   "stratum": "No grant recorded",
+   "n_institutions": 4507,
+   "n_edges": 18472,
+   "lcc_share": 0.8280452629243399,
+   "n_publications": 2641,
+   "n_communities": 429,
+   "n_communities_2plus": 236
+  },
+  {
+   "window": "2016-2025",
+   "stratum": "All publications",
+   "n_institutions": 12956,
+   "n_edges": 98472,
+   "lcc_share": 0.93223217042297,
+   "n_publications": 14442,
+   "n_communities": 582,
+   "n_communities_2plus": 235
+  },
+  {
+   "window": "2016-2025",
+   "stratum": "US federal",
+   "n_institutions": 1859,
+   "n_edges": 16228,
+   "lcc_share": 0.9774072081764389,
+   "n_publications": 1774,
+   "n_communities": 43,
+   "n_communities_2plus": 29
+  },
+  {
+   "window": "2016-2025",
+   "stratum": "Non-US or international",
+   "n_institutions": 3228,
+   "n_edges": 17529,
+   "lcc_share": 0.895910780669145,
+   "n_publications": 1874,
+   "n_communities": 196,
+   "n_communities_2plus": 113
+  },
+  {
+   "window": "2016-2025",
+   "stratum": "No grant recorded",
+   "n_institutions": 11250,
+   "n_edges": 70893,
+   "lcc_share": 0.9153777777777777,
+   "n_publications": 10794,
+   "n_communities": 629,
+   "n_communities_2plus": 254
+  }
+ ],
+ "unit_views": [
+  {
+   "window": "2016-2019",
+   "stratum": "All publications",
+   "n_units": 6331,
+   "n_ties": 16167,
+   "total_weight": 3690.5,
+   "n_components": 1317,
+   "lcc_size": 1746,
+   "lcc_share": 0.2757858158268836,
+   "n_isolates": 361,
+   "n_pubs": 2293,
+   "n_eligible": 1812,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 2552,
+    "between": 14835,
+    "unknown": 0
+   },
+   "n_communities_2plus": 974
+  },
+  {
+   "window": "2016-2019",
+   "stratum": "US federal",
+   "n_units": 1250,
+   "n_ties": 3294,
+   "total_weight": 737.5,
+   "n_components": 203,
+   "lcc_size": 141,
+   "lcc_share": 0.1128,
+   "n_isolates": 41,
+   "n_pubs": 395,
+   "n_eligible": 337,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 820,
+    "between": 2612,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  },
+  {
+   "window": "2016-2019",
+   "stratum": "Non-US or international",
+   "n_units": 512,
+   "n_ties": 1657,
+   "total_weight": 263.0,
+   "n_components": 115,
+   "lcc_size": 35,
+   "lcc_share": 0.068359375,
+   "n_isolates": 20,
+   "n_pubs": 138,
+   "n_eligible": 117,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 140,
+    "between": 1533,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  },
+  {
+   "window": "2016-2019",
+   "stratum": "No grant recorded",
+   "n_units": 4877,
+   "n_ties": 11696,
+   "total_weight": 2690.0,
+   "n_components": 1181,
+   "lcc_size": 198,
+   "lcc_share": 0.040598728726676234,
+   "n_isolates": 317,
+   "n_pubs": 1760,
+   "n_eligible": 1358,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 1592,
+    "between": 10690,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  },
+  {
+   "window": "2020-2021",
+   "stratum": "All publications",
+   "n_units": 8651,
+   "n_ties": 29945,
+   "total_weight": 5112.0,
+   "n_components": 1385,
+   "lcc_size": 3563,
+   "lcc_share": 0.4118599005895272,
+   "n_isolates": 301,
+   "n_pubs": 2636,
+   "n_eligible": 2240,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 3645,
+    "between": 27294,
+    "unknown": 0
+   },
+   "n_communities_2plus": 1113
+  },
+  {
+   "window": "2020-2021",
+   "stratum": "US federal",
+   "n_units": 1649,
+   "n_ties": 7251,
+   "total_weight": 976.0,
+   "n_components": 178,
+   "lcc_size": 657,
+   "lcc_share": 0.39842328684050937,
+   "n_isolates": 27,
+   "n_pubs": 415,
+   "n_eligible": 373,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 1018,
+    "between": 6377,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  },
+  {
+   "window": "2020-2021",
+   "stratum": "Non-US or international",
+   "n_units": 1312,
+   "n_ties": 4354,
+   "total_weight": 690.0,
+   "n_components": 233,
+   "lcc_size": 121,
+   "lcc_share": 0.09222560975609756,
+   "n_isolates": 34,
+   "n_pubs": 305,
+   "n_eligible": 268,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 517,
+    "between": 3898,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  },
+  {
+   "window": "2020-2021",
+   "stratum": "No grant recorded",
+   "n_units": 6207,
+   "n_ties": 18552,
+   "total_weight": 3446.0,
+   "n_components": 1262,
+   "lcc_size": 1002,
+   "lcc_share": 0.16143064282261962,
+   "n_isolates": 259,
+   "n_pubs": 1916,
+   "n_eligible": 1599,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 2110,
+    "between": 17019,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  },
+  {
+   "window": "2022-2023",
+   "stratum": "All publications",
+   "n_units": 12183,
+   "n_ties": 46181,
+   "total_weight": 7275.5,
+   "n_components": 1817,
+   "lcc_size": 5286,
+   "lcc_share": 0.4338832799803004,
+   "n_isolates": 361,
+   "n_pubs": 3602,
+   "n_eligible": 3104,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 5950,
+    "between": 41785,
+    "unknown": 0
+   },
+   "n_communities_2plus": 1491
+  },
+  {
+   "window": "2022-2023",
+   "stratum": "US federal",
+   "n_units": 1887,
+   "n_ties": 7308,
+   "total_weight": 1166.0,
+   "n_components": 157,
+   "lcc_size": 1082,
+   "lcc_share": 0.5733969263381028,
+   "n_isolates": 24,
+   "n_pubs": 462,
+   "n_eligible": 426,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 1460,
+    "between": 6072,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  },
+  {
+   "window": "2022-2023",
+   "stratum": "Non-US or international",
+   "n_units": 2021,
+   "n_ties": 7914,
+   "total_weight": 1092.0,
+   "n_components": 331,
+   "lcc_size": 289,
+   "lcc_share": 0.14299851558634338,
+   "n_isolates": 46,
+   "n_pubs": 461,
+   "n_eligible": 408,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 835,
+    "between": 7278,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  },
+  {
+   "window": "2022-2023",
+   "stratum": "No grant recorded",
+   "n_units": 8968,
+   "n_ties": 31271,
+   "total_weight": 5017.5,
+   "n_components": 1690,
+   "lcc_size": 1958,
+   "lcc_share": 0.21833184656556645,
+   "n_isolates": 321,
+   "n_pubs": 2679,
+   "n_eligible": 2270,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 3655,
+    "between": 28435,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  },
+  {
+   "window": "2024-2024",
+   "stratum": "All publications",
+   "n_units": 7978,
+   "n_ties": 27551,
+   "total_weight": 4477.0,
+   "n_components": 1413,
+   "lcc_size": 2074,
+   "lcc_share": 0.2599649034845826,
+   "n_isolates": 267,
+   "n_pubs": 2234,
+   "n_eligible": 1907,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 3925,
+    "between": 24509,
+    "unknown": 0
+   },
+   "n_communities_2plus": 1166
+  },
+  {
+   "window": "2024-2024",
+   "stratum": "US federal",
+   "n_units": 1113,
+   "n_ties": 6926,
+   "total_weight": 633.0,
+   "n_components": 117,
+   "lcc_size": 187,
+   "lcc_share": 0.16801437556154536,
+   "n_isolates": 11,
+   "n_pubs": 221,
+   "n_eligible": 209,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 766,
+    "between": 6278,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  },
+  {
+   "window": "2024-2024",
+   "stratum": "Non-US or international",
+   "n_units": 1570,
+   "n_ties": 5272,
+   "total_weight": 805.0,
+   "n_components": 314,
+   "lcc_size": 79,
+   "lcc_share": 0.05031847133757962,
+   "n_isolates": 37,
+   "n_pubs": 363,
+   "n_eligible": 322,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 703,
+    "between": 4642,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  },
+  {
+   "window": "2024-2024",
+   "stratum": "No grant recorded",
+   "n_units": 5685,
+   "n_ties": 15676,
+   "total_weight": 3039.0,
+   "n_components": 1204,
+   "lcc_size": 645,
+   "lcc_share": 0.11345646437994723,
+   "n_isolates": 226,
+   "n_pubs": 1650,
+   "n_eligible": 1376,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 2456,
+    "between": 13589,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  },
+  {
+   "window": "2025-2025",
+   "stratum": "All publications",
+   "n_units": 11725,
+   "n_ties": 37629,
+   "total_weight": 6629.5,
+   "n_components": 2076,
+   "lcc_size": 3715,
+   "lcc_share": 0.31684434968017056,
+   "n_isolates": 411,
+   "n_pubs": 3451,
+   "n_eligible": 2915,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 5452,
+    "between": 33230,
+    "unknown": 0
+   },
+   "n_communities_2plus": 1696
+  },
+  {
+   "window": "2025-2025",
+   "stratum": "US federal",
+   "n_units": 1114,
+   "n_ties": 4570,
+   "total_weight": 650.0,
+   "n_components": 129,
+   "lcc_size": 430,
+   "lcc_share": 0.3859964093357271,
+   "n_isolates": 19,
+   "n_pubs": 257,
+   "n_eligible": 232,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 984,
+    "between": 3722,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  },
+  {
+   "window": "2025-2025",
+   "stratum": "Non-US or international",
+   "n_units": 2431,
+   "n_ties": 7840,
+   "total_weight": 1242.5,
+   "n_components": 511,
+   "lcc_size": 67,
+   "lcc_share": 0.027560674619498148,
+   "n_isolates": 51,
+   "n_pubs": 598,
+   "n_eligible": 542,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 1086,
+    "between": 6784,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  },
+  {
+   "window": "2025-2025",
+   "stratum": "No grant recorded",
+   "n_units": 8746,
+   "n_ties": 25412,
+   "total_weight": 4737.0,
+   "n_components": 1799,
+   "lcc_size": 1571,
+   "lcc_share": 0.17962497141550424,
+   "n_isolates": 366,
+   "n_pubs": 2596,
+   "n_eligible": 2141,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 3382,
+    "between": 22724,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  },
+  {
+   "window": "2016-2025",
+   "stratum": "All publications",
+   "n_units": 38006,
+   "n_ties": 151565,
+   "total_weight": 27184.5,
+   "n_components": 4724,
+   "lcc_size": 23264,
+   "lcc_share": 0.6121138767563017,
+   "n_isolates": 1300,
+   "n_pubs": 14216,
+   "n_eligible": 11978,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 21524,
+    "between": 141653,
+    "unknown": 0
+   },
+   "n_communities_2plus": 3498
+  },
+  {
+   "window": "2016-2025",
+   "stratum": "US federal",
+   "n_units": 5472,
+   "n_ties": 28446,
+   "total_weight": 4162.5,
+   "n_components": 330,
+   "lcc_size": 4397,
+   "lcc_share": 0.8035453216374269,
+   "n_isolates": 83,
+   "n_pubs": 1750,
+   "n_eligible": 1577,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 5048,
+    "between": 25061,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  },
+  {
+   "window": "2016-2025",
+   "stratum": "Non-US or international",
+   "n_units": 7122,
+   "n_ties": 26588,
+   "total_weight": 4092.4999999999995,
+   "n_components": 1103,
+   "lcc_size": 2228,
+   "lcc_share": 0.31283347374333054,
+   "n_isolates": 164,
+   "n_pubs": 1865,
+   "n_eligible": 1657,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 3281,
+    "between": 24135,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  },
+  {
+   "window": "2016-2025",
+   "stratum": "No grant recorded",
+   "n_units": 29269,
+   "n_ties": 99651,
+   "total_weight": 18929.5,
+   "n_components": 4477,
+   "lcc_size": 14756,
+   "lcc_share": 0.5041511496805494,
+   "n_isolates": 1204,
+   "n_pubs": 10601,
+   "n_eligible": 8744,
+   "n_units_unidentified": 0,
+   "pairs": {
+    "within": 13195,
+    "between": 92457,
+    "unknown": 0
+   },
+   "n_communities_2plus": null
+  }
+ ],
+ "standardized_units_shown": {
+  "units": 38006,
+  "merged_from_two_or_more_units": 7178,
+  "with_two_or_more_written_forms": 1361,
+  "written_forms_edited": 6,
+  "written_forms_withheld": 37
+ },
+ "unit_texts": {
+  "shown": 37963,
+  "edited": 6,
+  "withheld": 37,
+  "dropped_from_unit_view": 0,
+  "institution_itself_shown_by_institution_name": 3102,
+  "author_name_removed": [
+   "su113ac6fa7f99",
+   "su2f4be952b5ba",
+   "su517b7abd5757",
+   "su5451dfa11667",
+   "su5b9c71fc239d",
+   "su742e499f6e37",
+   "su780fc37f8e64",
+   "su923b82ecd063",
+   "sua0be76190c7f",
+   "sua67dea37eb40",
+   "sua713c181a76e",
+   "sub1a5f7490735",
+   "suc082074fae20",
+   "suc9d2496bdf21",
+   "sucd9ff9101584",
+   "sue29c2b4365a2",
+   "sue7b6f99dd001"
+  ],
+  "same_name_in_one_institution_after_author_name_removed": [
+   [
+    "suc7ec52163dd6",
+    "suc9d2496bdf21"
+   ],
+   [
+    "su5b9c71fc239d",
+    "suc082074fae20",
+    "sue7b6f99dd001"
+   ]
+  ],
+  "cohort_author_names_kept": {
+   "no author of the unit's publications": 13,
+   "the institution's name": 1
+  }
+ },
+ "countries_without_who_region": [
+  "FO",
+  "MF",
+  "SX"
+ ],
+ "seconds": {
+  "read": 2.45,
+  "networks_and_checks": 1.29,
+  "units": 0.17,
+  "standardized_units": 5.07,
+  "domain_mix": 0.26,
+  "institution_layouts": 10.27,
+  "unit_views": 21.04,
+  "total": 42.72
+ },
+ "outputs_sha256": {
+  "manuscript_v11/network_explorer/network_explorer.html": "8206f7901b89f02a1292770838147a40e48b336b6f951d12751073d7bccec803",
+  "manuscript_v11/network_explorer/check.json": "a31b6aa0fac4ef7911f3e9d7f04a90e68d95c08aa008a0fc3d6b57b74eb50ac1",
+  "manuscript_v11/network_explorer/data/edges.parquet": "eb51d8c7694f1c34f63e06c8e68eff135d17bc9e220befa81ebff6ba3d7565b8",
+  "manuscript_v11/network_explorer/data/institutions.parquet": "71f681112bafd02f42c6a6142a101f42a5596d80bf11c6a0e054342c652ee360",
+  "manuscript_v11/network_explorer/data/nodes.parquet": "89aa09d969835f85d52e49d08fcc3453f5848f38c2bd4314753b7872d0427a29",
+  "manuscript_v11/network_explorer/data/unit_nodes.parquet": "c21f9972c41e52e3b6afcbc519e07c9f78e44770c57a74517d9a59bb5dcbf25b",
+  "manuscript_v11/network_explorer/data/unit_ties.parquet": "085d4d84ea0218feb1ee09bd8930b89522c7cc34905db12738efe03de2a612fe",
+  "manuscript_v11/network_explorer/data/unit_views.csv": "9eb6cba8c67dc38ae8b7410eaefede36e462bf5cd16a9cfaac78d6a758f50ed5",
+  "manuscript_v11/network_explorer/data/units.parquet": "6c7d77e336bcdb0b22e5f2ae62e3702b0dc5588791783760567a22d09028b0df",
+  "manuscript_v11/network_explorer/data/views.csv": "54dde8260da3370de38314a940ba8709b4f300f0d2386a8b6951c115718d6ab9"
+ }
+}
