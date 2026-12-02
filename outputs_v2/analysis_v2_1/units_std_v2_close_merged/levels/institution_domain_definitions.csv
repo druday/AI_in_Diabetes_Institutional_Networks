@@ -1,0 +1,11 @@
+definition,window,n_rows,n_nodes,n_edges,lcc_share,transitivity,n_components,mean_partners
+institution x final code of every unit with an institution (V23 and UNRESOLVED included; institution run a13),2016-2019,2345,5600,17193,0.5792857142857143,0.651546846272185,794,6.140357142857143
+institution x final code of every unit with an institution (V23 and UNRESOLVED included; institution run a13),2020-2021,2688,7462,32173,0.7018225676762262,0.7080854308593968,762,8.623157330474404
+institution x final code of every unit with an institution (V23 and UNRESOLVED included; institution run a13),2022-2023,3641,10031,48708,0.7315322500249227,0.7819841446263867,894,9.71149436746087
+institution x final code of every unit with an institution (V23 and UNRESOLVED included; institution run a13),2024-2024,2266,6846,27251,0.6535203038270523,0.6681492657729161,777,7.961145194274029
+institution x final code of every unit with an institution (V23 and UNRESOLVED included; institution run a13),2025-2025,3502,9751,38536,0.7025946056814686,0.6152134799987071,982,7.904009845144087
+institution x standardized domain of the node units (V23 and units without an institution are not nodes; nests the standardized units),2016-2019,2293,4959,13847,0.5676547691066748,0.6469499416466927,799,5.5845936680782415
+institution x standardized domain of the node units (V23 and units without an institution are not nodes; nests the standardized units),2020-2021,2636,6669,26381,0.693807167491378,0.6983970792962133,761,7.9115309641625435
+institution x standardized domain of the node units (V23 and units without an institution are not nodes; nests the standardized units),2022-2023,3602,9031,39565,0.6988151921160447,0.7675701187047083,922,8.762041855829919
+institution x standardized domain of the node units (V23 and units without an institution are not nodes; nests the standardized units),2024-2024,2234,6222,22848,0.6356477017036323,0.6633387909918395,790,7.344262295081967
+institution x standardized domain of the node units (V23 and units without an institution are not nodes; nests the standardized units),2025-2025,3451,8823,32110,0.6845744077978012,0.6007507152704938,1000,7.278703388869999

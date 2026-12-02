@@ -1,0 +1,115 @@
+{
+  "stage": "compare",
+  "name": "final",
+  "dry_run": false,
+  "script": "scripts/revision/l3d_openalex.py",
+  "written_at": "2026-11-28T16:00:41+00:00",
+  "institutions_table": {
+    "path": "data/labels_v2/ror/unit_institution_all.parquet",
+    "sha256": "421d451ea6c837376d99f40256997d12d2a5b45a36473b91f122f1cbc9b6380c",
+    "kind": "assembled",
+    "manifest": {
+      "path": "outputs_v2/l3_local/assemble_manifest.json",
+      "sha256": "86f6b363d2c01793ab009568d9175408f43354b974c6ec4e4e08775208b0e1ed",
+      "counts": {
+        "units": 61610,
+        "by_route": {
+          "first_round": 45254,
+          "local": 8175,
+          "offline_ror": 7142,
+          "not_identifiable": 839,
+          "direct_id": 200
+        },
+        "by_id_kind": {
+          "ror": 52596,
+          "local": 8175,
+          "none": 839
+        },
+        "local_institutions": 5787,
+        "local_institution_flags": {
+          "key_spans_cities": 127,
+          "merge_conflict": 9,
+          "name_shared_in_ror": 89
+        },
+        "ror_institutions": 8101
+      }
+    }
+  },
+  "institutions_by_route": {
+    "first_round": 45254,
+    "local": 8175,
+    "offline_ror": 7142,
+    "not_identifiable": 839,
+    "direct_id": 200
+  },
+  "headline": {
+    "strings_compared": 58520,
+    "strings_compared_exact_basis": 58190,
+    "string_exact": 0.7843,
+    "string_any_shared": 0.9781,
+    "string_top_exact": 0.8464,
+    "publications_compared": 16526,
+    "publications_both_with_ror": 16081,
+    "publication_micro_jaccard": 0.6876,
+    "publication_micro_jaccard_top": 0.7445,
+    "publication_micro_jaccard_all_compared": 0.6782,
+    "publications_oa_no_institutions": 297
+  },
+  "parse_manifest_sha256": "36e8797fd0708ed891e629039a352867478990ba1041dc0491b654d2b5460942",
+  "parse_files_sha256": {
+    "works.parquet": "5e61421ea7e8f6ed376e3d4232a4b9e7c1fd384689c1a7cfb5acc031cc4ac4f1",
+    "affiliations.parquet": "0f808e0e5e3d24760bac3179198b2ade368fc6257fb4803d5f879230053cda05",
+    "work_institutions.parquet": "bd0ba215a9c757d588b2b09a5da4118be40a551ad05f33c8b2a67dab9c4b05f1",
+    "institutions.parquet": "a39228fe53bf7f40b933d5dfe525d0465f1c0a9f6799c4b58ff5f5ac36f7b2b1"
+  },
+  "ror_dump": {
+    "path": "data/labels_v2/ror/dump/v2.16-2026-11-19-ror-data.zip",
+    "release": "v2.16",
+    "md5": "0769f596ca9e8ebf87224a1ad93a7722",
+    "sha256": "40bdfe53bcf8c5216ce9f1af35ab07b4851aa6083738654ac6c570834f98136b",
+    "records": 152297
+  },
+  "inputs_sha256": {
+    "data/labels_v2/cohort.parquet": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+    "data/labels_v2/string_units.parquet": "709b0ee76f0612a67a605ef2ef14c975fd3115eb38b16e7fa18161f8c247bf1b",
+    "data/labels_v2/unit_occurrences.parquet": "4cb2e26ad43e3110d867b88cff14c4815e8cffb9013efe6b03ac84b4afb24caa",
+    "outputs_v2/analysis_v2_1/interim/a1_a2_counts/periods.csv": "dd6d21ec2ef76f0b51dba99d547613b4889df140d2f0a5f2a2674768b6c84604",
+    "config/institutions_v2_1.yaml": "d019bfe09b363219692c7f9fcb7c81b461b11c2d0ccdee146a11de97f330a7e5"
+  },
+  "files_sha256": {
+    "strings.parquet": "37ce9c90934802ef5cb9144c9a07c61e2d0be7c3dbd5257c8df904049788857f",
+    "publications.parquet": "73868c6b05174b2a25a050c40c2760051fa8ccbb9ca0c8625572969481d0db0b",
+    "pub_institutions.parquet": "277f345d3ee96a4ea0f8349255f283246b2d9270a1b5b2fa2b0b29240ef52119",
+    "coverage.csv": "76017470cfc9eb8bd5464c567921dd246937809964a122f2bb34fe1797a88cbe",
+    "string_tiers.csv": "ff0b82e7ce51bb730a181e16c55e85caaded17bb28614b26cc32ced45f30b5d4",
+    "strings_by_basis.csv": "589c651b9c3d41c7433e81aff66347b311e41921b61fb16842e062ce7825f7d3",
+    "strings_overall.csv": "e240013af687932c2f9ac25afc76e520f7a95d86613e1b62d15c911ce12e694e",
+    "strings_by_period.csv": "271c8861976581d356397a2a9785b6a7a5d186ea107d9079528057b2a922c95e",
+    "strings_by_country.csv": "e9d4f9354f8edd3bd6d6e5bbeb36d6b5d9c7e59193a0435c424dcef67816564c",
+    "strings_by_route.csv": "59fded1060ba60703517e59c06a923ceb0ef62b97fc0d661d5f2ea398f918f69",
+    "publications_overall.csv": "fd3d3196f75abaaa4d60e1ddecba8dd835b9d8595ff3b056f3cd2915c23263b0",
+    "publications_by_period.csv": "27f21a3e6f896e5b47bff703cd5360ce0304943d353bdfc87fe047622db38a32",
+    "institutions_by_country.csv": "5838f1ec62f34595f7e4bbfe7943986e5a43cfa30e18d27fe98f772073184352",
+    "institutions_by_route.csv": "f91d45d7bdbb5a96c697c274f704602f393dd32d1ea4f6becf1d3a71d683564e",
+    "institutions_by_period.csv": "241e550f935758ce849d6fc20e613b7cea0434191e86d7d035f96cb069bff55f",
+    "local_vs_ror.csv": "70ce18f79f2a4a43cdb45ca49872bafbdf63f93c1b5c550a4671cf1c2ed28f10",
+    "unmatched_vs_ror.csv": "527e70ae6429c3f217e595d012c37a1319d151f878d13ecd5c72a2aaa3bf2996",
+    "report.md": "fa1e08eb819a7739e5f0224e9d02e76785e13e86aff39174044f98c27e3cd378"
+  },
+  "settings_sha256": "82a4aecaf1b7a9ef543738287869e6cb4f563829c37d3494acdcaecf3be723fa",
+  "script_sha256": "b848f8796b49d44519ccd5df114f64cbca217b48f19f702424517336120b67bd",
+  "modules_sha256": {
+    "openalex.py": "74ce2d420020c918818964dfa5e50e25393b26dd96ac017846e67a3fe4c05a50",
+    "ror.py": "0d5377d47799c540f98be17fcb8eec8632d167365b09f34e48a3579bb3d4a901",
+    "units_v2.py": "1d773381756f7a1a4838271885cb952644388547432e21dcc39da47856648627",
+    "analysis_v2_1.py": "d7c40962fda23eb2c7d0afcf3e9aa7661b4e30d1bd1db5bd72b627f4ee2b10ae"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "httpx": "0.28.1",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pyarrow": "21.0.0"
+  },
+  "commit": "57a729dbb87e80040215cf80f7911e31e4333254"
+}

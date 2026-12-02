@@ -1,0 +1,76 @@
+{
+  "run_id": "b73adf570ee18b62",
+  "run_started_at": "2026-11-27T21:16:27+00:00",
+  "finished_at": "2026-11-27T21:18:57+00:00",
+  "status": {
+    "filter_key": "pmid",
+    "pmids": 16847,
+    "answered": 16847,
+    "missing": 0,
+    "missing_first": [],
+    "singles_needed": 14,
+    "singles_ok": 14,
+    "singles_final_error": [],
+    "singles_pending": 0,
+    "complete": true
+  },
+  "requests": {
+    "attempts": 183,
+    "by_kind_and_status": {
+      "works 200": 169,
+      "work 200": 14
+    },
+    "list_attempts": 169,
+    "single_attempts": 14,
+    "median_elapsed_s": 0.519,
+    "mean_line_bytes": 651296,
+    "list_cost_usd_at_documented_price": 0.0169,
+    "projected_list_attempts_all_pmids": 169,
+    "projected_single_attempts_all_pmids": 14,
+    "projected_minutes_at_rate_limit": 0.6,
+    "projected_list_cost_usd": 0.0169,
+    "projected_archive_mb": 119.2
+  },
+  "archive": {
+    "path": "data/labels_v2/openalex/archive.jsonl",
+    "sha256": "a68624d8d7a1331dbf9a9a8860857e820707842e7c549fd0f8f5f0ec4b255d2b",
+    "bytes": 119297970,
+    "lines": 183,
+    "unparsed_lines": 0
+  },
+  "api": {
+    "base_url": "https://api.openalex.org",
+    "key": null,
+    "mailto": null,
+    "user_agent": "ai-diabetology-revision-l3/1.0",
+    "rate_limit_per_second": 5.0,
+    "select": [
+      "id",
+      "ids",
+      "authorships",
+      "institutions_distinct_count"
+    ],
+    "per_page": 100,
+    "max_or_values": 100
+  },
+  "run_start_sha256": "df6fa28a6e504aa2102ea56c8ca24bf1a068399f059be2ddf996029a50398cd8",
+  "invocations_sha256": "23b08e0396f752c9488d8fde228cfaf84fe832d581a0d3a4f028afe84bebe102",
+  "settings_sha256": "82a4aecaf1b7a9ef543738287869e6cb4f563829c37d3494acdcaecf3be723fa",
+  "network_pmids": 16847,
+  "network_pmids_sha256": "90e2c1f65789777fbcb88ba00c8300861768e6840a9792a53771db5b458b690b",
+  "script_sha256": "df5291853113fa7fe907b0203a27bd6216c054a32974ebc67343e0d053002366",
+  "modules_sha256": {
+    "openalex.py": "74ce2d420020c918818964dfa5e50e25393b26dd96ac017846e67a3fe4c05a50",
+    "ror.py": "0d5377d47799c540f98be17fcb8eec8632d167365b09f34e48a3579bb3d4a901"
+  },
+  "config_sha256": "255ca0af7be7876f586712bec9f27d0c131aad07dcf40833219d1b1646023693",
+  "cohort_sha256": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+  "versions": {
+    "python": "3.12.3",
+    "httpx": "0.28.1",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pyarrow": "21.0.0"
+  },
+  "commit": "1e0ccac412150fc8f57cc4a811031f1687ffa373"
+}

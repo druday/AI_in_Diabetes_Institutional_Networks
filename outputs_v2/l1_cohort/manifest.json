@@ -1,0 +1,178 @@
+{
+  "built_at": "2026-11-27T14:31:33+00:00",
+  "commit": "95d8773aeb25908bfba847d68708afbb28c5cd6a",
+  "script": "scripts/revision/l1_build_cohort.py",
+  "script_sha256": "fe117068a12f8079fb7b7aadfd16afa6fe59ce414a3ad2752175522cb8a0dc5d",
+  "modules_sha256": {
+    "src/ai_diabetology/cohort_v2.py": "721b0fe059b4164619441aecc4bff437c5adffba1b81829d2021cedcd29f2b8c",
+    "src/ai_diabetology/affiliations.py": "42ab12f24d1efc24a485e2cf7676de482e72862212fadd4d790aeec6f630a7ac"
+  },
+  "inputs_sha256": {
+    "data/raw/pubmed_records_ai_diabetes_1972_2012.jsonl": "ded2779ab0ec77363c7c81021d0903796a15805cfd8ac0c742192e0262117038",
+    "data/raw/pubmed_records_ai_diabetes_2022_2025.jsonl": "972dc4618a5ace2e75fc3264e92cdbee20be2807d880fae0f993e31388210672",
+    "data/raw_v2/pubmed_records_block2_missing_69.jsonl": "fef37407387a468a1e2b4df1ed072a4840fe588186b3516c7fe063e6a9e96d1c",
+    "data/processed/publications.parquet": "fe31adedc6f7070fe4291a60322929635a03fdb819b4d4e150a581c2ae392a4e",
+    "config/analysis_v2_1.yaml": "e848323d3aea2f7ec3da87fed01f20e4ec0618561bca4748125a58489beb55cc",
+    "config/protocol.yaml": "0a48fd65c45a11e037e310cc3a7698d051e4b9d61933bb1ed1ea1e3d0be00ef0",
+    "data/labels_v2/unit_occurrences.parquet": "4cb2e26ad43e3110d867b88cff14c4815e8cffb9013efe6b03ac84b4afb24caa",
+    "data/labels_v2/l1/preprint_handcheck.csv": "d8816996b21a03dfa3b4b91a35e86d13ec83eb27b6d2b651a2a75a3294ef5fef",
+    "outputs_v2/l1_cohort/preprint_candidates.csv": "736be2dfacb9df4e1c7bcb957fbbd747f0a755bf7c323369e6df43f6c8bf26a2"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pyarrow": "21.0.0"
+  },
+  "mode": "build",
+  "retrievals": {
+    "data/raw/pubmed_records_ai_diabetes_1972_2012.jsonl": "may2026_dp_1972-01-01_2022-01-01",
+    "data/raw/pubmed_records_ai_diabetes_2022_2025.jsonl": "may2026_dp_2022-01-02_2025-12-31",
+    "data/raw_v2/pubmed_records_block2_missing_69.jsonl": "nov2026_l1_missing_pmids"
+  },
+  "rules": {
+    "table": "data/labels_v2/cohort.parquet",
+    "year": "pubmed_dp_year",
+    "max_year": 2025,
+    "errata": "exclude_everywhere",
+    "preprints": {
+      "with_published_version": "exclude_everywhere",
+      "without_published_version": "publication_series_only"
+    },
+    "meeting_abstracts": {
+      "pmids": [
+        27885969,
+        27409075,
+        27294413,
+        27490260
+      ],
+      "rule": "publication_series_flagged_only"
+    },
+    "retracted": "keep_flagged",
+    "retraction_notices": "exclude_everywhere",
+    "doi_duplicates": "keep_lower_pmid",
+    "no_affiliation": "exclude",
+    "unparsed_dp": {
+      "rule": "publication_series_only",
+      "year_from": "dp_text",
+      "min_year": 1988
+    },
+    "preprint_screen": {
+      "hand_check": "required"
+    },
+    "series": {
+      "publication": "annual counts (A1, A2), geography counts (A9)",
+      "network": "every other analysis (A3-A8, A13, the domain analyses)"
+    }
+  },
+  "expected_rules": {
+    "year": "pubmed_dp_year",
+    "errata": "exclude_everywhere",
+    "preprints.with_published_version": "exclude_everywhere",
+    "preprints.without_published_version": "publication_series_only",
+    "meeting_abstracts.rule": "publication_series_flagged_only",
+    "retracted": "keep_flagged",
+    "retraction_notices": "exclude_everywhere",
+    "doi_duplicates": "keep_lower_pmid",
+    "no_affiliation": "exclude",
+    "unparsed_dp.rule": "publication_series_only",
+    "unparsed_dp.year_from": "dp_text",
+    "unparsed_dp.min_year": 1988,
+    "preprint_screen.hand_check": "required"
+  },
+  "columns": [
+    "pmid",
+    "year",
+    "year_source",
+    "source",
+    "cohort_origin",
+    "unit_table_member",
+    "is_erratum",
+    "is_retraction_notice",
+    "is_preprint",
+    "preprint_duplicate",
+    "doi_duplicate_of",
+    "is_meeting_abstract",
+    "is_retracted",
+    "in_publication_series",
+    "in_network_series",
+    "n_raw_strings",
+    "n_units"
+  ],
+  "preprint_duplicate_screen": {
+    "methods": {
+      "update_in_pmid": "PMID in the preprint's PubMed 'Update in' (UIN) link",
+      "update_in_doi": "DOI in the preprint's 'Update in' link equals a cohort record's DOI",
+      "update_of_pmid": "a cohort record's 'Update of' (UOF) link names the preprint's PMID",
+      "update_of_doi": "a cohort record's 'Update of' link names the preprint's DOI",
+      "same_doi": "the preprint's own DOI equals a cohort record's own DOI",
+      "title_first_author": "normalized title and first-author surname equal a cohort record's"
+    },
+    "matched_against": "cohort records neither preprints, errata nor retraction notices",
+    "candidate_pairs": 39,
+    "pairs_by_method": {
+      "update_in_pmid": 39,
+      "update_in_doi": 26,
+      "update_of_pmid": 26,
+      "update_of_doi": 25,
+      "title_first_author": 16
+    },
+    "pairs_with_published_version_in_cohort": 26,
+    "preprints_in_a_pair": 39,
+    "status": "hand check applied",
+    "duplicate_rule": "a pair whose published version is in the cohort, answered yes",
+    "answered_yes": 39,
+    "answered_no": 0,
+    "answered_no_published_in_cohort": 0,
+    "preprints_with_published_version_in_cohort": 26
+  },
+  "doi_duplicate_pairs": [
+    {
+      "duplicate_pmid": "29539090",
+      "kept_pmid": "17608612"
+    }
+  ],
+  "counts": {
+    "raw_unique_pmids": 18137,
+    "cohort": 17006,
+    "origin_may2026_cohort": 16953,
+    "origin_l1_addition": 2,
+    "origin_unparsed_dp": 51,
+    "l1_additions": [
+      32208983,
+      34016902
+    ],
+    "publication_series": 16952,
+    "network_series": 16847,
+    "unit_table_member": 16955,
+    "is_erratum": 24,
+    "is_retraction_notice": 3,
+    "is_preprint": 76,
+    "preprint_duplicate": 26,
+    "is_meeting_abstract": 4,
+    "is_retracted": 50,
+    "doi_duplicates": 1,
+    "network_series_without_units": 7,
+    "not_in_cohort": {
+      "dated_after_2025": 279,
+      "dated_before_1988": 1,
+      "failed_screening": 254,
+      "no_affiliation": 597
+    },
+    "retraction_notices": [
+      22622963,
+      39916813,
+      41343792
+    ],
+    "congress_typed_in_cohort": [],
+    "may2026_string_count_mismatches": 0
+  },
+  "outputs_sha256": {
+    "data/labels_v2/cohort.parquet": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+    "outputs_v2/l1_cohort/reconciliation.csv": "810a237ef2705b64de2846344d0699f78141bd6bed63c35431c8fe9025bab0fd",
+    "outputs_v2/l1_cohort/reconciliation_pmids.csv": "a285c1734137171df727c03421e3d74e5e08286ee0d9059e60874fb2487a7d44",
+    "outputs_v2/l1_cohort/preprint_duplicates.csv": "d8816996b21a03dfa3b4b91a35e86d13ec83eb27b6d2b651a2a75a3294ef5fef",
+    "outputs_v2/l1_cohort/doi_duplicates.csv": "484692272c1bed1f9dcde34c139258b65748aecb23da79460fc33878fbdc1ba1"
+  },
+  "complete": true
+}

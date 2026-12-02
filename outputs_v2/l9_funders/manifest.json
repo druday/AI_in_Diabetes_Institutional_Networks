@@ -1,0 +1,70 @@
+{
+  "step": "L9 funder labels",
+  "rule_version": "l9-v2.1",
+  "rule_fingerprint": "bf6e0923dbc03f8c0e2be6b96c5ef434bab7737376f0133f84c881af7da9e0b9",
+  "built_at": "2026-11-27T21:11:43+00:00",
+  "dry_run": false,
+  "commit": "1e0ccac412150fc8f57cc4a811031f1687ffa373",
+  "tree_clean": true,
+  "script": "scripts/revision/l9_funders.py",
+  "script_sha256": "bbcb2fbd30b92245f12f02e7b36f65f32d99a67a66236629b40ab52afc20f317",
+  "modules_sha256": {
+    "src/ai_diabetology/funding_v2.py": "810bc427e0c4771e04ef1e497249ba6d871edbf6d1bac382bb4114d20d1d8419",
+    "src/ai_diabetology/funding.py": "1ae6f4f93b71334d888cb773b0ca3d024e1f736b45bc6fb15c133a38a1232f36"
+  },
+  "inputs_sha256": {
+    "data/raw/pubmed_records_ai_diabetes_1972_2012.jsonl": "ded2779ab0ec77363c7c81021d0903796a15805cfd8ac0c742192e0262117038",
+    "data/raw/pubmed_records_ai_diabetes_2022_2025.jsonl": "972dc4618a5ace2e75fc3264e92cdbee20be2807d880fae0f993e31388210672",
+    "data/raw_v2/pubmed_records_block2_missing_69.jsonl": "fef37407387a468a1e2b4df1ed072a4840fe588186b3516c7fe063e6a9e96d1c",
+    "data/labels_v2/cohort.parquet": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+    "data/processed/publications.parquet": "fe31adedc6f7070fe4291a60322929635a03fdb819b4d4e150a581c2ae392a4e",
+    "config/protocol.yaml": "0a48fd65c45a11e037e310cc3a7698d051e4b9d61933bb1ed1ea1e3d0be00ef0",
+    "config/institutions_l3b_v2_1.yaml": "255ca0af7be7876f586712bec9f27d0c131aad07dcf40833219d1b1646023693"
+  },
+  "settings": {
+    "file": "config/institutions_l3b_v2_1.yaml",
+    "block": "checks.funders",
+    "values": {
+      "n": 200,
+      "seed": 20261231,
+      "human_n": 50,
+      "human_seed": 20261232
+    },
+    "sha256": "91b84d73129584f09298695523d1222e9f411238d3a6d9b761ab37505b64e475",
+    "reader_model": "claude-opus-5-5"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pyarrow": "21.0.0",
+    "pyyaml": "6.0.2"
+  },
+  "outputs_sha256": {
+    "data/labels_v2/funders_v2_1/publication_funding.parquet": "448e274361c3afa71223d13c80a2fdb0a9bb414a715f9290652ab70df95e350d",
+    "data/labels_v2/funders_v2_1/grant_entries.parquet": "463358f49379e748aecd956ca41ce0c469e743414e002154e58f3efca5e81e66",
+    "outputs_v2/l9_funders/category_counts.csv": "083cb9af0b8ce145f9fd6da423fcb1d3dcc29d4fe22b71c2946755d49a83ff15",
+    "outputs_v2/l9_funders/by_year.csv": "c1a32f17aed9cce31fa73f1a29cc5dda2af2bbbd36337eb429275f00871278fd",
+    "outputs_v2/l9_funders/grant_country.csv": "16d217c457f6a98d0a92f3584de3d10e34fcf3c3de9d98aff792f1fa65d524b5",
+    "outputs_v2/l9_funders/grant_country_by_year.csv": "75ff90728f7d5f9bb8653c27a0d27b914c1ab4c8a725b3679cfff04c7b8bfa96",
+    "outputs_v2/l9_funders/agencies.csv": "f24eeb15ccc132c0b31c2a2a55ad002f52545f67ca03612d5a2a279029459bf6",
+    "outputs_v2/l9_funders/identity_rejections.csv": "ae8e09c1a0379f56048fed82de1601a63011f47a9e63860e7941b45cb8c7a612",
+    "outputs_v2/l9_funders/comparison_submitted.csv": "979051992d240bb6e7048290452a5b8135c9c52bb29f72c8b53d1a37becc3d58",
+    "outputs_v2/l9_funders/comparison_reasons.csv": "ec5c33a7a92c3614cc0691b3dc65c00882c2ff43d7cac9cb84fc0cee5fdc532a",
+    "outputs_v2/l9_funders/agency_list.csv": "c92927f6f14bfa880c79115a1d6d679f9c3e2049f463b2b4e04bb02ca9b2bd4d",
+    "outputs_v2/l9_funders/check_items.jsonl": "6bca4e2c368e6905eeaf3f48450a12a4172000f1d40644a01f9bd04f5efd2268",
+    "outputs_v2/l9_funders/check_ids.txt": "fb97885c30347cb16f858254104b42d5907e4dfc03acc7476cff9f5838b9f916",
+    "outputs_v2/l9_funders/coverage.json": "1c89fb8650e2c4b74fa400b8f2588b4f17fe2ab954d58d370f76a19d1ccdbcca",
+    "outputs_v2/l9_funders/report.md": "9e85d1ecfb6b05b1d8ddf21b4b46d45be82d339cab9269629ba31810fb54a261"
+  },
+  "counts": {
+    "publication_series": {
+      "US federal": 2255,
+      "non-US or international": 1925,
+      "no grant recorded in PubMed": 12772
+    },
+    "changed_vs_submitted": 682,
+    "check_items": 200
+  },
+  "complete": true
+}

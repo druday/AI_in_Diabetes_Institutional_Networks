@@ -1,0 +1,46 @@
+agency,name,department,n_entries,n_pubs
+NIDDK,National Institute of Diabetes and Digestive and Kidney Diseases,HHS,1869,871
+NCATS,National Center for Advancing Translational Sciences,HHS,600,393
+NHLBI,"National Heart, Lung, and Blood Institute",HHS,984,365
+NIA,National Institute on Aging,HHS,433,230
+NIGMS,National Institute of General Medical Sciences,HHS,308,202
+NEI,National Eye Institute,HHS,371,174
+NLM,National Library of Medicine,HHS,240,168
+NCI,National Cancer Institute,HHS,330,152
+NIH,National Institutes of Health,HHS,230,126
+AHRQ,Agency for Healthcare Research and Quality,HHS,142,113
+NIMHD,National Institute on Minority Health and Health Disparities,HHS,158,98
+NICHD,Eunice Kennedy Shriver National Institute of Child Health and Human Development,HHS,155,96
+VA,Department of Veterans Affairs,VA,116,81
+NCRR,National Center for Research Resources (abolished 2011),HHS,129,79
+NIAID,National Institute of Allergy and Infectious Diseases,HHS,148,72
+NIMH,National Institute of Mental Health,HHS,115,68
+NINR,National Institute of Nursing Research,HHS,98,67
+NINDS,National Institute of Neurological Disorders and Stroke,HHS,114,66
+NIBIB,National Institute of Biomedical Imaging and Bioengineering,HHS,78,60
+NHGRI,National Human Genome Research Institute,HHS,108,55
+OD,NIH Office of the Director,HHS,132,50
+NIEHS,National Institute of Environmental Health Sciences,HHS,84,42
+CDC,Centers for Disease Control and Prevention,HHS,80,41
+FIC,Fogarty International Center,HHS,60,41
+NIAMS,National Institute of Arthritis and Musculoskeletal and Skin Diseases,HHS,53,33
+NIDA,National Institute on Drug Abuse,HHS,71,30
+PHS,US Public Health Service,HHS,23,21
+NSF,National Science Foundation,NSF,25,20
+NCCIH,National Center for Complementary and Integrative Health,HHS,19,14
+NIAAA,National Institute on Alcohol Abuse and Alcoholism,HHS,25,13
+NIDCR,National Institute of Dental and Craniofacial Research,HHS,25,13
+FDA,Food and Drug Administration,HHS,13,12
+ACL,Administration for Community Living,HHS,11,9
+NIOSH,National Institute for Occupational Safety and Health,HHS,7,6
+DoD,Department of Defense,DoD,3,3
+NIDCD,National Institute on Deafness and Other Communication Disorders,HHS,3,3
+DARPA,Defense Advanced Research Projects Agency,DoD,2,2
+HRSA,Health Resources and Services Administration,HHS,3,2
+OASH,Office of the Assistant Secretary for Health,HHS,2,2
+USDA,Department of Agriculture,USDA,2,2
+Army,US Army,DoD,1,1
+EPA,Environmental Protection Agency,EPA,1,1
+HHS,Department of Health and Human Services,HHS,1,1
+NASA,National Aeronautics and Space Administration,NASA,1,1
+Navy,US Navy,DoD,1,1

@@ -1,0 +1,104 @@
+{
+  "stage": "units_std_v2_null_check_2019",
+  "meaning": "the 2019 standardized-unit null chain of the unit-level run, rerun with the run's settings (checked equal to the run), and with a longer burn-in and thinning from the run's seed and from a second seed",
+  "run": {
+    "folder": "outputs_v2/analysis_v2_1/units_std_v2",
+    "manifest_sha256": "9d635762af6e315851a474729105b8e5c1d2169af1e3d0f90791b68c4fda8d11"
+  },
+  "window": {
+    "level": "standardized_units",
+    "family": "s01",
+    "window": "2019",
+    "n_rows": 793
+  },
+  "created_at": "2026-11-30T17:18:03+00:00",
+  "script": "scripts/revision/a_null_check_units_std_v2.py",
+  "commit": "b43b0a25d4894f2696a7415d9993672aafbd278b",
+  "uncommitted_code": false,
+  "inputs_sha256": {
+    "data/labels_v2/unit_occurrences.parquet": "4cb2e26ad43e3110d867b88cff14c4815e8cffb9013efe6b03ac84b4afb24caa",
+    "data/labels_v2/cohort.parquet": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+    "data/labels_v2/units_std/v2/std_units.parquet": "72e5fc8928223c2865af540abf9d3d7fc8faba6dce889a7cc8210a79f5595e2c",
+    "data/labels_v2/ror/unit_institution_all.parquet": "421d451ea6c837376d99f40256997d12d2a5b45a36473b91f122f1cbc9b6380c",
+    "config/analysis_v2_1.yaml": "bd640cfb0f2296a927535517408d1de665c256a3ce489cfccef0099c44e94ed1",
+    "config/units_std_v2.lock.json": "cbf8c40640f6afce5ed5758fea058ccddd2e788e1e86c58521f2dd4ca1ec25d8"
+  },
+  "modules_sha256": {
+    "scripts/revision/a_null_check_units_std_v2.py": "ef11d419c1414123818ea6091cd1bc26db79c7ee55608f6501f67e1c7b0e246d",
+    "scripts/revision/a_run_units_std_v2.py": "2b706ee9083d720e16a192780092f01732025af730243642c9ece19551cce436",
+    "src/ai_diabetology/network_v2_1.py": "cd9e33aff5c6eb5ba3de163ccdb858a8ec779cb3064acc39c5a541edd63bf338",
+    "src/ai_diabetology/unit_level_v2.py": "9cbd6f5f5bf85453b6fd00ca5d121c0ec3742e5e769c971ca05ce85546971d82",
+    "src/ai_diabetology/mixing_v2_1.py": "c8c3c2d84bdd8512f107fd211f6f543a381176237cb2d86e4648518122e88fd4"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.3.5"
+  },
+  "chains": [
+    {
+      "chain": "run",
+      "burn_in_trades_per_row": 20,
+      "thin_trades_per_row": 5,
+      "seed": 20261302
+    },
+    {
+      "chain": "long",
+      "burn_in_trades_per_row": 100,
+      "thin_trades_per_row": 25,
+      "seed": 20261302
+    },
+    {
+      "chain": "long_seed2",
+      "burn_in_trades_per_row": 100,
+      "thin_trades_per_row": 25,
+      "seed": 20261307
+    }
+  ],
+  "samples_per_chain": 1000,
+  "seed_key": "default_rng([seed, 2019, 2019]), as the run",
+  "checked_equal_to_the_run": [
+    "a3_network/network_by_window.csv row of this window",
+    "a4_null/null_by_window.csv rows of this window (chain run)"
+  ],
+  "wall_seconds": 51.7,
+  "outputs_sha256": {
+    "null_2019.csv": "aadb7032c701f6d4d6a7110c1eaf189abfeb2627d43fb5737139f45815db04b9",
+    "chains_2019.csv": "01c74b8fcb1b8fb897572b9e25e702031e362a64e75e8f566d290c2af56f7bcf"
+  },
+  "not_reproducible": [
+    "chains_2019.csv (column seconds)",
+    "MANIFEST.json wall_seconds"
+  ],
+  "summary_lcc_share": {
+    "run": {
+      "observed": 0.05751685838952796,
+      "null_mean": 0.21980285600952001,
+      "band": [
+        0.08922054740182468,
+        0.3236909956366521
+      ],
+      "p_two_sided": 0.00999000999000999,
+      "position": "below"
+    },
+    "long": {
+      "observed": 0.05751685838952796,
+      "null_mean": 0.21973938913129712,
+      "band": [
+        0.08367711225704086,
+        0.3249008330027766
+      ],
+      "p_two_sided": 0.007992007992007992,
+      "position": "below"
+    },
+    "long_seed2": {
+      "observed": 0.05751685838952796,
+      "null_mean": 0.2173375644585482,
+      "band": [
+        0.08924038080126934,
+        0.32012098373661246
+      ],
+      "p_two_sided": 0.007992007992007992,
+      "position": "below"
+    }
+  }
+}

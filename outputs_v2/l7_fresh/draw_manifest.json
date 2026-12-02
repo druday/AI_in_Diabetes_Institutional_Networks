@@ -1,0 +1,24 @@
+{
+  "drawn_at": "2026-11-26T23:04:56+00:00",
+  "decided_by": "Uday (first author), 26 Nov 2026",
+  "units_table_sha256": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+  "units_in_table": 61610,
+  "excluded": {
+    "gold": 254,
+    "pilot": 500,
+    "smoke": 6,
+    "union": 760
+  },
+  "pool": 60850,
+  "n_ai": 1000,
+  "n_gold": 100,
+  "seed_ai": 20261130,
+  "seed_gold": 20261201,
+  "files_sha256": {
+    "data/labels_v2/fresh/fresh_1000_ids.txt": "3104a72664b0ca13e8c2e4dc4bfaf0536dbec6c57f3ed12a6037522c2961425f",
+    "data/labels_v2/fresh/fresh_100_ids.txt": "30cd563ebc400b1fbfc1be4ef60835461c70e7b90d51c5f196e33689d32dc4a8"
+  },
+  "script": "scripts/revision/l7_draw_fresh.py",
+  "script_sha256": "880a2b246fcc39b66426981b894741b6f21f0b7a57e0c79408ec4f70df1eb58b",
+  "commit": "687917c9a6097f7b19dde0bd9545b8ccafd20425"
+}

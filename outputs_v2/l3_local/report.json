@@ -1,0 +1,337 @@
+{
+  "units": 61610,
+  "by_route": {
+    "first_round": 45254,
+    "local": 8175,
+    "offline_ror": 7142,
+    "not_identifiable": 839,
+    "direct_id": 200
+  },
+  "agreement_r1_r2_percent": {
+    "units": 16156,
+    "agree": 15265,
+    "agree_share": 0.9449,
+    "same_identifiable": 16031,
+    "both_not_identifiable": 733,
+    "both_identifiable": 15298,
+    "both_identifiable_agree": 14532,
+    "both_identifiable_name_differs": 653,
+    "both_identifiable_same_name_country_differs": 13,
+    "both_identifiable_same_name_and_country_cities_differ": 100,
+    "disagree": 891
+  },
+  "settle": {
+    "r2": 425,
+    "r1": 417,
+    "neither": 49
+  },
+  "family_rule_decisions": {
+    "member_in_city": 400,
+    "no_member_in_city": 145,
+    "city_equal": 155,
+    "several_members_in_city": 33
+  },
+  "link_via": {
+    "institution_name": 4259,
+    "known_official_name": 2848,
+    "known_official_name_r2": 35
+  },
+  "found_by": {
+    "exact": 6494,
+    "folded": 431,
+    "campus_in_city": 89,
+    "by_city": 78,
+    "city_suffix": 50
+  },
+  "link_flags": {
+    "link_by_city": 90,
+    "link_campus_in_city": 107,
+    "link_system_stepped_aside": 1,
+    "link_folded": 431,
+    "link_city_suffix": 50,
+    "link_via_known_name": 2883
+  },
+  "local_institutions": 5787,
+  "local_institutions_2plus_units": 1080,
+  "merge_pairs": 785,
+  "merge_pairs_merged": 394,
+  "merge_pairs_in_conflicts": 9,
+  "local_institution_flags": {
+    "key_spans_cities": 127,
+    "merge_conflict": 9,
+    "name_shared_in_ror": 89
+  },
+  "lookup_flags": {
+    "link_via_known_name": 2883,
+    "settled_city": 99,
+    "family_city_equal": 158,
+    "link_by_city": 90,
+    "link_city_suffix": 50,
+    "prefix_records_not_campus": 2202,
+    "known_name_disagree": 298,
+    "name_shared_in_ror": 157,
+    "generic_key": 424,
+    "generic_key_without_city": 44,
+    "link_folded": 431,
+    "family_no_link": 97,
+    "family_member_in_city": 159,
+    "link_campus_in_city": 107,
+    "shared_name_key": 83,
+    "inactive_several_successors": 8,
+    "shared_name_key_without_city": 16,
+    "generic_key_by_region": 5,
+    "known_name_disagree_no_link": 1,
+    "link_system_stepped_aside": 1,
+    "key_is_unit_key": 1
+  },
+  "merge_component_sizes": {
+    "2": 246,
+    "3": 61,
+    "4": 15,
+    "5": 4,
+    "6": 3,
+    "7": 2,
+    "8": 1,
+    "10": 1,
+    "12": 1
+  },
+  "limitations": [
+    "RM8: the same institution written in two languages (Universidad Miguel Hernández and Miguel Hernández University) is never a merge candidate pair, so such local keys stay split; most such institutions are in ROR and link through the readers' known official names or the folded retry.",
+    "OD-7: a school or college the first round matched to its own ROR record (Icahn School of Medicine at Mount Sinai, Duke-NUS) is a university in the local route when the readers send it to its host (rule 4), so one school can be two network nodes across the routes (about 26 local-route units).",
+    "OD-8: a multi-campus name with no city in the unit's text or answer gets no link (Ohio State University, SINTEF); the report counts these family_no_link units without a city (family_no_link_without_city).",
+    "RB9: a multi-campus name the first round matched to its main or System record is a campus in the local route when the unit names that campus's city (the first round gave 30 \"University of Colorado, Aurora\" units the University of Colorado System; the local route gives such a unit CU Anschutz), so one name can be two network nodes across the routes; the report lists these records (cross_route_family).",
+    "R3-F3: a one-word subject of a department's name split at its commas reads as a place when the text names no city (\"University of New Hampshire, Department of Agriculture, Nutrition, and Food Systems\" gives the shared name the key city Nutrition); 1 of 761 local units with a key city on the proxy (rule candidates as answers; a development count).",
+    "R3-Q2: when a System record steps aside, the campus pick takes the one other campus record in the city even where ROR holds another institution of the name there that is no campus record by the family rule's place test (\"University of Puerto Rico\", San Juan, takes the Medical Sciences Campus; the Río Piedras campus, also in San Juan, adds a place that is not its ROR city; \"University of Arkansas\", Little Rock, takes UA Little Rock, not UAMS, \"for Medical Sciences\"); such links carry link_system_stepped_aside. The same pick is made when the reader names Río Piedras and the text names San Juan (no family member lies in Río Piedras, so the text's San Juan decides), and for \"University of Puerto Rico San Juan\" through the city-suffix retry; on the proxy no unit is affected (the one Río Piedras unit names no San Juan and gets no link).",
+    "R3-Q4: the umlaut fold makes the names of two records of one country one in 3 pairs of the v2.16 dump (Roehm and Rohm, Germany; the DOEN Foundation and the DON foundation, Stichting Diabetes Onderzoek Nederland, twice); a name that reaches either record only through the folded retry gets no link (the one-record rule); their exact names still link.",
+    "R3-Q3a: closed by revised_4.campus_word_rest_city. A rest left by removing only a closing \"campus\" or \"branch\" word has no removed city to lie in, and a generic rest held by one record in the country linked to it wherever it was (\"Medical Branch\", Galveston, unit u1b75788a4a81, took College Station Medical Center, 04663jx74, whose names include \"Medical\"; of the 89 text segments that end in Campus or Branch, 4 linked this way and 1, this one, was wrong). Such a generic rest now links only when its record lies in one of the unit's cities; a non-generic rest keeps the rule (\"Monash University Malaysia Campus\" takes Monash University Malaysia).",
+    "R3-Q3b: a generic rest (\"university\" of \"University of Prague\", \"general hospital\" of \"General Hospital Athens\") goes through the campus pick of its family, which holds every record of the country that adds a place to it (\"University of <place> ...\"), so it takes the one such record in the city, which can be another institution: Athens gives KAT General Hospital of Attica (04prmqc97), Prague gives the University of New York in Prague (042hb4t21), Bengaluru the University of Liverpool Bengaluru, Thessaloniki the University of Macedonia, Durham (US) the University of New Hampshire, and Frankfurt am Main the European University Viadrina of Frankfurt (Oder), the city comparison reading both as Frankfurt. Of the unit texts only one writes such a form (\"Aristoteleion University of Thessaloniki\", which gets no link); on the proxy the 10 links of this kind are right (University of Torino 7, University of Genova 2, University of Essen 1, the University of Duisburg-Essen)."
+  ],
+  "family_no_link_without_city": 17,
+  "cross_route_family": {
+    "records": 9,
+    "first_round_units": 437,
+    "local_units": 41,
+    "by_record": [
+      {
+        "record": "00363z010",
+        "members": "04gs6xd08",
+        "local_units": 2,
+        "first_round_units": 6
+      },
+      {
+        "record": "00gqase94",
+        "members": "02n1cyj49|04r6zx259",
+        "local_units": 3,
+        "first_round_units": 1
+      },
+      {
+        "record": "00jc20583",
+        "members": "02hh7en24|03wmf1y16",
+        "local_units": 10,
+        "first_round_units": 37
+      },
+      {
+        "record": "01kg8sb98",
+        "members": "03eftgw80",
+        "local_units": 14,
+        "first_round_units": 28
+      },
+      {
+        "record": "01wjejq96",
+        "members": "0160gc229",
+        "local_units": 3,
+        "first_round_units": 86
+      },
+      {
+        "record": "02495e989",
+        "members": "02ygek028",
+        "local_units": 3,
+        "first_round_units": 11
+      },
+      {
+        "record": "02qp3tb03",
+        "members": "03jp40720|03zzw1w08",
+        "local_units": 2,
+        "first_round_units": 224
+      },
+      {
+        "record": "033ztpr93",
+        "members": "052r2q311",
+        "local_units": 1,
+        "first_round_units": 7
+      },
+      {
+        "record": "047426m28",
+        "members": "02mpq6x41",
+        "local_units": 3,
+        "first_round_units": 37
+      }
+    ]
+  },
+  "coverage": [
+    {
+      "basis": "ROR only",
+      "publications": 16948,
+      "at_least_one_unit_identified": 0.958,
+      "all_units_identified": 0.6652
+    },
+    {
+      "basis": "ROR and local IDs",
+      "publications": 16948,
+      "at_least_one_unit_identified": 0.9978,
+      "all_units_identified": 0.9588
+    }
+  ],
+  "usage": {
+    "r1": {
+      "calls": 163,
+      "calls_ok": 162,
+      "calls_invalid_output": 1,
+      "calls_infra_error": 0,
+      "units_answered": 16156,
+      "runs": 2,
+      "call_s": 19225.6,
+      "wall_s": 4932.1,
+      "cost_usd_notional": 63.3998,
+      "output_tokens": 2712467,
+      "input_tokens": 326,
+      "cache_read_input_tokens": 301284,
+      "cache_creation_input_tokens": 1120329,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "ok_calls_without_web_requests": 162,
+      "ok_calls_web_requests_unknown": 0,
+      "permission_denials": 0,
+      "models_used": {
+        "claude-haiku-5-5": 163,
+        "claude-opus-5-5": 163
+      },
+      "call_s_per_unit": 1.19,
+      "cost_usd_notional_per_unit": 0.0039,
+      "web_search_requests_per_unit": 0.0,
+      "web_fetch_requests_per_unit": 0.0,
+      "wall_s_per_unit": 0.3053,
+      "output_tokens_per_unit": 167.9
+    },
+    "r2": {
+      "calls": 167,
+      "calls_ok": 162,
+      "calls_invalid_output": 5,
+      "calls_infra_error": 0,
+      "units_answered": 16156,
+      "runs": 2,
+      "call_s": 19962.3,
+      "wall_s": 5153.1,
+      "cost_usd_notional": 65.6156,
+      "output_tokens": 2819949,
+      "input_tokens": 334,
+      "cache_read_input_tokens": 329297,
+      "cache_creation_input_tokens": 1127470,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "ok_calls_without_web_requests": 162,
+      "ok_calls_web_requests_unknown": 0,
+      "permission_denials": 0,
+      "models_used": {
+        "claude-haiku-5-5": 167,
+        "claude-opus-5-5": 167
+      },
+      "call_s_per_unit": 1.2356,
+      "cost_usd_notional_per_unit": 0.0041,
+      "web_search_requests_per_unit": 0.0,
+      "web_fetch_requests_per_unit": 0.0,
+      "wall_s_per_unit": 0.319,
+      "output_tokens_per_unit": 174.5
+    },
+    "settle": {
+      "calls": 9,
+      "calls_ok": 9,
+      "calls_invalid_output": 0,
+      "calls_infra_error": 0,
+      "units_answered": 891,
+      "runs": 1,
+      "call_s": 1180.2,
+      "wall_s": 386.3,
+      "cost_usd_notional": 4.8675,
+      "output_tokens": 154907,
+      "input_tokens": 18,
+      "cache_read_input_tokens": 12142,
+      "cache_creation_input_tokens": 218121,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "ok_calls_without_web_requests": 9,
+      "ok_calls_web_requests_unknown": 0,
+      "permission_denials": 0,
+      "models_used": {
+        "claude-haiku-5-5": 9,
+        "claude-opus-5-5": 9
+      },
+      "call_s_per_unit": 1.3246,
+      "cost_usd_notional_per_unit": 0.0055,
+      "web_search_requests_per_unit": 0.0,
+      "web_fetch_requests_per_unit": 0.0,
+      "wall_s_per_unit": 0.4336,
+      "output_tokens_per_unit": 173.9
+    },
+    "merge1": {
+      "calls": 16,
+      "calls_ok": 16,
+      "calls_invalid_output": 0,
+      "calls_infra_error": 0,
+      "units_answered": 785,
+      "runs": 1,
+      "call_s": 625.3,
+      "wall_s": 159.4,
+      "cost_usd_notional": 3.0526,
+      "output_tokens": 81528,
+      "input_tokens": 32,
+      "cache_read_input_tokens": 16392,
+      "cache_creation_input_tokens": 175000,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "ok_calls_without_web_requests": 16,
+      "ok_calls_web_requests_unknown": 0,
+      "permission_denials": 0,
+      "models_used": {
+        "claude-haiku-5-5": 16,
+        "claude-opus-5-5": 16
+      },
+      "call_s_per_unit": 0.7966,
+      "cost_usd_notional_per_unit": 0.0039,
+      "web_search_requests_per_unit": 0.0,
+      "web_fetch_requests_per_unit": 0.0,
+      "wall_s_per_unit": 0.2031,
+      "output_tokens_per_unit": 103.9
+    },
+    "merge2": {
+      "calls": 16,
+      "calls_ok": 16,
+      "calls_invalid_output": 0,
+      "calls_infra_error": 0,
+      "units_answered": 785,
+      "runs": 1,
+      "call_s": 629.7,
+      "wall_s": 167.4,
+      "cost_usd_notional": 3.0196,
+      "output_tokens": 82037,
+      "input_tokens": 32,
+      "cache_read_input_tokens": 21856,
+      "cache_creation_input_tokens": 169536,
+      "web_search_requests": 0,
+      "web_fetch_requests": 0,
+      "ok_calls_without_web_requests": 16,
+      "ok_calls_web_requests_unknown": 0,
+      "permission_denials": 0,
+      "models_used": {
+        "claude-haiku-5-5": 16,
+        "claude-opus-5-5": 16
+      },
+      "call_s_per_unit": 0.8022,
+      "cost_usd_notional_per_unit": 0.0038,
+      "web_search_requests_per_unit": 0.0,
+      "web_fetch_requests_per_unit": 0.0,
+      "wall_s_per_unit": 0.2132,
+      "output_tokens_per_unit": 104.5
+    }
+  }
+}

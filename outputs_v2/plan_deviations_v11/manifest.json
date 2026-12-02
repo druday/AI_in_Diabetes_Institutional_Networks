@@ -1,0 +1,40 @@
+{
+ "script": "scripts/revision/write_plan_deviations.py",
+ "commit": "166484d",
+ "written_at": "2026-11-30T23:51:40+00:00",
+ "source": "manuscript_v7/supplementary_information.md",
+ "source_table": "Supplementary Table 28. Deviations from the revision plan",
+ "source_sha256": "60e9b7b0f7941a0be1a45bbc0f70a6a03b35f2805c935d6e48297e26968f9aa7",
+ "rows": 29,
+ "columns": [
+  "number",
+  "step",
+  "plan",
+  "done",
+  "reason",
+  "when"
+ ],
+ "plan_deviations.csv_sha256": "33be6af9a786556fd9947ba7c721722af774e1237eba69b4d7c3f33c73c69081",
+ "manuscript_version": 11,
+ "released_as": "Supplementary Data 12 of manuscript v11",
+ "corrections": [
+  {
+   "number": "7",
+   "column": "done",
+   "old": "(Supplementary Note 11)",
+   "new": "(Supplementary Note 1)"
+  },
+  {
+   "number": "27",
+   "column": "done",
+   "old": "Not reported: on his 50 items the first author answered only whether the assignment was right, and the merge and duplicate checks were left out of the report (Opus's estimates are kept in the score output, unreported)",
+   "new": "Reported from the AI reader's reading only (Supplementary Note 4): on his 50 items the first author answered only whether the assignment was right"
+  },
+  {
+   "number": "29",
+   "column": "done",
+   "old": "Match rates and correctness by route are reported (Supplementary Tables 9 and 11); false merges and splits are not (row 27)",
+   "new": "Match rates and correctness by route are reported (Supplementary Table 9); false merges and false splits are reported from the AI reader's reading only (Supplementary Note 4; row 27)"
+  }
+ ]
+}

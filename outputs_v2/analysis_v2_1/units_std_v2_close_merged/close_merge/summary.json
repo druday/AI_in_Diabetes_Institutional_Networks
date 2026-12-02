@@ -1,0 +1,41 @@
+{
+  "jaccard_min": 0.5,
+  "pairs": "scripts/revision/unit_std_check.close_candidates(std_unit_table, jmin), no exclusions",
+  "merge": "transitive (union-find); a group's node is its smallest std_unit_id",
+  "close_pairs": 4977,
+  "close_pair_institutions": 1248,
+  "close_pairs_jaccard_1": 972,
+  "standardized_units_in_a_pair": 6421,
+  "groups": 2641,
+  "standardized_units_merged_away": 3780,
+  "group_size_counts": {
+    "2": 2005,
+    "3": 386,
+    "4": 144,
+    "5": 50,
+    "6": 18,
+    "7": 14,
+    "8": 14,
+    "9": 4,
+    "10": 2,
+    "12": 1,
+    "13": 2,
+    "15": 1
+  },
+  "largest_group": 15,
+  "node_standardized_units_before": 40826,
+  "node_standardized_units_after": 37046,
+  "chaining": {
+    "groups_of_three_or_more": 636,
+    "groups_with_a_member_pair_below_jmin": 382,
+    "standardized_units_in_those_groups": 1514,
+    "member_pairs_in_all_groups": 6044,
+    "member_pairs_below_jmin": 1067,
+    "share_member_pairs_below_jmin": 0.17653871608206487,
+    "member_pairs_in_groups_of_three_or_more": 4039,
+    "member_pairs_below_jmin_in_groups_of_three_or_more": 1067,
+    "groups_with_two_or_more_site_keys": 306,
+    "close_pairs_jaccard_1_at_two_site_keys": 972,
+    "close_pairs_one_key_a_strict_token_subset": 2392
+  }
+}

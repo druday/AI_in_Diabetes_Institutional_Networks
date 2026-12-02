@@ -1,0 +1,39 @@
+{
+  "direct": {
+    "units_with_ror_id": 200,
+    "direct_match": 200,
+    "id_not_found_or_not_fetched": 0,
+    "affiliation_matched": 188,
+    "affiliation_same_id": 168,
+    "affiliation_unresolved_or_none": 12
+  },
+  "requests": {
+    "requests_sent": 61731,
+    "requests_200": 61731,
+    "affiliation_requests": 61610,
+    "direct_record_requests": 2,
+    "parent_or_successor_record_requests": 119,
+    "median_elapsed_s": 0.261,
+    "mean_line_bytes": 16501.0,
+    "projected_requests_all_units": 61732,
+    "projected_hours_at_rate_limit": 3.43,
+    "projected_hours_sequential_at_median_latency": 4.48,
+    "projected_archive_gb": 1.02
+  },
+  "inputs_checked": {
+    "matches_sha256": "b162f3a0da5ff2a49fc9cb4ca16c175112b96e6fab745a3d681ce37237fa1b1d",
+    "archive_sha256": "04d9125d65f0b3e2800e25c48aa54f7bcb1b15c4724f66168a5a8687b0e92ae7",
+    "run_start_sha256": "2f81cc9733598de822f24017d6593ebc784d64c75a49c18f987c562d0e32db26",
+    "settings_sha256": "a216e4a77712675dae443a02b9765bab238c74d0078889b111442a24ec3e4951",
+    "config_sha256": "d019bfe09b363219692c7f9fcb7c81b461b11c2d0ccdee146a11de97f330a7e5",
+    "units_table_sha256": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+    "pilot_draw_manifest_sha256": null
+  },
+  "periods_file": {
+    "path": "outputs_v2/analysis_v2_1/interim/a1_a2_counts/periods.csv",
+    "sha256": "dd6d21ec2ef76f0b51dba99d547613b4889df140d2f0a5f2a2674768b6c84604"
+  },
+  "audit": null,
+  "script_sha256": "86d45bfbfb945e4ec8072c5400b758c0e64aac7767b25025484e8a836aef9abf",
+  "commit": "1e0ccac412150fc8f57cc4a811031f1687ffa373"
+}

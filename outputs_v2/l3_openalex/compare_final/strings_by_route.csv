@@ -1,0 +1,7 @@
+group,strings,same,overlap,different,ours_only,theirs_only,neither,different_related,both,exact,exact_ci_low,exact_ci_high,any_shared,any_shared_ci_low,any_shared_ci_high,same_or_related,same_or_related_ci_low,same_or_related_ci_high,both_top,top_exact,top_exact_ci_low,top_exact_ci_high,top_any_shared,top_any_shared_ci_low,top_any_shared_ci_high,theirs_only_ours_local,theirs_only_ours_none,with_oa_variants,inconsistent
+direct_id,254,206,36,5,7,0,0,1,247,0.834,0.7826,0.8752,0.9798,0.9535,0.9913,0.9838,0.9591,0.9937,247,0.8988,0.8549,0.9305,0.9838,0.9591,0.9937,0,0,14,0
+first_round,43109,33590,8418,859,242,0,0,269,42867,0.7836,0.7797,0.7875,0.98,0.9786,0.9812,0.9862,0.9851,0.9873,42867,0.8427,0.8392,0.8461,0.9869,0.9858,0.9879,0,0,4500,0
+local,7091,0,0,0,0,3249,3842,0,0,,,,,,,,,,0,,,,,,,3249,0,485,0
+mixed,757,414,331,8,3,1,0,3,753,0.5498,0.5141,0.585,0.9894,0.9792,0.9946,0.9934,0.9846,0.9972,753,0.6388,0.6038,0.6723,0.9907,0.9809,0.9955,1,0,69,0
+not_identifiable,718,0,0,0,0,98,620,0,0,,,,,,,,,,0,,,,,,,0,98,57,0
+offline_ror,6261,4984,904,221,152,0,0,177,6109,0.8158,0.8059,0.8254,0.9638,0.9588,0.9682,0.9928,0.9903,0.9946,6109,0.8957,0.8878,0.9031,0.9931,0.9907,0.9949,0,0,560,0

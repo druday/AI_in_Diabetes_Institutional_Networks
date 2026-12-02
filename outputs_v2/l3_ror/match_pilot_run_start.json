@@ -1,0 +1,22 @@
+{
+  "run_id": "bf97b3e508ebc8a4",
+  "set": "pilot",
+  "settings_sha256": "a216e4a77712675dae443a02b9765bab238c74d0078889b111442a24ec3e4951",
+  "units_table_sha256": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+  "unit_ids_sha256": "378596689c787f2bc3ded6c098bcd15329e5d7c02d813151048b3b65189a89c7",
+  "pilot_draw_manifest_sha256": "82277aa7807cc4c4660eb37a5ad71a79f5f8333005687b0401d52fcc9501398e",
+  "script_sha256": "86d45bfbfb945e4ec8072c5400b758c0e64aac7767b25025484e8a836aef9abf",
+  "modules_sha256": {
+    "ror.py": "0d5377d47799c540f98be17fcb8eec8632d167365b09f34e48a3579bb3d4a901",
+    "units_v2.py": "1d773381756f7a1a4838271885cb952644388547432e21dcc39da47856648627"
+  },
+  "started_at": "2026-11-27T15:35:07+00:00",
+  "commit": "f430cb3650622e0b26a2c1c83bf842be9d3b47f0",
+  "config_sha256": "d019bfe09b363219692c7f9fcb7c81b461b11c2d0ccdee146a11de97f330a7e5",
+  "versions": {
+    "python": "3.12.3",
+    "httpx": "0.28.1",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  }
+}

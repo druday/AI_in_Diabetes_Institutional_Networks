@@ -1,0 +1,220 @@
+{
+  "set": "pilot",
+  "n_items": 13,
+  "question": "Is the matched record the institution the affiliation text names, at the level the text names it?",
+  "verdict_options": [
+    "correct",
+    "wrong_level",
+    "wrong_institution",
+    "unsure"
+  ],
+  "items": [
+    {
+      "item": 1,
+      "unit_id": "u00e8d97bf449",
+      "unit_text": "Department of Endocrine, The Second Xiangya Hospital, Central South University, Changsha, China",
+      "matched_record": {
+        "name": "Second Xiangya Hospital of Central South University",
+        "country_code": "CN",
+        "country_name": "China",
+        "city": "Changsha",
+        "types": [
+          "healthcare"
+        ],
+        "parent_names": []
+      }
+    },
+    {
+      "item": 2,
+      "unit_id": "u2208bcba2654",
+      "unit_text": "The Institute of Cardiovascular Sciences and Institute of Systems Biomedicine, School of Basic Medical Sciences, Peking University Health Science Center, Key Laboratory of Molecular Cardiovascular Science of Ministry of Education, Key Laboratory of Cardiovascular Molecular Biology and Regulatory Peptides of Ministry of Health, Beijing Key Laboratory of Cardiovascular Receptors Research, Beijing, China",
+      "matched_record": {
+        "name": "Peking University",
+        "country_code": "CN",
+        "country_name": "China",
+        "city": "Beijing",
+        "types": [
+          "education",
+          "funder"
+        ],
+        "parent_names": []
+      }
+    },
+    {
+      "item": 3,
+      "unit_id": "u3dab992790be",
+      "unit_text": "Department of Medicine, Stanford University School of Medicine, Palo Alto, California 94303",
+      "matched_record": {
+        "name": "Stanford University",
+        "country_code": "US",
+        "country_name": "United States",
+        "city": "Stanford",
+        "types": [
+          "education",
+          "funder"
+        ],
+        "parent_names": []
+      }
+    },
+    {
+      "item": 4,
+      "unit_id": "u49f0e8aae899",
+      "unit_text": "Department of Health Services Research and Policy, Research School of Population Health, College of Health and Medicine, Australian National University, Mills Rd, Acton ACT 2601, Canberra, Australia",
+      "matched_record": {
+        "name": "Australian National University",
+        "country_code": "AU",
+        "country_name": "Australia",
+        "city": "Canberra",
+        "types": [
+          "education",
+          "funder"
+        ],
+        "parent_names": []
+      }
+    },
+    {
+      "item": 5,
+      "unit_id": "u54d3a8012593",
+      "unit_text": "Robert H. Lurie Comprehensive Cancer Center, Northwestern University, Evanston, IL, USA",
+      "matched_record": {
+        "name": "Robert H. Lurie Comprehensive Cancer Center of Northwestern University",
+        "country_code": "US",
+        "country_name": "United States",
+        "city": "Chicago",
+        "types": [
+          "funder",
+          "healthcare"
+        ],
+        "parent_names": [
+          "Northwestern Medicine"
+        ]
+      }
+    },
+    {
+      "item": 6,
+      "unit_id": "u54d60c1ae01f",
+      "unit_text": "Department of Medicine, Division of Endocrinology, Metabolism, and Nutrition, Duke University School of Medicine, Durham, NC 27710, USA",
+      "matched_record": {
+        "name": "Duke University",
+        "country_code": "US",
+        "country_name": "United States",
+        "city": "Durham",
+        "types": [
+          "education",
+          "funder"
+        ],
+        "parent_names": []
+      }
+    },
+    {
+      "item": 7,
+      "unit_id": "u593460c5a79f",
+      "unit_text": "Hubert Department of Global Health, Rollins School of Public Health, Emory University, 1518 Clifton Rd NE, Atlanta, GA, 30322, United States, 1 404-727-8812",
+      "matched_record": {
+        "name": "Emory University",
+        "country_code": "US",
+        "country_name": "United States",
+        "city": "Atlanta",
+        "types": [
+          "education",
+          "funder"
+        ],
+        "parent_names": []
+      }
+    },
+    {
+      "item": 8,
+      "unit_id": "u7400707ebefe",
+      "unit_text": "Division of Public Health, Department of Social Medicine, Graduate School of Medicine, Osaka University, Suita 565-0871, Japan",
+      "matched_record": {
+        "name": "The University of Osaka",
+        "country_code": "JP",
+        "country_name": "Japan",
+        "city": "Osaka",
+        "types": [
+          "education",
+          "funder"
+        ],
+        "parent_names": []
+      }
+    },
+    {
+      "item": 9,
+      "unit_id": "u8e27181a3bb3",
+      "unit_text": "Hubert Department of Global Health, Rollins School of Public Health, Emory University, Atlanta, GA, USA",
+      "matched_record": {
+        "name": "Emory University",
+        "country_code": "US",
+        "country_name": "United States",
+        "city": "Atlanta",
+        "types": [
+          "education",
+          "funder"
+        ],
+        "parent_names": []
+      }
+    },
+    {
+      "item": 10,
+      "unit_id": "u98a653bdcd76",
+      "unit_text": "Wangjing Hospital, China Academy of Chinese Medical Sciences, Beijing, China",
+      "matched_record": {
+        "name": "China Academy of Chinese Medical Sciences",
+        "country_code": "CN",
+        "country_name": "China",
+        "city": "Beijing",
+        "types": [
+          "education",
+          "funder"
+        ],
+        "parent_names": []
+      }
+    },
+    {
+      "item": 11,
+      "unit_id": "uceca730a7ff1",
+      "unit_text": "College of Medical Imaging, Xuzhou Medical University, Xuzhou, China",
+      "matched_record": {
+        "name": "Fuzhou Medical University",
+        "country_code": "CN",
+        "country_name": "China",
+        "city": "Fuzhou",
+        "types": [
+          "education"
+        ],
+        "parent_names": []
+      }
+    },
+    {
+      "item": 12,
+      "unit_id": "uded954d4e222",
+      "unit_text": "School of Health Sciences, College of Health, Medicine and Wellbeing, University of Newcastle, Ourimbah, Australia",
+      "matched_record": {
+        "name": "University of Newcastle Australia",
+        "country_code": "AU",
+        "country_name": "Australia",
+        "city": "Newcastle",
+        "types": [
+          "education",
+          "funder"
+        ],
+        "parent_names": []
+      }
+    },
+    {
+      "item": 13,
+      "unit_id": "ue09c43b1726f",
+      "unit_text": "Department of Neurosurgery, Taipei Hospital, Ministry of Health and Welfare, New Taipei City, Taiwan",
+      "matched_record": {
+        "name": "Taipei Hospital",
+        "country_code": "TW",
+        "country_name": "Taiwan",
+        "city": "Taipei",
+        "types": [
+          "healthcare"
+        ],
+        "parent_names": []
+      }
+    }
+  ]
+}

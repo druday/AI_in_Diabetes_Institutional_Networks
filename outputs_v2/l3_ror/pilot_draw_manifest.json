@@ -1,0 +1,40 @@
+{
+  "drawn_at": "2026-11-27T15:34:58+00:00",
+  "units_table_sha256": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+  "units_in_table": 61610,
+  "common_in_table": 272,
+  "direct_in_table": 200,
+  "by_sample": {
+    "random": 400,
+    "direct": 196,
+    "common": 100
+  },
+  "total": 696,
+  "seed": 20261222,
+  "pilot_settings": {
+    "n_random": 400,
+    "n_common": 100,
+    "common_min_pubs": 5,
+    "include_direct": true,
+    "seed": 20261222,
+    "audit": {
+      "n": 100,
+      "seed": 20261223
+    }
+  },
+  "pilot_settings_sha256": "7ac840eb1c1b3211e98e8e6e0f4c975e06cb2d9833e45e5aab11b5238cfe9ec4",
+  "config_sha256": "d019bfe09b363219692c7f9fcb7c81b461b11c2d0ccdee146a11de97f330a7e5",
+  "files_sha256": {
+    "data/labels_v2/ror/pilot_draw.parquet": "a2d19cb399d6c6d090a63bfc6a349d0396fe03a8843058bde830998592a70cb6",
+    "data/labels_v2/ror/pilot_units.txt": "51f9fe172f3182b4b941314b6cbc82e3e962fe7c7bea84a64f2d7af546ff0dbb"
+  },
+  "script": "scripts/revision/l3_ror.py",
+  "script_sha256": "86d45bfbfb945e4ec8072c5400b758c0e64aac7767b25025484e8a836aef9abf",
+  "versions": {
+    "python": "3.12.3",
+    "httpx": "0.28.1",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "commit": "f430cb3650622e0b26a2c1c83bf842be9d3b47f0"
+}

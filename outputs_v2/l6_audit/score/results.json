@@ -1,0 +1,247 @@
+{
+  "scored_at": "2026-11-27T16:55:41+00:00",
+  "n": 200,
+  "adjudicated": {
+    "n": 200,
+    "agree": 165,
+    "agreement": 0.825,
+    "agreement_ci95": [
+      0.7663556885175099,
+      0.8713948493372666
+    ],
+    "kappa": 0.8081455900893493,
+    "kappa_ci95": [
+      0.7442952833597376,
+      0.8617447808654777
+    ],
+    "percent": 82.5
+  },
+  "by_route": {
+    "disagreement": {
+      "n": 73,
+      "agree": 57,
+      "agreement": 0.7808219178082192,
+      "agreement_ci95": [
+        0.673227338877521,
+        0.8603387936404931
+      ],
+      "kappa": 0.7577266127359469,
+      "kappa_ci95": [
+        0.647046457851587,
+        0.8489551003517484
+      ],
+      "percent": 78.08219178082192
+    },
+    "low_confidence_agreement": {
+      "n": 127,
+      "agree": 108,
+      "agreement": 0.8503937007874016,
+      "agreement_ci95": [
+        0.7781297358041737,
+        0.9020827962340554
+      ],
+      "kappa": 0.8361179027438197,
+      "kappa_ci95": [
+        0.7665917908923832,
+        0.9039136116651765
+      ],
+      "percent": 85.03937007874016
+    }
+  },
+  "rater_vs_pass1": {
+    "n": 200,
+    "agree": 132,
+    "agreement": 0.66,
+    "agreement_ci95": [
+      0.5918849552683626,
+      0.7220845402909121
+    ],
+    "kappa": 0.6281308104560867,
+    "kappa_ci95": [
+      0.5526581380758845,
+      0.6995520594340653
+    ],
+    "percent": 66.0
+  },
+  "rater_vs_pass2": {
+    "n": 200,
+    "agree": 121,
+    "agreement": 0.605,
+    "agreement_ci95": [
+      0.5358834915928536,
+      0.6701589898679203
+    ],
+    "kappa": 0.5693179959657635,
+    "kappa_ci95": [
+      0.49328465960171086,
+      0.6413920508571274
+    ],
+    "percent": 60.5
+  },
+  "rater_vs_pass_by_route": {
+    "disagreement": {
+      "pass1": {
+        "n": 73,
+        "agree": 34,
+        "agreement": 0.4657534246575342,
+        "agreement_ci95": [
+          0.35592041663948065,
+          0.5790105428095418
+        ],
+        "kappa": 0.41347342398022247,
+        "kappa_ci95": [
+          0.29837024655244465,
+          0.5332095709570956
+        ],
+        "percent": 46.57534246575342
+      },
+      "pass2": {
+        "n": 73,
+        "agree": 23,
+        "agreement": 0.3150684931506849,
+        "agreement_ci95": [
+          0.2200362486393722,
+          0.4285909323853502
+        ],
+        "kappa": 0.2560130452507134,
+        "kappa_ci95": [
+          0.13957816377171214,
+          0.3622511174319382
+        ],
+        "percent": 31.506849315068493
+      }
+    },
+    "low_confidence_agreement": {
+      "pass1": {
+        "n": 127,
+        "agree": 98,
+        "agreement": 0.7716535433070866,
+        "agreement_ci95": [
+          0.6913114055666176,
+          0.8360443776989754
+        ],
+        "kappa": 0.7498131920385843,
+        "kappa_ci95": [
+          0.666149905634942,
+          0.8269519008039242
+        ],
+        "percent": 77.16535433070865
+      },
+      "pass2": {
+        "n": 127,
+        "agree": 98,
+        "agreement": 0.7716535433070866,
+        "agreement_ci95": [
+          0.6913114055666176,
+          0.8360443776989754
+        ],
+        "kappa": 0.7498131920385843,
+        "kappa_ci95": [
+          0.666149905634942,
+          0.8269519008039242
+        ],
+        "percent": 77.16535433070865
+      }
+    }
+  },
+  "unresolved_flags": 0,
+  "unresolved_flags_differing": 0,
+  "not_flagged": {
+    "n": 200,
+    "agree": 165,
+    "agreement": 0.825,
+    "agreement_ci95": [
+      0.7663556885175099,
+      0.8713948493372666
+    ],
+    "kappa": 0.8081455900893493,
+    "kappa_ci95": [
+      0.7442952833597376,
+      0.8617447808654777
+    ],
+    "percent": 82.5
+  },
+  "overrides": 35,
+  "overrides_by_route": {
+    "disagreement": 16,
+    "low_confidence_agreement": 19
+  },
+  "pool": {
+    "adjudicated": 11731,
+    "pool": 11083,
+    "pool_by_route": {
+      "disagreement": 4115,
+      "low_confidence_agreement": 6968
+    }
+  },
+  "unresolved_in_run_not_audited": 18,
+  "rules": {
+    "override": {
+      "status": "decided",
+      "rule": "rater_code_stands_where_it_differs"
+    },
+    "unresolved_flag": {
+      "status": "decided",
+      "rule": "A unit rater A flags unresolved still takes rater A's code; the flags are counted and reported, with how many of them differ from the adjudicated code."
+    }
+  },
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 20261126,
+    "order": "rater A's item order"
+  },
+  "inputs": {
+    "draw_manifest_sha256": "d43335a62cdf91c54e0690c98f29fb7f5137cb4575fd776cc70abbf807b7f593",
+    "final_labels_sha256": "e983d7f99c48257cae5a0382e0084055ab37c43eacdf7b8193866bd849c1912c",
+    "run_manifest_sha256": "15676c4255ebfb104eacc0c85410a090397cee2158896856d0b05d63d212fdf5",
+    "workbooks_sha256": {
+      "A": "e4faf53098acb323ad227412ffe9e4492eea20209ad96d620efc4638185a468b"
+    },
+    "rater_keys_sha256": "4402e536919d3fecfd43aa44aff9e3b83b8f9d6d34c425f0166ca792a58831cf",
+    "rater_csv_sha256": "402e4437fd31cb768c7e3f236d26db34e170331bd75c02c0b4b6a6987d706b6d",
+    "import_record_sha256": "a1c05ae83380cc39494a1d1e15a32a5325b56315c24c00197e90b37a6b566520",
+    "page_record_sha256": "2f8f5bbd50e3aa88b900dcdf5a4e4de6c625652b3857988e7b30b8b656a23a41",
+    "page_files_sha256": {
+      "codebook_v2_1.json": "4719dd41dfcf9ae619020978806329cdebcc06795bfb566e2bf15382ae7ee3e1",
+      "rater_A.html": "c65a1b51e47a36cc6b23902f61258fb1473a3886d9bd3177c86d7421968ac5c2"
+    },
+    "page_sources_sha256": {
+      "scripts/revision/l6_audit_page.py": "1e8b333c615a720e4c253390a06f0ec91ad795bea17e415d11f75f988d262b03",
+      "scripts/revision/l6_audit_page/template.html": "af349851bf65553341dbdbde482720b93b9b8529a7396531cc1b3adb5a2810b2",
+      "scripts/revision/l6_audit_page/script_v2.js": "a21e65933d84370533e6dc72037ac730ca1a87e97c84bec8bc1a1e27894f342c"
+    },
+    "evaluation_config_sha256": "e194a9c6159dbc29e807bb5dc2e75790131afef1470a3128d78044ba4f691c19",
+    "analysis_config_sha256": "e848323d3aea2f7ec3da87fed01f20e4ec0618561bca4748125a58489beb55cc"
+  },
+  "script": {
+    "path": "scripts/revision/l6_audit_score.py",
+    "sha256": "0b4f7b32288645a6cd4346b18940b30f77b19c70e6a102d8e924f7062d330237",
+    "commit": "7b7ae8449b6a1b8557976ee08f8145d425e75bc6"
+  },
+  "modules_sha256": {
+    "l6_audit_score": "0b4f7b32288645a6cd4346b18940b30f77b19c70e6a102d8e924f7062d330237",
+    "l6_draw_audit": "f9e8bfd4940e117a65185fa12a27d0ae58cacdb38a5c0dc1ccebea81f7fceafc",
+    "l6_audit_page": "1e8b333c615a720e4c253390a06f0ec91ad795bea17e415d11f75f988d262b03",
+    "l7_draw_final": "03ca29074f7466c8c83ec9cfc6d32a6e5eced03e6c81894aa995c7a6471fd103",
+    "l7_draw_gold": "7c9159b011eb8b055fe260e01e197b6c9c97aa8af4c078118599c37d08cd3e17",
+    "l7_draw_retest": "cd3f2101dcda5be1e2ee88e0524ed74366233f00b0179e6a0dd4f3151660fd8b",
+    "l7_fresh_rater": "a8fcc31f1b84f7e30f27ade7d43bb1cf580cd6888e9a8dc6944568c73b77be68",
+    "l7_fresh_score": "d01ff47644f2bc0ca3c6ffd121b77a2e21873d4b51dd7c766450c2bfa4604a72",
+    "l7_rater_page": "fec7e835ab36c0725eb384d0a1c8305d05aadb96aa9dddf80cf82a6ae1bf4ec1",
+    "l7_rater_agreement": "f59890a5113d59d7a51065c504e0f7608a7c17d103145353c5a16c8f2c4322ef",
+    "l7_validate": "80937707e56450d626921ed494495b8f89b1f117cf3c30051f8c8be254f0deeb",
+    "l5_label": "ad1c4a6d1421caff68b03208134aa31c7090d029508676e00dabded18f0147f3",
+    "t0_codebook_audit": "f8b9a631236508cb6cb4a8f925a3c30ade4902f6b2f09b629689a6bae9c6708c"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "files": {
+    "by_code.csv": "a890af107481a41677a008b40bfd0dbdbcf6497a3d13db5a8a49391a057f5fae",
+    "confusion.csv": "c1be7359347562a9f4929a4bd793565fdd98d534145e042e6305e3329b726bf0",
+    "cases.csv": "2258fa898d843a110a25aeedd9c695cd5f0e31b4fa6152f1a293772069eb671b",
+    "data/labels_v2/audit_v2_1/overrides.parquet": "1eddce7754049242ea70c52b564a74885b1931e8689b42b1e75347aecc830fcf"
+  }
+}

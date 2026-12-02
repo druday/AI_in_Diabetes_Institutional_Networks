@@ -1,0 +1,32 @@
+case_id,question,proposed_code,units,unit_publication_pairs_2016_2025,units_all_may_requests_failed
+Q1_v09,"Surgery, anesthesia, critical care units",V09,2281,2360,888
+Q1_v10,Other medical specialty units,V10,2143,2198,1415
+Q1_bariatric,Bariatric and metabolic surgery units,V09,29,29,26
+Q2_hospital_health_system,Organization only: hospital_health_system,V23,3460,3733,691
+Q2_medical_school,Organization only: medical_school,V23,2989,3557,900
+Q2_university,Organization only: university,V23,3320,3644,2238
+Q2_research_institute,Organization only: research_institute,V23,1431,1552,856
+Q2_unrecognized,Organization only: unrecognized,V23,1598,1708,559
+Q3_geriatric_medicine,Geriatric medicine units,V08,243,252,120
+Q3_ageing_research,Gerontology and ageing research units,V08 (option V18),191,199,130
+Q4_ped_endo,Pediatric endocrinology or diabetes units,V04,230,251,98
+Q4_ped_other,Other pediatric subspecialty units,the specialty,32,32,10
+Q4_pediatrics_only,"Department of Pediatrics, no subspecialty",V07,369,410,25
+Q4_pharmacy_clinical,Hospital and clinical pharmacy units,V17,363,381,300
+Q4_immunology_academic,Immunology as an academic department,V20,53,54,41
+Q4_immunology_clinical,Immunology as a clinical service,V10,83,87,60
+Q4_genetics_research,Human genetics as research,V20,91,98,75
+Q4_genetics_clinical,"Medical or clinical genetics, genetic counseling",V10 (to confirm),36,36,28
+B1_biomed_eng,Biomedical engineering,V01,409,479,19
+B1_data_science,Data science (no statistics named),V01,286,331,33
+B1_informatics,"Biomedical, medical, clinical or health informatics",V02,502,645,66
+B1_bioinformatics,"Bioinformatics, computational biology",V02,194,204,17
+B1_stat_plus,"Statistics named with informatics, bioinformatics or data science",V03,96,116,22
+B1_epi_stat,Statistics named with epidemiology or public health,V18,200,227,9
+B2_info_in_public_health,Informatics or health information units named with public health or epidemiology,V02 when informatics is the unit; V18 when epidemiology is named first,58,76,25
+B3_division_in_medicine,Specialty division inside a Department of Medicine,the specialty,1252,1356,262
+B3_im_then_specialty,"Internal medicine named first, then a specialty",V08 by first-named rule (to confirm),6,6,1
+B3_im_parenthetical,Internal medicine with the specialty in parentheses,the specialty (to confirm),4,4,0
+B3_specialty_then_im,"Specialty named first, then internal medicine",the specialty,7,10,1
+B3_numbered_clinic,"Numbered departments of medicine (Medicine I, II, III)",V08 unless a specialty is named,44,46,5
+B3_general,"General and internal medicine, family medicine, primary care",V08,2714,3099,338

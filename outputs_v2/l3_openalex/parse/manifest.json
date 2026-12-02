@@ -1,0 +1,73 @@
+{
+  "stage": "parse",
+  "dry_run": false,
+  "script": "scripts/revision/l3d_openalex.py",
+  "written_at": "2026-11-28T16:00:33+00:00",
+  "counts": {
+    "pmids": 16847,
+    "answered": 16847,
+    "found": 16830,
+    "not_found": 17,
+    "pmids_with_several_works": 0,
+    "works_fetched_singly": 14,
+    "single_status": {
+      "ok": 14
+    },
+    "chosen_truncated": 0,
+    "chosen_count_mismatch": 0,
+    "affiliation_strings": 87617,
+    "strings_with_email_removed": 9909,
+    "strings_by_mapping": {
+      "affiliations": 87617
+    },
+    "strings_inconsistent": 1,
+    "strings_with_ror": 79763,
+    "work_institutions": 59842,
+    "institutions_seen": 10517,
+    "institutions_with_ror": 10517
+  },
+  "fetch_status": {
+    "filter_key": "pmid",
+    "pmids": 16847,
+    "answered": 16847,
+    "missing": 0,
+    "missing_first": [],
+    "singles_needed": 14,
+    "singles_ok": 14,
+    "singles_final_error": [],
+    "singles_pending": 0,
+    "complete": true
+  },
+  "archive": {
+    "path": "data/labels_v2/openalex/archive.jsonl",
+    "sha256": "a68624d8d7a1331dbf9a9a8860857e820707842e7c549fd0f8f5f0ec4b255d2b",
+    "lines": 183,
+    "unparsed_lines": 0
+  },
+  "fetch_manifest_sha256": "145ecc6c0e3a9515e7724ce692894c2052c0729c0d50362ad70c36fa06e659a5",
+  "network_pmids_sha256": "90e2c1f65789777fbcb88ba00c8300861768e6840a9792a53771db5b458b690b",
+  "cohort_sha256": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+  "join_key": "units_v2.normalize_unicode; HTML entities; L2 e-mail rules; whitespace collapsed; space before , ; . : removed; repeated marks collapsed; ' .;,:' stripped at both ends; casefold. Second tier: every L2 unit of the string is a unit of the publication",
+  "files_sha256": {
+    "works.parquet": "5e61421ea7e8f6ed376e3d4232a4b9e7c1fd384689c1a7cfb5acc031cc4ac4f1",
+    "affiliations.parquet": "0f808e0e5e3d24760bac3179198b2ade368fc6257fb4803d5f879230053cda05",
+    "work_institutions.parquet": "bd0ba215a9c757d588b2b09a5da4118be40a551ad05f33c8b2a67dab9c4b05f1",
+    "institutions.parquet": "a39228fe53bf7f40b933d5dfe525d0465f1c0a9f6799c4b58ff5f5ac36f7b2b1"
+  },
+  "settings_sha256": "82a4aecaf1b7a9ef543738287869e6cb4f563829c37d3494acdcaecf3be723fa",
+  "script_sha256": "b848f8796b49d44519ccd5df114f64cbca217b48f19f702424517336120b67bd",
+  "modules_sha256": {
+    "openalex.py": "74ce2d420020c918818964dfa5e50e25393b26dd96ac017846e67a3fe4c05a50",
+    "ror.py": "0d5377d47799c540f98be17fcb8eec8632d167365b09f34e48a3579bb3d4a901",
+    "units_v2.py": "1d773381756f7a1a4838271885cb952644388547432e21dcc39da47856648627",
+    "analysis_v2_1.py": "d7c40962fda23eb2c7d0afcf3e9aa7661b4e30d1bd1db5bd72b627f4ee2b10ae"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "httpx": "0.28.1",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pyarrow": "21.0.0"
+  },
+  "commit": "57a729dbb87e80040215cf80f7911e31e4333254"
+}

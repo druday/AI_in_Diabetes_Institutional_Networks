@@ -1,0 +1,1370 @@
+{
+  "step": "L7a historical anchor",
+  "dry_run": false,
+  "scored_at": "2026-11-27T21:11:41+00:00",
+  "settings_status": {
+    "crosswalk": "decided",
+    "crosswalk.text_branches": "decided",
+    "anchor": "decided"
+  },
+  "rules": {
+    "values": {
+      "expert_blank": "not_scored",
+      "may_failed": "miss",
+      "v2_1_unresolved": "miss",
+      "string_to_units": "exact_string_then_l2_rules",
+      "primary": "single_unit_strings",
+      "secondary": "all_units_must_match",
+      "multi_unit_shared_label": "kept",
+      "v23_pending": "registry_dependent_outcome",
+      "text_branches": "per_unit",
+      "may_same_strings": "same_strings"
+    },
+    "text": {
+      "expert_blank": "the blank-as-Other rule is retired (plan L7a); a blank is not scored",
+      "may_failed": "a failed May request is FAILED, its own category, never a match",
+      "v2_1_unresolved": "a v2.1 UNRESOLVED code is never a match",
+      "string_to_units": "exact raw string in string_units; otherwise the L2 cleaning rules (units_v2.clean_string) give the units, so a string with and without an e-mail suffix or trailing punctuation is the same unit or units",
+      "primary": "the scored strings with exactly one unit",
+      "secondary": "every scored string; a multi-unit string is correct only if all its units collapse to the expert's v1 label; units collapsing to different labels are MIXED, a miss",
+      "multi_unit_shared_label": "a multi-unit string whose units all collapse to one label takes that label, a miss when it is not the expert's; MIXED is kept for units that collapse to different labels. This departs from the brief's wording (\"else a miss, reported as mixed\") to keep the label the units share; no scored string is affected now (results.json counts them)",
+      "v23_pending": "a V23 unit that the medical-school branch does not decide waits on the registry branch (L3): General_Clinical_Medicine if healthcare, else Other. A string is pending only when its match depends on that outcome; a string that misses under every outcome is scored as a miss now, with the label PENDING_REGISTRY while its label is still open. Pending strings are left out of the headline (determinate) set and reported separately, with all-string bounds (pending as a miss; pending as a match)",
+      "text_branches": "the dentistry and medical-school branches read the text of the unit the code was given (Section 5's \"the string names a medical school\", with the unit as the labeled string)",
+      "may_same_strings": "the May labels are scored on exactly the same strings in every set"
+    }
+  },
+  "notes": {
+    "not_held_out": "The 100 strings and their expert labels were read during codebook v2 development (scripts/revision/t0_codebook_audit.py wrote gold100_v2_draft_mapping.csv from them), and the crosswalk follows the plurality of the May labels for each type (Section 5). The anchor is a historical comparison on strings seen during development, not a held-out test.",
+    "paired_difference": "The May and v2.1 labels are compared on the same strings with the paired difference in agreement (bootstrap 95% interval) and the exact McNemar test on the discordant strings. A difference is not claimed unless the interval excludes 0. The may_completed set conditions on May's own success (its failures are not random; FINDINGS), so it does not separate accuracy from coverage on its own."
+  },
+  "crosswalk": {
+    "source": "docs/revision/codebook_v2_draft.md, Section 5 \"Crosswalk to v1 and analysis groups\". The codes and the 23 domain names are unchanged in version 2.1 (docs/revision/codebook_v2_1_changes.md: \"The code list and the 23 domain names are unchanged; only the covers, the decision rules and the reading notes changed\").",
+    "codes": {
+      "V01": "Technical_AI_Informatics",
+      "V02": "Technical_AI_Informatics",
+      "V03": "Technical_AI_Informatics",
+      "V04": "Endocrinology_Diabetes",
+      "V05": "Ophthalmology_Vision",
+      "V06": "Complications_Cardiometabolic_Nephrology_Neurology",
+      "V07": "Pediatrics_Maternal_Health",
+      "V08": "General_Clinical_Medicine",
+      "V09": "General_Clinical_Medicine",
+      "V10": "General_Clinical_Medicine",
+      "V11": "General_Clinical_Medicine",
+      "V12": "General_Clinical_Medicine",
+      "V13": "Nursing_Diabetes_Education",
+      "V14": "Nutrition",
+      "V15": "Exercise_Lifestyle",
+      "V16": "Behavioral_Psychological",
+      "V17": "Other",
+      "V18": "Public_Health_Epidemiology",
+      "V19": "General_Clinical_Medicine",
+      "V20": "Other",
+      "V21": "Industry_Digital_Health_Device",
+      "V22": "Other",
+      "V23": null
+    },
+    "text_branches": {
+      "V10_dentistry": {
+        "code": "V10",
+        "v1_label": "Other",
+        "patterns": [
+          "\\b(?:dental|dentaire|dentari[ao]|dentistry|dentists?)\\b",
+          "\\b(?:odonto|stomatolog|orthodont|periodont|endodont|prosthodont|pedodont|implantolog)\\w*",
+          "\\bmaxillo[- ]?facial\\b",
+          "\\bzahn\\w*",
+          "\\boral (?:and [a-z-]+ )?(?:health\\w*|medicine|surgery|biology|pathology|sciences?|diagnos\\w*|radiology|diseases?|implantology|hygiene|rehabilitation|microbiology|care)\\b"
+        ]
+      },
+      "V23_medical_school": {
+        "code": "V23",
+        "v1_label": "General_Clinical_Medicine",
+        "name_patterns": [
+          "\\bmedical (?:school|college|faculty|university|academy)\\b",
+          "\\bmedicine (?:school|college|university)\\b",
+          "\\bmedizinische (?:fakultat|hochschule|universitat)\\b",
+          "\\bfakultat fur medizin\\b",
+          "\\bfaculteit (?:der )?geneeskunde\\b",
+          "\\b(?:uniwersytet|akademia) medyczn[ay]\\b"
+        ],
+        "of_fields": [
+          {
+            "language": "english",
+            "schools": [
+              "school",
+              "college",
+              "faculty",
+              "university"
+            ],
+            "name_word_before_join": false,
+            "joins": [
+              "of",
+              "of the"
+            ],
+            "separators": [
+              ", and ",
+              " and ",
+              ", ",
+              " & "
+            ],
+            "medicine": [
+              "medicine",
+              "medical sciences",
+              "medical science",
+              "clinical medicine",
+              "clinical sciences",
+              "clinical science",
+              "osteopathic medicine"
+            ],
+            "medicine_before_separator": [
+              "medical"
+            ],
+            "other_fields": [
+              "health sciences",
+              "health science",
+              "health professions",
+              "allied health",
+              "health",
+              "applied sciences",
+              "life sciences",
+              "biomedical sciences",
+              "human sciences",
+              "sciences",
+              "science",
+              "surgery",
+              "dentistry",
+              "nursing",
+              "midwifery",
+              "pharmacy",
+              "pharmaceutical sciences",
+              "veterinary",
+              "rehabilitation sciences"
+            ],
+            "excluded_fields": [
+              "public health",
+              "behavioral sciences",
+              "behavioural sciences",
+              "behavioral science",
+              "behavioural science",
+              "psychology",
+              "psychological sciences"
+            ]
+          },
+          {
+            "language": "spanish, portuguese, italian, french",
+            "schools": [
+              "facultad",
+              "faculdade",
+              "facolta",
+              "faculte",
+              "escuela",
+              "escola",
+              "ecole",
+              "universidad",
+              "universidade",
+              "universita",
+              "universite"
+            ],
+            "name_word_before_join": true,
+            "joins": [
+              "de",
+              "di",
+              "da",
+              "do",
+              "des",
+              "du",
+              "de la",
+              "della"
+            ],
+            "separators": [
+              ", ",
+              " y ",
+              " e ",
+              " et ",
+              " y de ",
+              " e de ",
+              " et de ",
+              " e di "
+            ],
+            "medicine": [
+              "medicina",
+              "medecine",
+              "ciencias medicas",
+              "scienze mediche",
+              "sciences medicales"
+            ],
+            "medicine_before_separator": [],
+            "other_fields": [
+              "ciencias da saude",
+              "ciencias de la salud",
+              "ciencias de saude",
+              "scienze della salute",
+              "sciences de la sante",
+              "salud",
+              "saude",
+              "sante",
+              "chirurgia",
+              "cirugia",
+              "cirurgia",
+              "farmacia",
+              "pharmacie",
+              "odontologia",
+              "odontoiatria",
+              "enfermeria",
+              "enfermagem"
+            ],
+            "excluded_fields": [
+              "salud publica",
+              "saude publica",
+              "sante publique",
+              "sanita pubblica",
+              "psicologia",
+              "psychologie"
+            ]
+          }
+        ]
+      },
+      "V23_registry_healthcare": {
+        "code": "V23",
+        "v1_label": "General_Clinical_Medicine",
+        "registry_types": [
+          "healthcare"
+        ],
+        "applied": false
+      },
+      "V23_otherwise": "Other"
+    },
+    "registry_branch_applied": false
+  },
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 20261126,
+    "min_n": 10,
+    "order": "item number"
+  },
+  "items": 100,
+  "scored": 73,
+  "not_scored_blank": 27,
+  "primary_strings": 71,
+  "secondary_strings": 73,
+  "multi_unit_scored_items": [
+    55,
+    83
+  ],
+  "multi_unit_shared_wrong_label": 0,
+  "scores": {
+    "primary": {
+      "determinate": {
+        "items": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          17,
+          20,
+          23,
+          25,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          56,
+          57,
+          59,
+          60,
+          61,
+          62,
+          64,
+          65,
+          66,
+          67,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          80,
+          81,
+          82,
+          84,
+          86,
+          87,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          98,
+          99,
+          100
+        ],
+        "v2_1": {
+          "n": 70,
+          "agree": 62,
+          "agreement": 0.8857142857142857,
+          "agreement_ci95": [
+            0.7903577841784561,
+            0.9409387105336235
+          ],
+          "kappa": 0.8685137356186898,
+          "kappa_ci95": [
+            0.7807757166947723,
+            0.9495313626532084
+          ]
+        },
+        "may": {
+          "n": 70,
+          "agree": 60,
+          "agreement": 0.8571428571428571,
+          "agreement_ci95": [
+            0.7566158011633325,
+            0.920510582829334
+          ],
+          "kappa": 0.8397435897435896,
+          "kappa_ci95": [
+            0.7428833792470156,
+            0.9195956811394441
+          ]
+        },
+        "paired": {
+          "both_correct": 56,
+          "only_v2_1": 6,
+          "only_may": 4,
+          "neither": 4,
+          "v2_1_minus_may": 0.02857142857142857,
+          "mcnemar_exact_p": 0.75390625,
+          "v2_1_minus_may_ci95": [
+            -0.05714285714285714,
+            0.12857142857142856
+          ]
+        },
+        "v2_1_mixed": 0,
+        "v2_1_unresolved": 0,
+        "v2_1_pending": 1,
+        "v2_1_pending_registry_dependent": 0,
+        "may_failed": 8
+      },
+      "all_pending_miss": {
+        "items": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          17,
+          20,
+          23,
+          25,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          56,
+          57,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          80,
+          81,
+          82,
+          84,
+          86,
+          87,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          98,
+          99,
+          100
+        ],
+        "v2_1": {
+          "n": 71,
+          "agree": 62,
+          "agreement": 0.8732394366197183,
+          "agreement_ci95": [
+            0.7763089172134625,
+            0.9318547241043516
+          ],
+          "kappa": 0.8542759407069555,
+          "kappa_ci95": [
+            0.7587222473946533,
+            0.9346826126954921
+          ]
+        },
+        "may": {
+          "n": 71,
+          "agree": 61,
+          "agreement": 0.8591549295774648,
+          "agreement_ci95": [
+            0.7597825071652419,
+            0.9216579778764283
+          ],
+          "kappa": 0.8418003565062389,
+          "kappa_ci95": [
+            0.7491166077738516,
+            0.9337068160597571
+          ]
+        },
+        "paired": {
+          "both_correct": 56,
+          "only_v2_1": 6,
+          "only_may": 5,
+          "neither": 4,
+          "v2_1_minus_may": 0.014084507042253521,
+          "mcnemar_exact_p": 1.0,
+          "v2_1_minus_may_ci95": [
+            -0.08450704225352113,
+            0.09859154929577464
+          ]
+        },
+        "v2_1_mixed": 0,
+        "v2_1_unresolved": 0,
+        "v2_1_pending": 2,
+        "v2_1_pending_registry_dependent": 1,
+        "may_failed": 8
+      },
+      "all_pending_best_case": {
+        "items": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          17,
+          20,
+          23,
+          25,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          56,
+          57,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          80,
+          81,
+          82,
+          84,
+          86,
+          87,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          98,
+          99,
+          100
+        ],
+        "v2_1": {
+          "n": 71,
+          "agree": 63,
+          "agreement": 0.8873239436619719,
+          "agreement_ci95": [
+            0.7930995148918869,
+            0.9417872827020712
+          ],
+          "kappa": 0.8701120512234164,
+          "kappa_ci95": [
+            0.7771607918879768,
+            0.9494061757719714
+          ]
+        },
+        "may": {
+          "n": 71,
+          "agree": 61,
+          "agreement": 0.8591549295774648,
+          "agreement_ci95": [
+            0.7597825071652419,
+            0.9216579778764283
+          ],
+          "kappa": 0.8418003565062389,
+          "kappa_ci95": [
+            0.7491166077738516,
+            0.9337068160597571
+          ]
+        },
+        "paired": {
+          "both_correct": 57,
+          "only_v2_1": 6,
+          "only_may": 4,
+          "neither": 4,
+          "v2_1_minus_may": 0.028169014084507043,
+          "mcnemar_exact_p": 0.75390625,
+          "v2_1_minus_may_ci95": [
+            -0.056338028169014086,
+            0.11267605633802817
+          ]
+        },
+        "v2_1_mixed": 0,
+        "v2_1_unresolved": 0,
+        "v2_1_pending": 1,
+        "v2_1_pending_registry_dependent": 1,
+        "may_failed": 8
+      },
+      "may_completed": {
+        "items": [
+          1,
+          3,
+          5,
+          6,
+          7,
+          9,
+          11,
+          13,
+          14,
+          17,
+          20,
+          23,
+          25,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          56,
+          60,
+          61,
+          62,
+          64,
+          65,
+          66,
+          67,
+          71,
+          72,
+          74,
+          75,
+          77,
+          78,
+          80,
+          81,
+          82,
+          84,
+          86,
+          87,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          99,
+          100
+        ],
+        "v2_1": {
+          "n": 62,
+          "agree": 58,
+          "agreement": 0.9354838709677419,
+          "agreement_ci95": [
+            0.8455248427224711,
+            0.9746270944795592
+          ],
+          "kappa": 0.9253910950661851,
+          "kappa_ci95": [
+            0.8472436094856791,
+            0.9813027744270205
+          ]
+        },
+        "may": {
+          "n": 62,
+          "agree": 60,
+          "agreement": 0.967741935483871,
+          "agreement_ci95": [
+            0.8897953040501456,
+            0.9911086285001833
+          ],
+          "kappa": 0.9631610219845514,
+          "kappa_ci95": [
+            0.9065702230259192,
+            1.0
+          ]
+        },
+        "paired": {
+          "both_correct": 56,
+          "only_v2_1": 2,
+          "only_may": 4,
+          "neither": 0,
+          "v2_1_minus_may": -0.03225806451612903,
+          "mcnemar_exact_p": 0.6875,
+          "v2_1_minus_may_ci95": [
+            -0.11290322580645161,
+            0.04838709677419355
+          ]
+        },
+        "v2_1_mixed": 0,
+        "v2_1_unresolved": 0,
+        "v2_1_pending": 0,
+        "v2_1_pending_registry_dependent": 0,
+        "may_failed": 0
+      }
+    },
+    "secondary": {
+      "determinate": {
+        "items": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          17,
+          20,
+          23,
+          25,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          59,
+          60,
+          61,
+          62,
+          64,
+          65,
+          66,
+          67,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          80,
+          81,
+          82,
+          83,
+          84,
+          86,
+          87,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          98,
+          99,
+          100
+        ],
+        "v2_1": {
+          "n": 72,
+          "agree": 63,
+          "agreement": 0.875,
+          "agreement_ci95": [
+            0.7791894627583916,
+            0.9328221577942649
+          ],
+          "kappa": 0.8557435440783615,
+          "kappa_ci95": [
+            0.7582811101163831,
+            0.9352226720647773
+          ]
+        },
+        "may": {
+          "n": 72,
+          "agree": 61,
+          "agreement": 0.8472222222222222,
+          "agreement_ci95": [
+            0.7467771063249946,
+            0.912492912705243
+          ],
+          "kappa": 0.8280876926416323,
+          "kappa_ci95": [
+            0.7317554240631163,
+            0.9193548387096775
+          ]
+        },
+        "paired": {
+          "both_correct": 57,
+          "only_v2_1": 6,
+          "only_may": 4,
+          "neither": 5,
+          "v2_1_minus_may": 0.027777777777777776,
+          "mcnemar_exact_p": 0.75390625,
+          "v2_1_minus_may_ci95": [
+            -0.05555555555555555,
+            0.1111111111111111
+          ]
+        },
+        "v2_1_mixed": 1,
+        "v2_1_unresolved": 0,
+        "v2_1_pending": 1,
+        "v2_1_pending_registry_dependent": 0,
+        "may_failed": 9
+      },
+      "all_pending_miss": {
+        "items": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          17,
+          20,
+          23,
+          25,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          80,
+          81,
+          82,
+          83,
+          84,
+          86,
+          87,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          98,
+          99,
+          100
+        ],
+        "v2_1": {
+          "n": 73,
+          "agree": 63,
+          "agreement": 0.863013698630137,
+          "agreement_ci95": [
+            0.765875725934301,
+            0.9238561039060587
+          ],
+          "kappa": 0.8420597144093466,
+          "kappa_ci95": [
+            0.7491408934707904,
+            0.9208414660594231
+          ]
+        },
+        "may": {
+          "n": 73,
+          "agree": 62,
+          "agreement": 0.8493150684931506,
+          "agreement_ci95": [
+            0.7499809802559176,
+            0.9137232333640508
+          ],
+          "kappa": 0.8302684421898118,
+          "kappa_ci95": [
+            0.7342612419700214,
+            0.9077311986517801
+          ]
+        },
+        "paired": {
+          "both_correct": 57,
+          "only_v2_1": 6,
+          "only_may": 5,
+          "neither": 5,
+          "v2_1_minus_may": 0.0136986301369863,
+          "mcnemar_exact_p": 1.0,
+          "v2_1_minus_may_ci95": [
+            -0.0684931506849315,
+            0.0958904109589041
+          ]
+        },
+        "v2_1_mixed": 1,
+        "v2_1_unresolved": 0,
+        "v2_1_pending": 2,
+        "v2_1_pending_registry_dependent": 1,
+        "may_failed": 9
+      },
+      "all_pending_best_case": {
+        "items": [
+          1,
+          2,
+          3,
+          5,
+          6,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          17,
+          20,
+          23,
+          25,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          59,
+          60,
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          80,
+          81,
+          82,
+          83,
+          84,
+          86,
+          87,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          98,
+          99,
+          100
+        ],
+        "v2_1": {
+          "n": 73,
+          "agree": 64,
+          "agreement": 0.8767123287671232,
+          "agreement_ci95": [
+            0.7819969564497797,
+            0.9337624896109706
+          ],
+          "kappa": 0.8574837310195227,
+          "kappa_ci95": [
+            0.7667731629392971,
+            0.9356686494822648
+          ]
+        },
+        "may": {
+          "n": 73,
+          "agree": 62,
+          "agreement": 0.8493150684931506,
+          "agreement_ci95": [
+            0.7499809802559176,
+            0.9137232333640508
+          ],
+          "kappa": 0.8302684421898118,
+          "kappa_ci95": [
+            0.7342612419700214,
+            0.9077311986517801
+          ]
+        },
+        "paired": {
+          "both_correct": 58,
+          "only_v2_1": 6,
+          "only_may": 4,
+          "neither": 5,
+          "v2_1_minus_may": 0.0273972602739726,
+          "mcnemar_exact_p": 0.75390625,
+          "v2_1_minus_may_ci95": [
+            -0.0547945205479452,
+            0.1095890410958904
+          ]
+        },
+        "v2_1_mixed": 1,
+        "v2_1_unresolved": 0,
+        "v2_1_pending": 1,
+        "v2_1_pending_registry_dependent": 1,
+        "may_failed": 9
+      },
+      "may_completed": {
+        "items": [
+          1,
+          3,
+          5,
+          6,
+          7,
+          9,
+          11,
+          13,
+          14,
+          17,
+          20,
+          23,
+          25,
+          27,
+          28,
+          29,
+          30,
+          31,
+          34,
+          38,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          47,
+          48,
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          60,
+          61,
+          62,
+          64,
+          65,
+          66,
+          67,
+          71,
+          72,
+          74,
+          75,
+          77,
+          78,
+          80,
+          81,
+          82,
+          84,
+          86,
+          87,
+          91,
+          92,
+          93,
+          94,
+          95,
+          96,
+          99,
+          100
+        ],
+        "v2_1": {
+          "n": 63,
+          "agree": 59,
+          "agreement": 0.9365079365079365,
+          "agreement_ci95": [
+            0.8478082215469362,
+            0.9750343819866059
+          ],
+          "kappa": 0.9262942380813103,
+          "kappa_ci95": [
+            0.8489208633093526,
+            0.9817866435385948
+          ]
+        },
+        "may": {
+          "n": 63,
+          "agree": 61,
+          "agreement": 0.9682539682539683,
+          "agreement_ci95": [
+            0.8914352295339257,
+            0.9912504724384196
+          ],
+          "kappa": 0.9636048526863085,
+          "kappa_ci95": [
+            0.908029197080292,
+            1.0
+          ]
+        },
+        "paired": {
+          "both_correct": 57,
+          "only_v2_1": 2,
+          "only_may": 4,
+          "neither": 0,
+          "v2_1_minus_may": -0.031746031746031744,
+          "mcnemar_exact_p": 0.6875,
+          "v2_1_minus_may_ci95": [
+            -0.1111111111111111,
+            0.047619047619047616
+          ]
+        },
+        "v2_1_mixed": 0,
+        "v2_1_unresolved": 0,
+        "v2_1_pending": 0,
+        "v2_1_pending_registry_dependent": 0,
+        "may_failed": 0
+      }
+    }
+  },
+  "v23": {
+    "registry_branch": "not applied: needs the ROR organization type of each unit (plan L3)",
+    "strings_with_v23": 5,
+    "scored_strings_with_v23": 3,
+    "scored_by_medical_school_branch": 1,
+    "scored_with_a_unit_waiting_on_registry": 2,
+    "scored_pending_registry": 1,
+    "scored_miss_under_every_registry_outcome": 1,
+    "scored_determinate_correct": 1,
+    "strings": [
+      {
+        "item": 12,
+        "scored": true,
+        "expert_v1": "Ophthalmology_Vision",
+        "v2_1_codes": "V23",
+        "branches": "V23_pending_registry",
+        "v2_1_possible": "General_Clinical_Medicine;Other",
+        "v2_1_v1": "PENDING_REGISTRY",
+        "v2_1_best_case": "PENDING_REGISTRY",
+        "may_v1": "FAILED",
+        "pending_registry": false
+      },
+      {
+        "item": 18,
+        "scored": false,
+        "expert_v1": "",
+        "v2_1_codes": "V23",
+        "branches": "V23_pending_registry",
+        "v2_1_possible": "General_Clinical_Medicine;Other",
+        "v2_1_v1": "PENDING_REGISTRY",
+        "v2_1_best_case": "PENDING_REGISTRY",
+        "may_v1": "Other",
+        "pending_registry": false
+      },
+      {
+        "item": 33,
+        "scored": false,
+        "expert_v1": "",
+        "v2_1_codes": "V23",
+        "branches": "V23_pending_registry",
+        "v2_1_possible": "General_Clinical_Medicine;Other",
+        "v2_1_v1": "PENDING_REGISTRY",
+        "v2_1_best_case": "PENDING_REGISTRY",
+        "may_v1": "FAILED",
+        "pending_registry": false
+      },
+      {
+        "item": 63,
+        "scored": true,
+        "expert_v1": "General_Clinical_Medicine",
+        "v2_1_codes": "V23",
+        "branches": "V23_pending_registry",
+        "v2_1_possible": "General_Clinical_Medicine;Other",
+        "v2_1_v1": "PENDING_REGISTRY",
+        "v2_1_best_case": "General_Clinical_Medicine",
+        "may_v1": "General_Clinical_Medicine",
+        "pending_registry": true
+      },
+      {
+        "item": 94,
+        "scored": true,
+        "expert_v1": "General_Clinical_Medicine",
+        "v2_1_codes": "V23",
+        "branches": "V23_medical_school",
+        "v2_1_possible": "General_Clinical_Medicine",
+        "v2_1_v1": "General_Clinical_Medicine",
+        "v2_1_best_case": "General_Clinical_Medicine",
+        "may_v1": "General_Clinical_Medicine",
+        "pending_registry": false
+      }
+    ]
+  },
+  "checks": {
+    "may_vs_validation_file": {
+      "compared": 100,
+      "differences": 0,
+      "rows": []
+    },
+    "may_vs_cache": {
+      "compared": 100,
+      "differences": 0,
+      "rows": []
+    },
+    "may_status_counts": {
+      "failed": 28,
+      "ok": 72
+    },
+    "may_failed_among_scored": 9,
+    "strings_to_units": {
+      "exact": 100,
+      "l2_rules": 0,
+      "exact_equal_to_l2_rules": 100,
+      "units": 103,
+      "distinct_units": 103
+    },
+    "v2_1_run": {
+      "run": "full",
+      "units_labeled": 61610,
+      "status_counts": {
+        "adjudicated": 11731,
+        "agreed": 49861,
+        "unresolved": 18
+      },
+      "overrides_in_file": 35,
+      "checks_passed": [
+        "run finished; one row per prepared unit (analysis_v2_1.check_run_finished)",
+        "run manifest hashes equal the frozen protocol's lock; unit table on disk equals it",
+        "protocol file on disk equals the lock",
+        "labels are the ones the human audit drew from (l6 draw manifest)",
+        "overrides are the ones the human audit wrote (l6 score results)",
+        "overrides accepted by analysis_v2_1.label_codes"
+      ]
+    },
+    "overrides_on_anchor_units": 0,
+    "v2_1_unresolved_items": []
+  },
+  "submitted_reproduction": {
+    "blank_as_other_all_100": {
+      "n": 100,
+      "agree": 84,
+      "kappa": 0.8112985021818611,
+      "reported": {
+        "agree": 84,
+        "n": 100,
+        "kappa": 0.81
+      },
+      "reproduced": true
+    },
+    "explicit_labels_73": {
+      "n": 73,
+      "agree": 62,
+      "kappa": 0.8302684421898118,
+      "reported": {
+        "agree": 62,
+        "n": 73,
+        "kappa": 0.83
+      },
+      "reproduced": true
+    },
+    "model_labeled_72_blank_as_other": {
+      "n": 72,
+      "agree": 65,
+      "kappa": 0.8897878854143888,
+      "reported": {
+        "agree": 65,
+        "n": 72,
+        "kappa": 0.89
+      },
+      "reproduced": true
+    },
+    "both_labeled_64": {
+      "n": 64,
+      "agree": 62,
+      "kappa": 0.9641356122163071,
+      "reported": {
+        "agree": 62,
+        "n": 64,
+        "kappa": 0.96
+      },
+      "reproduced": true
+    }
+  }
+}

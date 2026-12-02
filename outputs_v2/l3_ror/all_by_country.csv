@@ -1,0 +1,135 @@
+country_code,country_name,units
+US,United States,11219
+CN,China,7693
+GB,United Kingdom,2567
+AU,Australia,1588
+IN,India,1424
+CA,Canada,1397
+ES,Spain,1357
+KR,South Korea,1255
+DE,Germany,1185
+IT,Italy,1144
+TW,Taiwan,1040
+JP,Japan,927
+IR,Iran,795
+NL,The Netherlands,670
+SA,Saudi Arabia,670
+BR,Brazil,667
+SG,Singapore,610
+FR,France,586
+DK,Denmark,530
+PT,Portugal,503
+SE,Sweden,463
+HK,Hong Kong,393
+TR,Türkiye,334
+MX,Mexico,327
+IL,Israel,321
+CH,Switzerland,317
+NO,Norway,313
+TH,Thailand,278
+GR,Greece,260
+PL,Poland,257
+MY,Malaysia,254
+PK,Pakistan,253
+FI,Finland,234
+AT,Austria,217
+BE,Belgium,206
+EG,Egypt,195
+IE,Ireland,182
+NZ,New Zealand,178
+AE,United Arab Emirates,158
+BD,Bangladesh,146
+ZA,South Africa,141
+ID,Indonesia,130
+RO,Romania,123
+CL,Chile,121
+RU,Russia,121
+CO,Colombia,111
+HU,Hungary,110
+QA,Qatar,106
+NG,Nigeria,88
+JO,Jordan,82
+CZ,Czechia,81
+SI,Slovenia,81
+ET,Ethiopia,80
+VN,Vietnam,63
+GH,Ghana,49
+PE,Peru,43
+LB,Lebanon,42
+AR,Argentina,40
+UA,Ukraine,38
+LU,Luxembourg,37
+IQ,Iraq,35
+RS,Serbia,33
+LT,Lithuania,31
+PH,Philippines,30
+HR,Croatia,29
+NP,Nepal,27
+SK,Slovakia,23
+CY,Cyprus,23
+LV,Latvia,23
+KW,Kuwait,22
+EC,Ecuador,22
+KZ,Kazakhstan,22
+LK,Sri Lanka,20
+KE,Kenya,19
+MO,Macao,18
+BG,Bulgaria,18
+MA,Morocco,15
+RW,Rwanda,14
+EE,Estonia,14
+TZ,Tanzania,14
+SD,Sudan,13
+PS,Palestine,12
+UZ,Uzbekistan,10
+PY,Paraguay,9
+OM,Oman,9
+TN,Tunisia,9
+UG,Uganda,9
+BH,Bahrain,9
+PR,Puerto Rico,9
+MW,Malawi,8
+AF,Afghanistan,6
+AM,Armenia,6
+IS,Iceland,6
+SY,Syria,4
+UY,Uruguay,4
+BN,Brunei,4
+BA,Bosnia and Herzegovina,4
+DZ,Algeria,4
+MU,Mauritius,4
+CM,Cameroon,3
+CR,Costa Rica,3
+CU,Cuba,3
+VE,Venezuela,3
+BF,Burkina Faso,3
+LY,Libya,3
+YE,Yemen,3
+SO,Somalia,2
+BW,Botswana,2
+MT,Malta,2
+BB,Barbados,2
+KN,St Kitts and Nevis,2
+BY,Belarus,2
+PA,Panama,2
+AO,Angola,2
+LI,Liechtenstein,2
+ME,Montenegro,2
+DO,Dominican Republic,2
+GE,Georgia,2
+GD,Grenada,2
+FJ,Fiji,2
+AZ,Azerbaijan,1
+ZM,Zambia,1
+LC,Saint Lucia,1
+CW,Curaçao,1
+TL,Timor-Leste,1
+SL,Sierra Leone,1
+BO,Bolivia,1
+RE,Réunion,1
+FO,Faroe Islands,1
+GI,Gibraltar,1
+GL,Greenland,1
+MK,North Macedonia,1
+MD,Moldova,1
+ZW,Zimbabwe,1

@@ -1,0 +1,138 @@
+{
+  "scored_at": "2026-11-27T06:39:27+00:00",
+  "set": "fresh2",
+  "title": "Re-test: frozen version 2.1 on a second fresh 100",
+  "note": "Drawn from the 900 fresh units outside the fresh 100 after the final test missed (67/100). Rater A had seen the final test's 33 misses and the rules behind them, and no unit of this sample, before rating.",
+  "fresh_100": {
+    "n": 100,
+    "agree": 93,
+    "agreement": 0.93,
+    "agreement_ci95": [
+      0.8625048526092651,
+      0.9656807389327273
+    ],
+    "kappa": 0.924332504594098,
+    "kappa_ci95": [
+      0.8676227247655819,
+      0.9779784188504734
+    ]
+  },
+  "pass1": {
+    "n": 100,
+    "agree": 87,
+    "agreement": 0.87,
+    "agreement_ci95": [
+      0.7901964855992357,
+      0.9224283257275948
+    ],
+    "kappa": 0.8594138639558776,
+    "kappa_ci95": [
+      0.7839005942733658,
+      0.924045138888889
+    ]
+  },
+  "pass2": {
+    "n": 100,
+    "agree": 86,
+    "agreement": 0.86,
+    "agreement_ci95": [
+      0.7786281178903616,
+      0.9147365634006086
+    ],
+    "kappa": 0.848795766281456,
+    "kappa_ci95": [
+      0.7716646732630206,
+      0.9136255668322177
+    ]
+  },
+  "no_human_label": 0,
+  "model_unresolved_100": 0,
+  "decided": {
+    "rater A": 100
+  },
+  "by_status": [
+    {
+      "status": "adjudicated",
+      "n": 22,
+      "correct": 16
+    },
+    {
+      "status": "agreed",
+      "n": 78,
+      "correct": 77
+    }
+  ],
+  "by_confidence": [
+    {
+      "band": "0.0\u20130.6",
+      "n": 12,
+      "correct": 7,
+      "mean_confidence": 0.4791666666666667
+    },
+    {
+      "band": "0.6\u20130.8",
+      "n": 13,
+      "correct": 12,
+      "mean_confidence": 0.676923076923077
+    },
+    {
+      "band": "0.8\u20130.9",
+      "n": 19,
+      "correct": 19,
+      "mean_confidence": 0.8236842105263157
+    },
+    {
+      "band": "0.9\u20131.0",
+      "n": 56,
+      "correct": 55,
+      "mean_confidence": 0.9351785714285715
+    }
+  ],
+  "kappa_reference": 0.85,
+  "run_1000": {
+    "units": 1000,
+    "by_status": {
+      "adjudicated": 189,
+      "agreed": 811
+    },
+    "model_unresolved": 0
+  },
+  "gate": {
+    "min_exact": 90,
+    "n_expected": 100,
+    "n": 100,
+    "agree": 93,
+    "passed": true
+  },
+  "inputs": {
+    "protocol": "config/protocol_v2_1.yaml",
+    "protocol_lock_sha256": "be159dcdb508a3899dd681378461ada371a760e27906b3e60971128ec07c729b",
+    "final_labels_sha256": "6435362b8a0d538c39ac24f588be7a251c5bb25d6eb6f0f3cfa82e7bb091b943",
+    "run_manifest_sha256": "30674fd28157bcd6ae074343dbcfef01d625f82bddc603105d48695628714fd7",
+    "draw_manifest_sha256": "672832d6813ea42af21ca33c33ca0c506da6df29cf2f3feed3edda61cfce8f50",
+    "set_draw_manifest_sha256": "5ae64a7c90730e778217e7162f965ea49bbe33e1c3677df6190775bdee8078a4",
+    "workbooks_sha256": {
+      "A": "0671ee66555ffdaba4e12fe4b98157080d4505fbdfd4942e288d426ef8fbfb9e"
+    },
+    "rater_keys_sha256": "41623e7eef354ad06ba450b0e4d9bf3478df51f2b9e2ea97308634d63d1b0048",
+    "rater_csv_sha256": {
+      "A": "7828e4a727a27316f33c42bee9809343000f4abf1dba6bf03b8fc859a4a7f72d"
+    },
+    "adjudicated_sha256": null,
+    "evaluation_config_sha256": "f32135268e23d508074ecdba8be60b82f1e8d7c739c361cda38ff0efc7febfb0"
+  },
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 20261126,
+    "order": "rater A's item order"
+  },
+  "script": {
+    "path": "scripts/revision/l7_fresh_score.py",
+    "sha256": "d01ff47644f2bc0ca3c6ffd121b77a2e21873d4b51dd7c766450c2bfa4604a72",
+    "commit": "8d1da13698ec0d32aa4b3c05bbb3409ff34ebba3"
+  },
+  "files": {
+    "confusion.csv": "b36256a114ab3f0f31ced3e95c6a6ea338b6c3ad52462c00b23f214d845b7216",
+    "cases.csv": "8b1f67c58ecf633d13182ca0e55bc6c1c06c6214dd1f9fd01c9ec33c0449b1e4"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "drawn_at": "2026-11-27T15:33:52+00:00",
+  "decided_by": "Uday (first author), 27 Nov 2026: asked who would do the human audit of 200 adjudicated labels that Prof. Jiang agreed in D4, he answered that he would, as rater A, and asked for the rating page. The size (200), the pool (adjudicated units, outside the gold set) and the override rule are those of plan L6 and D4. The exclusions and the flag rule follow the rules Uday decided for the final validation the same day (rater A blind to every model label; a unit he flags unresolved is scored with his code); recorded by the main session on his go.",
+  "derived": {
+    "run": "full",
+    "protocol": "config/protocol_v2_1.yaml",
+    "protocol_sha256": "183e1931152fb3c2bbce684bfdc38ca81295768c3bc79b4bacb679c173e189e0",
+    "lock_sha256": "be159dcdb508a3899dd681378461ada371a760e27906b3e60971128ec07c729b",
+    "run_manifest_sha256": "15676c4255ebfb104eacc0c85410a090397cee2158896856d0b05d63d212fdf5",
+    "final_labels_sha256": "e983d7f99c48257cae5a0382e0084055ab37c43eacdf7b8193866bd849c1912c",
+    "batches_done": {
+      "pass1": 309,
+      "pass2": 309,
+      "adjudication": 235
+    },
+    "units_table_sha256": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+    "excluded_sets": {
+      "gold": 254,
+      "pilot": 500,
+      "smoke": 6,
+      "fresh_1000": 1000,
+      "shown_with_labels": 1304,
+      "final_validation": 254
+    },
+    "exclusion_inputs_sha256": {
+      "data/labels_v2/gold/gold_unit_ids.txt": "c74a7258f875f70bacdbbe32fa6d5417270d21138ad16997b02e37ec5b57298b",
+      "data/labels_v2/runs/pilot/units.parquet": "f08fd879ad1e8b0a5b2e51e87832f97f39a3d739d5d63b732e9aebd93df78ee9",
+      "data/labels_v2/runs/smoke/units.parquet": "8999dfa178ee8e54b56feee63145deed6f1a2d3125b6299dcd95e571a738b954",
+      "data/labels_v2/fresh/fresh_1000_ids.txt": "3104a72664b0ca13e8c2e4dc4bfaf0536dbec6c57f3ed12a6037522c2961425f",
+      "outputs_v2/l7_fresh/draw_manifest.json": "672832d6813ea42af21ca33c33ca0c506da6df29cf2f3feed3edda61cfce8f50",
+      "outputs_v2/codebook_decision_examples/case_examples.csv": "b5cc082191dbeeef9e2d21d6d2811c29daa13210a4c36fdbe056172cb7606189",
+      "outputs_v2/t0_codebook_audit/review_samples.csv": "474bf38d4cc042b776fed45da1e463ecfa9a661261f26315f9c8610ff45ddcc6",
+      "outputs_v2/t0_codebook_audit/tagger_check_sample.csv": "056c59374a3afeeb8ab19161337d7c0592b18daf219249fcd985676f0242d52f",
+      "data/labels_v2/final/final_ids.txt": "5cc2f9137325db2ea00981625e582e61e6a55b69c25e3f2465b07de413e57bfb",
+      "outputs_v2/l7_final/draw_manifest.json": "75ad2b2f11ee18c056ddf12e0e93bc531a72f2f4b7d61f250226ad7fe5115b1a"
+    },
+    "run_units": 61610,
+    "status_counts": {
+      "adjudicated": 11731,
+      "agreed": 49861,
+      "unresolved": 18
+    },
+    "adjudicated": 11731,
+    "unresolved_not_in_pool": 18,
+    "adjudicated_excluded": {
+      "gold": 31,
+      "pilot": 106,
+      "smoke": 1,
+      "fresh_1000": 206,
+      "shown_with_labels": 275,
+      "final_validation": 37,
+      "union": 648
+    },
+    "pool": 11083,
+    "pool_by_route": {
+      "disagreement": 4115,
+      "low_confidence_agreement": 6968
+    },
+    "pool_ids_sha256": "def13d111d3ca52cc341c7fd1d7d3f1b9f9954990f11aa740ea8ed0d98fcb8f2"
+  },
+  "n": 200,
+  "drawn_by_route": {
+    "disagreement": 73,
+    "low_confidence_agreement": 127
+  },
+  "seed": 20261220,
+  "settings": {
+    "status": "decided",
+    "decided_by": "Uday (first author), 27 Nov 2026: asked who would do the human audit of 200 adjudicated labels that Prof. Jiang agreed in D4, he answered that he would, as rater A, and asked for the rating page. The size (200), the pool (adjudicated units, outside the gold set) and the override rule are those of plan L6 and D4. The exclusions and the flag rule follow the rules Uday decided for the final validation the same day (rater A blind to every model label; a unit he flags unresolved is scored with his code); recorded by the main session on his go.",
+    "reviewer": {
+      "status": "decided",
+      "rater": "A",
+      "decided_on": "2026-11-27"
+    },
+    "size_design_exclusions": {
+      "status": "decided"
+    },
+    "dry_run_before_commit": "Before these settings were committed, a read-only dry run of the draw's checks and the seeded draw ran on run full with the seeds below (27 Nov 2026). Its reported outcome was aggregate counts only (the pool size and the drawn units' split by route), no unit ID or text. The seeds and n were not changed after it; the later edits (review of 27 Nov 2026) only mark the items still to confirm. No more route information goes to rater A before rating.",
+    "protocol": "config/protocol_v2_1.yaml",
+    "run": "full",
+    "pool_status": "adjudicated",
+    "exclude": [
+      "gold",
+      "pilot",
+      "smoke",
+      "fresh_1000",
+      "final_validation",
+      "shown_with_labels"
+    ],
+    "shown_with_labels_files": [
+      "outputs_v2/codebook_decision_examples/case_examples.csv",
+      "outputs_v2/t0_codebook_audit/review_samples.csv",
+      "outputs_v2/t0_codebook_audit/tagger_check_sample.csv"
+    ],
+    "design": "simple_random",
+    "n": 200,
+    "seed": 20261220,
+    "seed_order": 20261221,
+    "raters": [
+      "A"
+    ],
+    "shown_to_rater": [
+      "unit_text",
+      "codebook_v2_1"
+    ],
+    "override_rule": {
+      "status": "decided",
+      "rule": "rater_code_stands_where_it_differs"
+    },
+    "unresolved_flag_rule": {
+      "status": "decided",
+      "rule": "A unit rater A flags unresolved still takes rater A's code; the flags are counted and reported, with how many of them differ from the adjudicated code."
+    },
+    "bootstrap": {
+      "resamples": 2000,
+      "seed": 20261126
+    },
+    "report": [
+      "agreement",
+      "agreement_wilson_ci95",
+      "kappa",
+      "kappa_bootstrap_ci95",
+      "by_route",
+      "by_code",
+      "confusion",
+      "rater_vs_pass1",
+      "rater_vs_pass2",
+      "unresolved_flags",
+      "unresolved_flags_differing",
+      "overrides"
+    ]
+  },
+  "settings_sha256": "98ab81ef23c3cdf1ed666662c6fd19db503ee1e7669e939933938a36f5896bba",
+  "files_sha256": {
+    "outputs_v2/l6_audit/audit_draw.parquet": "01869a7ddb956e7e4553faf5db35e5db1499a29df4cd4d079bd6f052c09d7be3",
+    "data/labels_v2/audit_v2_1/audit_ids.txt": "34ab824a49c587b4134621e17d22a548414adfbe26de21fa52edb26f8893f598"
+  },
+  "draw_summary_sha256": "eccb316342fed59f95c2a68fe06c11baa61f096b1752a1acb75d8829f79520da",
+  "script": "scripts/revision/l6_draw_audit.py",
+  "modules_sha256": {
+    "l6_draw_audit": "f9e8bfd4940e117a65185fa12a27d0ae58cacdb38a5c0dc1ccebea81f7fceafc",
+    "l7_draw_final": "03ca29074f7466c8c83ec9cfc6d32a6e5eced03e6c81894aa995c7a6471fd103",
+    "l7_draw_gold": "7c9159b011eb8b055fe260e01e197b6c9c97aa8af4c078118599c37d08cd3e17",
+    "l7_draw_retest": "cd3f2101dcda5be1e2ee88e0524ed74366233f00b0179e6a0dd4f3151660fd8b",
+    "l5_label": "ad1c4a6d1421caff68b03208134aa31c7090d029508676e00dabded18f0147f3",
+    "t0_codebook_audit": "f8b9a631236508cb6cb4a8f925a3c30ade4902f6b2f09b629689a6bae9c6708c"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "evaluation_config_sha256": "e194a9c6159dbc29e807bb5dc2e75790131afef1470a3128d78044ba4f691c19",
+  "commit": "f430cb3650622e0b26a2c1c83bf842be9d3b47f0"
+}

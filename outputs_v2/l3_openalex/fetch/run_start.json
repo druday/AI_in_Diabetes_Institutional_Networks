@@ -1,0 +1,40 @@
+{
+  "run_id": "b73adf570ee18b62",
+  "settings_sha256": "82a4aecaf1b7a9ef543738287869e6cb4f563829c37d3494acdcaecf3be723fa",
+  "network_pmids": 16847,
+  "network_pmids_sha256": "90e2c1f65789777fbcb88ba00c8300861768e6840a9792a53771db5b458b690b",
+  "script_sha256": "df5291853113fa7fe907b0203a27bd6216c054a32974ebc67343e0d053002366",
+  "modules_sha256": {
+    "openalex.py": "74ce2d420020c918818964dfa5e50e25393b26dd96ac017846e67a3fe4c05a50",
+    "ror.py": "0d5377d47799c540f98be17fcb8eec8632d167365b09f34e48a3579bb3d4a901"
+  },
+  "started_at": "2026-11-27T21:16:27+00:00",
+  "commit": "1e0ccac412150fc8f57cc4a811031f1687ffa373",
+  "config_sha256": "255ca0af7be7876f586712bec9f27d0c131aad07dcf40833219d1b1646023693",
+  "cohort_sha256": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+  "filter_key_candidates": [
+    "pmid",
+    "ids.pmid"
+  ],
+  "select": [
+    "id",
+    "ids",
+    "authorships",
+    "institutions_distinct_count"
+  ],
+  "authorship_fields_kept": [
+    "author_position",
+    "countries",
+    "institutions",
+    "raw_affiliation_strings",
+    "affiliations",
+    "is_corresponding"
+  ],
+  "versions": {
+    "python": "3.12.3",
+    "httpx": "0.28.1",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pyarrow": "21.0.0"
+  }
+}

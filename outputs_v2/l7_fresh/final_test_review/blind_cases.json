@@ -1,0 +1,200 @@
+[
+ {
+  "case": "c01",
+  "text": "Xiangtan Chinese Medicine Hospital, Xiangtan, China",
+  "X": "V08",
+  "Y": "V12"
+ },
+ {
+  "case": "c02",
+  "text": "Faculty of Medicine, Department of Gynecology and Obstetrics, Recep Tayyip Erdogan University, Rize, Turkey",
+  "X": "V08",
+  "Y": "V10"
+ },
+ {
+  "case": "c03",
+  "text": "Interamerican Development Bank, 1300 New York Ave NW, Washington DC, 20577E, USA",
+  "X": "V21",
+  "Y": "V23"
+ },
+ {
+  "case": "c04",
+  "text": "UPMC, Pittsburgh, PA, United States",
+  "X": "V23",
+  "Y": "V21"
+ },
+ {
+  "case": "c05",
+  "text": "Radiation Oncology Department, Coimbra Hospital and Universitary Centre, 3000-075 Coimbra, Portugal",
+  "X": "V11",
+  "Y": "V10"
+ },
+ {
+  "case": "c06",
+  "text": "INRA, Nutrition and Integrative Neurobiology-NutriNeuro, UMR 1286, F-33076 Bordeaux, France",
+  "X": "V21",
+  "Y": "V14"
+ },
+ {
+  "case": "c07",
+  "text": "Department of Gerontology, Affiliated Banan Hospital of Chongqing Medical University, Chongqing, China",
+  "X": "V18",
+  "Y": "V08"
+ },
+ {
+  "case": "c08",
+  "text": "University of Ilorin Teaching Hospital, Nigeria (K.W.W., S.A.A.)",
+  "X": "V08",
+  "Y": "V23"
+ },
+ {
+  "case": "c09",
+  "text": "Key Laboratory of Aging and Vascular Homeostasis of Sichuan Higher Education Institutes, Chengdu, Sichuan, 610500, PR China",
+  "X": "V20",
+  "Y": "V18"
+ },
+ {
+  "case": "c10",
+  "text": "Laboratory of Natural Products, Institute of Bioscience, Universiti Putra Malaysia, 43400, Serdang, Selangor, Malaysia",
+  "X": "V02",
+  "Y": "V17"
+ },
+ {
+  "case": "c11",
+  "text": "Center for Global Noncommunicable Diseases, RTI International, Research Triangle Park, North Carolina, United States of America",
+  "X": "V18",
+  "Y": "V08"
+ },
+ {
+  "case": "c12",
+  "text": "School for Public Health and Primary Care (CAPHRI), Department of Family Medicine, Maastricht University, P.O. Box 616, 6200 MD, Maastricht, The Netherlands",
+  "X": "V08",
+  "Y": "V18"
+ },
+ {
+  "case": "c13",
+  "text": "Center for the Study of Race, Politics and Culture, University of Chicago, Chicago, Illinois (Dr Peek)",
+  "X": "V22",
+  "Y": "V18"
+ },
+ {
+  "case": "c14",
+  "text": "Shanghai Sixth People's Hospital, Shanghai Jiao Tong University, Shanghai 200233, China",
+  "X": "V08",
+  "Y": "V23"
+ },
+ {
+  "case": "c15",
+  "text": "Lancashire Teaching Hospitals NHS Foundation Trust, Preston, PR2 9HT, UK",
+  "X": "V23",
+  "Y": "V08"
+ },
+ {
+  "case": "c16",
+  "text": "Sydney Local Health District, Sydney, New South Wales, Australia",
+  "X": "V23",
+  "Y": "V08"
+ },
+ {
+  "case": "c17",
+  "text": "Department for Vascular and Endovascular Surgery, Klinikum rechts der Isar, Technical University of Munich (TUM), Munich, Germany",
+  "X": "V09",
+  "Y": "V06"
+ },
+ {
+  "case": "c18",
+  "text": "MD/PhD (PECEM) Program, Facultad de Medicina, Universidad Nacional Autonoma de Mexico, Mexico City, Mexico",
+  "X": "V23",
+  "Y": "V08"
+ },
+ {
+  "case": "c19",
+  "text": "Innovation Research Institute, Shandong University of Traditional Chinese Medicine, Jinan 250355, Shandong, China",
+  "X": "V19",
+  "Y": "V12"
+ },
+ {
+  "case": "c20",
+  "text": "Health Equity and Rural Outreach Innovation Center (HEROIC), Ralph H. Johnson Veterans Affairs Medical Center, USA",
+  "X": "V18",
+  "Y": "V23"
+ },
+ {
+  "case": "c21",
+  "text": "School of Biomedical Engineering, Health Science Center, Shenzhen University, Shenzhen University Xili Campus, Room 208, Block A2, Taoyuan Street, Shenzhen, 518055, China",
+  "X": "V02",
+  "Y": "V01"
+ },
+ {
+  "case": "c22",
+  "text": "Biophysics Group, Institute of Physics, University of Antioquia, Medellin, Colombia",
+  "X": "V20",
+  "Y": "V01"
+ },
+ {
+  "case": "c23",
+  "text": "Unit of Biostatistics, Fondazione IRCCS Casa Sollievo della Sofferenza, San Giovanni Rotondo, Italy",
+  "X": "V03",
+  "Y": "V02"
+ },
+ {
+  "case": "c24",
+  "text": "Health Data Research UK Cambridge, Wellcome Genome Campus and University of Cambridge, Cambridge, UK",
+  "X": "V02",
+  "Y": "V19"
+ },
+ {
+  "case": "c25",
+  "text": "Department of Urology, Kaohsiung Medical University Hospital, Kaohsiung Medical University, Kaohsiung, Taiwan",
+  "X": "V09",
+  "Y": "V10"
+ },
+ {
+  "case": "c26",
+  "text": "Division of Vascular and Endovascular Surgery, Boston University School of Medicine, Boston, Mass",
+  "X": "V06",
+  "Y": "V09"
+ },
+ {
+  "case": "c27",
+  "text": "Department of Administration, King Khaled Eye Specialist Hospital, Riyadh, Saudi Arabia",
+  "X": "V22",
+  "Y": "V18"
+ },
+ {
+  "case": "c28",
+  "text": "Department of Hospital Services, Federal Ministry of Health, Abuja, Nigeria",
+  "X": "V08",
+  "Y": "V18"
+ },
+ {
+  "case": "c29",
+  "text": "Spy Hop Youth Media, Salt Lake City, UT, United States",
+  "X": "V21",
+  "Y": "V22"
+ },
+ {
+  "case": "c30",
+  "text": "Department of Computer and Information Sciences, University of Strathclyde, Glasgow, United Kingdom",
+  "X": "V01",
+  "Y": "V02"
+ },
+ {
+  "case": "c31",
+  "text": "Advanced Analytics Institute and Centre for Health Technologies, University of Technology Sydney, Ultimo, NSW 2007, Australia",
+  "X": "V01",
+  "Y": "V02"
+ },
+ {
+  "case": "c32",
+  "text": "School of Intelligent Medicine, Chengdu University of Traditional Chinese Medicine, Chengdu 611137, China",
+  "X": "V12",
+  "Y": "V08"
+ },
+ {
+  "case": "c33",
+  "text": "Department of Information Systems, College of Computer Sciences and Information Technology (CCSIT), King Faisal University, Al-Ahsa, Kingdom of Saudi Arabia",
+  "X": "V01",
+  "Y": "V02"
+ }
+]

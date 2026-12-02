@@ -1,0 +1,39 @@
+{
+  "locked_at": "2026-11-26T22:50:09+00:00",
+  "decision": {
+    "date": "2026-11-26",
+    "by": "Prof. Jiang, senior author (e-mail of 26 Nov 2026)",
+    "terms": "Lock the settled labels without the third review of the 64 settled units; keep both raters' original labels; describe the midstream clarification and the 32 re-saved labels in the Methods; report human agreement before and after it separately.",
+    "third_review": "not done: waived by the decision above"
+  },
+  "lock": "data/labels_v2/gold/gold_locked.parquet",
+  "lock_sha256": "07546099ca974c32eec7f67114adced47fae6ee81d869e40204748eeacfb9fa0",
+  "table_sha256": "77ea3e6d24be730c3e4babfb39bc7489957a4b021ef4542e6acd1647217b6cb4",
+  "counts": {
+    "units": 254,
+    "by_sample": {
+      "enriched": 154,
+      "random": 100
+    },
+    "decided": {
+      "agreed": 190,
+      "settled": 64
+    },
+    "gold_unresolved": 0,
+    "raters_agreed": 222,
+    "b_resaved_after_talk": 32
+  },
+  "inputs_sha256": {
+    "data/labels_v2/gold/rater_A_page.csv": "b3319b8643b32c111acb16915f8d88dc0c177e303226d1630281a48fb0a15ade",
+    "data/labels_v2/gold/rater_B_page.csv": "742b6755f2d8b46fe66fa135707d6652a20a76f63ddd2e7146d5af318284e600",
+    "data/labels_v2/gold/settlement_page.csv": "4e4c186611a6ef7d83fc8ca17a8a0506b46c1ee8cc2a0a95b8872def8746d2db",
+    "data/labels_v2/gold/rater_keys.parquet": "c644dcaa9dc36cd5bed5ab4d1d5b0c533e11167386b9ed67d19ec6b6cea09dac",
+    "data/labels_v2/gold/gold_draw.parquet": "c6463c85f92109ca311331c2af05770076c78c3c1daa52d1bfb9a745a8221099",
+    "outputs_v2/l7_gold/record_v1/data/gold_set.csv": "3adde2ea9ec745e05b007f731968dba3effde05cf25ab7217ac111607651a62f"
+  },
+  "record_v1_manifest_sha256": "a5501a34eb14334257a0547e4cc1389d61f8f72e3aee231916f23f46a584f37a",
+  "model_labels_read": false,
+  "script": "scripts/revision/l7_lock_gold.py",
+  "script_sha256": "de402180b008b582adb095644d59616b76cea0c91671ad23055b61709849e04e",
+  "commit": "84deac4b5e8c2136a3d496354b81b8b7bf4a6c8c"
+}

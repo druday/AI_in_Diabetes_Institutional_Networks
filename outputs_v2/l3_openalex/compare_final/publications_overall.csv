@@ -1,0 +1,3 @@
+group,set,publications,with_ror_either_side,shared,ours_only,theirs_only,micro_jaccard,mean_jaccard,median_jaccard,identical_sets,identical_share,shared_top,ours_only_top,theirs_only_top,micro_jaccard_top,mean_jaccard_top,median_jaccard_top,mean_ours_ror,mean_theirs_ror,ours_local,ours_local_rolled_up,theirs_without_ror
+all,both_with_ror,16081,16081,41511,1377,17487,0.6876,0.7653,0.8,7417,0.4612,40948,903,13151,0.7445,0.8115,1.0,2.667,3.669,6992,0,0
+all,all_compared,16526,16526,41511,1377,18321,0.6782,0.7447,0.8,7417,0.4488,40948,903,13936,0.734,0.7897,1.0,2.595,3.62,7547,0,0

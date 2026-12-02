@@ -1,0 +1,11 @@
+{
+  "drawn_at": "2026-11-25T22:43:56+00:00",
+  "seed": 20261126,
+  "units_in_frame": 61610,
+  "units_table_sha256": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+  "random": 100,
+  "enriched": 154,
+  "total": 254,
+  "additions_in_frame": true,
+  "codebook_prompt_sha256": "33d802b0abc8577888ca49b60d0c4eb96a0c98a27e5c782428501745e72ecfc3"
+}

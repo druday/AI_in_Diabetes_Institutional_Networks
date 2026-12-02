@@ -1,0 +1,1211 @@
+{
+  "scored_at": "2026-11-28T18:10:29+00:00",
+  "institution": {
+    "route_units": {
+      "first_round": 45254,
+      "offline_ror": 7142,
+      "local": 8175
+    },
+    "routes_outside_the_draw": {
+      "not_identifiable": 839,
+      "direct_id": 200
+    },
+    "opus": {
+      "by_stratum": {
+        "first_round": {
+          "correct": {
+            "k": 80,
+            "n": 100,
+            "share": 0.8,
+            "ci95": [
+              0.7111708344068411,
+              0.8666330666689676
+            ]
+          },
+          "correct_excluding_unsure": {
+            "k": 80,
+            "n": 100,
+            "share": 0.8,
+            "ci95": [
+              0.7111708344068411,
+              0.8666330666689676
+            ]
+          },
+          "counts": {
+            "correct": 80,
+            "wrong_institution": 4,
+            "wrong_level": 16
+          }
+        },
+        "offline_ror": {
+          "correct": {
+            "k": 99,
+            "n": 100,
+            "share": 0.99,
+            "ci95": [
+              0.9455138038212946,
+              0.9982325679358593
+            ]
+          },
+          "correct_excluding_unsure": {
+            "k": 99,
+            "n": 99,
+            "share": 1.0,
+            "ci95": [
+              0.9626467879321726,
+              1.0
+            ]
+          },
+          "counts": {
+            "correct": 99,
+            "unsure": 1
+          }
+        },
+        "local": {
+          "correct": {
+            "k": 97,
+            "n": 100,
+            "share": 0.97,
+            "ci95": [
+              0.9154806357094724,
+              0.9897454759759611
+            ]
+          },
+          "correct_excluding_unsure": {
+            "k": 97,
+            "n": 99,
+            "share": 0.9797979797979798,
+            "ci95": [
+              0.9293096883284993,
+              0.9944422798892423
+            ]
+          },
+          "counts": {
+            "correct": 97,
+            "unsure": 1,
+            "wrong_level": 2
+          }
+        }
+      },
+      "overall_weighted": {
+        "share": 0.8453472784005547,
+        "ci95": [
+          0.7777442275202754,
+          0.8951595204494528
+        ],
+        "n_effective": 145.2959257005171,
+        "n": 300,
+        "weights": {
+          "first_round": 0.7471232107774347,
+          "offline_ror": 0.11791121163593139,
+          "local": 0.13496557758663386
+        }
+      },
+      "overall_unweighted": {
+        "correct": {
+          "k": 276,
+          "n": 300,
+          "share": 0.92,
+          "ci95": [
+            0.8837267595665261,
+            0.9456531446048553
+          ]
+        },
+        "correct_excluding_unsure": {
+          "k": 276,
+          "n": 298,
+          "share": 0.9261744966442953,
+          "ci95": [
+            0.8907571398935462,
+            0.9507442263945293
+          ]
+        },
+        "counts": {
+          "correct": 276,
+          "unsure": 2,
+          "wrong_institution": 4,
+          "wrong_level": 18
+        }
+      },
+      "false_merges": {
+        "local_keys": {
+          "k": 1,
+          "n": 52,
+          "share": 0.019230769230769232,
+          "ci95": [
+            0.0034028080709451597,
+            0.10120511127892247
+          ],
+          "unsure": 1,
+          "per_item": {
+            "k": 1,
+            "n": 100,
+            "share": 0.01,
+            "ci95": [
+              0.0017674320641406505,
+              0.054486196178705315
+            ]
+          },
+          "unsure_as_merge": {
+            "k": 2,
+            "n": 52,
+            "share": 0.038461538461538464,
+            "ci95": [
+              0.010611711001315298,
+              0.12981189157455764
+            ]
+          }
+        },
+        "by_route": {
+          "first_round": {
+            "k": 35,
+            "n": 92,
+            "share": 0.3804347826086957,
+            "ci95": [
+              0.28791157059835987,
+              0.48254267466559314
+            ],
+            "unsure": 0,
+            "per_item": {
+              "k": 35,
+              "n": 100,
+              "share": 0.35,
+              "ci95": [
+                0.26364248243097527,
+                0.44745556703112027
+              ]
+            },
+            "unsure_as_merge": {
+              "k": 35,
+              "n": 92,
+              "share": 0.3804347826086957,
+              "ci95": [
+                0.28791157059835987,
+                0.48254267466559314
+              ]
+            }
+          },
+          "offline_ror": {
+            "k": 13,
+            "n": 93,
+            "share": 0.13978494623655913,
+            "ci95": [
+              0.083547228757091,
+              0.22460032688792245
+            ],
+            "unsure": 1,
+            "per_item": {
+              "k": 13,
+              "n": 100,
+              "share": 0.13,
+              "ci95": [
+                0.07757167427240512,
+                0.20980351440076428
+              ]
+            },
+            "unsure_as_merge": {
+              "k": 14,
+              "n": 93,
+              "share": 0.15053763440860216,
+              "ci95": [
+                0.0918417702189162,
+                0.23695809719788796
+              ]
+            }
+          },
+          "local": {
+            "k": 1,
+            "n": 52,
+            "share": 0.019230769230769232,
+            "ci95": [
+              0.0034028080709451597,
+              0.10120511127892247
+            ],
+            "unsure": 1,
+            "per_item": {
+              "k": 1,
+              "n": 100,
+              "share": 0.01,
+              "ci95": [
+                0.0017674320641406505,
+                0.054486196178705315
+              ]
+            },
+            "unsure_as_merge": {
+              "k": 2,
+              "n": 52,
+              "share": 0.038461538461538464,
+              "ci95": [
+                0.010611711001315298,
+                0.12981189157455764
+              ]
+            }
+          }
+        }
+      },
+      "false_splits": {
+        "by_route": {
+          "first_round": {
+            "k": 3,
+            "n": 89,
+            "share": 0.033707865168539325,
+            "ci95": [
+              0.011529221151789802,
+              0.09447362440561424
+            ],
+            "unsure": 3,
+            "unsure_as_duplicate": {
+              "k": 6,
+              "n": 89,
+              "share": 0.06741573033707865,
+              "ci95": [
+                0.03126138505292331,
+                0.13936776082563224
+              ]
+            }
+          },
+          "offline_ror": {
+            "k": 6,
+            "n": 89,
+            "share": 0.06741573033707865,
+            "ci95": [
+              0.03126138505292331,
+              0.13936776082563224
+            ],
+            "unsure": 2,
+            "unsure_as_duplicate": {
+              "k": 8,
+              "n": 89,
+              "share": 0.0898876404494382,
+              "ci95": [
+                0.04625242914595065,
+                0.16746091694670592
+              ]
+            }
+          },
+          "local": {
+            "k": 19,
+            "n": 77,
+            "share": 0.24675324675324675,
+            "ci95": [
+              0.1640407460762901,
+              0.3535335212745531
+            ],
+            "unsure": 5,
+            "unsure_as_duplicate": {
+              "k": 24,
+              "n": 77,
+              "share": 0.3116883116883117,
+              "ci95": [
+                0.21927281991691477,
+                0.42200035324140456
+              ]
+            }
+          }
+        },
+        "by_pair_kind": {
+          "local with ROR": {
+            "k": 22,
+            "n": 164,
+            "share": 0.13414634146341464,
+            "ci95": [
+              0.09028460755848017,
+              0.19475497179719858
+            ],
+            "other_id_holds_no_unit": 0
+          },
+          "local with local": {
+            "k": 7,
+            "n": 61,
+            "share": 0.11475409836065574,
+            "ci95": [
+              0.05671202660732208,
+              0.21844308472401078
+            ],
+            "other_id_holds_no_unit": 0
+          },
+          "ROR with ROR": {
+            "k": 0,
+            "n": 170,
+            "share": 0.0,
+            "ci95": [
+              0.0,
+              0.022097483803655452
+            ],
+            "other_id_holds_no_unit": 0
+          }
+        }
+      }
+    },
+    "with_uday": {
+      "by_stratum": {
+        "first_round": {
+          "correct": {
+            "k": 81,
+            "n": 100,
+            "share": 0.81,
+            "ci95": [
+              0.7222115462093562,
+              0.8748524849023126
+            ]
+          },
+          "correct_excluding_unsure": {
+            "k": 81,
+            "n": 100,
+            "share": 0.81,
+            "ci95": [
+              0.7222115462093562,
+              0.8748524849023126
+            ]
+          },
+          "counts": {
+            "correct": 81,
+            "wrong_institution": 4,
+            "wrong_level": 15
+          }
+        },
+        "offline_ror": {
+          "correct": {
+            "k": 99,
+            "n": 100,
+            "share": 0.99,
+            "ci95": [
+              0.9455138038212946,
+              0.9982325679358593
+            ]
+          },
+          "correct_excluding_unsure": {
+            "k": 99,
+            "n": 99,
+            "share": 1.0,
+            "ci95": [
+              0.9626467879321726,
+              1.0
+            ]
+          },
+          "counts": {
+            "correct": 99,
+            "unsure": 1
+          }
+        },
+        "local": {
+          "correct": {
+            "k": 96,
+            "n": 100,
+            "share": 0.96,
+            "ci95": [
+              0.9016292856411208,
+              0.9843366960084523
+            ]
+          },
+          "correct_excluding_unsure": {
+            "k": 96,
+            "n": 99,
+            "share": 0.9696969696969697,
+            "ci95": [
+              0.9146631979389799,
+              0.9896413604215459
+            ]
+          },
+          "counts": {
+            "correct": 96,
+            "unsure": 1,
+            "wrong_institution": 1,
+            "wrong_level": 2
+          }
+        }
+      },
+      "overall_weighted": {
+        "share": 0.8514688547324627,
+        "ci95": [
+          0.7847567637852422,
+          0.9001355334721131
+        ],
+        "n_effective": 145.7980303393124,
+        "n": 300,
+        "weights": {
+          "first_round": 0.7471232107774347,
+          "offline_ror": 0.11791121163593139,
+          "local": 0.13496557758663386
+        }
+      },
+      "overall_unweighted": {
+        "correct": {
+          "k": 276,
+          "n": 300,
+          "share": 0.92,
+          "ci95": [
+            0.8837267595665261,
+            0.9456531446048553
+          ]
+        },
+        "correct_excluding_unsure": {
+          "k": 276,
+          "n": 298,
+          "share": 0.9261744966442953,
+          "ci95": [
+            0.8907571398935462,
+            0.9507442263945293
+          ]
+        },
+        "counts": {
+          "correct": 276,
+          "unsure": 2,
+          "wrong_institution": 5,
+          "wrong_level": 17
+        }
+      },
+      "false_merges": {
+        "local_keys": {
+          "k": 1,
+          "n": 52,
+          "share": 0.019230769230769232,
+          "ci95": [
+            0.0034028080709451597,
+            0.10120511127892247
+          ],
+          "unsure": 1,
+          "per_item": {
+            "k": 1,
+            "n": 100,
+            "share": 0.01,
+            "ci95": [
+              0.0017674320641406505,
+              0.054486196178705315
+            ]
+          },
+          "unsure_as_merge": {
+            "k": 2,
+            "n": 52,
+            "share": 0.038461538461538464,
+            "ci95": [
+              0.010611711001315298,
+              0.12981189157455764
+            ]
+          }
+        },
+        "by_route": {
+          "first_round": {
+            "k": 35,
+            "n": 92,
+            "share": 0.3804347826086957,
+            "ci95": [
+              0.28791157059835987,
+              0.48254267466559314
+            ],
+            "unsure": 0,
+            "per_item": {
+              "k": 35,
+              "n": 100,
+              "share": 0.35,
+              "ci95": [
+                0.26364248243097527,
+                0.44745556703112027
+              ]
+            },
+            "unsure_as_merge": {
+              "k": 35,
+              "n": 92,
+              "share": 0.3804347826086957,
+              "ci95": [
+                0.28791157059835987,
+                0.48254267466559314
+              ]
+            }
+          },
+          "offline_ror": {
+            "k": 13,
+            "n": 93,
+            "share": 0.13978494623655913,
+            "ci95": [
+              0.083547228757091,
+              0.22460032688792245
+            ],
+            "unsure": 1,
+            "per_item": {
+              "k": 13,
+              "n": 100,
+              "share": 0.13,
+              "ci95": [
+                0.07757167427240512,
+                0.20980351440076428
+              ]
+            },
+            "unsure_as_merge": {
+              "k": 14,
+              "n": 93,
+              "share": 0.15053763440860216,
+              "ci95": [
+                0.0918417702189162,
+                0.23695809719788796
+              ]
+            }
+          },
+          "local": {
+            "k": 1,
+            "n": 52,
+            "share": 0.019230769230769232,
+            "ci95": [
+              0.0034028080709451597,
+              0.10120511127892247
+            ],
+            "unsure": 1,
+            "per_item": {
+              "k": 1,
+              "n": 100,
+              "share": 0.01,
+              "ci95": [
+                0.0017674320641406505,
+                0.054486196178705315
+              ]
+            },
+            "unsure_as_merge": {
+              "k": 2,
+              "n": 52,
+              "share": 0.038461538461538464,
+              "ci95": [
+                0.010611711001315298,
+                0.12981189157455764
+              ]
+            }
+          }
+        }
+      },
+      "false_splits": {
+        "by_route": {
+          "first_round": {
+            "k": 3,
+            "n": 89,
+            "share": 0.033707865168539325,
+            "ci95": [
+              0.011529221151789802,
+              0.09447362440561424
+            ],
+            "unsure": 3,
+            "unsure_as_duplicate": {
+              "k": 6,
+              "n": 89,
+              "share": 0.06741573033707865,
+              "ci95": [
+                0.03126138505292331,
+                0.13936776082563224
+              ]
+            }
+          },
+          "offline_ror": {
+            "k": 6,
+            "n": 89,
+            "share": 0.06741573033707865,
+            "ci95": [
+              0.03126138505292331,
+              0.13936776082563224
+            ],
+            "unsure": 2,
+            "unsure_as_duplicate": {
+              "k": 8,
+              "n": 89,
+              "share": 0.0898876404494382,
+              "ci95": [
+                0.04625242914595065,
+                0.16746091694670592
+              ]
+            }
+          },
+          "local": {
+            "k": 19,
+            "n": 77,
+            "share": 0.24675324675324675,
+            "ci95": [
+              0.1640407460762901,
+              0.3535335212745531
+            ],
+            "unsure": 5,
+            "unsure_as_duplicate": {
+              "k": 24,
+              "n": 77,
+              "share": 0.3116883116883117,
+              "ci95": [
+                0.21927281991691477,
+                0.42200035324140456
+              ]
+            }
+          }
+        },
+        "by_pair_kind": {
+          "local with ROR": {
+            "k": 22,
+            "n": 164,
+            "share": 0.13414634146341464,
+            "ci95": [
+              0.09028460755848017,
+              0.19475497179719858
+            ],
+            "other_id_holds_no_unit": 0
+          },
+          "local with local": {
+            "k": 7,
+            "n": 61,
+            "share": 0.11475409836065574,
+            "ci95": [
+              0.05671202660732208,
+              0.21844308472401078
+            ],
+            "other_id_holds_no_unit": 0
+          },
+          "ROR with ROR": {
+            "k": 0,
+            "n": 170,
+            "share": 0.0,
+            "ci95": [
+              0.0,
+              0.022097483803655452
+            ],
+            "other_id_holds_no_unit": 0
+          }
+        }
+      }
+    },
+    "agreement": {
+      "verdict": {
+        "n": 50,
+        "agree": 48,
+        "agreement": 0.96,
+        "agreement_ci95": [
+          0.8653990931249297,
+          0.9889611156723802
+        ],
+        "kappa": 0.6491228070175439,
+        "ac1": 0.958422839720047,
+        "dominant": {
+          "verdict": "correct",
+          "share": 0.94
+        },
+        "kappa_uninformative": true,
+        "kappa_ci95": [
+          -0.013513513513513894,
+          1.0
+        ],
+        "ac1_ci95": [
+          0.8928341787525899,
+          1.0
+        ],
+        "not_reference": {
+          "reference": "correct",
+          "either": 4,
+          "opus": 3,
+          "uday": 3
+        },
+        "confusion": {
+          "correct": {
+            "correct": 46,
+            "wrong_level": 0,
+            "wrong_institution": 1,
+            "unsure": 0
+          },
+          "wrong_level": {
+            "correct": 1,
+            "wrong_level": 2,
+            "wrong_institution": 0,
+            "unsure": 0
+          },
+          "wrong_institution": {
+            "correct": 0,
+            "wrong_level": 0,
+            "wrong_institution": 0,
+            "unsure": 0
+          },
+          "unsure": {
+            "correct": 0,
+            "wrong_level": 0,
+            "wrong_institution": 0,
+            "unsure": 0
+          }
+        }
+      }
+    },
+    "gate": {
+      "opus": {
+        "target": 0.95,
+        "status": "proposed (plan L3)",
+        "share": 0.8453472784005547,
+        "met": false,
+        "plainly": "84.5% correct (weighted): below the 95% target; the target is missed."
+      },
+      "with_uday": {
+        "target": 0.95,
+        "status": "proposed (plan L3)",
+        "share": 0.8514688547324627,
+        "met": false,
+        "plainly": "85.1% correct (weighted): below the 95% target; the target is missed."
+      }
+    },
+    "gate_target": "with_uday",
+    "limits_of_the_l3_check": {
+      "types_none": {
+        "first_round": 0,
+        "offline_ror": 0,
+        "local": 19
+      },
+      "no_parent": {
+        "first_round": 81,
+        "offline_ror": 77,
+        "local": 100
+      },
+      "no_other_units": {
+        "first_round": 8,
+        "offline_ror": 7,
+        "local": 48
+      },
+      "no_similar_names": {
+        "first_round": 11,
+        "offline_ror": 11,
+        "local": 23
+      },
+      "city_in_text": {
+        "first_round": 81,
+        "offline_ror": 76,
+        "local": 94
+      },
+      "items": {
+        "first_round": 100,
+        "offline_ror": 100,
+        "local": 100
+      }
+    },
+    "agreement_blind": {
+      "n": 50,
+      "agree": 43,
+      "agreement": 0.86,
+      "agreement_ci95": [
+        0.7381380628941446,
+        0.9304916657298371
+      ],
+      "kappa": -0.05421686746987939,
+      "ac1": 0.8535360580276189,
+      "dominant": {
+        "verdict": "correct",
+        "share": 0.93
+      },
+      "kappa_uninformative": true,
+      "kappa_ci95": [
+        -0.10091743119266065,
+        0.0
+      ],
+      "ac1_ci95": [
+        0.7411561691113029,
+        0.9388129716500101
+      ],
+      "not_reference": {
+        "reference": "correct",
+        "either": 7,
+        "opus": 3,
+        "uday": 4
+      },
+      "confusion": {
+        "correct": {
+          "correct": 43,
+          "wrong_level": 2,
+          "wrong_institution": 1,
+          "unsure": 1
+        },
+        "wrong_level": {
+          "correct": 3,
+          "wrong_level": 0,
+          "wrong_institution": 0,
+          "unsure": 0
+        },
+        "wrong_institution": {
+          "correct": 0,
+          "wrong_level": 0,
+          "wrong_institution": 0,
+          "unsure": 0
+        },
+        "unsure": {
+          "correct": 0,
+          "wrong_level": 0,
+          "wrong_institution": 0,
+          "unsure": 0
+        }
+      }
+    },
+    "with_uday_blind": {
+      "share": 0.8628739825989334,
+      "ci95": [
+        0.7981947354913667,
+        0.909181954389667
+      ],
+      "n_effective": 147.91343431705266,
+      "n": 300,
+      "weights": {
+        "first_round": 0.7471232107774347,
+        "offline_ror": 0.11791121163593139,
+        "local": 0.13496557758663386
+      }
+    },
+    "revised_after_review": [
+      "I04",
+      "I13",
+      "I34",
+      "I35",
+      "I50"
+    ]
+  },
+  "country": {
+    "opus": {
+      "correct": {
+        "k": 200,
+        "n": 200,
+        "share": 1.0,
+        "ci95": [
+          0.9811546736227335,
+          1.0
+        ]
+      },
+      "correct_excluding_unsure": {
+        "k": 200,
+        "n": 200,
+        "share": 1.0,
+        "ci95": [
+          0.9811546736227335,
+          1.0
+        ]
+      },
+      "counts": {
+        "correct": 200
+      }
+    },
+    "with_uday": {
+      "correct": {
+        "k": 200,
+        "n": 200,
+        "share": 1.0,
+        "ci95": [
+          0.9811546736227335,
+          1.0
+        ]
+      },
+      "correct_excluding_unsure": {
+        "k": 200,
+        "n": 200,
+        "share": 1.0,
+        "ci95": [
+          0.9811546736227335,
+          1.0
+        ]
+      },
+      "counts": {
+        "correct": 200
+      }
+    },
+    "opus_by_label": {
+      "a country": {
+        "correct": {
+          "k": 200,
+          "n": 200,
+          "share": 1.0,
+          "ci95": [
+            0.9811546736227335,
+            1.0
+          ]
+        },
+        "correct_excluding_unsure": {
+          "k": 200,
+          "n": 200,
+          "share": 1.0,
+          "ci95": [
+            0.9811546736227335,
+            1.0
+          ]
+        },
+        "counts": {
+          "correct": 200
+        }
+      }
+    },
+    "agreement": {
+      "n": 0,
+      "agree": 0,
+      "not_reference": {
+        "reference": "correct",
+        "either": 0,
+        "opus": 0,
+        "uday": 0
+      },
+      "confusion": {
+        "correct": {
+          "correct": 0,
+          "wrong_country": 0,
+          "should_be_none_or_ambiguous": 0,
+          "unsure": 0
+        },
+        "wrong_country": {
+          "correct": 0,
+          "wrong_country": 0,
+          "should_be_none_or_ambiguous": 0,
+          "unsure": 0
+        },
+        "should_be_none_or_ambiguous": {
+          "correct": 0,
+          "wrong_country": 0,
+          "should_be_none_or_ambiguous": 0,
+          "unsure": 0
+        },
+        "unsure": {
+          "correct": 0,
+          "wrong_country": 0,
+          "should_be_none_or_ambiguous": 0,
+          "unsure": 0
+        }
+      }
+    },
+    "gate": "no accuracy target is decided; reported as it is"
+  },
+  "funder": {
+    "opus": {
+      "correct": {
+        "k": 200,
+        "n": 200,
+        "share": 1.0,
+        "ci95": [
+          0.9811546736227335,
+          1.0
+        ]
+      },
+      "correct_excluding_unsure": {
+        "k": 200,
+        "n": 200,
+        "share": 1.0,
+        "ci95": [
+          0.9811546736227335,
+          1.0
+        ]
+      },
+      "counts": {
+        "correct": 200
+      }
+    },
+    "with_uday": {
+      "correct": {
+        "k": 200,
+        "n": 200,
+        "share": 1.0,
+        "ci95": [
+          0.9811546736227335,
+          1.0
+        ]
+      },
+      "correct_excluding_unsure": {
+        "k": 200,
+        "n": 200,
+        "share": 1.0,
+        "ci95": [
+          0.9811546736227335,
+          1.0
+        ]
+      },
+      "counts": {
+        "correct": 200
+      }
+    },
+    "opus_by_label": {
+      "US federal": {
+        "correct": {
+          "k": 104,
+          "n": 104,
+          "share": 1.0,
+          "ci95": [
+            0.9643786456275479,
+            0.9999999999999999
+          ]
+        },
+        "correct_excluding_unsure": {
+          "k": 104,
+          "n": 104,
+          "share": 1.0,
+          "ci95": [
+            0.9643786456275479,
+            0.9999999999999999
+          ]
+        },
+        "counts": {
+          "correct": 104
+        }
+      },
+      "non-US or international": {
+        "correct": {
+          "k": 96,
+          "n": 96,
+          "share": 1.0,
+          "ci95": [
+            0.9615244121423243,
+            1.0
+          ]
+        },
+        "correct_excluding_unsure": {
+          "k": 96,
+          "n": 96,
+          "share": 1.0,
+          "ci95": [
+            0.9615244121423243,
+            1.0
+          ]
+        },
+        "counts": {
+          "correct": 96
+        }
+      }
+    },
+    "agreement": {
+      "n": 0,
+      "agree": 0,
+      "not_reference": {
+        "reference": "correct",
+        "either": 0,
+        "opus": 0,
+        "uday": 0
+      },
+      "confusion": {
+        "correct": {
+          "correct": 0,
+          "wrong_category": 0,
+          "unsure": 0
+        },
+        "wrong_category": {
+          "correct": 0,
+          "wrong_category": 0,
+          "unsure": 0
+        },
+        "unsure": {
+          "correct": 0,
+          "wrong_category": 0,
+          "unsure": 0
+        }
+      }
+    },
+    "gate": "no accuracy target is decided; reported as it is"
+  },
+  "rules": {
+    "status": "specified 28 Nov 2026, before any check reading; the L3 overall rule is decided (local_resolution.validation.overall)",
+    "correct_share": "per set, the items called correct over all items read, with the Wilson 95% interval; unsure counts as not correct; the share among the items not called unsure is given beside it",
+    "institution": "per stratum (first_round, offline_ror, local) with Wilson 95% intervals, and overall weighted by each route's share of units: each route's units over the units of the three routes in data/labels_v2/ror/unit_institution_all.parquet; the direct_id and not identifiable units lie outside the draw and are named apart; the weighted overall's 95% interval is the Wilson interval at the effective sample size of Korn and Graubard, p(1 - p) over the stratified variance, capped at the 300 items (the 300 when that variance is 0)",
+    "false_merges": "local-route items with some_differ over local-route items with other units listed (the local keys with more than one unit), with the Wilson 95% interval; beside it the same count over all 100 local-route items (per local-route unit), and the share with unsure merges counted as merges (the conservative bound); the same for each other route, reported apart",
+    "false_splits": "items with duplicate over items with similar names listed, per route, with the Wilson 95% interval, and the share with unsure counted as duplicate beside it; each named duplicate by the kind of its pair (local with ROR, local with local, ROR with ROR; from the context key and split_items), over the items that list a name of that kind; a duplicate whose other ID holds no unit is reported apart (no split in the data); reported apart from correctness",
+    "human": "Opus against Uday on the 50 of each set: percent agreement with the Wilson 95% interval, Cohen's kappa with its bootstrap 95% interval (2,000 resamples, seed 20261126, as the L6 audit), Gwet's AC1 with its bootstrap interval (the same resamples) beside it, the confusion table of the verdicts and the items either side called other than correct; kappa is named uninformative when one verdict makes up 90% or more of the two raters' verdicts; for institutions also the merge and split verdicts, on the items whose list is shown (none_listed left out, their n given)",
+    "limits": "the report names the limits of the L3 check with their counts by route (limits_of_the_l3_check): items showing \"types: (none)\", items showing no parent, items listing no other unit, items listing no similar name, and items whose text holds the assigned city",
+    "gates": "L3: at least 95% correct (plan L3, proposed), on the point estimate of the weighted overall with Uday's verdicts in place on his 50, unsure counted as not correct (decided by Uday, 28 Nov 2026: \"With your 50\"); Opus alone and the share with unsure left out are reported beside it; a miss is named plainly in the report. L8 and L9: no accuracy target is decided; the results are reported as they are",
+    "written_once": "outputs_v2/checks_v2_1/score/ (results.json, report.md and the tables; item IDs and verdicts, no unit text), read-only; the import is refused once scoring has run",
+    "use": "where Uday and Opus differ, Uday's verdict stands for that item, as in the L6 audit; every estimate is given both ways: Opus alone, and Opus with Uday's verdicts on his 50"
+  },
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 20261126
+  },
+  "failed_gates": [
+    "85.1% correct (weighted): below the 95% target; the target is missed."
+  ],
+  "inputs": {
+    "collect_manifests_sha256": {
+      "institution": "1104407dba83a13da820f6497350890002e9ae4260b3ab9af5118e94a8315035",
+      "country": "65b8e0d26642c0217f38a8962afd102fce8996082e1efd837f3c2934dcad66ca",
+      "funder": "04924182654ce9d5ebd2165ec1eda6c542645cdf5c35907457d9b54796a1e323"
+    },
+    "import_manifest_sha256": "b0dd04aa767dbfd3c34cc45c4e1d4f0145dc40447cb930663ca9e124e6ac651e",
+    "page_record_sha256": "c835cfec5dc477fa94694be7c1dd32fa485fcd2ebbecc116acb2d6a81c008726",
+    "validation_key_sha256": "cf28da429cc7fd05e0ea94cc716f6d14514df7e21276f6eb1e5bea8e6025a2ae",
+    "unit_institution_sha256": "421d451ea6c837376d99f40256997d12d2a5b45a36473b91f122f1cbc9b6380c",
+    "blind_answers_sha256": {
+      "A-I01.json": "06c60574898bb8e9c26ccf3b1dbfb53586a6cf668caaa4f065a3712a279d138b",
+      "A-I02.json": "6646e22118ab03ce28bf4a0ad99bd5241d9824febdfdac0c4b3e742b4225a521",
+      "A-I03.json": "7fb6cf93466e49f51237b95568629baf640ff6f4731130b059592853beae48fa",
+      "A-I04.json": "de89f3f269f3ecbb0a051631ca82f9fb3efa58b0c0f61e66d0c7152d533da10b",
+      "A-I05.json": "ede090bcbdf4284b2e1517abd0179100ec0d96b5a4c52bbed271e565ad4247a3",
+      "A-I06.json": "8a441d4c2ff876dad25c319ad90c9ea649ae6ea37ed00d651f8fd8681ddf7d51",
+      "A-I07.json": "bf8c999b1a60a86ffa2274b32e86e995c32eeb9a430faa69a7506fb607c116c1",
+      "A-I08.json": "148d896ae3cb80ee799fd6fbba034df076e27802e29d730a9caa226504d28103",
+      "A-I09.json": "1010dc6eff4501b0db8e1358d45815c9ae2b6d7a3eabd8bf7ce85f4230b5b2d2",
+      "A-I10.json": "dc371c3d7313d7076532fbb0390c4295d750ac0c6d5d258eb9c42f2ab76dba83",
+      "A-I11.json": "d63a32200420bccdce992e034b9edb2ac4dde53af1005232c8bb2f93852c1f93",
+      "A-I12.json": "7f057e7fd4b2b1332f3adef8ff9e919aeb87a6e4a0d31b809848fbdb79c1d95d",
+      "A-I13.json": "48ba7a83f52b0c435cd70a012b99cced560fe0d705b587d306817f561819ec5a",
+      "A-I14.json": "df12bac1bfc254dd0fc96af0378fa3c0e1a15e8ea8f775f1ae41e3fbdf3936bf",
+      "A-I15.json": "809f5bb51da6098762d8a82a6b0737e90ababa15fb42edc6284c77e28becb5ca",
+      "A-I16.json": "630149e3af60b787b4dddb0c36bf2d15b4184848620ea387e59197d1469cb901",
+      "A-I17.json": "5c18656fff607dc448bb188d09156297045f72c8c724c1f3f1a231fe2706fd71",
+      "A-I18.json": "41fad948ca885647cd330067a40b14aae767a45cee0aff6655c09761d69ba51e",
+      "A-I19.json": "9fc6ba197eef23345c7005bdb33464bed240778694a4045462f15d4c75cadf3e",
+      "A-I20.json": "b3ed14d557f775c9b9154475af850564ba8ffd866c4492a78d7735e97070876c",
+      "A-I21.json": "76d86519ee0a51ded1c188b91b1eda96a4e39cddd031f16e91667bcd77b6e8e4",
+      "A-I22.json": "6b2d2d35cfd6fa9d0b1ab9368f4fcb461b65a946e242ccd4f79425db78fa918f",
+      "A-I23.json": "cc1a6f0bbde101fc8399cd89973b67c803d78a365ae66dea12f0d44a852f9605",
+      "A-I24.json": "6f5d767ea3edf23acc9c181983015de87cb371be9da28c243be277dc8f6e2625",
+      "A-I25.json": "bc7abd83383cb71c4e8e0e034fd6320e64acd4e113ac05d39461ab72299b1e44",
+      "A-I26.json": "c546466c349b92105706799b0d2ff8c083df75dd4558ba7a6ee0adc012d7d8df",
+      "A-I27.json": "bf70061844ab613849c62b21d61a09c817ff849ab3b9b0a8a58f5e14de964f91",
+      "A-I28.json": "f55ebd1b0a1df007ef1f3bcc4400a252f03dcc2ee092ad47228407cd6bbd45b4",
+      "A-I29.json": "fef5578b2a999c30c26e682e0f6f204dace3efddf446512043e74ad05cf4a530",
+      "A-I30.json": "74e0ea60ad01e986083c1375d4c4a785b2a06404f0b1f38820077da12a92e92f",
+      "A-I31.json": "cee7ec98811d68c7758ed0482ccd72c691f04d7f1950be3bde65aa59fe99c863",
+      "A-I32.json": "07b743285069fa0c29987e0f74f0ce134a537e179fa2d86491a39eb4d9586175",
+      "A-I33.json": "3c96db0eb967bb87a7937c331e91e773bb0c1353882ffcccd8bdef5c13666740",
+      "A-I34.json": "01a93d3dba24617f95bf18a7619862954a657bc07e48a1c48908d05a95d5ee2c",
+      "A-I35.json": "f2bce5458d3d5c92f3af36f331f406d9c0e90bba5765f19ba4b906a6841adb5d",
+      "A-I36.json": "0779aefa1bf75c637d063dd9fdefc33c5da0c345da0cf8e053e3143f26ed53f4",
+      "A-I37.json": "038ec605157bcdfa9b5e5e9ed7869b5235515a3d6de316a59dfcd3fb89238683",
+      "A-I38.json": "2cf321ade850bc352a89f0d7059efc87e657b9526dc2eac5e65a9081004f13c9",
+      "A-I39.json": "00707cc512a490a6be887ccbff010ad46a5d6f1470f63c49cabe00773e3b30a8",
+      "A-I40.json": "212c5f5d8cd87284fbbbf51a6de9213bad6cc253deeb87e966c016178dfec4ed",
+      "A-I41.json": "9efded0548fe8806b38c90a8e3adb03c4318d1af58c9b597548a812dbebeac95",
+      "A-I42.json": "8e01824b1678190d5954fd9028d34db272338a30e32b4bebd3079ce8b6be3d9b",
+      "A-I43.json": "0b5283d4e69cd45b7a499bda06091c6bbf012e9c49768a9ac3479575ddb32978",
+      "A-I44.json": "35ae6bd3e09462f0f79abab11e2ddc1d7d9252206dd1012479ab2e1633ecb187",
+      "A-I45.json": "4359242773f2fd7c0a280c5768e93da6d21c6f05f8fb5721ec33c377c8a887cd",
+      "A-I46.json": "99b3fd9b94edac5a6031e90f7195e4734ad9a878cc1ff03b2ec8496ef7ac1899",
+      "A-I47.json": "9bc6f8e185cc6ae715f26e3edd7dfa942b031e5089c317e631a3c5919d98833d",
+      "A-I48.json": "ba25209136652aaa52c37b795cad2d248c03b40c11f8da62ddf91bb3a1e6ccf2",
+      "A-I49.json": "4fb1bf136b88462fdb7121aafc4466801a087a01a425e94b01396f64ab028491",
+      "A-I50.json": "c8ee2cfacb2b7c45617df713393f5db05b672c49f42131ec96c6765814f61b6c"
+    }
+  },
+  "manifest": {
+    "step": "score",
+    "written_at": "2026-11-28T18:10:29+00:00",
+    "scratch": false,
+    "commit": "c553cff7cdd7c61525db3f42ec083d9bcc31fb21",
+    "config": "config/checks_v2_1.yaml",
+    "config_sha256": "d9bd1b1c0063ae9d5a6135a7c426c778e35bc16bce7432a5d0d5da5962814518",
+    "config_text": "# Plan steps L3, L8 and L9 end with checks. Opus 5.5 reads every check item; Uday checks a\n# random 50 of each set on one phone page. This file holds the settings of that step: the\n# country draw, what the reader sees and how it answers, Uday's page, the import of his answers\n# and the scoring.\n#\n# Items marked \"decided\" quote or cite Uday's decision. Items marked \"specified 28 Nov 2026,\n# before any check reading\" fill in details the decision leaves open. They were written before\n# any check reading ran and before any verdict existed: the build's scratch dry runs read the\n# real items with a fake reader and fake page answers, and no model and no person gave a\n# verdict. The review of the build (28 Nov 2026, before any check reading) amended the masking,\n# the institution level rules, the similar names, the country rules and the scoring; those\n# amendments are specified too. The code\n# (src/ai_diabetology/checks_v2_1.py, PHRASES) refuses this file unless each block holds the\n# phrases the code implements; a test holds the same table as a literal, so neither side can\n# change alone. The L3 verdicts, strata and overall rule are decided in\n# config/institutions_l3b_v2_1.yaml local_resolution.validation; this file refers to them and\n# does not restate them.\n\nstatus: decided\nwritten_on: 2026-11-28\n\ndecision:\n  status: decided\n  by: Uday (first author), 27 Nov 2026, 11:25 CST\n  record: >-\n    docs/revision/TASKS.md, log entry of 27 Nov 2026 (11:25 CST), item (5); config/\n    institutions_l3b_v2_1.yaml, block checks, and for L3 local_resolution.validation\n  words: >-\n    \"Hand checks: Opus reads the 300 institution assignments, 200 country labels and 200 funder\n    labels; Uday checks a random 50 of each (deviation from the plan's hand checks; with 50,\n    the interval around the 95% L3 target is wide).\" In Uday's own words (decided_by of\n    config/institutions_l3b_v2_1.yaml): \"Please plan, random 50 human checks of AI outputs,\n    only Opus, best performance by AI\".\n  deviation: >-\n    plan L3, L8 and L9 ask for hand checks of 300 institution assignments, 200 country labels\n    and 200 funder labels; Opus reads them all and Uday checks a random 50 of each set\n    (recorded as a deviation)\n  lean_path: >-\n    decided by Uday, 28 Nov 2026 (about 09:05 CST, \"Yes, please take a lean path\"), before any\n    check reading: Uday checks the 50 institution items only; his 50 country and 50 funder items\n    are dropped, and Opus still reads all 200 of each (a further deviation from the decision of\n    27 Nov 2026); the flagged country units are not read (the random 200 hold none of the 301\n    units with no country, an ambiguous label, a registry conflict or several sites, so the\n    country check says nothing about them)\n\ndraws:\n  status: decided (config/institutions_l3b_v2_1.yaml, block checks)\n  institution: >-\n    local_resolution.validation: 300 items, 100 per route, seed 20261227, the 200 scratch-test\n    units left out; the human 50 drawn from them, 17, 17 and 16, seed 20261228; drawn once by\n    l3c_local.py validate-draw (outputs_v2/l3_local/validation_manifest.json)\n  country: checks.countries, n 200, seed 20261229, human_n 50, human_seed 20261230; drawn once\n    by this step (country_draw)\n  funder: >-\n    checks.funders, n 200, seed 20261231, human_n 50, human_seed 20261232; drawn once by\n    l9_funders.py (outputs_v2/l9_funders/check_items.jsonl and manifest.json)\n\ncountry_draw:\n  status: specified 28 Nov 2026, before any check reading\n  population: >-\n    simple random over all 61,610 units of data/labels_v2/countries_v2_1/unit_country_final.parquet,\n    every status included (resolved, ambiguous, none), as the label is per unit; no stratum and\n    no exclusion; the table is checked against outputs_v2/l8_countries/final/manifest.json\n  method: >-\n    the unit IDs sorted; numpy default_rng(20261229).choice of 200 of them without replacement,\n    the drawn units in unit ID order, then shuffled with the same generator for the item order\n    (items c001 to c200), as the L3 validation draw does; the human 50: default_rng(20261230)\n    .choice of 50 of the 200 sorted by unit ID, then shuffled (human items h01 to h50)\n  written_once: >-\n    data/labels_v2/checks_v2_1/countries/ (items_200.json, items_human_50.json, key.csv) and\n    outputs_v2/checks_v2_1/country_draw_manifest.json, read-only; the key (item, unit ID, human\n    item, status, country code) is for scoring only and is never shown to a reader\n\nreader:\n  status: >-\n    specified 28 Nov 2026, before any check reading; the model is decided\n    (checks.reader_model)\n  model: claude-opus-5-5\n  interface: claude_code_cli\n  billing: subscription\n  effort: high\n  tools: none\n  call: >-\n    the call of the L3 readings (local_institutions.reading_command): one headless claude -p\n    call per batch in a fresh session, --model claude-opus-5-5, --effort high, --tools \"\",\n    --json-schema, --max-budget-usd and the other flags of config/protocol_v2_1.yaml\n    labeling.cli; the sign-in and billing checks of l3c_local.py run before the calls, and a\n    sign-in that would bill an API key or a cloud provider is refused\n  batch_size: 25\n  concurrency: 4\n  seeds: {institution: 20261246, country: 20261247, funder: 20261248}\n  batches: >-\n    each set's items in its own seeded order (the labeling's make_batches order with the seed\n    above), dealt into ceil(n / 25) batches so that no two items of a batch share their first\n    30 characters (local_institutions.distinct_batches); items are numbered 1, 2, ... within a\n    batch, and the saved records carry the item\n  alignment: >-\n    each answer copies its item id and the first 40 characters of its item's text\n    (text_start): the unit text for institutions and countries, the first grant for funders;\n    a copy passes as in the L3 readings (local_institutions.start_matches: the start of the\n    item's text in the alignment form, at least 30 characters, the whole text when shorter); a\n    batch whose answers do not cover exactly its items, or in which any copy fails, fails the\n    output check\n  retries: >-\n    the labeling's rules (config/protocol_v2_1.yaml labeling.retry and infra_retry): a batch\n    that fails the output check is run again once; the run pauses when more than 1% of a set's\n    batches fail twice (with 8 to 12 batches a set, one batch failing twice pauses the set), on\n    a usage limit, or when the infra waits of 60, 120, 300, 600 and 900 seconds run out; run\n    again to resume; --retry-failed gives a failed batch two new attempts\n  model_check: >-\n    a call is accepted only when claude-opus-5-5 is among the models its usage records and it\n    made no web search or web fetch request, as in the L3 readings\n  archive: >-\n    every attempt's input, raw output and error stream under data/labels_v2/checks_v2_1/reader/\n    <set>/attempts/, the command once in call_spec.json, each call's models, time and usage in\n    log.jsonl; one run per set at a time (run.lock); resumable (done batches are kept)\n  masking: >-\n    every unit text sent to the model is masked as the L3 readings masked it\n    (local_institutions.mask_text: e-mail addresses, links, phone numbers, personal names and\n    initials), then for what that leaves (checks_v2_1.mask): an international phone number\n    with no \"Tel\" before it (\"+(852) 3442 8868\"), a name after \"Corresponding author:\",\n    \"Correspondence to:\" or \"Contact:\" unless it holds an organization term, and an initial\n    left before [name] (21 of the 61,610 units); the texts of items_300.json too (re-masking\n    changes 1 of the 300: a corresponding author's name); grant lines pass the same masking; a\n    message that still holds an e-mail address, such a phone number, such a name or such an\n    initial is never sent. A known limit, recorded before any reading: a phone number written\n    after the country name without a plus sign (\"..., China, 86 18227387870\"; about 64 units)\n    is not masked; the L3 readings sent the same public affiliation texts\n  written_once: >-\n    prepare writes each set's reader items and batches once; collect writes each set's\n    verdicts once (data/labels_v2/checks_v2_1/verdicts/<set>.parquet) after it has re-derived\n    every label file from its archived raw output, each with a manifest in outputs_v2/\n    checks_v2_1/\n\ninstitution:\n  status: >-\n    decided where local_resolution.validation decides (the 300 items, their fields, the\n    verdicts, the strata, the overall rule); the rest specified 28 Nov 2026, before any check\n    reading\n  items: >-\n    data/labels_v2/ror/local_v2_1/validation/items_300.json, checked against outputs_v2/\n    l3_local/validation_manifest.json: the unit text and the assigned institution's name,\n    country, city, types and parent names; never the route or the method\n  verdicts: local_resolution.validation.verdicts (correct, wrong_level, wrong_institution,\n    unsure), each with a short reason\n  verdict_meaning: >-\n    correct: the assigned institution is the organization the unit text names, at a level the\n    level rules allow, the right campus or branch included; wrong_level: the right organization\n    at a wrong level (a department, center, school or faculty where the rules give its host;\n    the university where the text names its hospital; a system, network or main record where\n    the text names a campus, branch or member of it); wrong_institution: another organization\n    (another university, hospital, campus or branch, a namesake elsewhere); unsure: the text\n    and what the reader knows for certain do not settle it. The level rules are the L3\n    readings' (prompt rules 1 to 6) and prompt rule 7, which joins them to the decided rules\n    r1 (the matched record is the institution) and r3 (a campus, school or system member with\n    its own ROR record that has a parent is its own institution) of config/\n    institutions_v2_1.yaml: a school, faculty, college, campus, center, institute or system\n    member that has its own registry record with a parent is its own institution; for a\n    school, faculty or college, its university is also correct (rule 4); for a center or\n    institute inside a university or hospital, its host is also correct (rule 3); for a\n    campus, a branch or a system member, its system or main record is not (rule 5): that is\n    wrong_level. Centers and institutes with their own record are read as members under r1 and\n    r3 (decided by Uday, 28 Nov 2026: \"Correct\"; the host is also correct). The prompt holds these rules word for word\n    (checks_v2_1.RULE_PHRASES)\n  false_merges: >-\n    every item shows up to 5 other units under the same institution ID (its ROR ID or local\n    ID), drawn at random with seed 20261245 from those units sorted by unit ID, masked as\n    above; the reader says whether every listed unit names the assigned institution\n    (merge_verdict: all_same, some_differ, none_listed, unsure; the numbers of the differing\n    units in merge_items). A false merge is a local key that covers different institutions\n    (local_resolution.validation.overall): local-route items with some_differ\n  false_splits: >-\n    every item shows up to 5 similar names in the assigned institution's country, among the\n    IDs that hold at least one unit in data/labels_v2/ror/unit_institution_all.parquet (so a\n    duplicate is one institution under two IDs in the data; decided with the lean path, 28 Nov 2026, the built option): active ROR records of the archived v2.16 dump and local IDs of data/labels_v2/\n    ror/local_registry_v2_1.parquet, its own ID left out, ranked by the best token-set Jaccard\n    of the normalized names (local_institutions.normalize) over every name of the assigned\n    record (its ror_display, label and alias names; the name shown for a local ID) and every\n    name of the listed record, each pair sharing at least one word that is not an organization\n    term, a generic word or a function word; shown by name and city only. The reader says\n    whether a listed name is the same institution (split_verdict: no_duplicate, duplicate,\n    none_listed, unsure; the letters in split_items). A false split is one institution under\n    two IDs: items with duplicate, by route, and each named duplicate by the kind of its pair\n    (local with ROR, local with local, ROR with ROR) from the context key, which records each\n    listed ID's kind and units\n  blind: >-\n    the two lists are shown for every item alike; they never say whether an ID is a ROR ID or\n    a local ID, and no ID, route, method, flag or lookup status is shown; the context key\n    (data/labels_v2/checks_v2_1/reader/institution/context_key.csv) records which units and IDs\n    were listed and is never shown. A known limit, recorded before any reading: the decided\n    fields and the lists partly reveal the kind of ID. A local ID has no registry parents and\n    its types are read from its name, so \"types: (none)\" appears on local-route items only;\n    most local IDs hold one unit, so an empty list of other units is more common on\n    local-route items; and the assigned city is more often in a local-route item's text. The\n    score report counts these by route (limits_of_the_l3_check)\n\ncountry:\n  status: specified 28 Nov 2026, before any check reading\n  items: >-\n    the 200 of country_draw: the unit text masked as reader.masking gives it and the assigned\n    label: the country's name and ISO code; \"no country\" when the status is none; \"ambiguous\"\n    with the countries the text leaves open when the status is ambiguous. Never the source,\n    the rule, the evidence, the registry country, the conflict flag or the multi-site flag\n  verdicts: [correct, wrong_country, should_be_none_or_ambiguous, unsure]\n  verdict_meaning: >-\n    correct: the label is the country of the reported site, as the rules give it; for an item\n    labeled no country or ambiguous, the text settles no single country (no country and\n    ambiguous count as one label, no single country); wrong_country: the right label is another\n    country, its ISO code in reader_label (for a no-country or ambiguous item, the text does\n    settle one country); should_be_none_or_ambiguous: the item names a country but the text\n    settles none (reader_label none or ambiguous); unsure. On a no-country or ambiguous item,\n    should_be_none_or_ambiguous counts as correct\n  rules: >-\n    the L8 rule as decided (l8_countries.py SETTINGS final_rule and usual_readings): the\n    country of the reported site, the last place the text names; the country of the\n    institution named where the text names no place; a territory named before its sovereign\n    (\"Hong Kong, China\") takes the territory's code (geography_v2.TERRITORY_OF); a name with\n    several readings takes the one the text settles, or an institution named settles, else its\n    usual reading where one is decided, else ambiguous. The prompt lists every decided usual\n    reading (geography_v2.AMBIGUOUS_NAMES, 31 names), checked by the code\n\nfunder:\n  status: specified 28 Nov 2026, before any check reading\n  items: >-\n    the 200 of outputs_v2/l9_funders/check_items.jsonl (checked against its manifest): the\n    grants PubMed records for the publication, one per line as the rule reads them (wrapped\n    lines joined, exact copies once), and the assigned category. Never the matched agencies,\n    the rejected matches, the rule's decision, the award count or the category detail\n  verdicts: [correct, wrong_category, unsure]\n  categories: [US federal, non-US or international, no grant recorded in PubMed]\n  verdict_meaning: >-\n    correct: the category is the one the funder rule gives for these grants; wrong_category:\n    another category is right, named in reader_category; unsure. The rule: US federal when any\n    grant is from a US federal agency; non-US or international when the publication has grants\n    and none is US federal, US non-federal funders included (Uday, 27 Nov 2026, 13:19 CST:\n    \"Accept all\"); no grant recorded in PubMed when it has none\n\nhuman:\n  status: specified 28 Nov 2026, before any check reading; the 50 institution items are decided\n    (decision.lean_path)\n  page: >-\n    one page with the 50 institution items in the order of items_human_50.json (h01 to h50),\n    page items I01 to I50; the country and funder human orders (the country draw's, and\n    l9_funders.draw of the 200 PMIDs with human_seed 20261232) are kept in the prepare outputs\n    and not shown (decision.lean_path)\n  shows: >-\n    for each item what the reader sees, the same verdict choices as the reader for its section,\n    for Some differ and Duplicate the numbers or letters of the units or names (as the reader's\n    merge_items and split_items), and a short optional note; the same rules as the reader's\n    prompt for its section; never Opus's verdicts, routes, methods, flags or lookup status\n  store: >-\n    the page's own store: checks/rater_A holds the items, answers/A-<item> Uday's verdicts; the\n    page is built once (outputs_v2/checks_v2_1/page/), published as a new artifact with its own\n    store, and the items file written to checks/rater_A by the main session\n  time: about 1 hour in all (75 seconds an institution item)\n  import: >-\n    from the files ArtifactData saves with out_dir; it stops unless the stored items hash to\n    the page's items file and the draws, every answer is saved after the page was built, and\n    every item has a verdict (and, for an institution item with a list, a merge and a split\n    verdict, and for Some differ or Duplicate the units or names it picks, each one listed);\n    written once\n  use: >-\n    where Uday and Opus differ, Uday's verdict stands for that item, as in the L6 audit; every\n    estimate is given both ways: Opus alone, and Opus with Uday's verdicts on his 50\n\nscoring:\n  status: >-\n    specified 28 Nov 2026, before any check reading; the L3 overall rule is decided\n    (local_resolution.validation.overall)\n  correct_share: >-\n    per set, the items called correct over all items read, with the Wilson 95% interval;\n    unsure counts as not correct; the share among the items not called unsure is given beside it\n  institution: >-\n    per stratum (first_round, offline_ror, local) with Wilson 95% intervals, and overall\n    weighted by each route's share of units: each route's units over the units of the three\n    routes in data/labels_v2/ror/unit_institution_all.parquet; the direct_id and not\n    identifiable units lie outside the draw and are named apart; the weighted overall's 95%\n    interval is the Wilson interval at the effective sample size of Korn and Graubard,\n    p(1 - p) over the stratified variance, capped at the 300 items (the 300 when that variance\n    is 0)\n  false_merges: >-\n    local-route items with some_differ over local-route items with other units listed (the\n    local keys with more than one unit), with the Wilson 95% interval; beside it the same\n    count over all 100 local-route items (per local-route unit), and the share with unsure\n    merges counted as merges (the conservative bound); the same for each other route, reported\n    apart\n  false_splits: >-\n    items with duplicate over items with similar names listed, per route, with the Wilson 95%\n    interval, and the share with unsure counted as duplicate beside it; each named duplicate by\n    the kind of its pair (local with ROR, local with local, ROR with ROR; from the context key\n    and split_items), over the items that list a name of that kind; a duplicate whose other ID\n    holds no unit is reported apart (no split in the data); reported apart from correctness\n  human: >-\n    Opus against Uday on the 50 of each set: percent agreement with the Wilson 95% interval,\n    Cohen's kappa with its bootstrap 95% interval (2,000 resamples, seed 20261126, as the L6\n    audit), Gwet's AC1 with its bootstrap interval (the same resamples) beside it, the\n    confusion table of the verdicts and the items either side called other than correct;\n    kappa is named uninformative when one verdict makes up 90% or more of the two raters'\n    verdicts; for institutions also the merge and split verdicts, on the items whose list is\n    shown (none_listed left out, their n given)\n  limits: >-\n    the report names the limits of the L3 check with their counts by route\n    (limits_of_the_l3_check): items showing \"types: (none)\", items showing no parent, items\n    listing no other unit, items listing no similar name, and items whose text holds the\n    assigned city\n  gates: >-\n    L3: at least 95% correct (plan L3, proposed), on the point estimate of the weighted overall\n    with Uday's verdicts in place on his 50, unsure counted as not correct (decided by Uday, 28\n    Nov 2026: \"With your 50\"); Opus alone and the share with unsure left out are reported beside\n    it; a miss is named plainly in the report. L8 and L9: no\n    accuracy target is decided; the results are reported as they are\n  written_once: >-\n    outputs_v2/checks_v2_1/score/ (results.json, report.md and the tables; item IDs and\n    verdicts, no unit text), read-only; the import is refused once scoring has run\n",
+    "l3b_config_sha256": "035dde88cf14a2cb048ac1ce30b54321bde12c0a1c98fb0e73fc24eff700fabe",
+    "pins": {
+      "score": {
+        "settings_sha256": "641049620a316513b6ea73731b907e8c17dc3acf5dcca1cc61a2c24dcb8dca19",
+        "code_sha256": "ab76bf691ba4837dd172083219feaa52bcd0b7b0dcdd9d1b22bc166372350759",
+        "files_sha256": {}
+      },
+      "page": {
+        "settings_sha256": "6dc6150e6a76cb77d59e21b39672c82ad5fca2a72b46eb7efde306db8f61b0fb",
+        "code_sha256": "bf58b6a84aaaeed8bb21a3d43803cb471f9fa1bd7ed402850ba4090e248ff360",
+        "files_sha256": {
+          "scripts/revision/checks_page.py": "1178fa7f1080d369f473b796e8e422ee3ab287f183c74a3d765ba738448f3637",
+          "scripts/revision/checks_page/script.js": "5efb8888951dc4bd4a293d254b98213a786d9fb80d7ec121ff1e1fb6f4f69efe",
+          "scripts/revision/checks_page/template.html": "5dd4e25d61dddbd20369e5e422fbc7e4fd8df025b79e22eb57668b9c9c32369f"
+        }
+      }
+    },
+    "record": {
+      "script_sha256": "5aebb28d29115af3f4393a70171efceb022e7e3dcdc2af406b20f49f8882d0b1",
+      "module_sha256": "ab10f40f56466b8fa1ebc2878d427e7f92f65e39042acb20741e118016b041ce",
+      "prompts_sha256": {
+        "config/prompts/checks_institution_system.md": "be46ef17306f87d273785443ca7cc78c9a1488b846901c95ffe0fff59870d291",
+        "config/prompts/checks_country_system.md": "d862b9f616e260ac461bbdec3c6d7715c7d29ab61c5e75dabdd24b4662d0698d",
+        "config/prompts/checks_funder_system.md": "adbf720930f076987473ed16089c01f10739a36be9e8c24dd591913260891f5f"
+      }
+    },
+    "versions": {
+      "python": "3.12.3",
+      "numpy": "2.3.5",
+      "pandas": "2.2.3",
+      "pyarrow": "21.0.0",
+      "pyyaml": "6.0.2"
+    }
+  }
+}

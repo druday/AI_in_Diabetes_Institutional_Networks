@@ -1,0 +1,321 @@
+{
+  "scored_at": "2026-11-26T22:52:19+00:00",
+  "random": {
+    "n": 100,
+    "agree": 72,
+    "agreement": 0.72,
+    "agreement_ci95": [
+      0.6251197129007884,
+      0.7986031478881379
+    ],
+    "kappa": 0.6976241900647948,
+    "kappa_ci95": [
+      0.6034297963558413,
+      0.790518191841235
+    ]
+  },
+  "enriched": {
+    "n": 154,
+    "agree": 122,
+    "agreement": 0.7922077922077922,
+    "agreement_ci95": [
+      0.7214025989940445,
+      0.848789799583815
+    ],
+    "kappa": 0.7815215463734705,
+    "kappa_ci95": [
+      0.7122775800711744,
+      0.8487162313016298
+    ]
+  },
+  "all": {
+    "n": 254,
+    "agree": 194,
+    "agreement": 0.7637795275590551,
+    "agreement_ci95": [
+      0.7078549604673813,
+      0.8118442400137372
+    ],
+    "kappa": 0.7527499269930886,
+    "kappa_ci95": [
+      0.6947958106681822,
+      0.8095082822485978
+    ]
+  },
+  "pass1_random": {
+    "n": 100,
+    "agree": 73,
+    "agreement": 0.73,
+    "agreement_ci95": [
+      0.6356788323205499,
+      0.8073041585042365
+    ],
+    "kappa": 0.7084862880587346,
+    "kappa_ci95": [
+      0.6113570117672461,
+      0.7934108948570187
+    ]
+  },
+  "pass2_random": {
+    "n": 100,
+    "agree": 74,
+    "agreement": 0.74,
+    "agreement_ci95": [
+      0.6462901055081282,
+      0.8159530153525186
+    ],
+    "kappa": 0.7191618060056167,
+    "kappa_ci95": [
+      0.6302740321879078,
+      0.8053422731696765
+    ]
+  },
+  "rater_a_vs_model_random": {
+    "n": 100,
+    "agree": 71,
+    "agreement": 0.71,
+    "agreement_ci95": [
+      0.6146110882442888,
+      0.7898516425087772
+    ],
+    "kappa": 0.6863169280692266,
+    "kappa_ci95": [
+      0.5893223819301848,
+      0.7810139056169934
+    ]
+  },
+  "rater_b_vs_model_random": {
+    "n": 100,
+    "agree": 67,
+    "agreement": 0.67,
+    "agreement_ci95": [
+      0.5730534379509052,
+      0.7543687726587197
+    ],
+    "kappa": 0.6448175653858573,
+    "kappa_ci95": [
+      0.543031226199543,
+      0.7396680767979174
+    ]
+  },
+  "rater_a_vs_model_all": {
+    "n": 254,
+    "agree": 190,
+    "agreement": 0.7480314960629921,
+    "agreement_ci95": [
+      0.6912161770638883,
+      0.7974562054780592
+    ],
+    "kappa": 0.7362366341613799,
+    "kappa_ci95": [
+      0.6780787416928001,
+      0.7928830033595355
+    ]
+  },
+  "rater_b_vs_model_all": {
+    "n": 254,
+    "agree": 188,
+    "agreement": 0.7401574803149606,
+    "agreement_ci95": [
+      0.682931068961746,
+      0.7902279046106158
+    ],
+    "kappa": 0.7281263683689853,
+    "kappa_ci95": [
+      0.6664991651942747,
+      0.7843098830753152
+    ]
+  },
+  "model_unresolved": 0,
+  "by_status_random": [
+    {
+      "status": "adjudicated",
+      "n": 20,
+      "correct": 9
+    },
+    {
+      "status": "agreed",
+      "n": 80,
+      "correct": 63
+    }
+  ],
+  "by_status_all": [
+    {
+      "status": "adjudicated",
+      "n": 39,
+      "correct": 18
+    },
+    {
+      "status": "agreed",
+      "n": 215,
+      "correct": 176
+    }
+  ],
+  "by_confidence_all": [
+    {
+      "band": "0.0\u20130.6",
+      "n": 13,
+      "correct": 4,
+      "mean_confidence": 0.49615384615384617
+    },
+    {
+      "band": "0.6\u20130.8",
+      "n": 27,
+      "correct": 14,
+      "mean_confidence": 0.6814814814814816
+    },
+    {
+      "band": "0.8\u20130.9",
+      "n": 56,
+      "correct": 34,
+      "mean_confidence": 0.8262499999999999
+    },
+    {
+      "band": "0.9\u20131.0",
+      "n": 158,
+      "correct": 142,
+      "mean_confidence": 0.9371518987341774
+    }
+  ],
+  "by_stratum_enriched": [
+    {
+      "stratum": "V02",
+      "n": 8,
+      "correct": 8
+    },
+    {
+      "stratum": "V03",
+      "n": 9,
+      "correct": 5
+    },
+    {
+      "stratum": "V04",
+      "n": 3,
+      "correct": 2
+    },
+    {
+      "stratum": "V05",
+      "n": 6,
+      "correct": 5
+    },
+    {
+      "stratum": "V06",
+      "n": 3,
+      "correct": 3
+    },
+    {
+      "stratum": "V07",
+      "n": 7,
+      "correct": 4
+    },
+    {
+      "stratum": "V08",
+      "n": 5,
+      "correct": 3
+    },
+    {
+      "stratum": "V09",
+      "n": 7,
+      "correct": 5
+    },
+    {
+      "stratum": "V10",
+      "n": 7,
+      "correct": 3
+    },
+    {
+      "stratum": "V11",
+      "n": 8,
+      "correct": 8
+    },
+    {
+      "stratum": "V12",
+      "n": 10,
+      "correct": 9
+    },
+    {
+      "stratum": "V13",
+      "n": 9,
+      "correct": 8
+    },
+    {
+      "stratum": "V14",
+      "n": 10,
+      "correct": 9
+    },
+    {
+      "stratum": "V15",
+      "n": 10,
+      "correct": 10
+    },
+    {
+      "stratum": "V16",
+      "n": 9,
+      "correct": 6
+    },
+    {
+      "stratum": "V17",
+      "n": 8,
+      "correct": 6
+    },
+    {
+      "stratum": "V18",
+      "n": 3,
+      "correct": 1
+    },
+    {
+      "stratum": "V19",
+      "n": 10,
+      "correct": 8
+    },
+    {
+      "stratum": "V20",
+      "n": 5,
+      "correct": 3
+    },
+    {
+      "stratum": "V21",
+      "n": 8,
+      "correct": 7
+    },
+    {
+      "stratum": "V22",
+      "n": 9,
+      "correct": 9
+    }
+  ],
+  "domain_recall_floor": 0.7,
+  "gate": {
+    "min_agreement": 0.9,
+    "min_kappa": 0.85,
+    "agreement_met": false,
+    "kappa_met": false,
+    "passed": false
+  },
+  "inputs": {
+    "gold_locked_at": "2026-11-26T22:50:09+00:00",
+    "gold_lock_sha256": "07546099ca974c32eec7f67114adced47fae6ee81d869e40204748eeacfb9fa0",
+    "final_labels_sha256": "5946242f92dcded360039158367a5cc206cacd21d34b61e14b61f8aed2c8d973",
+    "run_manifest_sha256": "334f5471fed40469d190e027dac8fe8b126faca176810a48ac66e8b74026390a",
+    "units_table_sha256": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+    "evaluation_config_sha256": "30c930bc5c6925cd1897f18a7cc8ab3f60228013623d628d8b19b17c13aded8a",
+    "evaluation_config_commit": "84deac4b5e8c2136a3d496354b81b8b7bf4a6c8c"
+  },
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 20261126,
+    "order": "rater A's item order"
+  },
+  "script": {
+    "path": "scripts/revision/l7_validate.py",
+    "sha256": "80937707e56450d626921ed494495b8f89b1f117cf3c30051f8c8be254f0deeb",
+    "commit": "80173d2d358bd58dbf4f6873e35803b7558ff14c",
+    "uncommitted": false
+  },
+  "files": {
+    "by_code.csv": "1a8a5ff47041b916a169cfb6c9cd0637b3bb501c69f13dfeb00058088ea83db3",
+    "confusion_random.csv": "26d45e9955f8d4170f5c331b577869608f3e4b432e4dec2f72c8aaee3c0bcb30",
+    "confusion_enriched.csv": "40f3502446596526318d3eb52252064756989df2fea150b806bd1209c8bea469",
+    "enriched_cases.csv": "5f3ccd87238db6cf994a5a3f193c9046ab9bb001e8bd910d40ac936edfbfa842"
+  }
+}

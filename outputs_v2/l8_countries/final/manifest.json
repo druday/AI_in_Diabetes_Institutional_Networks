@@ -1,0 +1,155 @@
+{
+  "step": "L8",
+  "stage": "final",
+  "dry_run": false,
+  "written_at": "2026-11-28T12:08:19+00:00",
+  "commit": "5b48bb4023b344e8aaaedff1913cf6a38ede6251",
+  "tree_dirty": false,
+  "settings": {
+    "step": "L8",
+    "version": "v2_1",
+    "parser": "ai_diabetology.geography_v2: explicit names and aliases keyed by ISO 3166-1 alpha-2 (XK for Kosovo), whole-word and case-aware, no fuzzy matching",
+    "site_rule": "the rightmost place the unit text names is the reported site",
+    "site_check": "geography_v2.site_names_country (text_names_country's default), the ROR second pass's country check: the record's country must be the site's country, or one of the readings the site leaves open; named by a country name or code, a postal code, or a state or province (a city alone does not); other countries the text names do not count",
+    "final_rule": {
+      "rule": "the text's country where the site can be identified; the registry's country (ROR or local) where the text names no place, and where it is consistent with the text (the text's country, or one of the readings the text leaves open: an ambiguous site, or one settled only by its usual reading); a registry country not consistent with the text is a conflict, flagged, and the text's label is kept (its country, its city's country, or the ambiguous status)",
+      "status": "decided",
+      "basis": "the L8 brief (27 Nov 2026: a conflict is flagged and keeps the text country) and plan L8 (the ROR location where it is consistent with the affiliation); confirmed by Uday (first author) on 27 Nov 2026 (\"Accept all\")"
+    },
+    "usual_readings": {
+      "readings": {
+        "Aberdeen": "GB",
+        "Alexandria": "EG",
+        "Aurora": "US",
+        "Benin": "BJ",
+        "Bristol": "GB",
+        "Burlington": "US",
+        "Dublin": "IE",
+        "Florence": "IT",
+        "Halifax": "CA",
+        "Heidelberg": "DE",
+        "Lebanon": "LB",
+        "Lima": "PE",
+        "Liverpool": "GB",
+        "London": "GB",
+        "Manchester": "GB",
+        "Melbourne": "AU",
+        "Moscow": "RU",
+        "Naples": "IT",
+        "Oxford": "GB",
+        "Perth": "AU",
+        "Rome": "IT",
+        "Saint Petersburg": "RU",
+        "Salamanca": "ES",
+        "Santiago": "CL",
+        "St Lucia": "LC",
+        "St Petersburg": "RU",
+        "St. Petersburg": "RU",
+        "Sydney": "AU",
+        "Venice": "IT",
+        "Verona": "IT",
+        "Vienna": "AT"
+      },
+      "status": "decided",
+      "decided_by": "Uday (first author), 27 Nov 2026 (\"Accept all\")",
+      "rule": "a name with more than one reading takes the one its context names; with no context, these names take their usual reading (the others stay ambiguous); in the final stage a registry country among the other readings replaces the usual one"
+    },
+    "multi_site": "a unit whose address-ending country mentions name two countries that are not a territory and its sovereign; flagged and listed, the rightmost site kept",
+    "territories": "ISO codes of their own (HK, MO, TW, PR, ...), as ROR records them",
+    "coverage": {
+      "series": [
+        "network",
+        "publication"
+      ],
+      "publication_has_country": "at least one of its units resolved",
+      "publication_all_resolved": "every one of its units resolved",
+      "units_per_publication": "unit_occurrences de-duplicated on pmid and unit_id"
+    },
+    "target": {
+      "share_of_publications_with_a_country": 0.97,
+      "status": "proposed",
+      "source": "plan L8 (Done when); TASKS L8 marks it proposed",
+      "evaluated_on": "network-series publications, all years and 2016-2025"
+    }
+  },
+  "settings_sha256": "c161840886398189beb082642b09010473f77ab97a97522b7d7265d87852e07c",
+  "parser_tables_sha256": "33137711339ebfce9e252e7651f9544261e1f8527981f0ff3ab2c9b994234c3a",
+  "registry_column": "country_code",
+  "inputs_sha256": {
+    "data/labels_v2/units.parquet": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+    "data/labels_v2/unit_occurrences.parquet": "4cb2e26ad43e3110d867b88cff14c4815e8cffb9013efe6b03ac84b4afb24caa",
+    "data/labels_v2/cohort.parquet": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+    "data/labels_v2/ror/unit_institution_all.parquet": "421d451ea6c837376d99f40256997d12d2a5b45a36473b91f122f1cbc9b6380c"
+  },
+  "outputs_sha256": {
+    "data/labels_v2/countries_v2_1/unit_country_final.parquet": "e835b6f880f987363dd4f7b71b1f3930bbc8a46ab08f30bb8938944b0f38f3a5",
+    "outputs_v2/l8_countries/final/coverage_by_year.csv": "b8798afef313bdf56f55e466e5a5480b931b76013e21ad9ccaa47732a9c30768",
+    "outputs_v2/l8_countries/final/status_counts.csv": "f6a87acf7603c026381c2c1c8b644e72a12f4f17d9ae5167046e430059f49651",
+    "outputs_v2/l8_countries/final/compare_submitted.csv": "08777779d85df16ff4362b9482f203fa28ad232aa37814e5f902eb991d311c53",
+    "outputs_v2/l8_countries/final/compare_pairs.csv": "1e211cb31b50308662560a0c138b9992c4beb437facc2746b5a6b4ae4599f516",
+    "outputs_v2/l8_countries/final/multi_site.csv": "310b4107a3f4911b447e5bb22bcb804c33c26400fa22ef9bc88704b768d0493f",
+    "outputs_v2/l8_countries/final/conflicts.csv": "669ca231e50239d079b61af2f866f0116f0d9ff071f555c68189df8e07193185",
+    "outputs_v2/l8_countries/final/report.md": "db6c9c5515d25a07f3c8f8faa73eff5fecbe3fdd5f66be2929b702c6d98a97d8"
+  },
+  "outputs_relative_to": "the project",
+  "script": "scripts/revision/l8_countries.py",
+  "script_sha256": "d4ec1ee0f2e8da6d6f860ff40d9b0b6e622dc13b9db07f832bc52e6e73e182dc",
+  "modules_sha256": {
+    "src/ai_diabetology/geography_v2.py": "88452ccf57988edfc97ac56d8d264e7b51a52a4505f6ea155c5cf6976b642264",
+    "src/ai_diabetology/geography.py": "e6d678cf81e99e964fea8f07ff37d4d917a1323a8f7372a8124796b6fbb2fd9a"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pyarrow": "21.0.0"
+  },
+  "counts": {
+    "units": 61610,
+    "by_status": {
+      "resolved": 61449,
+      "none": 158,
+      "ambiguous": 3
+    },
+    "by_source": {
+      "text": 60766,
+      "registry": 668,
+      "none": 161,
+      "text_city": 15
+    },
+    "conflicts": 131,
+    "multi_site": 29,
+    "site_by_usual_reading": 37,
+    "by_text_rule": {
+      "name": 60646,
+      "none": 426,
+      "territory": 353,
+      "context": 132,
+      "default": 37,
+      "ambiguous": 16
+    },
+    "compared_with_submitted": {
+      "same": 48167,
+      "changed": 468,
+      "gained": 12814,
+      "lost": 1,
+      "none_in_both": 160
+    }
+  },
+  "target": {
+    "target": 0.97,
+    "status": "proposed",
+    "all": {
+      "share_with_a_country": 0.9992877070101501,
+      "meets_target": true
+    },
+    "2016-2025": {
+      "share_with_a_country": 0.999792473713337,
+      "meets_target": true
+    },
+    "years_below_target": [
+      "1997",
+      "2004"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+1988-2025, 6 periods: 1988-2015, 2016-2019, 2020-2021, 2022-2023, 2024-2024, 2025-2025
+2016-2025, 5 periods: 2016-2019, 2020-2021, 2022-2023, 2024-2024, 2025-2025
+log-linear growth 2016-2025: 25.7% a year (95% CI 22.4% to 29.1%); doubling time 3.0 years
+strings: 67,973
+with_email_address: 10,726
+cut_rule_drops_words: 1
+with_ROR_tag: 191
+with_GRID_tag: 1,070
+with_ISNI_tag: 970
+with_RINGGOLD_tag: 435
+with_html_entity: 20
+with_semicolon: 3,180

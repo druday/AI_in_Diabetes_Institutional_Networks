@@ -1,0 +1,15 @@
+series,level,value,n,share,n_series
+publication,category,US federal,2255,0.13302265219443132,16952
+publication,category,non-US or international,1925,0.11355592260500236,16952
+publication,category,no grant recorded in PubMed,12772,0.7534214252005663,16952
+publication,category_detail,US federal only,2073,0.12228645587541292,16952
+publication,category_detail,US federal and other grants,182,0.010736196319018405,16952
+publication,category_detail,non-US or international,1925,0.11355592260500236,16952
+publication,category_detail,no grant recorded in PubMed,12772,0.7534214252005663,16952
+network,category,US federal,2199,0.1305276903899804,16847
+network,category,non-US or international,1924,0.11420430937258859,16847
+network,category,no grant recorded in PubMed,12724,0.755268000237431,16847
+network,category_detail,US federal only,2024,0.1201400842880038,16847
+network,category_detail,US federal and other grants,175,0.010387606101976614,16847
+network,category_detail,non-US or international,1924,0.11420430937258859,16847
+network,category_detail,no grant recorded in PubMed,12724,0.755268000237431,16847

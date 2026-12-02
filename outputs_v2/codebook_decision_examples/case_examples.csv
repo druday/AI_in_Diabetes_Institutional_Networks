@@ -1,0 +1,420 @@
+case_id,proposed_code,unit,decisive_segment,tally_family,may_labels,n_pubs_2016_2025
+Q1_v09,V09,"Department of Advanced Medical and Surgical Sciences, University of Campania ""Luigi Vanvitelli"", Naples, Italy",department of advanced medical and surgical sciences,surgery_general,Clin,3
+Q1_v09,V09,"Department of Anesthesiology, West China Hospital, Sichuan University, Chengdu, China",department of anesthesiology,emergency_critical_anesthesia,Clin,3
+Q1_v09,V09,"Department of Biomedical, Surgical and Dental Sciences, University of Milan, Milan, Italy",surgical and dental sciences,surgery_general,FAILED,3
+Q1_v09,V09,"Department of Critical Care Medicine, The Affiliated Hospital of Qingdao University, Qingdao, China",department of critical care medicine,emergency_critical_anesthesia,Clin,3
+Q1_v09,V09,"Department of Emergency Medicine, Asan Medical Center, University of Ulsan College of Medicine, Seoul, Republic of Korea",department of emergency medicine,emergency_critical_anesthesia,Clin,3
+Q1_v09,V09,"Department of Orthopaedic Surgery, The First Affiliated Hospital of Dalian Medical University, Dalian, China",department of orthopaedic surgery,orthopedics_trauma,Clin|FAILED,3
+Q1_v09,V09,"Department of Surgery (Ophthalmology), The University of Melbourne, Melbourne, Australia",department of surgery (ophthalmology),surgery_general,Oph,3
+Q1_v09,V09,"Department of Surgery, Keck School of Medicine of the University of Southern California, Los Angeles, California, USA",department of surgery,surgery_general,Clin,3
+Q1_v09,V09,"Medicine and Surgery, Shaheed Mohtarma Benazir Bhutto Medical College, Karachi, PAK",medicine and surgery,surgery_general,Clin,3
+Q1_v09,V09,"""Pius Brinzeu"" Emergency Hospital, Timisoara, Romania","""pius brinzeu"" emergency hospital",emergency_critical_anesthesia,Clin,2
+Q1_v09,V09,"Clinical Islet Transplant Program, University of Alberta, Edmonton, AB, Canada",clinical islet transplant program,surgery_general,Endo,2
+Q1_v09,V09,"Department of Clinical Medicine and Surgery, University of Naples Federico II, Naples, Italy",department of clinical medicine and surgery,surgery_general,Clin,2
+Q1_v09,V09,"Department of Emergency and Internal Medicine, Skanes University Hospital, Malmo, Sweden",department of emergency and internal medicine,emergency_critical_anesthesia,Clin,2
+Q1_v09,V09,"Department of Gastric and Colorectal Surgery, General Surgery Center, The First Hospital of Jilin University, Changchun, China",department of gastric and colorectal surgery,surgery_general,Clin,2
+Q1_v09,V09,"Department of Organ Transplantation and General Surgery, Graduate School of Medical Science, Kyoto Prefectural University of Medicine, Kyoto, Japan",department of organ transplantation and general surgery,surgery_general,Clin,2
+Q1_v10,V10,"Department of Dermatology, Venerology and Allergology, University Hospital of Essen, Germany",department of dermatology,dermatology,Clin,3
+Q1_v10,V10,"Department of Oncology and Metabolism, University of Sheffield, Sheffield, United Kingdom",department of oncology and metabolism,oncology_hematology,FAILED,3
+Q1_v10,V10,"Department of Rheumatology and Immunology, Singapore General Hospital, Singapore, Singapore",department of rheumatology and immunology,immunology_allergy_rheumatology,Clin,3
+Q1_v10,V10,"Allergy & Asthma Associates of Southern California, San Jose, California, USA",allergy & asthma associates of southern california,immunology_allergy_rheumatology,Clin,2
+Q1_v10,V10,"Allergy Partners of Central Indiana, Indianapolis, Indiana, USA",allergy partners of central indiana,immunology_allergy_rheumatology,FAILED,2
+Q1_v10,V10,"Cancer Center, Zhejiang University, Hangzhou, Zhejiang, China",cancer center,oncology_hematology,FAILED,2
+Q1_v10,V10,"College of Dental Medicine, Columbia University, New York, New York, USA",college of dental medicine,dentistry_oral,Other,2
+Q1_v10,V10,"Copenhagen Centre for Cancer and Health, Municipality of Copenhagen, Copenhagen, Denmark",copenhagen centre for cancer and health,oncology_hematology,PH,2
+Q1_v10,V10,"Department of Gastrocolorectal Surgery, General Surgery Center, The First Hospital of Jilin University, Changchun, 130021, China",department of gastrocolorectal surgery,gastro_hepatology,Clin|FAILED,2
+Q1_v10,V10,"Department of Gastroenterology and Hepatology, Mayo Clinic, Rochester, MN, USA",department of gastroenterology and hepatology,gastro_hepatology,FAILED,2
+Q1_v10,V10,"Department of Gastroenterology, Mayo Clinic, Rochester, Minnesota",department of gastroenterology,gastro_hepatology,Clin,2
+Q1_v10,V10,"Department of Hematology and Transfusion Sciences, School of Allied Medical Sciences, Tehran University of Medical Sciences, Tehran, Iran",department of hematology and transfusion sciences,oncology_hematology,FAILED,2
+Q1_v10,V10,"Department of Hematology, Endocrinology and Metabolism, Niigata University Graduate School of Medical and Dental Sciences, Niigata, Japan",department of hematology,oncology_hematology,Endo,2
+Q1_v10,V10,"Department of Hepatology, Huai'an No. 4 People's Hospital, Huai'an, China",department of hepatology,gastro_hepatology,FAILED,2
+Q1_v10,V10,"Department of Immunoallergology, Cova da Beira University Hospital Centre, Covilha, Portugal",department of immunoallergology,immunology_allergy_rheumatology,FAILED,2
+Q1_bariatric,V09,"Bariatric Medicine Institute, 1046 East 100 South, Salt Lake City, UT, 84102, USA",bariatric medicine institute,surgery_general,FAILED,1
+Q1_bariatric,V09,"Bariatric Surgery Program, University Health Network, Toronto, ON, Canada",bariatric surgery program,surgery_general,FAILED,1
+Q1_bariatric,V09,"Bariatric Surgery Unit, General Surgery Department, Tel-Aviv Medical Center and Sackler School of Medicine, Tel Aviv University, Tel Aviv, Israel",bariatric surgery unit,surgery_general,FAILED,1
+Q1_bariatric,V09,"Bariatric Surgery, Asuta Medical Center, Ramat Ha'Chayal, Tel Aviv, Israel",bariatric surgery,surgery_general,FAILED,1
+Q1_bariatric,V09,"Bariatric and Metabolic Institute, Cleveland Clinic, Cleveland, OH",bariatric and metabolic institute,surgery_general,FAILED,1
+Q1_bariatric,V09,"Bariatric and Metabolic Surgery Center, Ohama Daiichi Hospital, Naha, Japan",bariatric and metabolic surgery center,surgery_general,FAILED,1
+Q1_bariatric,V09,"Bariatric and Metabolic Surgery; King's College Hospital, London, UK",bariatric and metabolic surgery,surgery_general,FAILED,1
+Q1_bariatric,V09,"Center for Metabolic and Bariatric Surgery, Shanghai Pudong Hospital, Fudan University Pudong Medical Center, Shanghai, China",center for metabolic and bariatric surgery,endocrinology_diabetes,FAILED,1
+Q1_bariatric,V09,"Clinical Metabolic Surgery Laboratory, Pennington Biomedical Research Center, Baton Rouge, LA",clinical metabolic surgery laboratory,endocrinology_diabetes,FAILED,1
+Q1_bariatric,V09,"Department of Bariatric Surgery/Bariatric Medicine, Hamad General Hospital, Hamad Medical Corporation, Doha, Qatar",department of bariatric surgery/bariatric medicine,surgery_general,FAILED,1
+Q1_bariatric,V09,"Department of Bariatric and Metabolic Surgery, Shanghai East Hospital, Tongji University, Shanghai, China",department of bariatric and metabolic surgery,surgery_general,FAILED,1
+Q1_bariatric,V09,"Department of Endocrinology and Metabolism, Division of Metabolic Surgery for Obesity and Diabetes, Shanghai Tenth People's Hospital, Institute of Obesity, Institute of Thyroid Diseases, Shanghai Center of Thyroid Diseases, School of Medicine, Tongji University, Shanghai 200072, China",division of metabolic surgery for obesity and diabetes,endocrinology_diabetes,Endo,1
+Q1_bariatric,V09,"Department of Gastrointestinal Surgery/Bariatric Surgery Center, The First Affiliated Hospital of Guizhou Medical University, Guizhou, PR China",department of gastrointestinal surgery/bariatric surgery center,surgery_general,FAILED,1
+Q1_bariatric,V09,"Department of Metabolic and Bariatric Surgery, The First Affiliated Hospital of Jinan University, Guangzhou, China",department of metabolic and bariatric surgery,endocrinology_diabetes,FAILED,1
+Q1_bariatric,V09,"Department of Oesophago-Gastric and Bariatric Surgery, Salford Royal Hospital, Northern Care Alliance NHS Foundation Trust, Salford, UK",department of oesophago-gastric and bariatric surgery,surgery_general,FAILED,1
+Q2_hospital_health_system,V23,"Mills-Peninsula Medical Center, San Mateo, CA, USA",,org:hospital_health_system,Clin,17
+Q2_hospital_health_system,V23,"SingHealth Polyclinics, Singapore",,org:hospital_health_system,Clin,6
+Q2_hospital_health_system,V23,"SingHealth Polyclinics, Singapore, Singapore",,org:hospital_health_system,Clin,5
+Q2_hospital_health_system,V23,"University of Nebraska Medical Center, Omaha, NE, USA",,org:hospital_health_system,Clin,5
+Q2_hospital_health_system,V23,"Wangjing Hospital, China Academy of Chinese Medical Sciences, Beijing, China",,org:hospital_health_system,Clin,5
+Q2_hospital_health_system,V23,"Cleveland Clinic Lerner College of Medicine, Cleveland, OH, USA",,org:hospital_health_system,Clin,4
+Q2_hospital_health_system,V23,"Division of Research, Kaiser Permanente Northern California, Oakland",,org:hospital_health_system,PH,4
+Q2_hospital_health_system,V23,"Division of Research, Kaiser Permanente Northern California, Oakland, CA, USA",,org:hospital_health_system,FAILED|PH,4
+Q2_hospital_health_system,V23,"Health Care Center, Japan Advanced Institute of Science and Technology, Nomi, Japan",,org:hospital_health_system,FAILED,4
+Q2_hospital_health_system,V23,"Oxford University Hospitals NHS Foundation Trust, Oxford, UK",,org:hospital_health_system,Clin,4
+Q2_hospital_health_system,V23,"Post-Acute and Continuing Care, Outram Community Hospital, Singapore, Singapore",,org:hospital_health_system,FAILED,4
+Q2_hospital_health_system,V23,"Research Institute of the McGill University Health Centre, Montreal, QC, Canada",,org:hospital_health_system,Clin,4
+Q2_hospital_health_system,V23,"Toranomon Hospital, Tokyo, Japan",,org:hospital_health_system,Clin,4
+Q2_hospital_health_system,V23,"Ambroise Pare Clinic, Toulouse, France",,org:hospital_health_system,Clin,3
+Q2_hospital_health_system,V23,"Auckland District Health Board, Auckland, New Zealand",,org:hospital_health_system,Clin,3
+Q2_medical_school,V23,"Department of Health Science and Technology, Aalborg University, Aalborg, Denmark",,org:medical_school,FAILED,23
+Q2_medical_school,V23,"Sackler Faculty of Medicine, Tel Aviv University, Tel Aviv, Israel",,org:medical_school,Clin,17
+Q2_medical_school,V23,"Department of Clinical Medicine, Aalborg University, Aalborg, Denmark",,org:medical_school,Clin,13
+Q2_medical_school,V23,"Duke-NUS Medical School, Singapore",,org:medical_school,Clin,13
+Q2_medical_school,V23,"Duke-NUS Medical School, Singapore, Singapore",,org:medical_school,Clin|FAILED,12
+Q2_medical_school,V23,"Department of Clinical Medicine, University of Copenhagen, Copenhagen, Denmark",,org:medical_school,Clin,10
+Q2_medical_school,V23,"Harvard Medical School, Boston, MA, USA",,org:medical_school,Clin,10
+Q2_medical_school,V23,"Lee Kong Chian School of Medicine, Nanyang Technological University, Singapore, Singapore",,org:medical_school,Clin|FAILED,10
+Q2_medical_school,V23,"Tsinghua Medicine, Tsinghua University, Beijing, China",,org:medical_school,Clin|FAILED,10
+Q2_medical_school,V23,"Yong Loo Lin School of Medicine, National University of Singapore, Singapore, Singapore",,org:medical_school,Clin,10
+Q2_medical_school,V23,"Department of Clinical Medicine, Faculty of Health and Medical Sciences, University of Copenhagen, Copenhagen, Denmark",,org:medical_school,Clin,9
+Q2_medical_school,V23,"Department of Health Science and Technology, Aalborg University, Denmark",,org:medical_school,FAILED,8
+Q2_medical_school,V23,"Faculty of Medicine, University of Ljubljana, Ljubljana, Slovenia",,org:medical_school,Clin,8
+Q2_medical_school,V23,"Warwick Medical School, University of Warwick, Coventry, United Kingdom",,org:medical_school,Clin,8
+Q2_medical_school,V23,"Department of Clinical Medicine, Aarhus University, Aarhus, Denmark",,org:medical_school,Clin,7
+Q2_university,V23,"University College London, London, UK",,org:university,FAILED,8
+Q2_university,V23,"University of California, San Francisco, San Francisco, CA, USA",,org:university,FAILED,8
+Q2_university,V23,"Usher Institute, The University of Edinburgh, Edinburgh, UK",,org:university,FAILED,7
+Q2_university,V23,"ITMO University, Saint Petersburg, Russia",,org:university,Tech,6
+Q2_university,V23,"School of Social Welfare, University of California, Berkeley, Berkeley, CA, United States",,org:university,FAILED,6
+Q2_university,V23,"Centre for Online Health, The University of Queensland, Brisbane, Australia",,org:university,FAILED|Tech,5
+Q2_university,V23,"Imperial College London, London, UK",,org:university,FAILED,5
+Q2_university,V23,"Liggins Institute, University of Auckland, Auckland, New Zealand",,org:university,Ped,5
+Q2_university,V23,"Oregon Health & Science University, Portland, OR, USA",,org:university,Clin|FAILED,5
+Q2_university,V23,"School of Science, RMIT University, Melbourne, Victoria, Australia",,org:university,FAILED,5
+Q2_university,V23,"Usher Institute, University of Edinburgh, Edinburgh, UK",,org:university,FAILED,5
+Q2_university,V23,"CRONICAS Center of Excellence in Chronic Diseases, Universidad Peruana Cayetano Heredia, Lima, Peru",,org:university,PH,4
+Q2_university,V23,"Centre for Digital Therapeutics, Techna Institute, University Health Network, Toronto, ON, Canada",,org:university,FAILED,4
+Q2_university,V23,"Chronic Disease Initiative for Africa, University of Cape Town, Cape Town, South Africa",,org:university,PH,4
+Q2_university,V23,"Department of Clinical Sciences Malmo, Lund University, Malmo, Sweden",,org:university,Clin,4
+Q2_research_institute,V23,"Centre for Chronic Disease Control, New Delhi, India",,org:research_institute,PH,8
+Q2_research_institute,V23,"Institute for Better Health, Trillium Health Partners, Mississauga, ON, Canada",,org:research_institute,Clin|FAILED,7
+Q2_research_institute,V23,"Berlin Institute of Health, Berlin, Germany",,org:research_institute,FAILED,5
+Q2_research_institute,V23,"HealthPartners Institute, Minneapolis, Minnesota",,org:research_institute,FAILED,5
+Q2_research_institute,V23,"Jaeb Center for Health Research, Tampa, FL, USA",,org:research_institute,FAILED,5
+Q2_research_institute,V23,"Jaeb Center for Health Research, Tampa, Florida",,org:research_institute,FAILED,5
+Q2_research_institute,V23,"Jaeb Center for Health Research, Tampa, Florida, USA",,org:research_institute,FAILED,4
+Q2_research_institute,V23,"NIHR Moorfields Biomedical Research Centre, London, UK",,org:research_institute,Oph,4
+Q2_research_institute,V23,"National Institutes of Health, Bethesda, MD, USA",,org:research_institute,FAILED,4
+Q2_research_institute,V23,"Broad Institute of MIT and Harvard, Cambridge, MA, USA",,org:research_institute,FAILED,3
+Q2_research_institute,V23,"Deep Digital Phenotyping Research Unit, Department of Precision Health, Luxembourg Institute of Health, Strassen, Luxembourg",,org:research_institute,FAILED|Tech,3
+Q2_research_institute,V23,"Eric and Wendy Schmidt Center, Broad Institute of MIT and Harvard, Cambridge, MA, USA",,org:research_institute,FAILED,3
+Q2_research_institute,V23,"Folkhalsan Research Center, Helsinki, Finland",,org:research_institute,PH,3
+Q2_research_institute,V23,"IRCCS MultiMedica, Milan, Italy",,org:research_institute,FAILED,3
+Q2_research_institute,V23,"Indian Council of Medical Research, New Delhi, India",,org:research_institute,PH,3
+Q2_unrecognized,V23,"ICES, Toronto, ON, Canada",,org:unrecognized,FAILED|PH,9
+Q2_unrecognized,V23,,,org:unrecognized,FAILED|Ind|Other,6
+Q2_unrecognized,V23,"Kinexum, Harpers Ferry, WV, USA",,org:unrecognized,Ind,4
+Q2_unrecognized,V23,"Vida Health, San Francisco, CA, United States",,org:unrecognized,Ind,4
+Q2_unrecognized,V23,"DDM Health, Coventry, United Kingdom",,org:unrecognized,Ind,3
+Q2_unrecognized,V23,"DIAMIP Network, Toulouse, France",,org:unrecognized,FAILED,3
+Q2_unrecognized,V23,"DLH Biomedical Consulting, Las Vegas, NV, United States",,org:unrecognized,Ind,3
+Q2_unrecognized,V23,"ENSEEIHT, Toulouse, France",,org:unrecognized,Tech,3
+Q2_unrecognized,V23,"OpenAPS, Seattle, WA, United States",,org:unrecognized,FAILED,3
+Q2_unrecognized,V23,"Profil, Neuss, Germany",,org:unrecognized,FAILED,3
+Q2_unrecognized,V23,"Toku Eyes, Auckland, New Zealand",,org:unrecognized,Ind,3
+Q2_unrecognized,V23,"Twin Health, Mountain View, CA, USA",,org:unrecognized,Ind,3
+Q2_unrecognized,V23,"Voluntis, Suresnes, France",,org:unrecognized,Ind,3
+Q2_unrecognized,V23,"Adivus Medical Consultancy Mpv., Aarhus, Denmark",,org:unrecognized,Ind,2
+Q2_unrecognized,V23,"Advanced Clinical, Deerfield, IL, USA",,org:unrecognized,Ind,2
+Q3_geriatric_medicine,V08,"Department of Geriatrics, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China",department of geriatrics,geriatrics_ageing,Clin,3
+Q3_geriatric_medicine,V08,"Division of General Internal Medicine and Geriatrics, Feinberg School of Medicine, Northwestern University, Chicago, IL, United States",division of general internal medicine and geriatrics,internal_medicine,Clin,2
+Q3_geriatric_medicine,V08,"Jinan Clinical Research Center for Geriatric Medicine (202132001), Jinan, China",jinan clinical research center for geriatric medicine (202132001),geriatrics_ageing,FAILED,2
+Q3_geriatric_medicine,V08,"National Clinical Research Center for Geriatric Diseases, Xiangya Hospital, Central South University, Changsha, Hunan, China",national clinical research center for geriatric diseases,geriatrics_ageing,FAILED,2
+Q3_geriatric_medicine,V08,"Research Division, Instituto Nacional de Geriatria, Mexico City, Mexico",instituto nacional de geriatria,geriatrics_ageing,Clin,2
+Q3_geriatric_medicine,V08,"Unit of Geriatric Immunoallergology, University of Bari Medical School, Bari, Italy",unit of geriatric immunoallergology,geriatrics_ageing,FAILED,2
+Q3_geriatric_medicine,V08,"3Region Vastra Gotaland, Department of Medicine Geriatrics and Emergency Medicine, Sahlgrenska University Hospital Ostra Hospital, Gothenburg, Sweden",department of medicine geriatrics and emergency medicine,internal_medicine,FAILED,1
+Q3_geriatric_medicine,V08,"Academic Internal Medicine and Geriatrics, College of Medicine, University of Illinois at Chicago, Chicago, United States of America",academic internal medicine and geriatrics,internal_medicine,Clin,1
+Q3_geriatric_medicine,V08,"Beijing Geriatric Healthcare Center, Xuanwu Hospital, Capital Medical University, Beijing, 100053, China",beijing geriatric healthcare center,geriatrics_ageing,FAILED,1
+Q3_geriatric_medicine,V08,"Beijing Institute of Geriatrics, Beijing Hospital, Ministry of Health, Beijing, PR China",beijing institute of geriatrics,geriatrics_ageing,FAILED,1
+Q3_geriatric_medicine,V08,"Center for Comprehensive Care and Research on Memory Disorders, National Center for Geriatrics and Gerontology, Obu, Japan",national center for geriatrics and gerontology,geriatrics_ageing,FAILED,1
+Q3_geriatric_medicine,V08,"Center for General Medicine and Geriatrics, University Medical Center of the Johannes Gutenberg University Mainz, Am Pulverturm 13, 55131, Mainz, Germany",center for general medicine and geriatrics,internal_medicine,FAILED,1
+Q3_geriatric_medicine,V08,"Center for Geriatrics & Gerontology, Taichung Veterans General Hospital, Taichung, Taiwan",center for geriatrics & gerontology,geriatrics_ageing,Clin,1
+Q3_geriatric_medicine,V08,"Center of Gerontology and Geriatrics, National Clinical Research Center for Geriatrics West China Hospital, Sichuan University Chengdu China",center of gerontology and geriatrics,geriatrics_ageing,Clin,1
+Q3_geriatric_medicine,V08,"Centre for Cognitive Disorders, Beijing Geriatric Hospital, Beijing, China",beijing geriatric hospital,geriatrics_ageing,Compl,1
+Q3_ageing_research,V08 (option V18),"Beijing Hospital, National Center of Gerontology, Institute of Geriatric Medicine, Chinese Academy of Medical Sciences, Beijing, China",national center of gerontology,geriatrics_ageing,FAILED,2
+Q3_ageing_research,V08 (option V18),"CIBER of Frailty and Healthy Aging (CIBERFES), Instituto de Salud Carlos III, Madrid, Spain",ciber of frailty and healthy aging (ciberfes),geriatrics_ageing,FAILED,2
+Q3_ageing_research,V08 (option V18),"Dartmouth Centers for Health and Aging, 46 Centerra Parkway, Suite 200, Lebanon, NH, 03766, USA",dartmouth centers for health and aging,geriatrics_ageing,FAILED,2
+Q3_ageing_research,V08 (option V18),"Department of Digital Anti-aging Healthcare (BK21), Graduate School of Inje University, Gimhae, South Korea",department of digital anti-aging healthcare (bk21),geriatrics_ageing,FAILED,2
+Q3_ageing_research,V08 (option V18),"Department of Musculoskeletal Ageing and Science, Institute of Life Course and Medical Sciences, University of Liverpool, Liverpool, UK",department of musculoskeletal ageing and science,geriatrics_ageing,FAILED,2
+Q3_ageing_research,V08 (option V18),"Edward R Roybal Institute on Aging, University of Southern California, Los Angeles, CA, United States",edward r roybal institute on aging,geriatrics_ageing,FAILED,2
+Q3_ageing_research,V08 (option V18),"Institute of Gerontology, College of Medicine, National Cheng Kung University, Tainan, Taiwan",institute of gerontology,geriatrics_ageing,FAILED,2
+Q3_ageing_research,V08 (option V18),"School of Gerontology and Long-Term Care, College of Nursing, Taipei Medical University, Taipei, Taiwan",school of gerontology and long-term care,geriatrics_ageing,Nurs,2
+Q3_ageing_research,V08 (option V18),"3Department of Health, Aging and Society, Faculty of Health Sciences, McMaster University, 1280 Main Street West, Hamilton, Ontario L8S 4K1 Canada. ISNI: 0000 0004 1936 8227. GRID: grid.25073.33",aging and society,geriatrics_ageing,PH,1
+Q3_ageing_research,V08 (option V18),"Advanced Technology Center for Aging Research, IRCCS INRCA, 60121 Ancona, Italy",advanced technology center for aging research,geriatrics_ageing,FAILED,1
+Q3_ageing_research,V08 (option V18),"Age.comm - Building Functional Ageing Communities, Polytechnic Institute of Castelo Branco, Castelo Branco, Portugal",age.comm - building functional ageing communities,geriatrics_ageing,FAILED,1
+Q3_ageing_research,V08 (option V18),"Ageing Epidemiology (AGE) Research Unit, School of Public Health, Imperial College London, United Kingdom (M.K.)",ageing epidemiology (age) research unit,geriatrics_ageing,PH,1
+Q3_ageing_research,V08 (option V18),"Ageing Research Institute for Society and Education, Interdisciplinary Graduate Programme, Nanyang Technological University, Singapore, Singapore",ageing research institute for society and education,geriatrics_ageing,FAILED,1
+Q3_ageing_research,V08 (option V18),"Aging Research Center, Karolinska Institutet/Stockholm University, Stockholm, Sweden",aging research center,geriatrics_ageing,FAILED,1
+Q3_ageing_research,V08 (option V18),"Aging, Community and Health Research Unit, McMaster University, Hamilton, ON, Canada",aging,geriatrics_ageing,PH,1
+Q4_ped_endo,V04,"Pediatric Diabetes Unit, Ruth Rappaport Children's Hospital, Rambam Healthcare Campus, Haifa, Israel",pediatric diabetes unit,pediatrics,Ped,4
+Q4_ped_endo,V04,"Charite - Universitatsmedizin Berlin, Department of Paediatric Endocrinology and Diabetes, Berlin, Germany",department of paediatric endocrinology and diabetes,pediatrics,FAILED,3
+Q4_ped_endo,V04,"Department of Paediatric Endocrinology, Royal Manchester Children's Hospital, Manchester, UK",department of paediatric endocrinology,pediatrics,FAILED,3
+Q4_ped_endo,V04,"Paediatric Endocrinology, Southern District Health Board, Dunedin, New Zealand",paediatric endocrinology,pediatrics,Ped,3
+Q4_ped_endo,V04,"Department of Pediatric Endocrinology and Diabetes, Charite - Universitatsmedizin Berlin, Berlin, Germany",department of pediatric endocrinology and diabetes,pediatrics,Ped,2
+Q4_ped_endo,V04,"Department of Pediatrics, Children's Endocrinology Unit, University Hospital of Salamanca, Spain",children's endocrinology unit,pediatrics,Ped,2
+Q4_ped_endo,V04,"Department of Pediatrics, Division of Pediatric Endocrinology, Stanford University, Stanford, CA, USA",division of pediatric endocrinology,pediatrics,FAILED|Ped,2
+Q4_ped_endo,V04,"BADAS Paediatric Diabetes Care and Research Center, BIRDEM Hospital, Dhaka, Bangladesh",badas paediatric diabetes care and research center,pediatrics,Ped,1
+Q4_ped_endo,V04,"BADAS Paediatric Diabetes Care and Research Centre, Dhaka, Bangladesh",badas paediatric diabetes care and research centre,pediatrics,Ped,1
+Q4_ped_endo,V04,"Centre of Paediatric Diabetology, Department of Translational Medical Sciences, University of Naples 'Federico II', Naples, Italy",centre of paediatric diabetology,pediatrics,Ped,1
+Q4_ped_endo,V04,"Charite - Universitatsmedizin Berlin, Institute for Experimental Paediatric Endocrinology, Berlin, Germany",institute for experimental paediatric endocrinology,pediatrics,FAILED,1
+Q4_ped_endo,V04,"Children's Diabetes Center Nijmegen, Nijmegen, Netherlands",children's diabetes center nijmegen,pediatrics,Ped,1
+Q4_ped_endo,V04,"Children's Diabetes Centre, Telethon Kids Institute, Perth, WA, Australia",children's diabetes centre,pediatrics,FAILED,1
+Q4_ped_endo,V04,"Consultant Paediatric Endocrinologist, Endogrow pediatric and adolescent endocrine centre, Ahmedabad, India",consultant paediatric endocrinologist,pediatrics,FAILED,1
+Q4_ped_endo,V04,"Department of Children's Diabetology and Lifestyle Medicine, Medical University of Silesia, Katowice, Poland",department of children's diabetology and lifestyle medicine,pediatrics,Ped,1
+Q4_ped_other,the specialty,"Chair and Department of General and Pediatric Ophthalmology, Medical University of Lublin, Chmielna 1, 20-079, Lublin, Poland",chair and department of general and pediatric ophthalmology,pediatrics,Oph,1
+Q4_ped_other,the specialty,"Charite - Universitatsmedizin Berlin, Department of Paediatric Gastroenterology, Nephrology and Metabolic Diseases, Berlin, Germany",department of paediatric gastroenterology,pediatrics,Ped,1
+Q4_ped_other,the specialty,"Department of Cataract, Pediatric Ophthalmology, Strabismus and Neuro-Ophthalmology, Gomabai Netralaya, Neemuch, India",pediatric ophthalmology,pediatrics,Oph,1
+Q4_ped_other,the specialty,"Department of Faculty Pediatric Surgery, Tashkent Pediatric Medical Institute, Tashkent, Uzbekistan",department of faculty pediatric surgery,pediatrics,Ped,1
+Q4_ped_other,the specialty,"Department of General and Pediatric Ophthalmology, Medical University of Lublin, Chmielna 1, 20-079 Lublin, Poland",department of general and pediatric ophthalmology,pediatrics,Oph,1
+Q4_ped_other,the specialty,"Department of Paediatric Surgery, All India Institute of Medical Sciences, New Delhi, India",department of paediatric surgery,pediatrics,Ped,1
+Q4_ped_other,the specialty,"Department of Pediatric Cardiology, First Affiliated Hospital of Sun Yat-sen University, Guangzhou 510080, China",department of pediatric cardiology,pediatrics,Ped,1
+Q4_ped_other,the specialty,"Department of Pediatric Cardiothoracic Surgery, The First Affiliated Hospital of Xinjiang Medical University, 137 Li Yu Shan Road, Urumqi, 830054, China",department of pediatric cardiothoracic surgery,pediatrics,Ped,1
+Q4_ped_other,the specialty,"Department of Pediatric Cardiovascular, Xin Hua Hospital, School of Medicine, Shanghai Jiao Tong University, Shanghai, China",department of pediatric cardiovascular,pediatrics,FAILED,1
+Q4_ped_other,the specialty,"Department of Pediatric Nephrology, West China Second Hospital, Sichuan University, Chengdu, China",department of pediatric nephrology,pediatrics,FAILED,1
+Q4_ped_other,the specialty,"Department of Pediatric Neurology, University Children's Hospital, University Medical Centre Ljubljana, SI-1000 Ljubljana, Slovenia",department of pediatric neurology,pediatrics,FAILED,1
+Q4_ped_other,the specialty,"Department of Pediatric Surgery, El-Sahel Teaching Hospital, Cairo, EGY",department of pediatric surgery,pediatrics,Ped,1
+Q4_ped_other,the specialty,"Department of Pediatrics, Division of Pediatric Cardiology, University of Utah Health, Salt Lake City, UT, USA",division of pediatric cardiology,pediatrics,Ped,1
+Q4_ped_other,the specialty,"Division of Paediatric Nephrology, Department of Paediatrics, National University Children's Medical Institute, Singapore, Singapore",division of paediatric nephrology,pediatrics,FAILED,1
+Q4_ped_other,the specialty,"Division of Pediatric Nephrology, Department of Pediatrics, University of Miami, Miami, FL, USA",division of pediatric nephrology,pediatrics,Ped,1
+Q4_pediatrics_only,V07,"Department of Pediatrics, Stanford University, Stanford, CA, USA",department of pediatrics,pediatrics,Ped,5
+Q4_pediatrics_only,V07,"Department of Paediatrics, Canterbury District Health Board, Christchurch, New Zealand",department of paediatrics,pediatrics,Ped,4
+Q4_pediatrics_only,V07,"Division of Pediatrics, ASST Cremona, ""Ospedale Maggiore di Cremona"", Viale Concordia 1, 26100 Cremona, Italy",division of pediatrics,pediatrics,Ped,2
+Q4_pediatrics_only,V07,"Department of Endocrinology and Diabetes, Perth Children's Hospital, Telethon Kids Institute, University of Western Australia, Division of Paediatrics, Medical School, Perth City, Australia",division of paediatrics,pediatrics,Ped,1
+Q4_pediatrics_only,V07,"Dept. of Pediatrics, University of Chicago, Chicago, IL 60616",dept. of pediatrics,pediatrics,Ped,1
+Q4_pharmacy_clinical,V17,"Department of Pharmacy, National University of Singapore, Singapore, Singapore",department of pharmacy,pharmacy_pharmaceutical,FAILED,4
+Q4_pharmacy_clinical,V17,"Beijing Institute of Clinical Pharmacy, Beijing 100050, China",beijing institute of clinical pharmacy,pharmacy_pharmaceutical,FAILED,2
+Q4_pharmacy_clinical,V17,"Department of Clinical Pharmacy and Pharmacology, University of Groningen, Groningen, The Netherlands",department of clinical pharmacy and pharmacology,pharmacy_pharmaceutical,FAILED,2
+Q4_pharmacy_clinical,V17,"Department of Clinical Pharmacy, College of Pharmacy, King Khalid University, Abha, Saudi Arabia",department of clinical pharmacy,pharmacy_pharmaceutical,FAILED,2
+Q4_pharmacy_clinical,V17,"Department of Pharmacy Practice, Faculty of Pharmacy, University of Tabuk, Tabuk 71491, Saudi Arabia",department of pharmacy practice,pharmacy_pharmaceutical,FAILED,2
+Q4_pharmacy_clinical,V17,"Assistant Professor of Pharmacy Practice and Administrative Sciences, James L. Winkle College of Pharmacy, University of Cincinnati Academic Health Center, Cincinnati, OH, USA (TMC)",assistant professor of pharmacy practice and administrative sciences,pharmacy_pharmaceutical,FAILED,1
+Q4_pharmacy_clinical,V17,"Assistant Professor. Center for Pharmacy Practice Innovation, Department of Pharmacotherapy & Outcomes Science, School of Pharmacy, Virginia Commonwealth University. Richmond, VA (United States)",assistant professor. center for pharmacy practice innovation,pharmacy_pharmaceutical,FAILED,1
+Q4_pharmacy_clinical,V17,"Associate Professor. Center for Pharmacy Practice Innovation, Department of Pharmacotherapy & Outcomes Science, School of Pharmacy, Virginia Commonwealth University. Richmond, VA (United States)",associate professor. center for pharmacy practice innovation,pharmacy_pharmaceutical,FAILED,1
+Q4_pharmacy_clinical,V17,"Center of Excellence in Higher Education for Pharmaceutical Care Innovation, Padjadjaran University, Bandung, Indonesia",center of excellence in higher education for pharmaceutical care innovation,pharmacy_pharmaceutical,FAILED,1
+Q4_pharmacy_clinical,V17,"Centre of Excellence for Pharmaceutical Care Innovation, Universitas Padjadjaran, Sumedang Regency, Jatinangor, Indonesia",centre of excellence for pharmaceutical care innovation,pharmacy_pharmaceutical,FAILED,1
+Q4_pharmacy_clinical,V17,"Chair and Professor of Pharmacy Practice and Administrative Sciences, James L. Winkle College of Pharmacy, University of Cincinnati Academic Health Center, Cincinnati, OH, USA (PCH)",chair and professor of pharmacy practice and administrative sciences,pharmacy_pharmaceutical,FAILED,1
+Q4_pharmacy_clinical,V17,"Clinical Pharmacy Center, Nanfang Hospital, Southern Medical University, Guangzhou, China",clinical pharmacy center,pharmacy_pharmaceutical,FAILED,1
+Q4_pharmacy_clinical,V17,"Clinical Pharmacy Department Sina Hospital, Tehran University of Medical Sciences (TUMS) Tehran Iran",clinical pharmacy department sina hospital,pharmacy_pharmaceutical,FAILED,1
+Q4_pharmacy_clinical,V17,"Clinical Pharmacy Department, College of Pharmacy, Missan University, Missan 62001, Iraq",clinical pharmacy department,pharmacy_pharmaceutical,Other,1
+Q4_pharmacy_clinical,V17,"Clinical Pharmacy Division, Department of Pharmacy, Faculty of Pharmacy, Mahidol University, Thailand",clinical pharmacy division,pharmacy_pharmaceutical,FAILED,1
+Q4_immunology_academic,V20,"Department of Immunology and Microbiology, Faculty of Health and Medical Sciences, University of Copenhagen, Copenhagen, Denmark",department of immunology and microbiology,immunology_allergy_rheumatology,FAILED,2
+Q4_immunology_academic,V20,"Department of Immunology and Cell Biology, Faculty of Medicine and Health Sciences, Universite de Sherbrooke, Sherbrooke, QC J1K 2R1, Canada",department of immunology and cell biology,immunology_allergy_rheumatology,FAILED,1
+Q4_immunology_academic,V20,"Department of Immunology and Immunotherapy, University of Birmingham, Birmingham, UK",department of immunology and immunotherapy,immunology_allergy_rheumatology,Other,1
+Q4_immunology_academic,V20,"Department of Immunology and Infectious Disease, The John Curtin School of Medical Research, The Australian National University, Canberra, Australia",department of immunology and infectious disease,immunology_allergy_rheumatology,FAILED,1
+Q4_immunology_academic,V20,"Department of Immunology and Inflammation, Centre for Haematology, Imperial College London, London, United Kingdom",department of immunology and inflammation,immunology_allergy_rheumatology,FAILED,1
+Q4_immunology_academic,V20,"Department of Immunology and Medical Science, University of Toronto, Toronto, ON, Canada",department of immunology and medical science,immunology_allergy_rheumatology,FAILED,1
+Q4_immunology_academic,V20,"Department of Immunology and Metabolism, Life and Medical Sciences Institute, University of Bonn, Bonn, Germany",department of immunology and metabolism,immunology_allergy_rheumatology,Endo,1
+Q4_immunology_academic,V20,"Department of Immunology, Aziz Sancar Institute of Experimental Medicine, Istanbul University, Istanbul, Turkey",department of immunology,immunology_allergy_rheumatology,FAILED,1
+Q4_immunology_academic,V20,"Department of Immunology-Federal University of Sao Paulo (UNIFESP), Sao Paulo, Sao Paulo 04021-001, Brazil",department of immunology-federal university of sao paulo (unifesp),immunology_allergy_rheumatology,FAILED,1
+Q4_immunology_academic,V20,"Department of Microbiology and Immunology, Faculty of Dental Medicine, Ovidius University of Constanta, 7 Ilarie Voronca Street, 900684 Constanta, Romania",department of microbiology and immunology,microbiology_virology,FAILED,1
+Q4_immunology_academic,V20,"Division of Immunology, Stanford University, Stanford, CA, USA",division of immunology,immunology_allergy_rheumatology,FAILED,1
+Q4_immunology_academic,V20,"Faculty of Medicine, Institute of Immunology, University of Coimbra, Coimbra, Portugal",institute of immunology,immunology_allergy_rheumatology,FAILED,1
+Q4_immunology_academic,V20,"Institute of Immunology and Infection Research, Centre for Immunity, Infection and Evolution, University of Edinburgh, Edinburgh, United Kingdom",institute of immunology and infection research,immunology_allergy_rheumatology,Other,1
+Q4_immunology_clinical,V10,"Department of Rheumatology and Immunology, Singapore General Hospital, Singapore, Singapore",department of rheumatology and immunology,immunology_allergy_rheumatology,Clin,3
+Q4_immunology_clinical,V10,"Allergy & Asthma Associates of Southern California, San Jose, California, USA",allergy & asthma associates of southern california,immunology_allergy_rheumatology,Clin,2
+Q4_immunology_clinical,V10,"Allergy Partners of Central Indiana, Indianapolis, Indiana, USA",allergy partners of central indiana,immunology_allergy_rheumatology,FAILED,2
+Q4_immunology_clinical,V10,"Allergy & Clinical Immunology Unit, Centro Hospitalar e Universitario de Coimbra, Coimbra, Portugal",allergy & clinical immunology unit,immunology_allergy_rheumatology,FAILED,1
+Q4_immunology_clinical,V10,"Allergy Center, CUF Descobertas Hospital, Lisbon, Portugal",allergy center,immunology_allergy_rheumatology,FAILED,1
+Q4_immunology_clinical,V10,"Allergy Department, 2nd Pediatric Clinic, University of Athens, Athens, Greece",allergy department,immunology_allergy_rheumatology,Ped,1
+Q4_immunology_clinical,V10,"Allergy Research Center, Shiraz University of Medical Sciences, Shiraz, Iran",allergy research center,immunology_allergy_rheumatology,FAILED,1
+Q4_immunology_clinical,V10,"Allergy Research Group, Department of Dermatology, Medical Center - University of Freiburg, Faculty of Medicine, University of Freiburg, Freiburg, Germany",allergy research group,immunology_allergy_rheumatology,FAILED,1
+Q4_immunology_clinical,V10,"Allergy Section, Department of Internal Medicine, Hospital Vall d'Hebron, Barcelona, Spain",allergy section,immunology_allergy_rheumatology,Clin,1
+Q4_immunology_clinical,V10,"Allergy Service, Fundacion Jimenez Diaz, Autonoma University of Madrid, CIBERES-ISCIII, Madrid, Spain",allergy service,immunology_allergy_rheumatology,Clin,1
+Q4_immunology_clinical,V10,"Allergy Unit ""D Kalogeromitros,"" 2nd Department of Dermatology and Venereology, National & Kapodistrian University of Athens, ""Attikon"" University Hospital, Athens, Greece","allergy unit ""d kalogeromitros",immunology_allergy_rheumatology,FAILED,1
+Q4_immunology_clinical,V10,"Allergy Unit, Malaga Regional University Hospital-IBIMA, Malaga, Spain",allergy unit,immunology_allergy_rheumatology,Clin,1
+Q4_immunology_clinical,V10,"Allergy and Clinical Immunology Unit, Centro Hospitalar e Universitario de Coimbra, Coimbra, Portugal",allergy and clinical immunology unit,immunology_allergy_rheumatology,Clin,1
+Q4_immunology_clinical,V10,"Allergy and Immunology Department, Complejo Hospitalario de Toledo, Castilla la Mancha, Spain; Association for Allergological Research Hospital Virgen del Valle (AINALVIVA), Toledo, Spain",allergy and immunology department,immunology_allergy_rheumatology,FAILED,1
+Q4_immunology_clinical,V10,"Allergy and Pulmonology, Espiritu Santo University, Samborondon 0901-952, Ecuador",allergy and pulmonology,immunology_allergy_rheumatology,FAILED,1
+Q4_genetics_research,V20,"Institute for Human Genetics, University of California San Francisco, San Francisco, CA, USA",institute for human genetics,genetics_genomics,Other,3
+Q4_genetics_research,V20,"Center for Genomic Medicine, Massachusetts General Hospital, Boston, MA, USA",center for genomic medicine,genetics_genomics,FAILED,2
+Q4_genetics_research,V20,"Department of Human Genetics, University of California, Los Angeles, California, USA",department of human genetics,genetics_genomics,FAILED,2
+Q4_genetics_research,V20,"Diabetes Unit and Center for Genomic Medicine, Massachusetts General Hospital, Boston, MA, USA",diabetes unit and center for genomic medicine,endocrinology_diabetes,Endo,2
+Q4_genetics_research,V20,"The Jackson Laboratory for Genomic Medicine, Farmington, CT, 06032, USA",the jackson laboratory for genomic medicine,genetics_genomics,FAILED,2
+Q4_genetics_research,V20,"Wellcome Centre for Human Genetics, University of Oxford, Oxford, UK",wellcome centre for human genetics,genetics_genomics,FAILED,2
+Q4_genetics_research,V20,"Applied Human Genetics Research Group, University of Cauca, Colombia",applied human genetics research group,genetics_genomics,FAILED,1
+Q4_genetics_research,V20,"Center for Human Genetics, Marshfield Clinic Research Foundation, 1000 North Oak Avenue, Marshfield, WI, 54449, USA",center for human genetics,genetics_genomics,FAILED,1
+Q4_genetics_research,V20,"Centre for Economic Impacts of Genomic Medicine, Macquarie Business School, Macquarie University, Sydney, NSW, Australia",centre for economic impacts of genomic medicine,business_management_economics,FAILED,1
+Q4_genetics_research,V20,"Clinical Genetics and Genomics, Maternal & Fetal Medicine, Department of Obstetrics and Gynecology, Columbia University Irving Medical Center, New York, New York",clinical genetics and genomics,genetics_genomics,Ped,1
+Q4_genetics_research,V20,"DSI-NRF Centre of Excellence for Biomedical Tuberculosis Research, South African Medical Research Council Centre for Tuberculosis Research, Division of Molecular Biology and Human Genetics, Department of Biomedical Sciences, Faculty of Medicine and Health Sciences, Stellenbosch University, Cape Town, South Africa",division of molecular biology and human genetics,biochemistry_molecular_cell,FAILED,1
+Q4_genetics_research,V20,"Department of Anthropology and Human Genetics, Faculty of Science, Charles University in Prague, Czech Republic",department of anthropology and human genetics,social_sciences_humanities_law,FAILED,1
+Q4_genetics_research,V20,"Department of Biomedicine, Human Genetics and Centre for Integrative Sequencing, Aarhus University, Aarhus, Denmark",human genetics and centre for integrative sequencing,genetics_genomics,FAILED,1
+Q4_genetics_research,V20,"Department of Genetic and Genomic Medicine, Center for Productive Medicine, Clinical Research Institute, Zhejiang Provincial People's Hospital, People's Hospital of Hangzhou Medical College, Hangzhou, Zhejiang, China",department of genetic and genomic medicine,genetics_genomics,FAILED,1
+Q4_genetics_research,V20,"Department of Human Genetics-Precision Medicine Program, Sidra Medicine, P.O. Box 26999, Doha, Qatar",department of human genetics-precision medicine program,genetics_genomics,FAILED,1
+Q4_genetics_clinical,V10 (to confirm),"1Department of Biochemistry and Medical Genetics, University of Manitoba, 745 Bannatyne Avenue, Winnipeg, MB R3E 0J9 Canada. ISNI: 0000 0004 1936 9609. GRID: grid.21613.37",1department of biochemistry and medical genetics,biochemistry_molecular_cell,FAILED,1
+Q4_genetics_clinical,V10 (to confirm),"Center for Medical Genetics, Keio University School of Medicine, Tokyo, Japan",center for medical genetics,genetics_genomics,FAILED,1
+Q4_genetics_clinical,V10 (to confirm),"Clinical Genetics Laboratory, Clinical Medical College & Affiliated Hospital, Chengdu University, Chengdu, 610106, China",clinical genetics laboratory,genetics_genomics,FAILED,1
+Q4_genetics_clinical,V10 (to confirm),"Clinical Genetics and Genomics, Maternal & Fetal Medicine, Department of Obstetrics and Gynecology, Columbia University Irving Medical Center, New York, New York",clinical genetics and genomics,genetics_genomics,Ped,1
+Q4_genetics_clinical,V10 (to confirm),"Clinical Genetics/Gastrointestinal Risk Assessment, The Fox Chase Cancer Center, Philadelphia, PA 19111 USA",clinical genetics/gastrointestinal risk assessment,genetics_genomics,FAILED,1
+Q4_genetics_clinical,V10 (to confirm),"Department of Biomedical Sciences, 120TT Biomedical Genetics Research Laboratory, School of Biosciences and Technology, Vellore Institute of Technology, Vellore, Tamil Nadu, India",120tt biomedical genetics research laboratory,genetics_genomics,FAILED,1
+Q4_genetics_clinical,V10 (to confirm),"Department of Cell Biology and Medical Genetics, Kunming Medical University, Kunming, Yunnan, China",department of cell biology and medical genetics,biochemistry_molecular_cell,Other,1
+Q4_genetics_clinical,V10 (to confirm),"Department of Clinical Genetics, The Fox Chase Cancer Center, Philadelphia, PA 19111 USA",department of clinical genetics,genetics_genomics,FAILED,1
+Q4_genetics_clinical,V10 (to confirm),"Department of Human and Medical Genetics, Institute of Biomedical Sciences, Faculty of Medicine, Vilnius University, LT-08661 Vilnius, Lithuania",department of human and medical genetics,genetics_genomics,FAILED,1
+Q4_genetics_clinical,V10 (to confirm),"Department of Medical Genetics Faculty of Medicine, Umm Al Qura University, Mecca, Saudi Arabia",department of medical genetics faculty of medicine,genetics_genomics,FAILED,1
+Q4_genetics_clinical,V10 (to confirm),"Department of Medical Genetics and Fundamental Medicine, Faculty of General Medicine, Bashkir State Medical University, 450008 Ufa, Russia",department of medical genetics and fundamental medicine,genetics_genomics,Clin,1
+Q4_genetics_clinical,V10 (to confirm),"Department of Medical Genetics and Genomic Medicine, University of Campinas (UNICAMP), Campinas, SP, Brazil",department of medical genetics and genomic medicine,genetics_genomics,FAILED,1
+Q4_genetics_clinical,V10 (to confirm),"Department of Medical Genetics and Oncogene, Morocco; Medical Genetics, CHU Hassan II Fes, Fes, Morocco",department of medical genetics and oncogene,genetics_genomics,FAILED,1
+Q4_genetics_clinical,V10 (to confirm),"Department of Medical Genetics, Changzhou Maternal and Child Health Care Hospital, Changzhou Medical Center, Nanjing Medical University, Changzhou, China",department of medical genetics,genetics_genomics,FAILED,1
+Q4_genetics_clinical,V10 (to confirm),"Department of Medical Genetics/Experimental Education/Administration Center, School of Basic Medical Sciences, Southern Medical University, Guangzhou, 510515, People's Republic of China",department of medical genetics/experimental education/administration center,genetics_genomics,FAILED,1
+B1_biomed_eng,V01,"Department of Biomedical Engineering, Oregon Health & Science University, Portland, OR, USA",department of biomedical engineering,biomedical_engineering,Tech,8
+B1_biomed_eng,V01,"Institute of Biomaterials and Biomedical Engineering, University of Toronto, Toronto, ON, Canada",institute of biomaterials and biomedical engineering,biomedical_engineering,Tech,5
+B1_biomed_eng,V01,"Institute of Biomedical Engineering, University of Toronto, Toronto, ON, Canada",institute of biomedical engineering,biomedical_engineering,Tech,5
+B1_biomed_eng,V01,"ARTORG Center for Biomedical Engineering Research, University of Bern, Bern, Switzerland",artorg center for biomedical engineering research,biomedical_engineering,Tech,4
+B1_biomed_eng,V01,"Center for Medical Physics and Biomedical Engineering, Medical University of Vienna, Vienna, Austria",center for medical physics and biomedical engineering,radiology_imaging,Tech,4
+B1_biomed_eng,V01,"Faculty of Biomedical Engineering, Silesian University of Technology, Zabrze, Poland",faculty of biomedical engineering,biomedical_engineering,Tech,3
+B1_biomed_eng,V01,"School of Biomedical Engineering & Imaging Sciences, King's College London, London, UK",school of biomedical engineering & imaging sciences,biomedical_engineering,Tech,3
+B1_biomed_eng,V01,"School of Biomedical Engineering, ShanghaiTech University, Shanghai, China",school of biomedical engineering,biomedical_engineering,Tech,3
+B1_biomed_eng,V01,"Department of Mechanical and Biomedical Engineering, Kangwon National University, Chuncheon 24341, Republic of Korea",department of mechanical and biomedical engineering,engineering_other,Tech,2
+B1_biomed_eng,V01,"Department of Medical Physics and Biomedical Engineering, University College London, London, UK",department of medical physics and biomedical engineering,radiology_imaging,Tech,2
+B1_biomed_eng,V01,"Dept. of Biomedical Engineering, Univ. of Florida, Gainesville, FL",dept. of biomedical engineering,biomedical_engineering,Tech,2
+B1_biomed_eng,V01,"Nalecz Institute of Biocybernetics and Biomedical Engineering, Polish Academy of Science, Warsaw, Poland",nalecz institute of biocybernetics and biomedical engineering,computing_ai,Tech,2
+B1_biomed_eng,V01,"School of Chemical and Biomedical Engineering, Nanyang Technological University, Singapore",school of chemical and biomedical engineering,chemistry,Tech,2
+B1_biomed_eng,V01,"Systems and Biomedical Engineering Department, Cairo University, Giza, Egypt",systems and biomedical engineering department,biomedical_engineering,Tech,2
+B1_biomed_eng,V01,"1Department of Biomedical Engineering, Faculty of Technology, Selcuk University, Konya, Turkiye",1department of biomedical engineering,biomedical_engineering,Tech,1
+B1_data_science,V01,"Data Science, Novo Nordisk A/S, Soborg, Denmark",data science,computing_ai,Ind,8
+B1_data_science,V01,"School of Data Science, City University of Hong Kong, Hong Kong, China",school of data science,computing_ai,Tech,5
+B1_data_science,V01,"Clinical Data Center, Office of Data Science, Taipei Medical University, Taipei, Taiwan",office of data science,computing_ai,Tech,4
+B1_data_science,V01,"Department of Biomedical Data Science, Stanford University, Stanford, CA, USA",department of biomedical data science,computing_ai,Tech,4
+B1_data_science,V01,"Medical Data Science Academy, Chongqing Medical University, Chongqing, China",medical data science academy,computing_ai,Tech,4
+B1_data_science,V01,"Data Sciences Platform, Broad Institute of MIT and Harvard, Cambridge, MA, USA",data sciences platform,computing_ai,Tech,3
+B1_data_science,V01,"Department of Applied Data Science, Noroff University College, 4612 Kristiansand, Norway",department of applied data science,computing_ai,Tech,3
+B1_data_science,V01,"Center for Data Science, New York University, New York, NY, United States",center for data science,computing_ai,Tech,2
+B1_data_science,V01,"Center for Innovative Research and Education in Data Science, Institute for Liberal Arts and Sciences, Kyoto University, Kyoto, Japan",center for innovative research and education in data science,computing_ai,Tech,2
+B1_data_science,V01,"Centre for Data Science and Digital Health, Hamilton Health Sciences, Hamilton, ON, Canada",centre for data science and digital health,computing_ai,Tech,2
+B1_data_science,V01,"Department of Biomedical Informatics and Data Science, Yale School of Medicine, New Haven, CT, United States",department of biomedical informatics and data science,informatics,Tech,2
+B1_data_science,V01,"Department of Data Science, The Institute of Statistical Mathematics, Tokyo, Japan",department of data science,computing_ai,Tech,2
+B1_data_science,V01,"Department of Epidemiology and Data Science, Amsterdam Public Health Research Institute, Amsterdam UMC, Vrije Universiteit Amsterdam, Amsterdam, the Netherlands",department of epidemiology and data science,public_health_epidemiology,FAILED,2
+B1_data_science,V01,"Department of Health Data Science, Graduate School of Data Science, Yokohama City University, Yokohama, Japan",department of health data science,computing_ai,Tech,2
+B1_data_science,V01,"Department of Network and Data Science, Central European University, Budapest, Hungary",department of network and data science,computing_ai,Tech,2
+B1_informatics,V02,"Department of Biomedical Informatics, Graduate School of Medicine, The University of Tokyo, Tokyo, Japan",department of biomedical informatics,informatics,Tech,13
+B1_informatics,V02,"Department of Medical Informatics, College of Medicine, The Catholic University of Korea, Seoul, Korea",department of medical informatics,informatics,Tech,8
+B1_informatics,V02,"Graduate Institute of Biomedical Informatics, College of Medical Science and Technology, Taipei Medical University, Taipei, Taiwan",graduate institute of biomedical informatics,informatics,Tech,7
+B1_informatics,V02,"College of Medical Informatics, Chongqing Medical University, Chongqing, China",college of medical informatics,informatics,Tech,5
+B1_informatics,V02,"Institute for Health Informatics, University of Minnesota, Minneapolis, MN, USA",institute for health informatics,informatics,Tech,5
+B1_informatics,V02,"Institute of Health Informatics, University College London, London, UK",institute of health informatics,informatics,Tech,5
+B1_informatics,V02,"Department of Health Outcomes and Biomedical Informatics, University of Florida, Gainesville, FL, USA",department of health outcomes and biomedical informatics,informatics,Tech,4
+B1_informatics,V02,"Department of Ubiquitous Health Informatics, Graduate School of Medicine, The University of Tokyo, Tokyo, Japan",department of ubiquitous health informatics,informatics,Tech,3
+B1_informatics,V02,"Health Informatics Research Group, Osnabruck University of AS, Germany",health informatics research group,informatics,Tech,3
+B1_informatics,V02,"Information Technology and Health Informatics Division, Hospital Authority, Hong Kong SAR, China",information technology and health informatics division,computing_ai,Tech,3
+B1_informatics,V02,"Institute of Biomedical Informatics, National Yang-Ming University, Taipei, Taiwan",institute of biomedical informatics,informatics,Tech,3
+B1_informatics,V02,"Center for Biomedical Informatics, Regenstrief Institute, Indianapolis, IN, United States",center for biomedical informatics,informatics,Tech,2
+B1_informatics,V02,"Center for Health Informatics, Australian Institute of Health Innovation, Macquarie University, Australia",center for health informatics,informatics,Tech,2
+B1_informatics,V02,"Center for Precision Medicine and Department of Genetics and Biomedical Informatics, Zhongshan School of Medicine, Sun Yat-sen University, Guangzhou, Guangdong, China",center for precision medicine and department of genetics and biomedical informatics,genetics_genomics,FAILED,2
+B1_informatics,V02,"Center of Data Mining and Biomedical Informatics, Faculty of Medical Technology, Mahidol University, Bangkok 10700, Thailand",center of data mining and biomedical informatics,computing_ai,Tech,2
+B1_bioinformatics,V02,"Laboratory of Complex Biological Systems and Bioinformatics (CBB), Department of Bioinformatics, Institute of Biochemistry and Biophysics (IBB), University of Tehran, Tehran, Iran",laboratory of complex biological systems and bioinformatics (cbb),biology_life_sciences,Tech,3
+B1_bioinformatics,V02,"Bioinformatics Group, Center of Informatics Sciences (CIS), School of Information Technology and Computer Sciences, Nile University, Giza, Egypt",bioinformatics group,bioinformatics_compbio,Tech,2
+B1_bioinformatics,V02,"College of Bioinformatics Science and Technology, Harbin Medical University, Harbin, China",college of bioinformatics science and technology,bioinformatics_compbio,Tech,2
+B1_bioinformatics,V02,"Department of Bioinformatics and Medical Engineering, Asia University, Taichung 41354, Taiwan",department of bioinformatics and medical engineering,bioinformatics_compbio,Tech,2
+B1_bioinformatics,V02,"Department of Bioinformatics and Systems Biology, School of Advanced Technologies in Medicine, Isfahan University of Medical Sciences, Isfahan, Iran",department of bioinformatics and systems biology,bioinformatics_compbio,Tech,2
+B1_bioinformatics,V02,"Department of Bioscience and Bioinformatics, Kyushu Institute of Technology, 680-4 Kawazu, Iizuka, Fukuoka 820-8502, Japan",department of bioscience and bioinformatics,biology_life_sciences,Tech,2
+B1_bioinformatics,V02,"Department of Computational Biology, The Institute of Mathematical Sciences, Chennai, India",department of computational biology,bioinformatics_compbio,Tech,2
+B1_bioinformatics,V02,"Unit of Computer Systems and Bioinformatics, Department of Engineering, Universita Campus Bio-Medico di Roma, 00128 Rome, Italy",unit of computer systems and bioinformatics,computing_ai,Tech,2
+B1_bioinformatics,V02,"AI and Bioinformatics Department, King Abdullah International Medical Research Center, King Saud bin Abdulaziz University for Health Sciences (KSAU-HS), Riyadh 11481, Saudi Arabia",ai and bioinformatics department,computing_ai,Tech,1
+B1_bioinformatics,V02,"African Centers of Excellence in Bioinformatics and data intensive sciences, Department of Immunology and Microbiology, Makerere University, Makerere, Uganda",african centers of excellence in bioinformatics and data intensive sciences,bioinformatics_compbio,FAILED,1
+B1_bioinformatics,V02,"African Society for Bioinformatics and Computational Biology, Cape Town, South Africa",african society for bioinformatics and computational biology,bioinformatics_compbio,Tech,1
+B1_bioinformatics,V02,"Agricultural Bioinformatics Key Laboratory of Hubei Province, College of Informatics, Huazhong Agricultural University, Wuhan 430070, China",agricultural bioinformatics key laboratory of hubei province,veterinary_agriculture,Tech,1
+B1_bioinformatics,V02,"Bio-Med Big Data Center, CAS Key Laboratory of Computational Biology, Shanghai Institute of Nutrition and Health, University of Chinese Academy of Sciences, Chinese Academy of Sciences, Shanghai 200031, China",cas key laboratory of computational biology,bioinformatics_compbio,FAILED,1
+B1_bioinformatics,V02,"Bioinformatics Core, Memorial Sloan-Kettering Cancer Center, New York, NY 10065, USA",bioinformatics core,bioinformatics_compbio,Tech,1
+B1_bioinformatics,V02,Bioinformatics Department The Cyprus Institute of Neurology and Genetics Nicosia Cyprus,bioinformatics department the cyprus institute of neurology and genetics nicosia cyprus,bioinformatics_compbio,Tech,1
+B1_stat_plus,V03,"Department of Biostatistics and Bioinformatics, Duke University School of Medicine, Durham, NC, USA",department of biostatistics and bioinformatics,statistics_biostatistics,Tech,3
+B1_stat_plus,V03,"Department of Biostatistics and Data Science, Wake Forest School of Medicine, Winston-Salem, NC, USA",department of biostatistics and data science,statistics_biostatistics,Tech,3
+B1_stat_plus,V03,"Department of Biostatistics and Informatics, Colorado School of Public Health, Aurora, Colorado, USA",department of biostatistics and informatics,statistics_biostatistics,FAILED,3
+B1_stat_plus,V03,"Department of Biostatistics and Medical Informatics, Faculty of Medicine, Inonu University, Malatya 44280, Turkey",department of biostatistics and medical informatics,statistics_biostatistics,Tech,3
+B1_stat_plus,V03,"Department of Statistics and Data Science, National University of Singapore, Singapore, Singapore",department of statistics and data science,statistics_biostatistics,Tech,3
+B1_stat_plus,V03,"Biostatistics and Bioinformatics, Chanabasava Nilaya, Bharthinagar, Dharwad, Karnataka, 580001, India",biostatistics and bioinformatics,statistics_biostatistics,Tech,2
+B1_stat_plus,V03,"Department of Biostatistics and Health Informatics, Institute of Psychiatry, Psychology and Neuroscience, King's College London, London, United Kingdom",department of biostatistics and health informatics,statistics_biostatistics,FAILED,2
+B1_stat_plus,V03,"Biostatistics Center and Department of Biostatistics and Bioinformatics, Milken Institute School of Public Health, George Washington University, Rockville, Maryland, USA",biostatistics center and department of biostatistics and bioinformatics,statistics_biostatistics,FAILED,1
+B1_stat_plus,V03,"Biostatistics and Bioinformatics Facility, Fox Chase Cancer Center, Temple University Health System, Philadelphia, PA",biostatistics and bioinformatics facility,statistics_biostatistics,Tech,1
+B1_stat_plus,V03,"Biostatistics and Bioinformatics Unit, IMDEA Food, CEI UAM+CSIC, E28049 Madrid, Spain",biostatistics and bioinformatics unit,statistics_biostatistics,FAILED,1
+B1_stat_plus,V03,"Biostatistics and Data Science Department, The School of Public Health, LSU Health Sciences Center New Orleans, New Orleans, LA 70112, USA",biostatistics and data science department,statistics_biostatistics,FAILED,1
+B1_stat_plus,V03,"Biostatistics and Data Science, Comprehensive Cancer Center, Atrium Health Wake Forest Baptist, Winston-Salem, North Carolina",biostatistics and data science,statistics_biostatistics,Tech,1
+B1_stat_plus,V03,"Biostatistics and Data Sciences, Boehringer Ingelheim Pharma GmbH & Co KG, Ingelheim am Rhein, Germany (E.K.)",biostatistics and data sciences,statistics_biostatistics,FAILED,1
+B1_stat_plus,V03,"Biostatistics and Health Data Science, School of Medicine, Indiana University, USA",biostatistics and health data science,statistics_biostatistics,Tech,1
+B1_stat_plus,V03,"Department of Biomedical Statistics and Informatics, Mayo Clinic, Jacksonville, FL, USA",department of biomedical statistics and informatics,statistics_biostatistics,Tech,1
+B1_epi_stat,V18,"Department of Clinical Epidemiology and Biostatistics, Pontificia Universidad Javeriana, Bogota, Colombia",department of clinical epidemiology and biostatistics,public_health_epidemiology,PH,3
+B1_epi_stat,V18,"Department of Epidemiology and Biostatistics, School of Public Health, Tianjin Medical University, Tianjin, China",department of epidemiology and biostatistics,public_health_epidemiology,PH,3
+B1_epi_stat,V18,"Department of Medical Epidemiology and Biostatistics, Karolinska Institutet, Stockholm, Sweden",department of medical epidemiology and biostatistics,public_health_epidemiology,PH,3
+B1_epi_stat,V18,"Department of Statistics and Epidemiology, Faculty of Health, Tabriz University of Medical Sciences, Tabriz, Iran",department of statistics and epidemiology,statistics_biostatistics,PH,3
+B1_epi_stat,V18,"Clinical Epidemiology and Biostatistics, McMaster University, Hamilton, Ontario, Canada",clinical epidemiology and biostatistics,public_health_epidemiology,PH,2
+B1_epi_stat,V18,"Department of Biostatistics and Epidemiology, Research Institute for Endocrine Sciences, Shahid Beheshti University of Medical Sciences, Tehran, Iran",department of biostatistics and epidemiology,statistics_biostatistics,FAILED,2
+B1_epi_stat,V18,"Division of Epidemiology and Biostatistics, School of Public Health, Faculty of Health Sciences, University of Cape Town, Cape Town, South Africa",division of epidemiology and biostatistics,public_health_epidemiology,PH,2
+B1_epi_stat,V18,"Epidemiology and Biostatistics Unit, Scientific Directorate, IRCCS Istituto Giannina Gaslini, Genoa, Italy",epidemiology and biostatistics unit,public_health_epidemiology,PH,2
+B1_epi_stat,V18,"Oslo Center for Biostatistics and Epidemiology, Oslo University Hospital, University of Oslo, Oslo, Norway",oslo center for biostatistics and epidemiology,statistics_biostatistics,PH,2
+B1_epi_stat,V18,"1068 Department of Epidemiology and Biostatistics, University of Maryland School of Public Health, College Park, MD, USA",1068 department of epidemiology and biostatistics,public_health_epidemiology,PH,1
+B1_epi_stat,V18,"Biostatistics and Epidemiology Data Analytics Center, Boston University School of Public Health, Boston, MA, United States",biostatistics and epidemiology data analytics center,statistics_biostatistics,PH,1
+B1_epi_stat,V18,"Biostatistics and Epidemiology Department, College of Public Health, East Tennessee State University, Johnson City, Tennessee, USA",biostatistics and epidemiology department,statistics_biostatistics,PH,1
+B1_epi_stat,V18,Center for Clinical Epidemiology and Biostatistics,center for clinical epidemiology and biostatistics,public_health_epidemiology,PH,1
+B1_epi_stat,V18,"Center for Research in Epidemiology and Statistics (CRESS), https://ror.org/05f82e368Universite Paris Cite and Universite Sorbonne Paris Nord, INSERM, INRAE, Paris, France",center for research in epidemiology and statistics (cress),public_health_epidemiology,FAILED,1
+B1_epi_stat,V18,"Centre for Clinical Epidemiology and Biostatistics, School of Medicine and Public Health, Faculty of Health and Medicine, University of Newcastle, Newcastle, New South Wales, 2308, Australia",centre for clinical epidemiology and biostatistics,public_health_epidemiology,PH,1
+B2_info_in_public_health,V02 when informatics is the unit; V18 when epidemiology is named first,"Department of Health Information Management, School of Allied Medical Sciences, Tehran University of Medical Sciences, Tehran, Iran",department of health information management,informatics,FAILED|Tech,8
+B2_info_in_public_health,V02 when informatics is the unit; V18 when epidemiology is named first,"Department of Biostatistics, Epidemiology, and Informatics, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA, USA",department of biostatistics,statistics_biostatistics,FAILED,2
+B2_info_in_public_health,V02 when informatics is the unit; V18 when epidemiology is named first,"Department of Health Information Management and Technology, College of Public Health, Imam Abdulrahman Bin Faisal University, Dammam, SAU",department of health information management and technology,informatics,FAILED,2
+B2_info_in_public_health,V02 when informatics is the unit; V18 when epidemiology is named first,"Department of Medical Informatics and Clinical Epidemiology, Oregon Health & Science University, Portland, OR, USA",department of medical informatics and clinical epidemiology,informatics,Tech,2
+B2_info_in_public_health,V02 when informatics is the unit; V18 when epidemiology is named first,"Health Information Management and Technology Department, College of Public Health, Imam Abdulrahman Bin Faisal University, Dammam, Saudi Arabia",health information management and technology department,informatics,FAILED,2
+B2_info_in_public_health,V02 when informatics is the unit; V18 when epidemiology is named first,"1Department of Health Information Management, Tehran University of Medical Sciences, Floor 3, No. 17, Faredanesh Alley, Ghods St, Tehran, Iran. GRID: grid.411705.6. ISNI: 0000 0001 0166 0922",1department of health information management,informatics,Tech,1
+B2_info_in_public_health,V02 when informatics is the unit; V18 when epidemiology is named first,"2Department of Biostatistics, Epidemiology and Informatics, University of Pennsylvania, Philadelphia, PA USA. ISNI: 0000 0004 1936 8972. GRID: grid.25879.31",2department of biostatistics,statistics_biostatistics,FAILED,1
+B2_info_in_public_health,V02 when informatics is the unit; V18 when epidemiology is named first,"2Department of Health Information Management, School of Health Management and Information Sciences, Iran University of Medical Sciences, Tehran, Iran. GRID: grid.411746.1",2department of health information management,informatics,Tech,1
+B2_info_in_public_health,V02 when informatics is the unit; V18 when epidemiology is named first,"Department of Biostatistcs, Epidemiology and Informatics, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA, USA",epidemiology and informatics,public_health_epidemiology,PH,1
+B2_info_in_public_health,V02 when informatics is the unit; V18 when epidemiology is named first,"Department of Computer, Electrical and Biomedical Engineering, University of Pavia, Pavia, Italy; Department of Biostatistics, Epidemiology and Informatics, Perelman School of Medicine, University of Pennsylvania, Philadelphia, PA, USA",department of computer,computing_ai,FAILED,1
+B2_info_in_public_health,V02 when informatics is the unit; V18 when epidemiology is named first,"Department of Health Information Management & Technology, School of Allied Health Professions, Kashan University of Medical Sciences, Kashan, Iran",department of health information management & technology,informatics,Tech,1
+B2_info_in_public_health,V02 when informatics is the unit; V18 when epidemiology is named first,Department of Health Information Management and Medical Informatics School of Allied Medical Sciences Tehran University of Medical Sciences Tehran Iran,department of health information management and medical informatics school of allied medical sciences tehran university of medical sciences tehran iran,informatics,Tech,1
+B2_info_in_public_health,V02 when informatics is the unit; V18 when epidemiology is named first,"Department of Medical Biometry, Informatics and Epidemiology, Rheinische Friedrich-Wilhelms-Universitat Bonn, Sigmund-Freud-Str. 25, 53127 Bonn, Germany",department of medical biometry,statistics_biostatistics,FAILED,1
+B2_info_in_public_health,V02 when informatics is the unit; V18 when epidemiology is named first,"Departments of Ophthalmology & Medical Informatics and Clinical Epidemiology, Casey Eye Institute, Oregon Health and Science University, USA",departments of ophthalmology & medical informatics and clinical epidemiology,ophthalmology_vision,FAILED,1
+B2_info_in_public_health,V02 when informatics is the unit; V18 when epidemiology is named first,"Health Information Management Department, Shiraz University of Medical Sciences, Shiraz, Iran; Health Human Resources Research Center, Shiraz University of Medical Sciences, Shiraz, Iran; Clinical Education Research Center, Shiraz University of Medical Sciences, Shiraz, Iran",health information management department,informatics,FAILED,1
+B3_division_in_medicine,the specialty,"Division of Nephrology and Endocrinology, Graduate School of Medicine, The University of Tokyo, Tokyo, Japan",division of nephrology and endocrinology,nephrology_renal,FAILED,14
+B3_division_in_medicine,the specialty,"Division of Endocrinology and Diabetology, Department of Internal Medicine, Medical University of Graz, Graz, Austria",division of endocrinology and diabetology,endocrinology_diabetes,Endo,8
+B3_division_in_medicine,the specialty,"Division of Endocrinology and Metabolism, Department of Internal Medicine, Seoul St. Mary's Hospital, College of Medicine, The Catholic University of Korea, Seoul, Korea",division of endocrinology and metabolism,endocrinology_diabetes,Endo,6
+B3_division_in_medicine,the specialty,"Division of Endocrinology, Baltimore Veterans Affairs Medical Center, Baltimore, MD, USA",division of endocrinology,endocrinology_diabetes,Endo,4
+B3_division_in_medicine,the specialty,"Division of Nephrology and Hypertension, Department of Medicine, Mayo Clinic, Jacksonville, FL 32224, USA",division of nephrology and hypertension,nephrology_renal,Compl,4
+B3_division_in_medicine,the specialty,"Division of Cardiology, Department of Internal Medicine, University of Texas Southwestern Medical Center, Dallas, TX, USA",division of cardiology,cardiology_cardiovascular,Compl,3
+B3_division_in_medicine,the specialty,"Department of Medicine, Division of Nephrology, Massachusetts General Hospital, Harvard Medical School, Boston, MA 02114, USA",division of nephrology,nephrology_renal,Compl,2
+B3_division_in_medicine,the specialty,"Division of Cardiovascular Medicine, University of Virginia, Charlottesville, VA, USA",division of cardiovascular medicine,cardiology_cardiovascular,Compl,2
+B3_division_in_medicine,the specialty,"Division of Cardiovascular Sciences, The University of Manchester, Manchester, UK",division of cardiovascular sciences,cardiology_cardiovascular,Compl,2
+B3_division_in_medicine,the specialty,"Division of Gastroenterology and Hepatology, Department of Internal Medicine, Medical University of Graz, Graz, Austria",division of gastroenterology and hepatology,gastro_hepatology,FAILED,2
+B3_division_in_medicine,the specialty,"Division of Pulmonary and Critical Care Medicine, Eastern Virginia Medical School, Norfolk, VA, USA",division of pulmonary and critical care medicine,pulmonary_respiratory,FAILED,2
+B3_division_in_medicine,the specialty,"Division of Pulmonary and Pulmonary Critical Care Medicine, Faculty of Medicine, Ramathibodi Hospital, Mahidol University, Bangkok 10400, Thailand",division of pulmonary and pulmonary critical care medicine,pulmonary_respiratory,Clin,2
+B3_division_in_medicine,the specialty,"Interdisciplinary Metabolic Medicine Trials Unit, Division of Endocrinology and Diabetology, Medical University of Graz, Graz, Austria",interdisciplinary metabolic medicine trials unit,endocrinology_diabetes,Endo,2
+B3_division_in_medicine,the specialty,"1Division of Cardiology, McGill University, Montreal, Quebec, Canada",1division of cardiology,cardiology_cardiovascular,Compl,1
+B3_division_in_medicine,the specialty,"1Division of Endocrinology and Metabolism, Department of Medicine, Samsung Medical Center, Sungkyunkwan University School of Medicine, Seoul, Republic of Korea",1division of endocrinology and metabolism,endocrinology_diabetes,Endo,1
+B3_im_then_specialty,V08 by first-named rule (to confirm),"Clinic for Internal Medicine and Cardiology, BG Klinikum Unfallkrankenhaus Berlin, Berlin, Germany",clinic for internal medicine and cardiology,internal_medicine,Compl,1
+B3_im_then_specialty,V08 by first-named rule (to confirm),"Department for Internal Medicine and Cardiology, Technische Universitat Dresden, Heart Centre Dresden, University Hospital, Dresden, Germany",department for internal medicine and cardiology,internal_medicine,Compl,1
+B3_im_then_specialty,V08 by first-named rule (to confirm),"Department of Internal Medicine and Cardiovascular Center, Seoul National University Hospital, Seoul, South Korea",department of internal medicine and cardiovascular center,internal_medicine,Compl,1
+B3_im_then_specialty,V08 by first-named rule (to confirm),"Department of Internal Medicine and Gastroenterology, Tokyo Women's Medical University, Tokyo 162-8666, Japan",department of internal medicine and gastroenterology,internal_medicine,FAILED,1
+B3_im_then_specialty,V08 by first-named rule (to confirm),"Internal Medicine & Endocrinology Diabetes, Kantonsspital St Gallen, Sankt Gallen, Switzerland",internal medicine & endocrinology diabetes,internal_medicine,Endo,1
+B3_im_parenthetical,the specialty (to confirm),"Department of Internal Medicine (Endocrinology and Metabolism), Faculty of Medicine, University of Tsukuba, Ibaraki, Japan",department of internal medicine (endocrinology and metabolism),internal_medicine,Endo,1
+B3_im_parenthetical,the specialty (to confirm),"Department of Internal Medicine (Endocrinology), Leiden University Medical Center, Leiden, the Netherlands",department of internal medicine (endocrinology),internal_medicine,Endo,1
+B3_im_parenthetical,the specialty (to confirm),"Departments of Internal Medicine (Endocrinology) and Cellular & Molecular Physiology, Yale University, New Haven, CT",departments of internal medicine (endocrinology) and cellular & molecular physiology,internal_medicine,Endo,1
+B3_specialty_then_im,the specialty,"Department of Endocrinology and Internal Medicine, Aarhus University Hospital and Department of Clinical Medicine, Faculty of Health, Aarhus University, Aarhus, Denmark",department of endocrinology and internal medicine,endocrinology_diabetes,Endo,2
+B3_specialty_then_im,the specialty,"Department of Cardiovascular and Internal Medicine, Kanazawa University Graduate School of Medical Science, Kanazawa, Japan",department of cardiovascular and internal medicine,cardiology_cardiovascular,FAILED,1
+B3_specialty_then_im,the specialty,"Endocrinology and Internal Medicine, Kaiser Permanente Northern California, South San Francisco",endocrinology and internal medicine,endocrinology_diabetes,Endo,1
+B3_numbered_clinic,V08 unless a specialty is named,"Department of Internal Medicine I, RWTH Aachen University Hospital, Aachen, Germany",department of internal medicine i,internal_medicine,Clin,2
+B3_numbered_clinic,V08 unless a specialty is named,"Department V of Internal Medicine I, Discipline of Internal Medicine IV, ""Victor Babes"" University of Medicine and Pharmacy, Timisoara, Romania",department v of internal medicine i,internal_medicine,Clin,1
+B3_numbered_clinic,V08 unless a specialty is named,"Department of General Internal Medicine 1, Kawasaki Medical School, Okayama, Japan",department of general internal medicine 1,internal_medicine,Clin,1
+B3_numbered_clinic,V08 unless a specialty is named,"Department of Internal Medicine 1 and Steno Diabetes Center Zealand, Holbaek Hospital, 4300 Holbaek, Denmark",department of internal medicine 1 and steno diabetes center zealand,internal_medicine,Endo,1
+B3_numbered_clinic,V08 unless a specialty is named,"Department of Internal Medicine 3, University Hospital Carl Gustav Carus, Technische Universitat Dresden, Dresden, Germany",department of internal medicine 3,internal_medicine,Clin,1
+B3_numbered_clinic,V08 unless a specialty is named,"Department of Internal Medicine II - Hematology, Oncology and Palliative Medicine, Asklepios Hospital Group Harz Mountains, Goslar, Germany",department of internal medicine ii - hematology,internal_medicine,FAILED,1
+B3_numbered_clinic,V08 unless a specialty is named,"Department of Internal Medicine II, Diabetes Mellitus, Clinical County Emergency Hospital of Oradea, 410167 Oradea, Romania",department of internal medicine ii,internal_medicine,Endo,1
+B3_numbered_clinic,V08 unless a specialty is named,"Department of Internal Medicine III, Academic Teaching Hospital Feldkirch, A-6800 Feldkirch, Austria",department of internal medicine iii,internal_medicine,Clin,1
+B3_numbered_clinic,V08 unless a specialty is named,"Department of Internal Medicine IV, Jena University Hospital - Friedrich Schiller University Jena, Jena, Germany",department of internal medicine iv,internal_medicine,Clin,1
+B3_numbered_clinic,V08 unless a specialty is named,"Department of Medicine I, Faculty of Medicine and University Hospital Carl Gustav Carus, TUD Dresden University of Technology, 01307, Dresden, Germany",department of medicine i,internal_medicine,Clin,1
+B3_numbered_clinic,V08 unless a specialty is named,"Department of Medicine II, Gastroenterology, Hepatology, Endocrinology and Infectious Disease, Faculty of Medicine, University Medical Center Freiburg, Freiburg, Germany",department of medicine ii,internal_medicine,FAILED,1
+B3_numbered_clinic,V08 unless a specialty is named,"Department of Medicine III, Endocrinology and Metabolism, Medical University of Vienna, Vienna, Austria",department of medicine iii,internal_medicine,Endo,1
+B3_numbered_clinic,V08 unless a specialty is named,"Department of Medicine IV, LMU University Hospital, LMU Munich, Munich, Germany",department of medicine iv,internal_medicine,Clin,1
+B3_numbered_clinic,V08 unless a specialty is named,"Department of Tuberculosis Internal Medicine Ⅲ, Hunan Chest Hospital, No. 519 Xian Jiahu Road, Yuelu District, Changsha 410006, China",department of tuberculosis internal medicine iii,infectious_disease,Clin,1
+B3_numbered_clinic,V08 unless a specialty is named,"Faculty of Medicine, Aging Clinical Research, Department Medicine II of Internal Medicine and Center for Molecular Medicine Cologne, University Hospital Cologne, Cologne, Germany",department medicine ii of internal medicine and center for molecular medicine cologne,internal_medicine,FAILED,1
+B3_general,V08,"Nuffield Department of Primary Care Health Sciences, University of Oxford, Oxford, United Kingdom",nuffield department of primary care health sciences,family_primary_care,Clin,21
+B3_general,V08,"Department of Medicine, Harvard Medical School, Boston, MA, USA",department of medicine,internal_medicine,Clin,10
+B3_general,V08,"Department of Family Medicine and Continuing Care, Singapore General Hospital, Singapore, Singapore",department of family medicine and continuing care,family_primary_care,Clin,6
+B3_general,V08,"Department of Internal Medicine, Second Faculty of Medicine, Charles University, Prague, Czech Republic",department of internal medicine,internal_medicine,Clin,6
+B3_general,V08,"Centre for Primary Health Care and Equity, University of New South Wales, Sydney, Australia",centre for primary health care and equity,family_primary_care,FAILED,5
+B3_general,V08,"Department of Family Medicine, University of Michigan, Ann Arbor, MI, USA",department of family medicine,family_primary_care,Clin,4
+B3_general,V08,"Department of Medicine and Therapeutics, The Chinese University of Hong Kong, Hong Kong, China",department of medicine and therapeutics,internal_medicine,Clin,4
+B3_general,V08,"Department of Primary Care and Public Health, Imperial College London, London, UK",department of primary care and public health,family_primary_care,PH,4
+B3_general,V08,"SingHealth Duke-NUS Family Medicine Academic Clinical Program, Singapore, Singapore",singhealth duke-nus family medicine academic clinical program,family_primary_care,Clin,4
+B3_general,V08,"SingHealth-Duke NUS Family Medicine Academic Clinical Programme, Singapore",singhealth-duke nus family medicine academic clinical programme,family_primary_care,Clin,4
+B3_general,V08,"Academic Primary Health Care Centre, Region Stockholm, Stockholm, Sweden",academic primary health care centre,family_primary_care,Clin,3
+B3_general,V08,"Department of Internal Medicine B, University Medicine Greifswald, Greifswald, Germany",department of internal medicine b,internal_medicine,Clin,3
+B3_general,V08,"Department of Neurobiology, Care Sciences and Society, Division of Family Medicine and Primary Care, Karolinska Institutet, Huddinge, Sweden",division of family medicine and primary care,family_primary_care,Clin,3
+B3_general,V08,"Division of General Internal Medicine, Department of Medicine, Johns Hopkins University School of Medicine, Baltimore, MD, USA",division of general internal medicine,internal_medicine,Clin,3
+B3_general,V08,"Institute of General Practice, 1st Faculty of Medicine, Charles University, Prague, Czech Republic",institute of general practice,family_primary_care,Clin,3

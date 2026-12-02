@@ -1,0 +1,11 @@
+sample,why_code,units
+common,accepted,2
+common,no_chosen_item,3
+common,no_org_segment,1
+common,same_as_first_round,4
+random,accepted,11
+random,country_mismatch,1
+random,no_chosen_item,50
+random,no_country,1
+random,no_org_segment,22
+random,same_as_first_round,17

@@ -1,0 +1,101 @@
+{
+ "built_at": "2026-11-28T15:59:32+00:00",
+ "scratch": false,
+ "store_document": "checks/rater_A",
+ "answers": "answers/A-<item>",
+ "n": 50,
+ "items_sha256": "4d69b2f95e29332a744c5bdaec52c85174c66020d30cfb4e64dac1e17b080820",
+ "items_sha256_by_set": {
+  "institution": "62d5b20875cd868d7fcd157f506b2e3bf7447965a1d0033576f76014b8dd3b85",
+  "country": "4a74771c599af3a37e6f27134b0e4d684f83397ddd179d8cbf109611f20625b8",
+  "funder": "09d37c9958286ac171c7ed4ac611535e2c69c81a167859b76f3454c1babf49ba"
+ },
+ "prepare_manifests_sha256": {
+  "institution": "09f8d6f2a870a5e8113113d38032a37ffaf7e47f332eaab582a5d3546bddbe77",
+  "country": "2d0beca1c7e5f3fbd490c368b1b2362a2600e588dcf11c5e4e5981e60ab0957d",
+  "funder": "fcf41b9ee9c96785fa2a8ea9ab77a14598dacc0d2a33e312cbb6baf9a60cf567"
+ },
+ "files_sha256": {
+  "outputs_v2/checks_v2_1/page/checks_A.html": "dd237def316070dc35a1f9fdccd0560926fa52a4d5d0da1444f5dc97b7718e74",
+  "data/labels_v2/checks_v2_1/human/rater_A_store.json": "2cace413fc84ea78b0517018cb513be2d5e3d2954d8699c7aeef995d1eb6410e",
+  "data/labels_v2/checks_v2_1/human/page_key.csv": "42e641564c31ca8e5175ec4043505632a8426639ca329708e36da9c55214dfcf"
+ },
+ "sources_sha256": {
+  "scripts/revision/checks_page.py": "06c9f3d9b399ab5d6e71b53bcf0c6e961fb6ef0dfd1cc7f3ba34ef17ff913db5",
+  "scripts/revision/checks_page/template.html": "ea5e41773d6091d6b91bbc147319f81abdc2c4a3d7fecc2dc314e9c9419ccb7c",
+  "scripts/revision/checks_page/script.js": "86648fd5f2fa783cb5b18ed30bb32c3a638c6bbb918a795ea46f4adb1f3cd3c2"
+ },
+ "pins": {
+  "page": {
+   "settings_sha256": "6dc6150e6a76cb77d59e21b39672c82ad5fca2a72b46eb7efde306db8f61b0fb",
+   "code_sha256": "e83b16e575a0109b73ff3fb59d53d19cd3372221c870fdb5d725ee559bf22f14",
+   "files_sha256": {
+    "scripts/revision/checks_page.py": "06c9f3d9b399ab5d6e71b53bcf0c6e961fb6ef0dfd1cc7f3ba34ef17ff913db5",
+    "scripts/revision/checks_page/script.js": "86648fd5f2fa783cb5b18ed30bb32c3a638c6bbb918a795ea46f4adb1f3cd3c2",
+    "scripts/revision/checks_page/template.html": "ea5e41773d6091d6b91bbc147319f81abdc2c4a3d7fecc2dc314e9c9419ccb7c"
+   }
+  },
+  "read": {
+   "institution": {
+    "settings_sha256": "99de26faf914de511e73a27c29c65bdca9739c6f3abde2cbbe1e23fe53f30c3e",
+    "code_sha256": "84cd911c4aaa5e934333e69d352733e4981ada6571b50637720d5a367b3dc2ec",
+    "files_sha256": {
+     "config/prompts/checks_institution_system.md": "be46ef17306f87d273785443ca7cc78c9a1488b846901c95ffe0fff59870d291",
+     "config:institution": "18f60217d4e83df4846667dca7d74b7cac5816d3ec09748ca988551a9774836b",
+     "config:labeling_cli": "93cc547676a9dab9aa0aeb0309b2fa3ffc2a72fa26e807f3747f9822fd42fac0",
+     "script:run_path": "cbc28abbd9adabd4f7fef9d573211ebbb46f8f3073e9f9ad0fcadddae47c79e0"
+    }
+   },
+   "country": {
+    "settings_sha256": "99de26faf914de511e73a27c29c65bdca9739c6f3abde2cbbe1e23fe53f30c3e",
+    "code_sha256": "84cd911c4aaa5e934333e69d352733e4981ada6571b50637720d5a367b3dc2ec",
+    "files_sha256": {
+     "config/prompts/checks_country_system.md": "d862b9f616e260ac461bbdec3c6d7715c7d29ab61c5e75dabdd24b4662d0698d",
+     "config:country": "b7a2cd5fe0591a761f2e60e906e37c9c301c30e0e1c8c0726c9215e413a880c9",
+     "config:labeling_cli": "93cc547676a9dab9aa0aeb0309b2fa3ffc2a72fa26e807f3747f9822fd42fac0",
+     "script:run_path": "cbc28abbd9adabd4f7fef9d573211ebbb46f8f3073e9f9ad0fcadddae47c79e0"
+    }
+   },
+   "funder": {
+    "settings_sha256": "99de26faf914de511e73a27c29c65bdca9739c6f3abde2cbbe1e23fe53f30c3e",
+    "code_sha256": "84cd911c4aaa5e934333e69d352733e4981ada6571b50637720d5a367b3dc2ec",
+    "files_sha256": {
+     "config/prompts/checks_funder_system.md": "adbf720930f076987473ed16089c01f10739a36be9e8c24dd591913260891f5f",
+     "config:funder": "221dd94446dec274173250e7f9f388710cdb105f841cde9579a933fbc800ce51",
+     "config:labeling_cli": "93cc547676a9dab9aa0aeb0309b2fa3ffc2a72fa26e807f3747f9822fd42fac0",
+     "script:run_path": "cbc28abbd9adabd4f7fef9d573211ebbb46f8f3073e9f9ad0fcadddae47c79e0"
+    }
+   }
+  }
+ },
+ "time_estimate": {
+  "seconds_per_item": {
+   "institution": 75,
+   "country": 15,
+   "funder": 25
+  },
+  "in_all": "about 1 hour in all"
+ },
+ "capabilities": {
+  "db": {
+   "rules": [
+    {
+     "path": "checks",
+     "read": "view",
+     "write": "owner"
+    },
+    {
+     "path": "answers",
+     "read": "view",
+     "write": "owner"
+    }
+   ]
+  },
+  "user": {}
+ },
+ "sizes_bytes": {
+  "page": 37843,
+  "store": 51693
+ },
+ "commit": "57a729dbb87e80040215cf80f7911e31e4333254"
+}

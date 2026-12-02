@@ -1,0 +1,4 @@
+sample,group,units,matched,match_rate,ci_low,ci_high,unresolved,no_candidates,error,pubs,pubs_matched
+common,all,100,90,0.9,0.8256,0.9448,10,0,0,712,658
+direct,all,196,196,1.0,0.9808,1.0,0,0,0,288,288
+random,all,400,298,0.745,0.7001,0.7852,102,0,0,441,329

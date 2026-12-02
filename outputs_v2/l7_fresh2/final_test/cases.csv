@@ -1,0 +1,101 @@
+item_a,unit_id,affiliation,gold_code,decided,model_code,match,status,code_1,code_2,code_adj,confidence,model_note
+12,ude754e0bb54f,"Community Health Center of the New River Valley, Christiansburg, Virginia, USA",V08,rater A,V18,False,adjudicated,V08,V08,V18,0.4,"The name states community health (community medicine, V18); the text does not say primary care."
+42,u6fb1b6ae0d46,"Direccion de Prestaciones Medicas, Instituto Mexicano del Seguro Social, Mexico City, Mexico",V18,rater A,V23,False,adjudicated,V23,V23,V23,0.5,The medical benefits directorate of a social security agency names no field.
+66,uec27ceaea170,"Central Clinical School, Faculty of Medicine, University of Sydney, Sydney, Australia",V08,rater A,V23,False,adjudicated,V19,V23,V23,0.55,"Rule 5: Clinical School (no field, no research) is the most specific name, so V23 rather than the faculty."
+93,u8fa9e5178f7f,"Essentia Institute of Rural Health Research, 502 E 2nd St, Duluth, MN, 55805, USA",V19,rater A,V18,False,adjudicated,V18,V18,V18,0.5,"Rule 4: the research institute is named for rural health, a public health field, like global health research."
+96,u2f76c30b7702,"Psychiatric and Neurodevelopmental Genetics Unit, Massachusetts General Hospital and Harvard Medical School, Boston, MA, USA",V20,rater A,V16,False,adjudicated,V10,V20,V16,0.45,Rule 4: psychiatric first named field; V16.
+98,u287409fa0e45,"Resolve to Save Lives, New Delhi, India",V21,rater A,V23,False,adjudicated,V18,V23,V23,0.65,Rule 5: a nonprofit whose name states no field.
+99,u8f24bb1f22c3,"Bharti Hospital, Karnal, Haryana, India",V08,rater A,V23,False,agreed,V23,V23,,0.9,
+1,u3a5048d86e02,"Department of Internal Medicine, Seoul St. Mary's Hospital, College of Medicine, The Catholic University of Korea, Seoul 06591, Republic of Korea",V08,rater A,V08,True,agreed,V08,V08,,0.95,
+2,ufbefafcc0f3f,"Department of Non-Communicable Disease Epidemiology, Centre for Control of Chronic Conditions (CCCC), London School of Hygiene & Tropical Medicine, London, United Kingdom",V18,rater A,V18,True,agreed,V18,V18,,0.9,
+3,ud324b4f1df08,"Center for Genomic Medicine, Massachusetts General Hospital, Boston, Massachusetts, United States of America",V10,rater A,V10,True,adjudicated,V10,V20,V10,0.45,"Rule 3: genomic medicine read as medical/clinical genetics (V10), not basic genomics (V20)."
+4,u8ed334f2bbab,"Directorate of Oral Health and Therapeutic Services, Gauteng Province Department of Health, Johannesburg 2001, South Africa",V10,rater A,V10,True,agreed,V10,V10,,0.8,Oral health
+5,ucefc0f5c5dce,"Addenbrooke's Hospital, Cambridge University Hospitals NHS Foundation Trust, Cambridge, UK",V23,rater A,V23,True,agreed,V23,V23,,0.85,
+6,u7170504ae9a0,"Danish Center for Strategic Research in Type 2 Diabetes, Steno Diabetes Center Odense, Odense University Hospital, 5000 Odense C, Denmark",V04,rater A,V04,True,agreed,V04,V04,,0.9,
+7,u92bad83dc52d,"Associated Retinal Consultants, Neuroscience Center Building, 3555 W 13 Mile Road, Suite LL-20, Royal Oak, MI, 48073, USA",V05,rater A,V05,True,agreed,V05,V05,,0.85,
+8,u8f1d7ea7efa7,"Centre for Kidney Research and Innovation, University of Nottingham, Nottingham, UK",V06,rater A,V06,True,agreed,V06,V06,,0.8,
+9,u2dac24cd870e,"Faculty of Engineering, Department of Electrical and Electronic Engineering, Bessemer Building, Imperial College London, South Kensington Campus, SW7 London, United Kingdom",V01,rater A,V01,True,agreed,V01,V01,,0.97,
+10,u6da5990b18d4,"Department of Chemical Engineering, University of California Santa Barbara, Santa Barbara, California, United States of America",V01,rater A,V01,True,agreed,V01,V01,,0.95,
+11,u75b093c045be,"Department of Clinical Epidemiology, Steno Diabetes Center Copenhagen, Herlev, Denmark",V18,rater A,V18,True,agreed,V18,V18,,0.9,
+13,u6e71196449c2,"Department of Laboratory Medicine, The 901th Hospital of Joint Logistics Support Force of Chinese People's Liberation Army, Hefei, Shanghai, Anhui, 230031, China",V11,rater A,V11,True,agreed,V11,V11,,0.93,
+14,u906b97069f0c,"Department of Medicine, Indiana University School of Medicine, Indianapolis, IN, USA",V08,rater A,V08,True,agreed,V08,V08,,0.95,
+15,uf784184123e7,"Shanghai Key Laboratory of Embryo Original Diseases, Shanghai, China",V10,rater A,V10,True,adjudicated,V20,V23,V10,0.35,Rule 4: key lab named for diseases of embryonic origin. Reading this as reproductive/perinatal medicine gives V10. Uncertain.
+16,u4c86e972d41b,"Biochemistry, Sherbrooke University, Sherbrooke, Quebec Canada",V20,rater A,V20,True,agreed,V20,V20,,0.95,
+17,u846be86b5f19,"Department of Nutrition, University of North Carolina at Chapel Hill, Chapel Hill, North Carolina, USA",V14,rater A,V14,True,agreed,V14,V14,,0.97,
+18,uadcef1274009,"Department of Oncology Surgery, the Second Affiliated Hospital of Bengbu Medical University, Bengbu, China",V09,rater A,V09,True,adjudicated,V09,V10,V09,0.75,"Rule 4: surgery named for a disease (oncology) is V09, since no cover names surgical oncology."
+19,u70d6b03a5e77,"Department of Ophthalmology, The Affiliated Panyu Central Hospital, Guangzhou Medical University, Guangzhou, Guangdong, 511400, People's Republic of China",V05,rater A,V05,True,agreed,V05,V05,,0.97,
+20,u825e472503aa,"Research Institute for Aging, University of Waterloo, Waterloo, ON, Canada",V18,rater A,V18,True,agreed,V18,V18,,0.85,
+21,u8286d98b1fb3,"School of Agriculture, Biomedicine and Environment, La Trobe University, Melbourne, VIC, 3086, Australia",V22,rater A,V22,True,adjudicated,V22,V22,V22,0.75,Rule 4: agriculture first named; agricultural sciences unit is V22.
+22,ufeb57baabd04,"Division of Research, Northern California Kaiser Permanente",V19,rater A,V19,True,adjudicated,V19,V19,V19,0.8,"Rule 5: a set-aside Division of Research with no field; Kaiser is a care provider, not V21."
+23,u9f7917fb0b2b,"Departments of Biomedical Engineering and Electrical and Computer Engineering, New York University Tandon School of Engineering, Brooklyn, New York, USA",V02,rater A,V02,True,agreed,V02,V02,,0.7,Biomedical Engineering first named
+24,ub65934aabbd3,"Department of Surgical Anesthesiology, Huangshi Central Hospital, Huangshi 435000, China",V09,rater A,V09,True,agreed,V09,V09,,0.9,
+25,ue9bcebb29733,"Division of Endocrinology, Gerontology, and Metabolism, Department of Medicine, Stanford University, Stanford, CA, USA",V04,rater A,V04,True,agreed,V04,V04,,0.9,
+26,ua8e23824291a,"Endocrinology Department, Qingdao Municipal Hospital (Group), Qingdao Geriatric Hospital, Qingdao 266000, Shandong, PR China",V04,rater A,V04,True,agreed,V04,V04,,0.95,
+27,u7d02b99360ec,"Research Institute for Health and Society, UCL, Belgium",V19,rater A,V19,True,adjudicated,V18,V19,V19,0.6,V19 covers health research joined by 'and' to a theme no cover names (Health and Society).
+28,u7bae3d2a391e,"Department of Nephrology, Kasturba Medical College, Manipal Academy of Higher Education, Manipal, Udupi District, Karnataka 576 104, India",V06,rater A,V06,True,agreed,V06,V06,,0.95,
+29,udbc740874a56,"Postgraduate Course of the Science of Stress and Health Promotion, School of Medicine, National and Kapodistrian University of Athens, 11527 Athens, Greece",V18,rater A,V18,True,adjudicated,V18,V18,V18,0.55,"Postgraduate course treated as a program unit. Stress science fits no cover, so health promotion decides: V18."
+30,uf3606418e05e,"Center for Health Services Research in Primary Care, Durham Veterans Affairs Medical Center, Durham, North Carolina",V08,rater A,V08,True,adjudicated,V19,V19,V08,0.6,Rule 4: research center named for specialty (primary care) takes it over health services research.
+31,u33d4485c570a,"Endocrinology & Nutrition Department, Hospital Universitario La Paz Madrid",V04,rater A,V04,True,agreed,V04,V04,,0.95,
+32,u37092b6e42bf,"Icahn School of Medicine at Mount Sinai, New York, USA",V08,rater A,V08,True,agreed,V08,V08,,0.8,Medicine-only school
+33,ude5161ea8191,"Division of Pediatric Endocrinology, Diabetes and Metabolism, UH Rainbow Babies and Children's Hospital, Cleveland, Ohio, USA",V04,rater A,V04,True,agreed,V04,V04,,0.95,
+34,ua47494acc082,"Department of Gastrointestinal Surgery, Department of Bariatric Surgery, the First Affiliated Hospital, Jinan University, Guangzhou 510630, China",V09,rater A,V09,True,agreed,V09,V09,,0.95,
+35,u7e1923ab1baf,"Cardiovascular Analytics Group, Laboratory of Cardiovascular Physiology, Hong Kong, China",V06,rater A,V06,True,adjudicated,V06,V06,V06,0.75,Rule 3/4: group most specific; cardiovascular first named.
+36,u1ea6c7c48c6c,"Electrical, Computer and Biomedical Engineer Department, College of Engineering, Abu Dhabi University, P.O. Box: 59911, Abu Dhabi, UAE",V02,rater A,V02,True,agreed,V02,V02,,0.7,"Electrical, computer and biomedical engineering"
+37,u5d17242072c9,"Department of Genetics, Stanford University School of Medicine, Stanford, CA, USA",V20,rater A,V20,True,agreed,V20,V20,,0.9,
+38,u20315063d8f3,"Department of Excellence in Robotics & AI, Scuola Superiore Sant'Anna, Piazza Martiri della Liberta 33, 56127 Pisa, Italy",V01,rater A,V01,True,agreed,V01,V01,,0.9,
+39,u09038feba80c,"Diabetes Unit, Hospital Clinic, University of Barcelona, Biomedical Research Center in Diabetes and Associated Metabolic Disorders, Barcelona, Spain",V04,rater A,V04,True,agreed,V04,V04,,0.9,
+40,uf5ac2ba35f00,"Department of General Practice, Xiasi Town Central Health Center, Jiange County, Guangyuan, People's Republic of China",V08,rater A,V08,True,agreed,V08,V08,,0.95,
+41,u70a127d15d8e,"Department of Diagnostic and Interventional Radiology, Medical Center - University of Freiburg, Freiburg, Germany",V11,rater A,V11,True,agreed,V11,V11,,0.95,
+43,u83e386ae6d98,"Internal Medicine Department, Faculty of Medicine, Jouf University, Sakaka city, Saudi Arabia",V08,rater A,V08,True,agreed,V08,V08,,0.95,
+44,u09b3639b49a3,"Heart Clinic of Louisiana, Marrero, Louisiana",V06,rater A,V06,True,agreed,V06,V06,,0.85,
+45,u8656d085db0f,"The Canberra Hospital, Hughes, ACT Australia",V23,rater A,V23,True,agreed,V23,V23,,0.9,
+46,u21dbf6ea25ce,"Center of Innovation to Accelerate Discovery and Practice Transformation, Durham Veterans Affairs Medical Center, Durham, NC, United States",V23,rater A,V23,True,adjudicated,V23,V23,V23,0.6,Innovation centre names no field or research; rule 5 V23.
+47,u8a628431af1a,"Business Technology, Pfizer Inc., Cambridge, MA, USA",V21,rater A,V21,True,agreed,V21,V21,,0.95,
+48,ud18928d126d7,"Rhinology Unit et Smell Clinic, ENT Department, Hospital Clinic, Universitat de Barcelona, IDIBAPS, CIBERES. Barcelona, Catalonia, Spain",V09,rater A,V09,True,agreed,V09,V09,,0.8,Rhinology/ENT
+49,uaf537f29f2e1,"Department of Signal Theory and Communications and Telematics Systems and Computing, Rey Juan Carlos University, Fuenlabrada, Spain",V01,rater A,V01,True,agreed,V01,V01,,0.9,
+50,uc51bfad0ae6f,"Department of Nuclear Cardiology, National Institute of Cardiology Ignacio Chavez, Mexico, Mexico",V06,rater A,V06,True,agreed,V06,V06,,0.7,
+51,u58e854641714,"School of Earth and Atmospheric Sciences, Queensland University of Technology, Brisbane, Queensland, Australia",V22,rater A,V22,True,agreed,V22,V22,,0.7,Earth sciences outside health
+52,u7b79aff5a474,"Department of Endocrinology, Hongqi Hospital Affiliated to Mudanjiang Medical University, Mudanjiang, China",V04,rater A,V04,True,agreed,V04,V04,,0.97,
+53,ub583c6f1f5bc,"Universite de Paris, CRESS, Inserm, INRA, 75004 Paris, France",V03,rater A,V03,True,adjudicated,V18,V23,V03,0.55,CRESS expands to Research Centre in Epidemiology and Statistics; statistics with epidemiology gives V03.
+54,uedfeaeb22b75,"Department of Nephrology, Affiliated Hospital of Hebei University, Baoding, Hebei, People's Republic of China",V06,rater A,V06,True,agreed,V06,V06,,0.95,
+55,u20bae640d895,"Department of Endocrine Surgery, King's College Hospital, NHS Foundation Trust, London, United Kingdom",V09,rater A,V09,True,agreed,V09,V09,,0.9,
+56,u04281b7abaca,"Wayne State University Eugene Applebaum College of Pharmacy and Health Sciences, Detroit, MI, USA",V17,rater A,V17,True,agreed,V17,V17,,0.8,
+57,u71772c80d38b,"University of Michigan Medical School, Ann Arbor",V08,rater A,V08,True,agreed,V08,V08,,0.85,Medicine-only school
+58,u0790cc1d2188,"College of Information and Control Engineering, Jilin Institute of Chemical Technology, Jilin, 130000, People's Republic of China",V01,rater A,V01,True,agreed,V01,V01,,0.9,
+59,u7e95abb59c23,"Retina Service, Eye Research Center, Farabi Eye Hospital, Tehran University of Medical Sciences, Qazvin Square, South Karegar Street, Tehran, Iran",V05,rater A,V05,True,agreed,V05,V05,,0.95,
+60,u3abce44ec6cf,"Cancer Data Center, National Cancer Control Institute, National Cancer Center, Goyang-si, Gyeonggi-do, Republic of Korea",V10,rater A,V10,True,adjudicated,V19,V02,V10,0.35,Rule 4: first-named field of the center is cancer (oncology). The V02 qualifier exception needs a unit first named for computing.
+61,u29f3b2a93046,"Institute of Public Health and Clinical Nutrition and Institute of Clinical Medicine, Neurology, University of Eastern Finland, Kuopio (M.K.)",V18,rater A,V18,True,agreed,V18,V18,,0.8,Public health first named
+62,u996ba5a6452e,"Department of Applied Data Science, Noroff University College, 4612 Kristiansand, Norway",V01,rater A,V01,True,agreed,V01,V01,,0.9,
+63,u11c481c4d7fc,"Department of Medical and Surgical Sciences, Magna Graecia University, Catanzaro, Italy",V08,rater A,V08,True,adjudicated,V09,V09,V08,0.55,"Rule 4: the first-named field is medical sciences (medicine, V08) before surgical."
+64,ue045ebece34a,"School of Mechanical and Aerospace Engineering, Nanyang Technological University, Singapore",V01,rater A,V01,True,agreed,V01,V01,,0.95,
+65,u3026e424872f,"Department of Neonatology, Children's Hospital of Hebei Province, Shijiazhuang, 050000, China",V07,rater A,V07,True,agreed,V07,V07,,0.95,
+67,u0875c0a2c43e,"Department of General Surgery, Guangdong Provincial People's Hospital (Guangdong Academy of Medical Sciences), Southern Medical University, Guangzhou 510080, China",V09,rater A,V09,True,agreed,V09,V09,,0.97,
+68,u8425f854457c,"Cardiovascular Epidemiology Unit, Department of Public Health and Primary Care, University of Cambridge, Cambridge, UK",V18,rater A,V18,True,agreed,V18,V18,,0.85,Cardiovascular epidemiology unit
+69,u231eaaeae19f,"Medical Information and Network Technologies Research Centre, Kingston University, London, UK",V02,rater A,V02,True,agreed,V02,V02,,0.8,
+70,u76c577e9a51e,"Division of Endocrinology, Diabetes, and Hypertension, Department of Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, United States",V04,rater A,V04,True,agreed,V04,V04,,0.95,
+71,u0b71c123131d,"Department of Biostatistics and Epidemiology, University of Oklahoma Health Sciences Center, College of Public Health",V03,rater A,V03,True,agreed,V03,V03,,0.7,Biostatistics first
+72,u19230ebd4c71,"University of Minnesota, Division of Biostatistics",V03,rater A,V03,True,agreed,V03,V03,,0.95,
+73,u6ce54ea56650,"Centro Superior de Estudios Universitarios La Salle, Madrid, Spain",V23,rater A,V23,True,agreed,V23,V23,,0.8,
+74,ucfc647e1f69f,"Surgery, King Edward Medical University, Lahore, PAK",V09,rater A,V09,True,agreed,V09,V09,,0.9,
+75,u403b8118479e,"Department of Endocrinology and Nephrology, PKU Care CNOOC Hospital, Tianjin, China",V04,rater A,V04,True,agreed,V04,V04,,0.95,
+76,u1009ea46a295,"Department of Epidemiology, Harvard T.H. Chan School of Public Health, Harvard University, Boston, MA Department of Biostatistics, Harvard T.H. Chan School of Public Health, Harvard University, Boston, MA",V18,rater A,V18,True,agreed,V18,V18,,0.9,
+77,u691be21edfdc,"Department of Orthopaedics, Fengxian District Central Hospital, No. 6600 Nanfeng Road, Shanghai, 201499, China",V09,rater A,V09,True,agreed,V09,V09,,0.95,
+78,uf58159a2c6e0,"Seccion Polo Anterior, Hospital Universitario de Basurto, Bilbao, Vizcaya, Spain",V05,rater A,V05,True,adjudicated,V05,V05,V05,0.6,The anterior pole (anterior segment) section is ophthalmology.
+79,u80a98d3cd4fe,"Department of Cardiology, Chinese PLA General Hospital, Beijing, China",V06,rater A,V06,True,agreed,V06,V06,,0.95,
+80,u3cfa062938c8,"Department of Radiology, The First Affiliated Hospital of Xi'an Jiaotong University, Xi'an, Shanxi, China",V11,rater A,V11,True,agreed,V11,V11,,0.95,
+81,u471c469b5e0c,"Department of Diabetology, Jothydev's Diabetes and Research Centre, Mudavanmugal, Thiruvananthapuram, Kerala, India",V04,rater A,V04,True,agreed,V04,V04,,0.95,
+82,ubab57dfa6a71,"Department of Mathematics, Bar-Ilan University, Ramat Gan, Israel",V01,rater A,V01,True,agreed,V01,V01,,0.95,
+83,u86ee5e724f2c,"ANU Eccles Institute of Neuroscience, Australian National University, Canberra, ACT, Australia",V06,rater A,V06,True,agreed,V06,V06,,0.9,
+84,u770870caf66e,"Department of Surgery, Mayo Clinic, Rochester, MN, USA",V09,rater A,V09,True,agreed,V09,V09,,0.95,
+85,u7b2bcc5248b4,"Department of Public Health, University of Tennessee, Knoxville, Knoxville, TN",V18,rater A,V18,True,agreed,V18,V18,,0.95,
+86,u0b904901637b,"Laboratory for Molecular Cardiology, Department of Cardiology, Rigshospitalet, Copenhagen University Hospital, Blegdamsvej 9, Copenhagen, Denmark",V06,rater A,V06,True,agreed,V06,V06,,0.9,
+87,u24b03f1446c9,"Graduate School of Public Health, University of Pittsburgh, Pittsburgh, PA",V18,rater A,V18,True,agreed,V18,V18,,0.97,
+88,u3518140869a1,"Department of Hematology, Harbin Medical University Cancer Hospital, Harbin, China",V10,rater A,V10,True,agreed,V10,V10,,0.95,
+89,uaa62cec42aae,"National Institute of Health, Bethesda, MD, USA",V23,rater A,V23,True,agreed,V23,V23,,0.8,NIH agency no field
+90,u3a1dc2b9e765,"Hopital Universitaire de Mirebalais, Zanmi Lasante, Arrondissement de Mirebalais, Haiti",V23,rater A,V23,True,agreed,V23,V23,,0.85,
+91,u9be69dac4426,"Spinal Surgery, the Fifth People's Hospital of Nanhai District, Foshan City, Foshan, China",V09,rater A,V09,True,agreed,V09,V09,,0.85,
+92,udbf90c760534,"Non-communicable Disease Research Center, Alborz University of Medical Sciences, Karaj, Iran",V08,rater A,V08,True,adjudicated,V18,V18,V08,0.55,"Rule 4: research center named for a field takes it. Noncommunicable (chronic) diseases in general are V08, not their epidemiology."
+94,u857ec9dc870a,"Universite de Paris, Centre of Research in Epidemiology and Statistics, French National Institute of Health and Medical Research, National Institute for Agricultural Research, Paris, France",V03,rater A,V03,True,adjudicated,V03,V18,V03,0.85,Rule 4 statistics exception: statistics with epidemiology is V03.
+95,uc8ddf0bc7298,"Laboratory for Ophthalmic Image Analysis, Department of Ophthalmology, Medical University of Vienna, Vienna, Austria",V05,rater A,V05,True,agreed,V05,V05,,0.9,
+97,uf1e5cebf7c25,"School of Electronic and Electrical Engineering, Sungkyunkwan University, Suwon, Republic of Korea",V01,rater A,V01,True,agreed,V01,V01,,0.97,
+100,u16993fb60ebc,"Mainanalytics GmbH, Sulzbach/Taunus, Germany",V21,rater A,V21,True,agreed,V21,V21,,0.95,

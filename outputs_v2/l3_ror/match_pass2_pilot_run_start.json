@@ -1,0 +1,29 @@
+{
+  "run_id": "97e7fe1e29caad98",
+  "set": "pilot",
+  "settings_sha256": "471a0628c0154a65a3d104285a91bb7ccf7835dd5eec6b14f063676d603ffa36",
+  "first_round_table_sha256": "6e150a860c0ca54c6034bd2c946464be1c452f3879d90fffff04240c34e0f2fb",
+  "units_table_sha256": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+  "unit_ids_sha256": "82271f93dd1deda051311e5691de845480447b8e16ae1b63d6bc26015d49b0b0",
+  "script_sha256": "5dfa35a14c4af75c5d68a656db1840a71da3a775ae7a80314132e0b463fd0f1a",
+  "modules_sha256": {
+    "ror_pass2.py": "e7a92aefd6859d7a97fcf67f114325b59d867d4fe4f035b8241fd37392979a73",
+    "ror.py": "0d5377d47799c540f98be17fcb8eec8632d167365b09f34e48a3579bb3d4a901",
+    "units_v2.py": "1d773381756f7a1a4838271885cb952644388547432e21dcc39da47856648627",
+    "geography_v2.py": "88452ccf57988edfc97ac56d8d264e7b51a52a4505f6ea155c5cf6976b642264",
+    "l3_ror.py": "86d45bfbfb945e4ec8072c5400b758c0e64aac7767b25025484e8a836aef9abf"
+  },
+  "country_tables_sha256": "33137711339ebfce9e252e7651f9544261e1f8527981f0ff3ab2c9b994234c3a",
+  "lead_vocabulary_sha256": "4832c049574d84adf0fb74d4f3831c91036cb10fad5fe8bd001844a2fd9f2895",
+  "started_at": "2026-11-27T21:15:15+00:00",
+  "commit": "1e0ccac412150fc8f57cc4a811031f1687ffa373",
+  "l3b_config_sha256": "255ca0af7be7876f586712bec9f27d0c131aad07dcf40833219d1b1646023693",
+  "ror_config_sha256": "d019bfe09b363219692c7f9fcb7c81b461b11c2d0ccdee146a11de97f330a7e5",
+  "versions": {
+    "python": "3.12.3",
+    "httpx": "0.28.1",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pyyaml": "6.0.2"
+  }
+}

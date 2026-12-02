@@ -1,0 +1,189 @@
+{
+  "written_at": "2026-11-27T07:55:23+00:00",
+  "mismatches": {
+    "random": 28,
+    "enriched": 32
+  },
+  "covered_by_a_pattern": 60,
+  "in_no_pattern": [],
+  "themes": [
+    {
+      "key": "T1",
+      "title": "An organization named with no unit",
+      "convention": "When a text names an organization but no department, the gold codes the organization by the field its name states. It does not code by the organization's type, and it does not use what the rater knows about the place.",
+      "units": [
+        "u0974542580b5",
+        "u0c3928c6e0f3",
+        "u16e253a0427d",
+        "u1a1000b50c69",
+        "u23024ab056d1",
+        "u44143e8857b3",
+        "u586d1ca8a21c",
+        "u5ba32cda9e2f",
+        "u5ea05f3e6d3b",
+        "u677283c1380a",
+        "u7258c97004fc",
+        "u8f454f648a02",
+        "u9cec354f6e64",
+        "uaed7406fd8eb",
+        "ub8a2c167f613",
+        "ubb91c01efb17",
+        "ubc2bdc564551",
+        "udd63902a5ce0",
+        "ue9cee3aa07c6",
+        "ufe3d07bc4769"
+      ],
+      "random": 15,
+      "enriched": 5
+    },
+    {
+      "key": "T2",
+      "title": "Internal medicine and its divisions",
+      "convention": "In the gold set, internal medicine keeps V08 unless a diabetes-relevant specialty sits in its own, more specific division. It keeps V08 in five situations: (1) it is named first in a single unit's name, as in \"Section of Internal Medicine, Endocrinology, Andrology and Metabolic Diseases\" (u502357e12455, u28788fa0880a); (2) it is the first of two units of the same rank (u0533408cdd20, internal medicine unit plus an obesity outpatient unit); (3) it is a Department of Medicine at a specialty institute (uf92e0adc84d0, heart institute); (4) a division of a V10 internal-medicine subspecialty sits inside a named Department of Internal Medicine (uf86b83dd51ce, respiratory); (5) a department is named for chronic diseases in general (uf0c297168bf8).",
+      "units": [
+        "u0533408cdd20",
+        "u23024ab056d1",
+        "u28788fa0880a",
+        "u502357e12455",
+        "u9cec354f6e64",
+        "uf0c297168bf8",
+        "uf86b83dd51ce",
+        "uf92e0adc84d0"
+      ],
+      "random": 3,
+      "enriched": 5
+    },
+    {
+      "key": "T3",
+      "title": "Statistics with epidemiology, informatics or mathematics",
+      "convention": "The gold set has 23 units in this theme. Six rules describe them:  (a) A unit that names statistics or biostatistics together with epidemiology is V03, whichever field comes first.",
+      "units": [
+        "u158783d31a3e",
+        "u2afd0f0005de",
+        "u90bc894116a4",
+        "udd375614944e",
+        "ufb8a6e3c938e"
+      ],
+      "random": 0,
+      "enriched": 5
+    },
+    {
+      "key": "T4",
+      "title": "Women's and reproductive health (V07 or V10)",
+      "convention": "In the gold set, V07 means children only, and women's and reproductive medicine counts as an ordinary clinical specialty (V10). What the gold shows: - Every unit named for obstetrics and/or gynecology, or for women's and reproductive health, is V10.",
+      "units": [
+        "u035d3535fe7e",
+        "u15769833929e",
+        "u6f4366b72ea2",
+        "ue8d09528addc"
+      ],
+      "random": 1,
+      "enriched": 3
+    },
+    {
+      "key": "T5",
+      "title": "Research centers, institutes and laboratories",
+      "convention": "The gold codes a research unit (research center, institute, laboratory, research department, research collaboration) by the field its own name gives. It uses the same first-named rule as any other unit: cardiovascular research is V06, metabolic or diabetes research V04, nursing research V13, sport and exercise research V15, behavioural research V16, nutrition V14, Chinese or integrative medicine V12, global health V18, bioinformatics or digital health V02, biostatistics V03.",
+      "units": [
+        "u0533408cdd20",
+        "u0974542580b5",
+        "u0c3928c6e0f3",
+        "u0fcc92812d6b",
+        "u198c339f6e81",
+        "u1a1000b50c69",
+        "u23024ab056d1",
+        "u586d1ca8a21c",
+        "u7258c97004fc",
+        "u7c47337a5458",
+        "u8327267ddda7",
+        "u9cec354f6e64",
+        "ua330264a3107",
+        "ubb91c01efb17",
+        "ubc8e61ac5f1c",
+        "ud29269efae48",
+        "uf0c297168bf8",
+        "uf3ade0a22adf"
+      ],
+      "random": 9,
+      "enriched": 9
+    },
+    {
+      "key": "T6",
+      "title": "Industry (V21) or another kind of body",
+      "convention": "The gold set decides commercial status from the name as printed, and once a body counts as a company, its department does not matter. There are 16 gold V21 units.",
+      "units": [
+        "u02089308a518",
+        "u2a035a5264f7",
+        "u9a9d26ae1fe8",
+        "uaed7406fd8eb",
+        "uc246e45d1008",
+        "uc89b33086752"
+      ],
+      "random": 3,
+      "enriched": 3
+    },
+    {
+      "key": "T7",
+      "title": "Engineering, physics and chemistry",
+      "convention": "1) Engineering and technology. Plain engineering, IT, computing and mathematics are V01.",
+      "units": [
+        "u0fcc92812d6b",
+        "u6dba66f4ff76",
+        "u6fb10f279d31",
+        "ua330264a3107",
+        "uc186574fe193",
+        "uc246e45d1008",
+        "uc89b33086752",
+        "ufe3d07bc4769"
+      ],
+      "random": 6,
+      "enriched": 2
+    },
+    {
+      "key": "T8",
+      "title": "Public health, behavioral and social sciences",
+      "convention": "The gold labels code these units by their most specific discipline. Three kinds of field always win when one unit name joins them with broader or clinical words.",
+      "units": [
+        "u158783d31a3e",
+        "u16e253a0427d",
+        "u1a1000b50c69",
+        "u2afd0f0005de",
+        "u5251e4f6563f",
+        "u68142488141b",
+        "u7258c97004fc",
+        "u8327267ddda7",
+        "u84b7aea038c0",
+        "u90bc894116a4",
+        "u9cec354f6e64",
+        "ubc2bdc564551",
+        "ubc8e61ac5f1c",
+        "ubcc3b7468db6",
+        "ubd1b87d5a18b",
+        "udd375614944e",
+        "udd63902a5ce0",
+        "ue36984a7e4cd",
+        "uf3ade0a22adf"
+      ],
+      "random": 7,
+      "enriched": 12
+    },
+    {
+      "key": "T9",
+      "title": "Boundaries between clinical specialties",
+      "convention": "The gold set codes a unit by the field the unit itself is named for. A parent organization's character does not change that: a traditional-medicine hospital, a veterinary faculty or a surgery department does not override the unit's own field.",
+      "units": [
+        "u0c3928c6e0f3",
+        "u23024ab056d1",
+        "u460a913431a6",
+        "u68142488141b",
+        "u7c47337a5458",
+        "uc9ebbce92262",
+        "ud0ed2497b4a2"
+      ],
+      "random": 2,
+      "enriched": 5
+    }
+  ],
+  "journal_sha256": "44a6038fc3757963b1f1d9ffa74996249b6973e9403eca3f23c0f9963170e527",
+  "workflow": "wf_d252dd02-20d (26 Nov 2026)"
+}

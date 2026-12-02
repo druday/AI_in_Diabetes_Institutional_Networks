@@ -1,0 +1,84 @@
+{
+  "drawn_at": "2026-11-27T06:52:52+00:00",
+  "decided_by": "Uday (first author), 27 Nov 2026, before the re-test was scored",
+  "units_table_sha256": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+  "units_in_table": 61610,
+  "excluded": {
+    "gold": 254,
+    "pilot": 500,
+    "smoke": 6,
+    "fresh_1000": 1000,
+    "shown_with_labels": 1304,
+    "union": 3024
+  },
+  "inputs_sha256": {
+    "data/labels_v2/gold/gold_unit_ids.txt": "c74a7258f875f70bacdbbe32fa6d5417270d21138ad16997b02e37ec5b57298b",
+    "data/labels_v2/runs/pilot/units.parquet": "f08fd879ad1e8b0a5b2e51e87832f97f39a3d739d5d63b732e9aebd93df78ee9",
+    "data/labels_v2/runs/smoke/units.parquet": "8999dfa178ee8e54b56feee63145deed6f1a2d3125b6299dcd95e571a738b954",
+    "data/labels_v2/fresh/fresh_1000_ids.txt": "3104a72664b0ca13e8c2e4dc4bfaf0536dbec6c57f3ed12a6037522c2961425f",
+    "outputs_v2/l7_fresh/draw_manifest.json": "672832d6813ea42af21ca33c33ca0c506da6df29cf2f3feed3edda61cfce8f50",
+    "outputs_v2/codebook_decision_examples/case_examples.csv": "b5cc082191dbeeef9e2d21d6d2811c29daa13210a4c36fdbe056172cb7606189",
+    "outputs_v2/t0_codebook_audit/review_samples.csv": "474bf38d4cc042b776fed45da1e463ecfa9a661261f26315f9c8610ff45ddcc6",
+    "outputs_v2/t0_codebook_audit/tagger_check_sample.csv": "056c59374a3afeeb8ab19161337d7c0592b18daf219249fcd985676f0242d52f"
+  },
+  "frame": 58586,
+  "frame_ids_sha256": "e9145f2387da7ebe8a89bc8803f6b1f7154b94c09fc8c10cbe8382cd5cbb6705",
+  "tagger_sha256": "f8b9a631236508cb6cb4a8f925a3c30ade4902f6b2f09b629689a6bae9c6708c",
+  "random": 100,
+  "enriched": 154,
+  "total": 254,
+  "seed": 20261205,
+  "settings": {
+    "status": "decided",
+    "final_test_and_retest": "interim",
+    "random_n": 100,
+    "enriched_expected_per_domain": 10,
+    "strata": "t0_keyword_tally",
+    "exclude": [
+      "gold",
+      "pilot",
+      "smoke",
+      "fresh_1000",
+      "shown_with_labels"
+    ],
+    "shown_with_labels_files": [
+      "outputs_v2/codebook_decision_examples/case_examples.csv",
+      "outputs_v2/t0_codebook_audit/review_samples.csv",
+      "outputs_v2/t0_codebook_audit/tagger_check_sample.csv"
+    ],
+    "seed": 20261205,
+    "seed_order": 20261206,
+    "protocol": "config/protocol_v2_1.yaml",
+    "run": "final",
+    "raters": [
+      "A"
+    ],
+    "gate": {
+      "sample": "random",
+      "min_exact": 90,
+      "report_kappa_against": 0.85
+    },
+    "enriched_reported_separately": true,
+    "domain_recall_floor": 0.7
+  },
+  "settings_sha256": "8770f45a29d4475be58c45c72aa5a0fe63c1000935404018a51239ded4989fca",
+  "files_sha256": {
+    "data/labels_v2/final/final_draw.parquet": "7fb178b720c57ab539d9a2d047145234e576d355a2a78d28f6a7648cc29fd296",
+    "data/labels_v2/final/final_ids.txt": "5cc2f9137325db2ea00981625e582e61e6a55b69c25e3f2465b07de413e57bfb"
+  },
+  "draw_summary_sha256": "7d845848fdd9eb9a320ca7684df01e40d625ec9f41673d9b3bbd51e84cae3df0",
+  "script": "scripts/revision/l7_draw_final.py",
+  "modules_sha256": {
+    "l7_draw_final": "03ca29074f7466c8c83ec9cfc6d32a6e5eced03e6c81894aa995c7a6471fd103",
+    "l7_draw_gold": "7c9159b011eb8b055fe260e01e197b6c9c97aa8af4c078118599c37d08cd3e17",
+    "l7_draw_retest": "cd3f2101dcda5be1e2ee88e0524ed74366233f00b0179e6a0dd4f3151660fd8b",
+    "t0_codebook_audit": "f8b9a631236508cb6cb4a8f925a3c30ade4902f6b2f09b629689a6bae9c6708c"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "evaluation_config_sha256": "4fa581d40e23858bf4af3f594959b1ad5fde4bb4d589fb3d60b7ae0fc551204b",
+  "commit": "4f30c7953a0eb90e0947f5439420a91584e245b9"
+}

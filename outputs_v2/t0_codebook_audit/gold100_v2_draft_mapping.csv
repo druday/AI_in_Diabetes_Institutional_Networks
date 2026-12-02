@@ -1,0 +1,101 @@
+#,affiliation,expert_v1,family,v2_draft,expert_blank
+1,"University of Campinas, Institute of Computing, Campinas, 13069-901, Brazil. Electronic address: [e-mail address].",Technical / AI & informatics,computing_ai,"V01 Computing, AI & Engineering",False
+2,"Data Management Department, King Abdullah International Medical Research Center, King Saud bin Abdulaziz University for Health Sciences (KSAU-HS), Riyadh 11481, Saudi Arabia.",Technical / AI & informatics,computing_ai,"V01 Computing, AI & Engineering",False
+3,"Department of Endocrinology, Sir Run Run Hospital, Nanjing Medical University, Nanjing, Jiangsu Province, China.",Endocrinology & diabetes,endocrinology_diabetes,"V04 Endocrinology, Diabetes & Metabolism",False
+4,"Surgery of TCM, Second Affiliated Hospital of Tianjin University of TCM, Tianjin, 301617, China.",,surgery_general,"V09 Surgery, Anesthesia & Critical Care",True
+5,"a Division of Maternal-Fetal Medicine , Ginemed Clinicas , Sevilla , Spain .",Clinical medicine,obstetrics_gynecology,V07 Pediatrics & Maternal Health,False
+6,"Department of Ophthalmology, Nanjing Aier Eye Hospital, Nanjing, Jiangsu Province, 210000, People's Republic of China.",Ophthalmology & vision,ophthalmology_vision,V05 Ophthalmology & Vision,False
+7,"Eye Center, The second Affiliated Hospital of Zhejiang University School of Medicine, Hangzhou, 310009, China.",Ophthalmology & vision,ophthalmology_vision,V05 Ophthalmology & Vision,False
+8,"School of Health and Social Care, Edinburgh Napier University, Edinburgh, UK.",Public health & epidemiology,org:medical_school,V23 Unit Not Specified,False
+9,"Scripps Whittier Diabetes Institute, Scripps Health, San Diego, CA, USA.",Endocrinology & diabetes,endocrinology_diabetes,"V04 Endocrinology, Diabetes & Metabolism",False
+10,"Department of General Surgery, Peking University First Hospital, Beijing 100034, China.",,surgery_general,"V09 Surgery, Anesthesia & Critical Care",True
+11,"Avant Mutual, Sydney, Australia.",Industry / digital health / device,org:unrecognized,V23 Unit Not Specified,False
+12,Paris-Descartes University.,Ophthalmology & vision,org:university,V23 Unit Not Specified,False
+13,"Aier School of Ophthalmology, Central South University, Changsha, China.",Ophthalmology & vision,ophthalmology_vision,V05 Ophthalmology & Vision,False
+14,"Department of Electrical and Computer Engineering, Duke University, Durham, NC, United States.",Technical / AI & informatics,electrical_electronic,"V01 Computing, AI & Engineering",False
+15,"School of Integrative Medicine, Tianjin University of Traditional Chinese Medicine, Tianjin, China.",,traditional_integrative,V12 Traditional & Integrative Medicine,True
+16,"Laboratory for Systems Genetics, RIKEN Center for Integrative Medical Sciences, Yokohama City, Kanagawa, Japan.",,genetics_genomics,V20 Basic & Life Sciences,True
+17,"Department of Family Medicine and Community Health, University of Minnesota, Minneapolis, MN, USA.",Clinical medicine,family_primary_care,"V08 General & Internal Medicine, Primary Care",False
+18,"Independent Researcher, Ridgefield, Washington.",,org:research_institute,V23 Unit Not Specified,True
+19,"Centre for Health Economics, Monash University, Victoria, 3800 Australia",,health_services_policy_econ,"V18 Public Health, Epidemiology & Health Services",True
+20,"Department of Biomedical Engineering, University of Alabama at Birmingham, Birmingham, Alabama.",Technical / AI & informatics,biomedical_engineering,"V01 Computing, AI & Engineering",False
+21,"Department of Anthropology, University of Copenhagen, Copenhagen, Denmark.",,social_sciences_humanities_law,V22 Other Fields,True
+22,"Department of Gastroenterology, The Second Hospital of Shandong University, Jinan, Shandong 250033, China. Electronic address: [e-mail address].",,gastro_hepatology,V10 Other Medical Specialties,True
+23,"School of Nursing, University of North Carolina at Chapel Hill, Chapel Hill, NC, United States.",Nursing & diabetes education,nursing_midwifery,V13 Nursing & Diabetes Education,False
+24,"Translational Health Research Institute, Western Sydney University, NSW, Australia.",,org:university,V23 Unit Not Specified,True
+25,"Department of Computer and Information Sciences and Center for Bioinformatics and Computational Biology, University of Delaware, Newark, DE, USA.",Technical / AI & informatics,computing_ai,"V01 Computing, AI & Engineering",False
+26,"Center for Healthy Ageing and Wellness, Faculty of Health Sciences, Universiti Kebangsaan Malaysia, Kuala Lumpur, Malaysia.",,geriatrics_ageing,"V08 General & Internal Medicine, Primary Care",True
+27,"VP, CMIO, CIO, Children's National Health System, Washington, DC, 20010 USA",Pediatrics & maternal health,pediatrics,V07 Pediatrics & Maternal Health,False
+28,"Department of Electrical and Computer Engineering, University of Waterloo, 200 University Ave. W, Waterloo, ON N2L 3G1, Canada.",Technical / AI & informatics,electrical_electronic,"V01 Computing, AI & Engineering",False
+29,"Nephrology Division, MetroHealth, Cleveland, Ohio.",Complications & cardiometabolic,nephrology_renal,V06 Diabetes Complications Specialties,False
+30,"Department of Psychiatry, University of Pittsburgh, Pittsburgh, PA, USA.",Behavioral & psychological,psychology_psychiatry,V16 Behavioral & Mental Health,False
+31,"Endocrinology, Capital Hospital, Islamabad, PAK.",Endocrinology & diabetes,endocrinology_diabetes,"V04 Endocrinology, Diabetes & Metabolism",False
+32,"Centro de Investigacion Biomedica en Red Fragilidad y Envejecimiento Saludable, Instituto de Salud Carlos III, 28029, Madrid, Spain.",,org:research_institute,V23 Unit Not Specified,True
+33,"Laboratory and Equipment Management Office, Zhejiang University of Traditional Chinese Medicine, Hangzhou, China 310052.",,business_management_economics,V22 Other Fields,True
+34,"Department of Diagnostic and Interventional Radiology, University Medical Center Freiburg, Faculty of Medicine, University of Freiburg, Freiburg, Germany. Electronic address: [e-mail address].",Clinical medicine,radiology_imaging,V11 Diagnostic Imaging & Laboratory Medicine,False
+35,"Centro de investigacion CITIC, Universidade da Coruna, 15 071, A Coruna, Spain; Grupo VARPA, Instituto de Investigacion Biomedica de A Coruna (INIBIC), Universidade da Coruna, 15 006, A Coruna, Spain. Electronic address: [e-mail address].",,org:university,V23 Unit Not Specified,True
+36,"The Second Department of Oncology, Beidahuang Industry Group General Hospital (Heilongjiang Second Cancer Hospital), Harbin, 150088, China.",,oncology_hematology,V10 Other Medical Specialties,True
+37,"JDRF/Wellcome Trust Diabetes and Inflammation Laboratory, Department of Medical Genetics, Cambridge Institute for Medical Research, University of Cambridge, Addenbrooke's Hospital, Cambridge, UK.",,diabetes_patient_professional_org,"V04 Endocrinology, Diabetes & Metabolism",True
+38,"Department of Cardiology, Guangzhou Red Cross Hospital of Jinan University, 396 Tongfu Middle Road, Haizhu District, Guangzhou, 510220, China.",Complications & cardiometabolic,cardiology_cardiovascular,V06 Diabetes Complications Specialties,False
+39,"Hangzhou Institute of Medicine (HIM), Chinese Academy of Sciences, Hangzhou, Zhejiang, China.",,org:medical_school,V23 Unit Not Specified,True
+40,"David Geffen School of Medicine, University of California Los Angeles, Los Angeles, California, USA.",Clinical medicine,org:medical_school,V23 Unit Not Specified,False
+41,"Department of Physiotherapy and Occupational Therapy, University Hospital of Copenhagen, Herlev and Gentofte, Denmark.",Exercise & lifestyle,rehabilitation_physio,"V15 Exercise, Rehabilitation & Lifestyle",False
+42,"Department of Bioinformatics, Friedrich-Schiller-University Jena, D-07743, Jena, Germany.",Technical / AI & informatics,bioinformatics_compbio,V02 Biomedical & Health Informatics,False
+43,"Department of Endocrinology and Nutrition, Fundacio Diabem, Autonomous University of Barcelona, Barcelona, Spain. [e-mail address]",Endocrinology & diabetes,endocrinology_diabetes,"V04 Endocrinology, Diabetes & Metabolism",False
+44,"Department of Emergency Medicine, Foch Hospital, 92150 Suresnes, France.",Clinical medicine,emergency_critical_anesthesia,"V09 Surgery, Anesthesia & Critical Care",False
+45,"Department of Computer, School of Intelligent Medicine, China Medical University, Shenyang, Liaoning, China.",Technical / AI & informatics,computing_ai,"V01 Computing, AI & Engineering",False
+46,"Department of Laboratory Medicine and Pathology, University of Washington, Seattle, Washington, USA. Electronic address: [e-mail address].",,pathology_laboratory,V11 Diagnostic Imaging & Laboratory Medicine,True
+47,"Department of Psychiatry, University of Colorado School of Medicine, Denver, CO, USA.",Behavioral & psychological,psychology_psychiatry,V16 Behavioral & Mental Health,False
+48,"Queensland Digital Health Centre, The University of Queensland.",Technical / AI & informatics,informatics,V02 Biomedical & Health Informatics,False
+49,"Department of Sexual Health, Infectious Diseases and Environmental Health, Living Lab Public Health Mosa, Public Health Service South Limburg, Heerlen, Netherlands.",Public health & epidemiology,public_health_epidemiology,"V18 Public Health, Epidemiology & Health Services",False
+50,"Experimental and Clinical Endocrinology, Department of Chronic Diseases and Metabolism, KU Leuven, Leuven, Belgium.",Endocrinology & diabetes,endocrinology_diabetes,"V04 Endocrinology, Diabetes & Metabolism",False
+51,"Division of Endocrinology, Metabolism and Diabetes, University of Colorado School of Medicine, Aurora.",Endocrinology & diabetes,endocrinology_diabetes,"V04 Endocrinology, Diabetes & Metabolism",False
+52,"Department of Information and Decision Support Systems, Faculty of Information Technology and Computer Science, Sinai University, Arish 16020, Egypt.",Technical / AI & informatics,computing_ai,"V01 Computing, AI & Engineering",False
+53,"Institute of Health Policy, Management and Evaluation, Division of Epidemiology, Dalla Lana School of Public Health, University of Toronto, Toronto, Canada.",Public health & epidemiology,public_health_epidemiology,"V18 Public Health, Epidemiology & Health Services",False
+54,"Division of General Internal Medicine, Northwestern University Feinberg School of Medicine, Chicago, IL 60611, USA.",Clinical medicine,internal_medicine,"V08 General & Internal Medicine, Primary Care",False
+55,"Department of Biomedical Informatics and Medical Education, University of Washington, Seattle, WA, USA; Graduate Institute of Biomedical Informatics, College of Medical Science and Technology, Taipei Medical University, Taipei, Taiwan.",Technical / AI & informatics,informatics,V02 Biomedical & Health Informatics,False
+56,"Nurse in Almeria Primary Care District, 04009 Almeria, Spain.",Nursing & diabetes education,nursing_midwifery,V13 Nursing & Diabetes Education,False
+57,"Department of Pediatrics, Division of Pediatric Endocrinology, NYU Grossman School of Medicine, Hassenfeld Children's Hospital at NYU Langone Health, 135 East 31st Street, Level 2, New York, NY 10016, USA.",Endocrinology & diabetes,pediatrics,V07 Pediatrics & Maternal Health,False
+58,"Department of Gastroenterology, Northern Jiangsu People's Hospital Affiliated to Yangzhou University, Yangzhou, 225001, China.",,gastro_hepatology,V10 Other Medical Specialties,True
+59,"College of Medicine, Helse Nord TB Initiative, University of Malawi, Blantyre, Malawi.",Clinical medicine,org:medical_school,V23 Unit Not Specified,False
+60,"Unidad de Investigacion de Enfermedades Metabolicas, Instituto Nacional de Ciencias Medicas y Nutricion Salvador Zubiran, Vasco de Quiroga 15, 14000, Mexico City, Mexico. [e-mail address].",Endocrinology & diabetes,endocrinology_diabetes,"V04 Endocrinology, Diabetes & Metabolism",False
+61,"Department of Computer and Software Engineering, Polytechnique Montreal, Montreal, QC, Canada.",Technical / AI & informatics,computing_ai,"V01 Computing, AI & Engineering",False
+62,Faculty of Computers and Artificial Intelligence Cairo University Giza Egypt.,Technical / AI & informatics,computing_ai,"V01 Computing, AI & Engineering",False
+63,"Henry Ford Health System, Detroit, Michigan, USA.",Clinical medicine,org:hospital_health_system,V23 Unit Not Specified,False
+64,"Bayer Crop Science, Chesterfield, MO, United States.",Industry / digital health / device,org:company,V21 Industry,False
+65,"f Department of Global Health and Social Medicine , Harvard Medical School , Boston , MA , USA.",Public health & epidemiology,public_health_epidemiology,"V18 Public Health, Epidemiology & Health Services",False
+66,"Medicine, Civil Hospital Karachi, Karachi, PAK.",Clinical medicine,org:hospital_health_system,V23 Unit Not Specified,False
+67,"Shanghai Jiao Tong University School of Medicine, Shanghai, China.",Clinical medicine,org:medical_school,V23 Unit Not Specified,False
+68,"Department of Chemistry, University of Kentucky, 505 Rose St. Chemistry-Physics Building, Lexington, KY 40506, USA.",,chemistry,V20 Basic & Life Sciences,True
+69,"Centre for Pharmacogenetics and Pharmacogenomics, Ninewells Hospital and School of Medicine, University of Dundee, Dundee, DD2 4BF, U.K.",,pharmacology_toxicology,V17 Pharmacy & Pharmacology,True
+70,"Modeling and Intelligent Control Engineering Laboratory, Institut d'Informatica i Aplicacions, Universitat de Girona, 17003 Girona, Spain.",,computing_ai,"V01 Computing, AI & Engineering",True
+71,"Department of Dietetics, All India Institute of Medical Sciences, New Delhi, India. ROR: https://ror.org/02dwcqs71. GRID: grid.413618.9. ISNI: 0000 0004 1767 6103",Nutrition,nutrition_dietetics,V14 Nutrition & Dietetics,False
+72,"Data-Driven Innovation Initiative, Kyushu University, Fukuoka, Japan.",Technical / AI & informatics,org:university,V23 Unit Not Specified,False
+73,"Department of Cardiovascular, Endocrine-Metabolic Diseases and Aging, Istituto Superiore di Sanita, Rome, Italy.",Complications & cardiometabolic,cardiology_cardiovascular,V06 Diabetes Complications Specialties,False
+74,"Department of Ophthalmology and Visual Sciences, Medical College of Wisconsin, Milwaukee, WI, USA.",Ophthalmology & vision,ophthalmology_vision,V05 Ophthalmology & Vision,False
+75,"8 Hogan Lovells LLP, Washington, DC, USA.",Industry / digital health / device,org:unrecognized,V23 Unit Not Specified,False
+76,"Research and Evaluation, Kaiser Permanente Southern California, Pasadena, CA 91101 USA",Industry / digital health / device,org:hospital_health_system,V23 Unit Not Specified,False
+77,"Department of Electrical Engineering, National Dong Hwa University, Hualien, Taiwan.",Technical / AI & informatics,electrical_electronic,"V01 Computing, AI & Engineering",False
+78,"Division of Biostatistics, Department of Population Health, New York University Grossman School of Medicine, New York.",Public health & epidemiology,statistics_biostatistics,V03 Statistics & Biostatistics,False
+79,"Group of Translational Research in Respiratory Medicine, Institut de Recerca Biomedica de Lleida, Hospital Universitari Arnau de Vilanova-Santa Maria, Lleida, Spain.",,pulmonary_respiratory,V10 Other Medical Specialties,True
+80,"Children's National Medical Center and George Washington University Medical School, Washington, DC, USA. [e-mail address]",Pediatrics & maternal health,pediatrics,V07 Pediatrics & Maternal Health,False
+81,"Department of Emergency Medicine, University of Iowa Carver College of Medicine, Iowa City, IA, USA. [e-mail address].",Clinical medicine,emergency_critical_anesthesia,"V09 Surgery, Anesthesia & Critical Care",False
+82,"Advanced Eye Centre, Post Graduate Institute of Medical Education and Research, Chandigarh, 160012, India.",Ophthalmology & vision,ophthalmology_vision,V05 Ophthalmology & Vision,False
+83,"Department of Biomedical Informatics, Vanderbilt University Medical Center, United States; Department of Medicine, Vanderbilt University Medical Center, United States.",Technical / AI & informatics,informatics,V02 Biomedical & Health Informatics,False
+84,"BGI Research, Shenzhen 518083, China.",Industry / digital health / device,org:research_institute,V23 Unit Not Specified,False
+85,"Center for the Management of Medical Technologies (CMMT), Stuart School of Business, Illinois Institute of Technology, 565 W Adams St., Suite 405, Chicago, IL 60661, USA. [e-mail address]",,business_management_economics,V22 Other Fields,True
+86,"Shenyang Maternity and Child Health Hospital, Shenyang, Liaoning Province 110000, China.",Pediatrics & maternal health,pediatrics,V07 Pediatrics & Maternal Health,False
+87,"Department of Ophthalmology, Shanghai Jiao Tong University School of Medicine Affiliated Ninth People's Hospital, Shanghai, China [e-mail address] [e-mail address] [e-mail address].",Ophthalmology & vision,ophthalmology_vision,V05 Ophthalmology & Vision,False
+88,"Department of Urology, The Organ Transplant Institute of PLA, The 8th Medical Center of Chinese PLA General Hospital Beijing 100091 China [e-mail address].",,urology_andrology,"V09 Surgery, Anesthesia & Critical Care",True
+89,"e-Health Research Unit, Bruno Kessler Foundation, Trento, Italy.",,informatics,V02 Biomedical & Health Informatics,True
+90,"Department of Surgery, Erasmus MC University Medical Center, Rotterdam, the Netherlands.",,surgery_general,"V09 Surgery, Anesthesia & Critical Care",True
+91,"Glickman Urological and Kidney Institute, Cleveland, OH. Electronic address: [e-mail address].",Complications & cardiometabolic,urology_andrology,"V09 Surgery, Anesthesia & Critical Care",False
+92,"Department of Vascular Surgery Xuanwu Hospital Capital Medical University, 45 Changchun Street, Xicheng District, Beijing, China.",Complications & cardiometabolic,cardiac_vascular_neuro_surgery,V06 Diabetes Complications Specialties,False
+93,"Department of Electronic and Electrical Engineering, University of Sheffield, Sheffield, S1 3JD, UK. [e-mail address].",Technical / AI & informatics,electrical_electronic,"V01 Computing, AI & Engineering",False
+94,"Sinopharm Dongfeng General Hospital, Hubei University of Medicine, Shiyan, 442000, China.",Clinical medicine,org:hospital_health_system,V23 Unit Not Specified,False
+95,"National Clinical Research Center for Metabolic Diseases, Key Laboratory of Diabetes Immunology (Central South University), Ministry of Education, and Department of Metabolism and Endocrinology, The Second Xiangya Hospital, Central South University, Changsha, Hunan, China.",Endocrinology & diabetes,endocrinology_diabetes,"V04 Endocrinology, Diabetes & Metabolism",False
+96,"Department of Ophthalmology, Saarland University Medical Center, 66421 Homburg, Germany.",Ophthalmology & vision,ophthalmology_vision,V05 Ophthalmology & Vision,False
+97,"National Burn Unit, Montevideo, Uruguay",,org:unrecognized,V23 Unit Not Specified,True
+98,"Biostatistics Program, Office of the Director, National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health, Bethesda, MD, 20814, USA.",Public health & epidemiology,statistics_biostatistics,V03 Statistics & Biostatistics,False
+99,"Medical Affair Director, Roche Diabetes Care Italy.",Industry / digital health / device,endocrinology_diabetes,"V04 Endocrinology, Diabetes & Metabolism",False
+100,"Weight Management Center, Department of Psychiatry and Behavioral Sciences, Medical University of South Carolina, Charleston, SC.",Behavioral & psychological,psychology_psychiatry,V16 Behavioral & Mental Health,False

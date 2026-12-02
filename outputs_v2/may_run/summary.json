@@ -1,0 +1,563 @@
+{
+  "script": "scripts/revision/may_run_failures.py",
+  "script_sha256": "acf621125b30d8e077cba938f69e149dc9c3e6118fe19f74ef321ce044906ca6",
+  "inputs": {
+    "data/llm/results/affiliation_classifications.parquet": "92498d26f37d784fe130d6c9b4f6a0db6f70395114c61b47ab54be2a8a135005",
+    "data/llm/cache/cache_index.parquet": "92498d26f37d784fe130d6c9b4f6a0db6f70395114c61b47ab54be2a8a135005",
+    "data/llm/inputs/unique_affiliations.parquet": "567926ca69e903841b56c8ba90e1ae3b04f381bac3f86315d04830cb640e5b02",
+    "data/llm/inputs/affiliation_occurrences.parquet": "21cb6c3da6cfac7df70333bcb852a9a2d3accd449be7bff0d3a2951cf936fa09",
+    "data/processed/publications.parquet": "fe31adedc6f7070fe4291a60322929635a03fdb819b4d4e150a581c2ae392a4e",
+    "data/llm/cache/responses": {
+      "files_read": 67973,
+      "corpus_sha256": "5609f713d3d1b7b627c65cf7db92a212c57a4ed9fdd4a453d46e322e5bdd8f2b"
+    }
+  },
+  "definitions": {
+    "strings": "distinct affiliation strings, the unit each request labeled",
+    "mentions": "distinct publication-string pairs",
+    "period": "submitted period of the publication (data/processed/publications.parquet)",
+    "country": "submitted country label of the string (institution_country_pairs), as recorded; empty is '(none assigned)'",
+    "ci": "Wilson 95% interval",
+    "min_strings_for_country_range": 500
+  },
+  "strings": 67973,
+  "outcomes": {
+    "completed": 47850,
+    "completed_at_token_limit": 873,
+    "failed_token_limit": 16045,
+    "failed_no_response": 3205,
+    "failed_total": 19250,
+    "failed_share": 0.283201,
+    "failed_share_ci": [
+      0.279826,
+      0.2866
+    ]
+  },
+  "failed_token_limit_detail": {
+    "no_answer_text": 14819,
+    "truncated_answer": 1226
+  },
+  "failed_no_response_detail": {
+    "http_500_internal_server_error": 3200,
+    "read_timeout": 4,
+    "http_503_service_unavailable": 1
+  },
+  "failed_no_response_errors": {
+    "classification_failed_with_exception: Server error '500 Internal Server Error' for url 'https://api.openai.com/v1/responses'": 3200,
+    "classification_failed_with_exception: The read operation timed out": 4,
+    "classification_failed_with_exception: Server error '503 Service Unavailable' for url 'https://api.openai.com/v1/responses'": 1
+  },
+  "settings": {
+    "requests": {
+      "n": 67973,
+      "parameters_sent_besides_input": {
+        "max_output_tokens,model,text": 67973
+      },
+      "model_requested": {
+        "gpt-5-mini": 67973
+      },
+      "max_output_tokens": {
+        "160": 67973
+      },
+      "temperature_sent": {
+        "false": 67973
+      },
+      "top_p_sent": {
+        "false": 67973
+      },
+      "seed_sent": {
+        "false": 67973
+      },
+      "reasoning_sent": {
+        "false": 67973
+      },
+      "output_format": {
+        "json_schema": 67973
+      },
+      "output_format_strict": {
+        "true": 67973
+      },
+      "distinct_system_prompts": 1,
+      "system_prompt_sha256": {
+        "59a02c63a7761165969a10b3efbd5bacac0981b51a8a83b59f03fc296c622b5c": 67973
+      },
+      "prompt_version": {
+        "v1": 67973
+      },
+      "schema_version": {
+        "v1": 67973
+      }
+    },
+    "responses": {
+      "n": 64768,
+      "model_snapshot": {
+        "gpt-5-mini-2025-08-07": 64768
+      },
+      "temperature": {
+        "1.0": 64768
+      },
+      "top_p": {
+        "1.0": 64768
+      },
+      "reasoning_effort": {
+        "medium": 64768
+      },
+      "max_output_tokens": {
+        "160": 64768
+      },
+      "verbosity": {
+        "medium": 64768
+      },
+      "service_tier": {
+        "default": 64768
+      },
+      "truncation": {
+        "disabled": 64768
+      },
+      "store": {
+        "false": 64768
+      },
+      "seed_recorded": {
+        "false": 64768
+      }
+    }
+  },
+  "timing": {
+    "classified_at_first": "2026-05-17T14:15:27.767451+00:00",
+    "classified_at_last": "2026-05-18T05:18:13.819351+00:00",
+    "response_created_first": "2026-05-17T14:15:26+00:00",
+    "response_created_last": "2026-05-18T05:18:11+00:00",
+    "by_outcome": {
+      "completed": {
+        "first": "2026-05-17T14:15:27.767451+00:00",
+        "last": "2026-05-18T05:18:12.950383+00:00"
+      },
+      "completed_at_token_limit": {
+        "first": "2026-05-17T14:16:13.154393+00:00",
+        "last": "2026-05-18T05:17:27.201624+00:00"
+      },
+      "failed_no_response": {
+        "first": "2026-05-18T01:12:19.975879+00:00",
+        "last": "2026-05-18T05:18:08.810627+00:00"
+      },
+      "failed_token_limit": {
+        "first": "2026-05-18T01:12:23.697764+00:00",
+        "last": "2026-05-18T05:18:13.819351+00:00"
+      }
+    },
+    "strings_by_utc_date_and_status": {
+      "2026-05-17 ok": 41885,
+      "2026-05-18 failed": 19250,
+      "2026-05-18 ok": 6838
+    }
+  },
+  "tokens_by_outcome": {
+    "completed": {
+      "reasoning_tokens": {
+        "n": 47850,
+        "min": 0.0,
+        "median": 64.0,
+        "max": 128.0
+      },
+      "output_tokens": {
+        "n": 47850,
+        "min": 42.0,
+        "median": 131.0,
+        "max": 160.0
+      }
+    },
+    "completed_at_token_limit": {
+      "reasoning_tokens": {
+        "n": 873,
+        "min": 64.0,
+        "median": 128.0,
+        "max": 128.0
+      },
+      "output_tokens": {
+        "n": 873,
+        "min": 160.0,
+        "median": 160.0,
+        "max": 160.0
+      }
+    },
+    "failed_token_limit": {
+      "reasoning_tokens": {
+        "n": 16045,
+        "min": 64.0,
+        "median": 128.0,
+        "max": 128.0
+      },
+      "output_tokens": {
+        "n": 16045,
+        "min": 128.0,
+        "median": 128.0,
+        "max": 160.0
+      }
+    }
+  },
+  "by_period": {
+    "1988-2015": {
+      "strings": 3610,
+      "failed": 1052,
+      "failure_rate": 0.291413,
+      "ci": [
+        0.276817,
+        0.306452
+      ],
+      "mentions": 3681,
+      "mention_failure_rate": 0.290682
+    },
+    "2016-2019": {
+      "strings": 11158,
+      "failed": 3483,
+      "failure_rate": 0.312153,
+      "ci": [
+        0.303621,
+        0.320814
+      ],
+      "mentions": 11466,
+      "mention_failure_rate": 0.309088
+    },
+    "2020-2021": {
+      "strings": 12193,
+      "failed": 3183,
+      "failure_rate": 0.261051,
+      "ci": [
+        0.253332,
+        0.268922
+      ],
+      "mentions": 12671,
+      "mention_failure_rate": 0.256728
+    },
+    "2022-2023": {
+      "strings": 17051,
+      "failed": 4559,
+      "failure_rate": 0.267374,
+      "ci": [
+        0.260784,
+        0.274069
+      ],
+      "mentions": 17929,
+      "mention_failure_rate": 0.264599
+    },
+    "2024-2024": {
+      "strings": 10881,
+      "failed": 2981,
+      "failure_rate": 0.273964,
+      "ci": [
+        0.265665,
+        0.282422
+      ],
+      "mentions": 11253,
+      "mention_failure_rate": 0.271839
+    },
+    "2025-2025": {
+      "strings": 16256,
+      "failed": 4586,
+      "failure_rate": 0.282111,
+      "ci": [
+        0.275245,
+        0.28908
+      ],
+      "mentions": 16779,
+      "mention_failure_rate": 0.279039
+    }
+  },
+  "period_range": {
+    "lowest": {
+      "period": "2020-2021",
+      "strings": 12193,
+      "failed": 3183,
+      "failure_rate": 0.261051,
+      "ci": [
+        0.253332,
+        0.268922
+      ],
+      "mentions": 12671,
+      "mention_failure_rate": 0.256728
+    },
+    "highest": {
+      "period": "2016-2019",
+      "strings": 11158,
+      "failed": 3483,
+      "failure_rate": 0.312153,
+      "ci": [
+        0.303621,
+        0.320814
+      ],
+      "mentions": 11466,
+      "mention_failure_rate": 0.309088
+    }
+  },
+  "country_range": {
+    "countries_in_range": 20,
+    "strings_in_range": 36834,
+    "lowest": {
+      "country": "republic of korea",
+      "strings": 726,
+      "failed": 149,
+      "failure_rate": 0.205234,
+      "ci": [
+        0.177444,
+        0.236127
+      ],
+      "mentions": 779,
+      "mention_failure_rate": 0.200257
+    },
+    "highest": {
+      "country": "portugal",
+      "strings": 523,
+      "failed": 259,
+      "failure_rate": 0.49522,
+      "ci": [
+        0.452562,
+        0.537948
+      ],
+      "mentions": 529,
+      "mention_failure_rate": 0.493384
+    },
+    "countries": {
+      "republic of korea": {
+        "strings": 726,
+        "failed": 149,
+        "failure_rate": 0.205234,
+        "ci": [
+          0.177444,
+          0.236127
+        ],
+        "mentions": 779,
+        "mention_failure_rate": 0.200257
+      },
+      "india": {
+        "strings": 2004,
+        "failed": 412,
+        "failure_rate": 0.205589,
+        "ci": [
+          0.188466,
+          0.223838
+        ],
+        "mentions": 2147,
+        "mention_failure_rate": 0.196088
+      },
+      "singapore": {
+        "strings": 851,
+        "failed": 190,
+        "failure_rate": 0.223267,
+        "ci": [
+          0.196567,
+          0.252454
+        ],
+        "mentions": 1116,
+        "mention_failure_rate": 0.197133
+      },
+      "united states": {
+        "strings": 2330,
+        "failed": 563,
+        "failure_rate": 0.241631,
+        "ci": [
+          0.224684,
+          0.259429
+        ],
+        "mentions": 2641,
+        "mention_failure_rate": 0.232109
+      },
+      "china": {
+        "strings": 8693,
+        "failed": 2207,
+        "failure_rate": 0.253882,
+        "ci": [
+          0.244843,
+          0.263139
+        ],
+        "mentions": 9368,
+        "mention_failure_rate": 0.248826
+      },
+      "iran": {
+        "strings": 669,
+        "failed": 174,
+        "failure_rate": 0.26009,
+        "ci": [
+          0.228284,
+          0.294635
+        ],
+        "mentions": 788,
+        "mention_failure_rate": 0.248731
+      },
+      "usa": {
+        "strings": 7488,
+        "failed": 1979,
+        "failure_rate": 0.26429,
+        "ci": [
+          0.254425,
+          0.274396
+        ],
+        "mentions": 8336,
+        "mention_failure_rate": 0.255638
+      },
+      "united kingdom": {
+        "strings": 856,
+        "failed": 227,
+        "failure_rate": 0.265187,
+        "ci": [
+          0.236712,
+          0.29576
+        ],
+        "mentions": 972,
+        "mention_failure_rate": 0.25
+      },
+      "denmark": {
+        "strings": 637,
+        "failed": 183,
+        "failure_rate": 0.287284,
+        "ci": [
+          0.253502,
+          0.323616
+        ],
+        "mentions": 887,
+        "mention_failure_rate": 0.270575
+      },
+      "japan": {
+        "strings": 968,
+        "failed": 283,
+        "failure_rate": 0.292355,
+        "ci": [
+          0.264568,
+          0.321784
+        ],
+        "mentions": 1123,
+        "mention_failure_rate": 0.288513
+      },
+      "germany": {
+        "strings": 1492,
+        "failed": 439,
+        "failure_rate": 0.294236,
+        "ci": [
+          0.271665,
+          0.317864
+        ],
+        "mentions": 1633,
+        "mention_failure_rate": 0.285977
+      },
+      "canada": {
+        "strings": 1450,
+        "failed": 440,
+        "failure_rate": 0.303448,
+        "ci": [
+          0.280329,
+          0.327606
+        ],
+        "mentions": 1693,
+        "mention_failure_rate": 0.281748
+      },
+      "saudi arabia": {
+        "strings": 642,
+        "failed": 197,
+        "failure_rate": 0.306854,
+        "ci": [
+          0.272416,
+          0.343589
+        ],
+        "mentions": 710,
+        "mention_failure_rate": 0.288732
+      },
+      "sweden": {
+        "strings": 520,
+        "failed": 171,
+        "failure_rate": 0.328846,
+        "ci": [
+          0.289851,
+          0.370351
+        ],
+        "mentions": 612,
+        "mention_failure_rate": 0.318627
+      },
+      "spain": {
+        "strings": 1846,
+        "failed": 608,
+        "failure_rate": 0.329361,
+        "ci": [
+          0.308295,
+          0.351135
+        ],
+        "mentions": 1934,
+        "mention_failure_rate": 0.328335
+      },
+      "australia": {
+        "strings": 1698,
+        "failed": 600,
+        "failure_rate": 0.353357,
+        "ci": [
+          0.330975,
+          0.376401
+        ],
+        "mentions": 1811,
+        "mention_failure_rate": 0.358366
+      },
+      "italy": {
+        "strings": 1663,
+        "failed": 595,
+        "failure_rate": 0.357787,
+        "ci": [
+          0.335101,
+          0.381129
+        ],
+        "mentions": 1778,
+        "mention_failure_rate": 0.353206
+      },
+      "brazil": {
+        "strings": 695,
+        "failed": 253,
+        "failure_rate": 0.364029,
+        "ci": [
+          0.329095,
+          0.400457
+        ],
+        "mentions": 725,
+        "mention_failure_rate": 0.355862
+      },
+      "france": {
+        "strings": 1083,
+        "failed": 459,
+        "failure_rate": 0.423823,
+        "ci": [
+          0.394712,
+          0.453472
+        ],
+        "mentions": 1172,
+        "mention_failure_rate": 0.411263
+      },
+      "portugal": {
+        "strings": 523,
+        "failed": 259,
+        "failure_rate": 0.49522,
+        "ci": [
+          0.452562,
+          0.537948
+        ],
+        "mentions": 529,
+        "mention_failure_rate": 0.493384
+      }
+    }
+  },
+  "no_country_assigned": {
+    "strings": 22636,
+    "failed": 6417,
+    "failure_rate": 0.283486,
+    "ci": [
+      0.277652,
+      0.289394
+    ],
+    "mentions": 23592,
+    "mention_failure_rate": 0.279925
+  },
+  "checks": {
+    "cache_index_equals_labels": true,
+    "labels_equal_request_set": true,
+    "responses_read": 67973,
+    "mentions_matched_exactly": 73743,
+    "mentions_matched_after_collapsing_white_space": 36,
+    "strings_with_one_submitted_country_label": 67973,
+    "mentions_equal_llm_occurrences": 73779,
+    "strings_by_country_sum": 67973
+  }
+}

@@ -1,0 +1,15 @@
+status,source,text_level,conflict,multi_site,units,occurrences,unit_publication_pairs,share_of_units
+resolved,text,country,False,False,57566,73118,62241,0.9343613049829573
+resolved,text,subdivision,False,False,3071,3725,3250,0.0498458042525564
+resolved,registry,city,False,False,387,428,375,0.0062814478169128385
+resolved,registry,-,False,False,281,298,259,0.0045609478980684955
+none,none,-,False,False,158,182,170,0.0025645187469566628
+resolved,text,country,True,False,86,100,86,0.0013958772926472975
+resolved,text,country,True,True,19,19,19,0.00030839149488719365
+resolved,text,subdivision,True,False,14,15,13,0.00022723583833793214
+resolved,text_city,city,True,False,11,11,11,0.00017854244440837527
+resolved,text,country,False,True,9,9,9,0.00014608018178867066
+resolved,text_city,city,False,False,4,6,6,6.492452523940918e-05
+ambiguous,none,-,False,False,2,2,2,3.246226261970459e-05
+ambiguous,none,-,True,False,1,1,1,1.6231131309852295e-05
+resolved,text,subdivision,False,True,1,1,1,1.6231131309852295e-05

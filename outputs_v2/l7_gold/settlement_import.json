@@ -1,0 +1,22 @@
+{
+  "imported_at": "2026-11-26T17:31:58+00:00",
+  "items_sha256": "06ad4ebc6fd5cbec3e38b132b71ccfbe2764127218e379e6136fbba776174d88",
+  "csv_sha256": "4e4c186611a6ef7d83fc8ca17a8a0506b46c1ee8cc2a0a95b8872def8746d2db",
+  "n": 64,
+  "by_section": {
+    "disagree": 32,
+    "resaved": 24,
+    "flagged": 8
+  },
+  "settled": 64,
+  "settled_unresolved": 0,
+  "reviewed_current": 0,
+  "review_agree": 0,
+  "review_disagree": 0,
+  "review_stale": 0,
+  "by_rule": {
+    "(none)": 64
+  },
+  "distinct_reviewer_ids": 0,
+  "reviews_without_id": 0
+}

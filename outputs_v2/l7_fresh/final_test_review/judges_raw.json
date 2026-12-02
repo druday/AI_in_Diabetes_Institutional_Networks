@@ -1,0 +1,787 @@
+{
+  "summary": "Three blind judges read the 33 fresh-test misses against the frozen v2.1 codebook",
+  "agentCount": 3,
+  "logs": [],
+  "result": [
+    {
+      "lens": "literal",
+      "cases": [
+        {
+          "case": "c01",
+          "rules_code": "V12",
+          "verdict": "Y",
+          "rule": "5 (first bullet); V12 cover",
+          "reason": "No unit. The organization is a hospital of traditional Chinese medicine (\"Chinese Medicine\" hospital), which the V12 cover names, so rule 5 gives it V12."
+        },
+        {
+          "case": "c02",
+          "rules_code": "V10",
+          "verdict": "Y",
+          "rule": "3 (first bullet), V10 cover",
+          "reason": "The Faculty of Medicine is medicine-only and is set aside. Department of Gynecology and Obstetrics is the unit, and obstetrics and gynecology are V10."
+        },
+        {
+          "case": "c03",
+          "rules_code": "V23",
+          "verdict": "Y",
+          "rule": "1 (third bullet), 5 (V23), Reading the text",
+          "reason": "No legal form. \"Development\" is not a proper or coined name, so the name test fails. General knowledge says the body is an intergovernmental agency, which is never V21. It names no field, so rule 5 gives V23."
+        },
+        {
+          "case": "c04",
+          "rules_code": "V08",
+          "verdict": "neither",
+          "rule": "1 (third bullet), 5 (third bullet), Reading the text (expand abbreviations)",
+          "reason": "A health system or care provider is never V21. Expanded, UPMC is University of Pittsburgh Medical Center, and rule 5 makes a medical center V08. Leaving it unexpanded as a bare health system would give V23."
+        },
+        {
+          "case": "c05",
+          "rules_code": "V10",
+          "verdict": "Y",
+          "rule": "3, 4, V10 cover (oncology)",
+          "reason": "The department is named for radiation oncology. Oncology is the field, and \"radiation\" qualifies it rather than naming radiology or medical physics, so V10."
+        },
+        {
+          "case": "c06",
+          "rules_code": "V14",
+          "verdict": "Y",
+          "rule": "1 (third bullet), 3 (fourth bullet), 4",
+          "reason": "INRA is a public research institute, not a company. The field printed right after it is a unit, and nutrition is named first, so V14."
+        },
+        {
+          "case": "c07",
+          "rules_code": "V18",
+          "verdict": "X",
+          "rule": "3, 4 (first bullet), V18 cover",
+          "reason": "The Department of Gerontology decides. Both the V18 cover and the rule 4 bullet make gerontology V18."
+        },
+        {
+          "case": "c08",
+          "rules_code": "V23",
+          "verdict": "Y",
+          "rule": "5 (third and last bullets)",
+          "reason": "No unit. A teaching hospital of a general university is not named with a medicine-only school, so it is not V08 and falls to V23."
+        },
+        {
+          "case": "c09",
+          "rules_code": "V18",
+          "verdict": "Y",
+          "rule": "3, 4 (first-named field; aging is V18)",
+          "reason": "The laboratory is named for \"Aging and Vascular Homeostasis\". Aging is named first and joined by \"and\", so it is not a qualifier. Rule 4 makes aging V18."
+        },
+        {
+          "case": "c10",
+          "rules_code": "V17",
+          "verdict": "Y",
+          "rule": "3; V17 cover (pharmaceutical sciences, drug discovery)",
+          "reason": "The Laboratory of Natural Products is the most specific unit. No cover names natural products, and it fits pharmaceutical sciences and drug discovery best. V02 has no textual support. This is a judgment call."
+        },
+        {
+          "case": "c11",
+          "rules_code": "V08",
+          "verdict": "Y",
+          "rule": "1 (third bullet), 3, V08 cover (chronic diseases in general)",
+          "reason": "RTI is a research institute, not a company. The center is named for noncommunicable diseases, which is V08. \"Global\" qualifies it without naming global health, epidemiology, prevention or control, which would make it V18."
+        },
+        {
+          "case": "c12",
+          "rules_code": "V08",
+          "verdict": "X",
+          "rule": "3 (rank order: department before school)",
+          "reason": "A department is more specific than a school. The Department of Family Medicine decides, and family medicine is V08."
+        },
+        {
+          "case": "c13",
+          "rules_code": "V22",
+          "verdict": "X",
+          "rule": "3, 4, V22 cover (social sciences)",
+          "reason": "The center is named for race, politics and culture. These are social sciences and humanities outside health, so V22."
+        },
+        {
+          "case": "c14",
+          "rules_code": "V23",
+          "verdict": "Y",
+          "rule": "5 (third and last bullets)",
+          "reason": "No unit. A general hospital of a university that is not medicine-only is V23."
+        },
+        {
+          "case": "c15",
+          "rules_code": "V23",
+          "verdict": "X",
+          "rule": "1 (third bullet), 5 (V23)",
+          "reason": "An NHS hospital trust is a care provider or hospital group, never V21, and names no field, so V23."
+        },
+        {
+          "case": "c16",
+          "rules_code": "V23",
+          "verdict": "X",
+          "rule": "1 (third bullet), 5 (second and last bullets)",
+          "reason": "A health system or health district. It is neither a ministry nor a public-health agency and names no field, so V23."
+        },
+        {
+          "case": "c17",
+          "rules_code": "V06",
+          "verdict": "Y",
+          "rule": "4 (surgery bullet), V06 cover (vascular surgery)",
+          "reason": "The V06 cover names vascular surgery, so the organ-surgery exception gives V06, not V09."
+        },
+        {
+          "case": "c18",
+          "rules_code": "V08",
+          "verdict": "ambiguous",
+          "rule": "Reading the text (degree-headed segment), 3 (first bullet), 5",
+          "reason": "If \"MD/PhD Program\" is a degree-headed segment, it is ignored and the medicine-only faculty gives V08 under rule 5. If it is a program unit with no field, rule 5 picks it as the most specific name, which gives V23."
+        },
+        {
+          "case": "c19",
+          "rules_code": "V19",
+          "verdict": "X",
+          "rule": "3 (first bullet), 5 (V19 bullet)",
+          "reason": "\"Innovation Research Institute\" names no field and is set aside. Rule 5 then picks the institute over the university. It says research and no field, so V19."
+        },
+        {
+          "case": "c20",
+          "rules_code": "V18",
+          "verdict": "ambiguous",
+          "rule": "3, 4, V18 cover; 5 (V23)",
+          "reason": "Health equity and rural outreach read as public or community health (V18), but no cover names them. If the center is set aside as having no field, rule 5 picks it before the medical center, which gives V23."
+        },
+        {
+          "case": "c21",
+          "rules_code": "V02",
+          "verdict": "X",
+          "rule": "3 (first bullet, same rank), V02 cover",
+          "reason": "The Health Science Center names only a qualifier and is set aside. The School of Biomedical Engineering decides, and biomedical engineering is V02."
+        },
+        {
+          "case": "c22",
+          "rules_code": "V20",
+          "verdict": "X",
+          "rule": "3 (group most specific), V20 cover (biophysics)",
+          "reason": "The Biophysics Group is more specific than the Institute of Physics, and biophysics is V20."
+        },
+        {
+          "case": "c23",
+          "rules_code": "V03",
+          "verdict": "X",
+          "rule": "1 (third bullet), 3, V03 cover",
+          "reason": "A foundation is not a company. The Unit of Biostatistics decides, and biostatistics is V03."
+        },
+        {
+          "case": "c24",
+          "rules_code": "V02",
+          "verdict": "X",
+          "rule": "4 (research center named for a field), V02 cover (health data science)",
+          "reason": "The body is named for health data research. The field is health data, which falls under V02, and the kind of research yields to the field."
+        },
+        {
+          "case": "c25",
+          "rules_code": "V09",
+          "verdict": "X",
+          "rule": "3, V09 cover (urology)",
+          "reason": "The Department of Urology decides, and urology is V09."
+        },
+        {
+          "case": "c26",
+          "rules_code": "V06",
+          "verdict": "Y",
+          "rule": "4 (surgery bullet), V06 cover (vascular surgery)",
+          "reason": "The division is named for vascular surgery, which the V06 cover names, so V06."
+        },
+        {
+          "case": "c27",
+          "rules_code": "V22",
+          "verdict": "ambiguous",
+          "rule": "3 (second bullet: the unit's own name decides), V22 and V18 covers, 5",
+          "reason": "\"Administration\" alone states no health field, so it is management outside health (V22). Hospital administration also reads as health management (V18). If it is set aside, the eye hospital would give V05."
+        },
+        {
+          "case": "c28",
+          "rules_code": "V18",
+          "verdict": "ambiguous",
+          "rule": "3, V18 cover (health management, ministries), V08 cover (hospital medicine), 5",
+          "reason": "\"Hospital Services\" in a ministry reads as health services management (V18). It could also be taken as hospital medicine (V08). If it names no field, rule 5 would give V23."
+        },
+        {
+          "case": "c29",
+          "rules_code": "V22",
+          "verdict": "Y",
+          "rule": "1 (name test), 5 (first bullet), V22 cover (communication)",
+          "reason": "No legal form. \"Youth\" is not a coined name or a business word, so the company name test fails, and the organization is not a widely known company. It is named for media, which is communication outside health, so V22."
+        },
+        {
+          "case": "c30",
+          "rules_code": "V01",
+          "verdict": "X",
+          "rule": "3, V01 cover",
+          "reason": "Computer and information sciences are V01."
+        },
+        {
+          "case": "c31",
+          "rules_code": "V01",
+          "verdict": "X",
+          "rule": "3 (fourth bullet: same rank, first named decides)",
+          "reason": "There are two units of the same rank, the Analytics Institute and the Centre for Health Technologies, and the first named decides. Analytics (data science) is V01. The health qualifier sits in the second unit's name, not the first."
+        },
+        {
+          "case": "c32",
+          "rules_code": "V08",
+          "verdict": "Y",
+          "rule": "3 (first bullet: medicine-only school), 5 (school before university; first bullet)",
+          "reason": "The School of Intelligent Medicine is a medicine-only school, so it is set aside. Rule 5 picks the school over the TCM university, and a medicine-only school is V08."
+        },
+        {
+          "case": "c33",
+          "rules_code": "V01",
+          "verdict": "X",
+          "rule": "3, V01 cover",
+          "reason": "The Department of Information Systems decides, and information systems are V01."
+        }
+      ]
+    },
+    {
+      "lens": "advocate",
+      "cases": [
+        {
+          "case": "c01",
+          "rules_code": "V12",
+          "verdict": "Y",
+          "rule": "5 (organization named for a field); V12 cover",
+          "reason": "No unit; the hospital is named for Chinese medicine. V12 covers hospitals of traditional medicine ('Chinese Medical'). The V08 argument (a hospital as care provider) fails: rule 5 gives V08 only to medical centers and medicine-only-school hospitals."
+        },
+        {
+          "case": "c02",
+          "rules_code": "V10",
+          "verdict": "Y",
+          "rule": "3 (department over faculty; medicine-only faculty set aside); V10 cover",
+          "reason": "The department outranks the medicine-only faculty, which is set aside. Gynecology and obstetrics are V10. Nothing supports V08 except the faculty, and the faculty does not decide."
+        },
+        {
+          "case": "c03",
+          "rules_code": "V23",
+          "verdict": "ambiguous",
+          "rule": "1 (business-word test; public agencies never V21); 5 (V23 agencies)",
+          "reason": "For V21: 'Bank' is a business word after a proper name. For V23: 'Development' is not a proper or coined name, so the test arguably fails, and the body is an agency. The rules leave this open."
+        },
+        {
+          "case": "c04",
+          "rules_code": "V08",
+          "verdict": "neither",
+          "rule": "Reading the text (expand abbreviations); 5 (V08: a medical center); 1 (care providers never V21)",
+          "reason": "UPMC expands to University of Pittsburgh Medical Center, and rule 5 makes a medical center V08. A care provider is never V21. Reading UPMC as a health system (V23) is weaker than the expanded name."
+        },
+        {
+          "case": "c05",
+          "rules_code": "V10",
+          "verdict": "Y",
+          "rule": "3; V10 cover (oncology)",
+          "reason": "Radiation oncology is an oncology specialty (V10). V11 covers radiology, nuclear medicine and medical physics, not radiation oncology. The hospital and centre are organizations, not units."
+        },
+        {
+          "case": "c06",
+          "rules_code": "V14",
+          "verdict": "Y",
+          "rule": "1 (research institutes not owned by a company never V21); 3; 4 (first-named field)",
+          "reason": "INRA is a public research institute, not a company. The unit 'Nutrition and Integrative Neurobiology' names nutrition first, which gives V14."
+        },
+        {
+          "case": "c07",
+          "rules_code": "V18",
+          "verdict": "X",
+          "rule": "3; 4 (ageing, aging and gerontology are V18); V18 cover",
+          "reason": "The department's own name decides. Gerontology is V18 by the cover and by rule 4. Rule 4's V08 applies only to units named for older people."
+        },
+        {
+          "case": "c08",
+          "rules_code": "V23",
+          "verdict": "Y",
+          "rule": "5 (V08 only for medical centers or hospitals named with a medicine-only school or university; V23 every other)",
+          "reason": "No unit. A teaching hospital named with a general university is neither a medical center nor tied to a medicine-only school, so rule 5 gives V23."
+        },
+        {
+          "case": "c09",
+          "rules_code": "V18",
+          "verdict": "Y",
+          "rule": "4 (first-named field; aging is V18); V18 cover",
+          "reason": "The key laboratory names 'Aging and Vascular Homeostasis'. The first-named field is aging, which is V18. Physiology (V20) appears only through 'homeostasis', which is named second."
+        },
+        {
+          "case": "c10",
+          "rules_code": "V17",
+          "verdict": "Y",
+          "rule": "3 (laboratory most specific); V17 cover (pharmaceutical sciences, drug discovery, pharmacology of traditional medicines)",
+          "reason": "The laboratory decides. 'Natural Products' is closest to V17's pharmaceutical sciences and drug discovery. Nothing supports V02. The codebook does not name natural products, so this is a best reading."
+        },
+        {
+          "case": "c11",
+          "rules_code": "V08",
+          "verdict": "Y",
+          "rule": "V08 cover (chronic diseases in general; epidemiology, prevention or control is V18); 1 (research institutes never V21)",
+          "reason": "The center is named for noncommunicable diseases in general, which is V08. The name states no epidemiology, prevention or control. 'Global' qualifies the diseases and does not make the name 'global health'."
+        },
+        {
+          "case": "c12",
+          "rules_code": "V08",
+          "verdict": "X",
+          "rule": "3 (department more specific than school)",
+          "reason": "The Department of Family Medicine sits inside the school and is more specific, so it decides: V08. Rule 4's public-health precedence applies only within a single unit name."
+        },
+        {
+          "case": "c13",
+          "rules_code": "V22",
+          "verdict": "X",
+          "rule": "3; V22 cover (social sciences, humanities)",
+          "reason": "The center is named for race, politics and culture, which are social sciences and humanities: V22. It names no public-health field."
+        },
+        {
+          "case": "c14",
+          "rules_code": "V23",
+          "verdict": "Y",
+          "rule": "5 (hospital before university; no other hospital is V08)",
+          "reason": "No unit. The hospital is the most specific name, and it is not named with a medicine-only school, so rule 5 gives V23."
+        },
+        {
+          "case": "c15",
+          "rules_code": "V23",
+          "verdict": "X",
+          "rule": "5 (V23 every other organization); 1 (hospital groups never V21)",
+          "reason": "An NHS trust of teaching hospitals is a hospital group with no field and no medicine-only school. Rule 5 therefore gives V23, not V08."
+        },
+        {
+          "case": "c16",
+          "rules_code": "V23",
+          "verdict": "X",
+          "rule": "5 (V23 health systems, agencies)",
+          "reason": "A local health district is a health system or agency whose name states no field and does not say public health. 'Health' alone is only a qualifier. V23."
+        },
+        {
+          "case": "c17",
+          "rules_code": "V06",
+          "verdict": "Y",
+          "rule": "3; 4 (surgery V09 unless a cover names it); V06 cover (vascular surgery)",
+          "reason": "The department is named for vascular surgery, which the V06 cover names explicitly, so rule 4's exception takes it out of V09."
+        },
+        {
+          "case": "c18",
+          "rules_code": "V23",
+          "verdict": "ambiguous",
+          "rule": "Reading the text (degree-headed segment ignored vs program is a unit); 3; 5",
+          "reason": "If 'MD/PhD' heads the segment, it is ignored and the medicine-only faculty gives V08. If the head word is 'Program', the program is a unit with no field and no 'research' word, so rule 5 gives V23."
+        },
+        {
+          "case": "c19",
+          "rules_code": "V19",
+          "verdict": "X",
+          "rule": "3 (unit word with 'research' set aside); 5 (most specific remaining name; V19 research with no field)",
+          "reason": "'Innovation Research Institute' names no field and is set aside. Rule 5 codes it before the university. Its name says research and no field, so it is V19, not the TCM university's V12."
+        },
+        {
+          "case": "c20",
+          "rules_code": "V18",
+          "verdict": "ambiguous",
+          "rule": "3; V18 cover (public, community health, health policy); 5 (V23 otherwise)",
+          "reason": "'Health Equity and Rural Outreach' is plausibly a public or community health field (V18). The codebook names neither health equity nor outreach, so treating the center as fieldless and giving it V23 under rule 5 is also defensible."
+        },
+        {
+          "case": "c21",
+          "rules_code": "V02",
+          "verdict": "X",
+          "rule": "3 (school more specific than center); V02 cover (biomedical engineering)",
+          "reason": "The School of Biomedical Engineering decides, and biomedical engineering is named in V02. The 'Health Science Center' is only a qualifier."
+        },
+        {
+          "case": "c22",
+          "rules_code": "V20",
+          "verdict": "X",
+          "rule": "3 (group most specific; own name decides); V20 cover (biophysics)",
+          "reason": "The Biophysics Group is the most specific unit, and biophysics is V20. Rule 3 says the parent Institute of Physics (V01) does not decide."
+        },
+        {
+          "case": "c23",
+          "rules_code": "V03",
+          "verdict": "X",
+          "rule": "3; V03 cover; 1 (foundations never V21)",
+          "reason": "The Unit of Biostatistics decides: V03. The foundation research hospital is the organization, not a company."
+        },
+        {
+          "case": "c24",
+          "rules_code": "V02",
+          "verdict": "X",
+          "rule": "4 (research body named for a field takes it); V02 cover (health data science, health information)",
+          "reason": "'Health Data Research' names health data, which falls under V02's health data science and health information. Rule 4 says a field outranks the kind of research. A V19 reading treats 'data' as a mere qualifier of health research."
+        },
+        {
+          "case": "c25",
+          "rules_code": "V09",
+          "verdict": "X",
+          "rule": "3; V09 cover (urology)",
+          "reason": "The Department of Urology is the unit, and urology is listed in V09."
+        },
+        {
+          "case": "c26",
+          "rules_code": "V06",
+          "verdict": "X",
+          "rule": "3; 4 (surgery unless a cover names it); V06 cover",
+          "reason": "The division is named for vascular surgery, which the V06 cover names, so it is V06 rather than V09."
+        },
+        {
+          "case": "c27",
+          "rules_code": "V22",
+          "verdict": "ambiguous",
+          "rule": "3 (unit's own name decides, not the hospital); V18 cover (health management) vs V22 cover (management outside health)",
+          "reason": "'Administration' is management. Its own name carries no health qualifier, which points to V22, but inside a hospital it is health management (V18). If it is treated as fieldless, the eye hospital would give V05."
+        },
+        {
+          "case": "c28",
+          "rules_code": "V18",
+          "verdict": "Y",
+          "rule": "3; 5 (ministry of health V18); V18 cover (health management)",
+          "reason": "'Hospital Services' is not 'hospital medicine'. Read as health-services management it is V18, and set aside as fieldless the ministry of health also gives V18."
+        },
+        {
+          "case": "c29",
+          "rules_code": "V22",
+          "verdict": "Y",
+          "rule": "1 (name only proper name plus business word); V22 cover (communication)",
+          "reason": "'Youth' is neither a proper nor a coined name, so the name is not made only of a proper name and a business word, and no legal form is printed. Youth media falls under communication: V22."
+        },
+        {
+          "case": "c30",
+          "rules_code": "V01",
+          "verdict": "X",
+          "rule": "3; V01 cover (computer science, information technology and systems)",
+          "reason": "The Department of Computer and Information Sciences names computing with no health qualifier: V01."
+        },
+        {
+          "case": "c31",
+          "rules_code": "V01",
+          "verdict": "X",
+          "rule": "3 (two units of the same rank: first named decides); V01 cover (data science)",
+          "reason": "The Advanced Analytics Institute and the Centre for Health Technologies are two units. The first named, analytics (data science), decides: V01. Rule 4's health qualifier applies only within one unit's name."
+        },
+        {
+          "case": "c32",
+          "rules_code": "V08",
+          "verdict": "Y",
+          "rule": "3 (medicine-only school set aside); 5 (school before university; medicine-only school V08)",
+          "reason": "A school named for medicine with any other field counts as medicine-only and is set aside. Rule 5 codes the school before the university, which gives V08, not the TCM university's V12."
+        },
+        {
+          "case": "c33",
+          "rules_code": "V01",
+          "verdict": "X",
+          "rule": "3 (department most specific); V01 cover (information systems)",
+          "reason": "The Department of Information Systems decides, and information systems are named in V01. There is no health qualifier."
+        }
+      ]
+    },
+    {
+      "lens": "strict",
+      "cases": [
+        {
+          "case": "c01",
+          "rules_code": "V12",
+          "verdict": "Y",
+          "rule": "Rule 5 first bullet; V12 cover",
+          "reason": "No unit; the hospital is named for Chinese Medicine, a traditional-medicine hospital (V12 cover: hospitals of traditional medicine, \"Chinese Medical\")."
+        },
+        {
+          "case": "c02",
+          "rules_code": "V10",
+          "verdict": "Y",
+          "rule": "Rule 3 first bullet (medicine-only faculty set aside); V10 cover",
+          "reason": "Faculty of Medicine is medicine-only and is set aside. Department of Gynecology and Obstetrics is the unit, and that is obstetrics and gynecology, V10."
+        },
+        {
+          "case": "c03",
+          "rules_code": "V23",
+          "verdict": "ambiguous",
+          "rule": "Rule 1 (business word test, public agencies excluded, 'never remove'); Reading the text; V23 cover",
+          "reason": "Is \"Bank\" a business word, and do \"Interamerican Development\" count as a proper name? If so, V21, and general knowledge cannot remove that. If it is read as a public agency, V23. The rules leave this open."
+        },
+        {
+          "case": "c04",
+          "rules_code": "V08",
+          "verdict": "neither",
+          "rule": "Reading the text (expand abbreviations); Rule 1 last bullet; Rule 5 'V08 also: a medical center'",
+          "reason": "UPMC expands to University of Pittsburgh Medical Center, and a medical center is V08 under rule 5. A health system is never V21. Reading UPMC by type as a health system would give V23 (X) instead."
+        },
+        {
+          "case": "c05",
+          "rules_code": "V10",
+          "verdict": "Y",
+          "rule": "Rule 3; V10 cover (oncology)",
+          "reason": "Radiation Oncology names oncology, which is V10. V11 covers radiology and medical physics, not radiation oncology."
+        },
+        {
+          "case": "c06",
+          "rules_code": "V14",
+          "verdict": "Y",
+          "rule": "Rule 1 last bullet; Rule 3; Rule 4 first-named field",
+          "reason": "INRA is a public research institute, not a company. The unit is Nutrition and Integrative Neurobiology, and its first-named field is nutrition, V14. The UMR code is set aside."
+        },
+        {
+          "case": "c07",
+          "rules_code": "V18",
+          "verdict": "X",
+          "rule": "Rule 3; Rule 4 population bullet; V18 cover",
+          "reason": "Department of Gerontology is the most specific unit, and gerontology is V18 (\"ageing, aging and gerontology are V18\")."
+        },
+        {
+          "case": "c08",
+          "rules_code": "V23",
+          "verdict": "Y",
+          "rule": "Rule 5 'V08 also... no other hospital'; V23",
+          "reason": "There is no unit. The University of Ilorin is not a medicine-only university, so its teaching hospital is V23."
+        },
+        {
+          "case": "c09",
+          "rules_code": "V18",
+          "verdict": "Y",
+          "rule": "Rule 4 first-named field; population bullet (ageing V18)",
+          "reason": "The key laboratory is named for Aging and Vascular Homeostasis, joined by \"and\". The first-named field, aging, is V18."
+        },
+        {
+          "case": "c10",
+          "rules_code": "V17",
+          "verdict": "Y",
+          "rule": "Rule 3 (most specific unit); V17 cover",
+          "reason": "The laboratory decides. V02 has no basis. No cover names \"natural products\": V17 (drug discovery, medicinal chemistry) is the closest fit, though V01 chemistry, or V20 if the lab is set aside, can be argued."
+        },
+        {
+          "case": "c11",
+          "rules_code": "V08",
+          "verdict": "ambiguous",
+          "rule": "V08 cover (chronic diseases in general; epidemiology/prevention V18); V18 cover (global health); Rule 1",
+          "reason": "RTI is not a company. Noncommunicable diseases are \"chronic diseases in general\" (V08), and the name does not say epidemiology or prevention. But \"Global\" may signal global health (V18); the rules do not say how \"Global\" counts."
+        },
+        {
+          "case": "c12",
+          "rules_code": "V08",
+          "verdict": "X",
+          "rule": "Rule 3 ranking (department more specific than school)",
+          "reason": "The Department of Family Medicine ranks below the school, so it is the most specific unit. Family medicine is V08."
+        },
+        {
+          "case": "c13",
+          "rules_code": "V22",
+          "verdict": "X",
+          "rule": "Rule 3; V22 cover (social sciences, humanities)",
+          "reason": "A center named for race, politics and culture covers social sciences and humanities outside health, V22."
+        },
+        {
+          "case": "c14",
+          "rules_code": "V23",
+          "verdict": "Y",
+          "rule": "Rule 5 'no other hospital'; V23",
+          "reason": "There is no unit. A general hospital of a non-medicine-only university is V23."
+        },
+        {
+          "case": "c15",
+          "rules_code": "V23",
+          "verdict": "X",
+          "rule": "Rule 1 last bullet; Rule 5 V23",
+          "reason": "An NHS hospital trust is a hospital group with no field, and a foundation named as such is never V21. That gives V23."
+        },
+        {
+          "case": "c16",
+          "rules_code": "V23",
+          "verdict": "X",
+          "rule": "Rule 3 first bullet (health only a qualifier); Rule 5 V23",
+          "reason": "A local health district is a health system or agency. Its name says neither public health nor disease control, so it is V23."
+        },
+        {
+          "case": "c17",
+          "rules_code": "V06",
+          "verdict": "Y",
+          "rule": "Rule 4 surgery bullet; V06 cover (vascular surgery)",
+          "reason": "Vascular and Endovascular Surgery is vascular surgery, which the V06 cover names, so it takes V06 rather than V09."
+        },
+        {
+          "case": "c18",
+          "rules_code": "V23",
+          "verdict": "ambiguous",
+          "rule": "Reading the text (degrees ignored, program is a unit); Rule 3 first bullet; Rule 5",
+          "reason": "If \"MD/PhD\" is only degrees, the program names no field, and rule 5 picks it before the faculty, giving V23. If MD/PhD is read as medicine or medical education, V08. The rules leave this unclear."
+        },
+        {
+          "case": "c19",
+          "rules_code": "V19",
+          "verdict": "X",
+          "rule": "Rule 3 first bullet; Rule 5 order (institute before university) and V19 bullet",
+          "reason": "\"Innovation Research Institute\" names research and no field, so it is set aside. Rule 5 then picks it before the TCM university, so V19. The parenthetical \"(only a person, a place or a parent organization)\" leaves slight doubt."
+        },
+        {
+          "case": "c20",
+          "rules_code": "V18",
+          "verdict": "ambiguous",
+          "rule": "V18 cover; Rule 3 first bullet (health only a qualifier); Rule 5 order",
+          "reason": "\"Health Equity and Rural Outreach\" fits public or community health (V18), but no cover names equity or outreach. If the center is set aside, rule 5 picks it before the medical center, and with no research word that gives V23."
+        },
+        {
+          "case": "c21",
+          "rules_code": "V02",
+          "verdict": "X",
+          "rule": "Rule 3 (same-rank units, first named); Rule 3 first bullet; V02 cover",
+          "reason": "The Health Science Center is a qualifier only and is set aside. The School of Biomedical Engineering decides, and biomedical engineering is V02."
+        },
+        {
+          "case": "c22",
+          "rules_code": "V20",
+          "verdict": "X",
+          "rule": "Rule 3 (group most specific); V20 cover (biophysics)",
+          "reason": "The Biophysics Group is the most specific unit, and the V20 cover names biophysics."
+        },
+        {
+          "case": "c23",
+          "rules_code": "V03",
+          "verdict": "X",
+          "rule": "Rule 1 last bullet; Rule 3; V03 cover",
+          "reason": "An IRCCS foundation is not a company. The Unit of Biostatistics is V03."
+        },
+        {
+          "case": "c24",
+          "rules_code": "V02",
+          "verdict": "ambiguous",
+          "rule": "Rule 4 research bullet; Rule 5 first bullet; V02 cover (health data science); V19 cover",
+          "reason": "\"Health Data Research\" can be read as health data science (V02) or as health research in general (V19). The cover says \"health data science\", not \"health data\", so the rules leave this unclear."
+        },
+        {
+          "case": "c25",
+          "rules_code": "V09",
+          "verdict": "X",
+          "rule": "Rule 3; V09 cover (urology)",
+          "reason": "The Department of Urology is the unit, and urology is V09."
+        },
+        {
+          "case": "c26",
+          "rules_code": "V06",
+          "verdict": "X",
+          "rule": "Rule 4 surgery bullet; V06 cover (vascular surgery)",
+          "reason": "The Division of Vascular and Endovascular Surgery is vascular surgery, which V06 names. The medicine-only school is set aside."
+        },
+        {
+          "case": "c27",
+          "rules_code": "V18",
+          "verdict": "ambiguous",
+          "rule": "V18 cover (health management); V22 cover ('management outside health'); Rule 3 second bullet (own name decides)",
+          "reason": "\"Administration\" alone does not say health. Rule 3 says the unit's own name decides, which points to V22, but a hospital administration is health management (V18). The words \"outside health\" leave it open."
+        },
+        {
+          "case": "c28",
+          "rules_code": "V18",
+          "verdict": "Y",
+          "rule": "V18 cover (health management; ministries of health); Rule 5 ministry bullet",
+          "reason": "\"Hospital Services\" is health services management (V18), not hospital medicine. If it were set aside, the Ministry of Health would also give V18."
+        },
+        {
+          "case": "c29",
+          "rules_code": "V22",
+          "verdict": "ambiguous",
+          "rule": "Rule 1 (proper name plus business word); V22 cover (communication)",
+          "reason": "If \"Media\" is a business word and \"Spy Hop\" the proper name, the name could make it V21. But \"Youth\" is extra, and Media fits communication, V22. Rule 1's \"made only of\" leaves this open."
+        },
+        {
+          "case": "c30",
+          "rules_code": "V01",
+          "verdict": "X",
+          "rule": "Rule 3; V01 cover",
+          "reason": "Computer and information sciences are computer science and information technology, V01."
+        },
+        {
+          "case": "c31",
+          "rules_code": "V01",
+          "verdict": "X",
+          "rule": "Rule 3 (two units of same rank, first named decides); V01 cover",
+          "reason": "These are two units, an institute and a centre. The first named, Advanced Analytics (data science), decides, so V01. The health qualifier belongs to the second unit, not the first unit's name."
+        },
+        {
+          "case": "c32",
+          "rules_code": "V08",
+          "verdict": "Y",
+          "rule": "Rule 3 first bullet (school of medicine with any field is medicine-only); Rule 5 order and first bullet",
+          "reason": "A school named for medicine together with another field (other than public health or a behavioral science) counts as medicine-only and is set aside. Rule 5 picks the school before the university, and a medicine-only school is V08."
+        },
+        {
+          "case": "c33",
+          "rules_code": "V01",
+          "verdict": "X",
+          "rule": "Rule 3 (department most specific); V01 cover",
+          "reason": "The Department of Information Systems is the most specific unit, and information systems is V01."
+        }
+      ]
+    }
+  ],
+  "workflowProgress": [
+    {
+      "type": "workflow_phase",
+      "index": 1,
+      "title": "Judge"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 1,
+      "label": "judge:literal",
+      "phaseIndex": 1,
+      "phaseTitle": "Judge",
+      "agentId": "ab311881f2a5ad184",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795757617256,
+      "queuedAt": 1795757617055,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are judging which code a written labeling codebook gives to each of 33 institutional affiliation strings.\n\nRead the whole codebook first: <project-root>/config/prompts/codebook_v2_1_prompt.md\nIt holds the 23 codes (V01-V23) with what each covers, the decision rules 1-7 and \"Reading the text\". Read that file only. Do not open any other file in the repository (nothing under data/,…",
+      "promptFramed": true,
+      "lastProgressAt": 1795757729750,
+      "tokens": 68368,
+      "toolCalls": 2,
+      "durationMs": 112494,
+      "resultPreview": "{\"cases\":[{\"case\":\"c01\",\"rules_code\":\"V12\",\"verdict\":\"Y\",\"rule\":\"5 (first bullet); V12 cover\",\"reason\":\"No unit. The organization is a hospital of traditional Chinese medicine (\\\"Chinese Medicine\\\" hospital), which the V12 cover names, so rule 5 gives it V12.\"},{\"case\":\"c02\",\"rules_code\":\"V10\",\"verdict\":\"Y\",\"rule\":\"3 (first bullet), V10 cover\",\"reason\":\"The Faculty of Medicine is medicine-only and…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 2,
+      "label": "judge:advocate",
+      "phaseIndex": 1,
+      "phaseTitle": "Judge",
+      "agentId": "a258cfc87993cab7a",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795757617256,
+      "queuedAt": 1795757617056,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are judging which code a written labeling codebook gives to each of 33 institutional affiliation strings.\n\nRead the whole codebook first: <project-root>/config/prompts/codebook_v2_1_prompt.md\nIt holds the 23 codes (V01-V23) with what each covers, the decision rules 1-7 and \"Reading the text\". Read that file only. Do not open any other file in the repository (nothing under data/,…",
+      "promptFramed": true,
+      "lastProgressAt": 1795757732622,
+      "tokens": 68366,
+      "toolCalls": 2,
+      "durationMs": 112757,
+      "resultPreview": "{\"cases\":[{\"case\":\"c01\",\"rules_code\":\"V12\",\"verdict\":\"Y\",\"rule\":\"5 (organization named for a field); V12 cover\",\"reason\":\"No unit; the hospital is named for Chinese medicine. V12 covers hospitals of traditional medicine ('Chinese Medical'). The V08 argument (a hospital as care provider) fails: rule 5 gives V08 only to medical centers and medicine-only-school hospitals.\"},{\"case\":\"c02\",\"rules_code\"…"
+    },
+    {
+      "type": "workflow_agent",
+      "index": 3,
+      "label": "judge:strict",
+      "phaseIndex": 1,
+      "phaseTitle": "Judge",
+      "agentId": "ac68ad25f33309b35",
+      "model": "claude-opus-5-5",
+      "state": "done",
+      "startedAt": 1795757617256,
+      "queuedAt": 1795757617056,
+      "attempt": 1,
+      "lastToolName": "StructuredOutput",
+      "promptPreview": "You are judging which code a written labeling codebook gives to each of 33 institutional affiliation strings.\n\nRead the whole codebook first: <project-root>/config/prompts/codebook_v2_1_prompt.md\nIt holds the 23 codes (V01-V23) with what each covers, the decision rules 1-7 and \"Reading the text\". Read that file only. Do not open any other file in the repository (nothing under data/,…",
+      "promptFramed": true,
+      "lastProgressAt": 1795757735746,
+      "tokens": 68384,
+      "toolCalls": 2,
+      "durationMs": 115879,
+      "resultPreview": "{\"cases\":[{\"case\":\"c01\",\"rules_code\":\"V12\",\"verdict\":\"Y\",\"rule\":\"Rule 5 first bullet; V12 cover\",\"reason\":\"No unit; the hospital is named for Chinese Medicine, a traditional-medicine hospital (V12 cover: hospitals of traditional medicine, \\\"Chinese Medical\\\").\"},{\"case\":\"c02\",\"rules_code\":\"V10\",\"verdict\":\"Y\",\"rule\":\"Rule 3 first bullet (medicine-only faculty set aside); V10 cover\",\"reason\":\"Facult…"
+    }
+  ],
+  "totalTokens": 205118,
+  "totalToolCalls": 6
+}

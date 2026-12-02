@@ -1,0 +1,16 @@
+transition,reason,n_pubs,n_pubs_primary
+US federal -> non-US or international,'nci' only inside a longer word,440,440
+US federal -> non-US or international,'va' only inside a longer word,260,190
+US federal -> non-US or international,'nsf' only inside a longer word,36,27
+US federal -> non-US or international,'nih' only inside a longer word,14,12
+US federal -> non-US or international,'nida' only inside a longer word,4,2
+US federal -> non-US or international,'national science foundation' as a word: identity check: foreign_qualifier,3,1
+US federal -> non-US or international,'national science foundation' only inside a longer word,2,2
+US federal -> non-US or international,'hhs' as a word: identity check: foreign_grant_number,1,0
+US federal -> non-US or international,'national institutes of health' as a word: identity check: inside_us_nonfederal_name,1,1
+US federal -> non-US or international,'nih' as a word: identity check: foreign_grant_number,1,0
+non-US or international -> US federal,"agency named, missed by the submitted list: NIH",2,2
+non-US or international -> US federal,"agency named, missed by the submitted list: NLM",2,2
+non-US or international -> US federal,"agency named, missed by the submitted list: HRSA",1,1
+non-US or international -> US federal,"agency named, missed by the submitted list: NIA",1,1
+non-US or international -> no grant recorded in PubMed,only a placeholder or a no-funding statement,1,1

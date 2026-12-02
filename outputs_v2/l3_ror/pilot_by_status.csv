@@ -1,0 +1,6 @@
+sample,status,units
+common,matched,90
+common,unresolved,10
+direct,matched,196
+random,matched,298
+random,unresolved,102

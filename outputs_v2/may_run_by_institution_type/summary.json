@@ -1,0 +1,28 @@
+{
+ "script": "scripts/revision/may_run_by_institution_type.py",
+ "commit": "439a73c",
+ "written_at": "2026-11-30T08:59:51+00:00",
+ "inputs": {
+  "data/llm/results/affiliation_classifications.parquet": "92498d26f37d784fe130d6c9b4f6a0db6f70395114c61b47ab54be2a8a135005",
+  "outputs_v2/may_run/summary.json": "6678556771c01eac39d3a4cde7a1af77b8bdde43b2ff864fe282e4be17b906cc",
+  "data/labels_v2/string_units.parquet": "709b0ee76f0612a67a605ef2ef14c975fd3115eb38b16e7fa18161f8c247bf1b",
+  "data/labels_v2/ror/unit_institution_all.parquet": "421d451ea6c837376d99f40256997d12d2a5b45a36473b91f122f1cbc9b6380c",
+  "data/labels_v2/ror/dump/v2.16-2026-11-19-ror-data.zip": "40bdfe53bcf8c5216ce9f1af35ab07b4851aa6083738654ac6c570834f98136b"
+ },
+ "definitions": {
+  "affiliation": "one distinct affiliation of the May run, the unit each request labeled",
+  "institution_type": "the type of the one unit an affiliation gives (geofund_v2_1.unit_types primary_type, as in Supplementary Table 4)",
+  "split": "an affiliation that gives two or more distinct units; no type",
+  "ci": "Wilson 95%"
+ },
+ "counts": {
+  "affiliations": 67973,
+  "failed": 19250,
+  "with_one_unit": 64978,
+  "with_one_unit_share": 0.95593838730084,
+  "failed_with_one_unit": 17757
+ },
+ "checks": {
+  "failed_equals_may_run_summary": true
+ }
+}

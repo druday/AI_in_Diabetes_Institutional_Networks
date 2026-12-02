@@ -1,0 +1,7 @@
+submitted,new,n,changed
+US federal,US federal,2264,False
+US federal,non-US or international,675,True
+no grant recorded in PubMed,no grant recorded in PubMed,12756,False
+non-US or international,US federal,6,True
+non-US or international,no grant recorded in PubMed,1,True
+non-US or international,non-US or international,1251,False

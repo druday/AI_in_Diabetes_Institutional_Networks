@@ -1,0 +1,10 @@
+agency,reason,n_entries,n_pubs,n_entries_still_us_federal
+NSF,foreign_qualifier,23,16,0
+ED,foreign_qualifier,15,15,0
+NIH,foreign_grant_number,8,2,0
+HHS,foreign_grant_number,7,1,0
+NIH,foreign_qualifier,4,3,0
+NIH,inside_us_nonfederal_name,3,3,0
+CDC,inside_us_nonfederal_name,1,1,0
+FIC,weak_uncorroborated,1,1,0
+NSF,acronym_defines_another_name,1,1,1

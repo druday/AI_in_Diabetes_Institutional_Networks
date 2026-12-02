@@ -1,0 +1,2 @@
+item,unit_id,verdict,reason
+3,u3dab992790be,wrong_level,"The most specific organization named is Stanford University School of Medicine (the Department of Medicine is inside it), and as far as I know ROR has a separate school-level record for it, Stanford Medicine (a child of Stanford University), so under the L3 rule that a school with its own record is its own institution, the parent Stanford University record is the wrong level."

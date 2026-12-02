@@ -1,0 +1,80 @@
+{
+  "stage": "units_std_v2_common_publications",
+  "meaning": "rows per level of the four-level table, and the institution and affiliation-text networks recomputed on the publications with at least one standardized unit",
+  "run": {
+    "folder": "outputs_v2/analysis_v2_1/units_std_v2",
+    "manifest_sha256": "9d635762af6e315851a474729105b8e5c1d2169af1e3d0f90791b68c4fda8d11"
+  },
+  "created_at": "2026-11-30T17:17:09+00:00",
+  "script": "scripts/revision/a_levels_common_publications_units_std_v2.py",
+  "commit": "b43b0a25d4894f2696a7415d9993672aafbd278b",
+  "uncommitted_code": false,
+  "inputs_sha256": {
+    "data/labels_v2/unit_occurrences.parquet": "4cb2e26ad43e3110d867b88cff14c4815e8cffb9013efe6b03ac84b4afb24caa",
+    "data/labels_v2/cohort.parquet": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+    "data/labels_v2/units_std/v2/std_units.parquet": "72e5fc8928223c2865af540abf9d3d7fc8faba6dce889a7cc8210a79f5595e2c",
+    "data/labels_v2/ror/unit_institution_all.parquet": "421d451ea6c837376d99f40256997d12d2a5b45a36473b91f122f1cbc9b6380c",
+    "config/analysis_v2_1.yaml": "bd640cfb0f2296a927535517408d1de665c256a3ce489cfccef0099c44e94ed1",
+    "config/units_std_v2.lock.json": "cbf8c40640f6afce5ed5758fea058ccddd2e788e1e86c58521f2dd4ca1ec25d8",
+    "outputs_v2/analysis_v2_1/institutions_validated/a1_a2_counts/periods.csv": "dd6d21ec2ef76f0b51dba99d547613b4889df140d2f0a5f2a2674768b6c84604"
+  },
+  "modules_sha256": {
+    "scripts/revision/a_levels_common_publications_units_std_v2.py": "a7db8de0f734f7dee1d93603cfb46abedf55c20b0ba74dea326c4fa7349ede2b",
+    "scripts/revision/a_run_units_std_v2.py": "2b706ee9083d720e16a192780092f01732025af730243642c9ece19551cce436",
+    "src/ai_diabetology/network_v2_1.py": "cd9e33aff5c6eb5ba3de163ccdb858a8ec779cb3064acc39c5a541edd63bf338",
+    "src/ai_diabetology/unit_level_v2.py": "9cbd6f5f5bf85453b6fd00ca5d121c0ec3742e5e769c971ca05ce85546971d82"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.3.5"
+  },
+  "checked_equal_to_the_run": "every all-rows network (a3_network/network_by_window.csv)",
+  "publications_with_a_standardized_unit": 16432,
+  "table_note": "Rows are the publications with at least one node of the level. The standardized-unit and institution x domain levels leave out publications whose only units are coded V23 (unit not specified) or have no institution, so they hold fewer rows than the institution level; the affiliation-text level also holds publications whose institutions could not be identified. Rows per period: 2016-2019: 2,351 affiliation text, 2,345 institutions, 2,293 institution x domain, 2,293 standardized units; 2020-2021: 2,688 affiliation text, 2,688 institutions, 2,636 institution x domain, 2,636 standardized units; 2022-2023: 3,646 affiliation text, 3,641 institutions, 3,602 institution x domain, 3,602 standardized units; 2024: 2,266 affiliation text, 2,266 institutions, 2,234 institution x domain, 2,234 standardized units; 2025: 3,503 affiliation text, 3,502 institutions, 3,451 institution x domain, 3,451 standardized units.",
+  "lcc_share_by_period": {
+    "2016-2019": {
+      "affiliation_text (all rows)": 0.006357279084551812,
+      "affiliation_text (publications with a standardized unit)": 0.00643845906213113,
+      "institution_domain (all rows)": 0.5676547691066748,
+      "institutions (all rows)": 0.803921568627451,
+      "institutions (publications with a standardized unit)": 0.8058435438265787,
+      "standardized_units (all rows)": 0.2757858158268836
+    },
+    "2020-2021": {
+      "affiliation_text (all rows)": 0.014299802761341223,
+      "affiliation_text (publications with a standardized unit)": 0.014415907207953604,
+      "institution_domain (all rows)": 0.693807167491378,
+      "institutions (all rows)": 0.868321513002364,
+      "institutions (publications with a standardized unit)": 0.871954132823698,
+      "standardized_units (all rows)": 0.4118599005895272
+    },
+    "2022-2023": {
+      "affiliation_text (all rows)": 0.01815386434864881,
+      "affiliation_text (publications with a standardized unit)": 0.01823906844106464,
+      "institution_domain (all rows)": 0.6988151921160447,
+      "institutions (all rows)": 0.8780532598714417,
+      "institutions (publications with a standardized unit)": 0.8813215208564046,
+      "standardized_units (all rows)": 0.4338832799803004
+    },
+    "2024-2024": {
+      "affiliation_text (all rows)": 0.041047548291233284,
+      "affiliation_text (publications with a standardized unit)": 0.04129683266373914,
+      "institution_domain (all rows)": 0.6356477017036323,
+      "institutions (all rows)": 0.8338123856806898,
+      "institutions (publications with a standardized unit)": 0.8349106203995794,
+      "standardized_units (all rows)": 0.2599649034845826
+    },
+    "2025-2025": {
+      "affiliation_text (all rows)": 0.05162975864642946,
+      "affiliation_text (publications with a standardized unit)": 0.051923678448545514,
+      "institution_domain (all rows)": 0.6845744077978012,
+      "institutions (all rows)": 0.8683462777041107,
+      "institutions (publications with a standardized unit)": 0.8698382492863939,
+      "standardized_units (all rows)": 0.31684434968017056
+    }
+  },
+  "outputs_sha256": {
+    "rows_by_level.csv": "03f8913b65fc04a17cef59398f730b425431c8f221d6c09149826ebed83a7dda",
+    "common_publications.csv": "44ac576cd2c756a10c4158b2a1b9eb360abcd7db313cc8ab264eb4fd92c050a7"
+  }
+}

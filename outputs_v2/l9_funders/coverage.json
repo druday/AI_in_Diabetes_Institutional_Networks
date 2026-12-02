@@ -1,0 +1,100 @@
+{
+  "raw": {
+    "lines": 18718,
+    "later_copies": 581,
+    "later_copies_gr_differs": 1,
+    "unique_pmids": 18137
+  },
+  "cohort_pmids": 17006,
+  "series_sizes": {
+    "publication": 16952,
+    "network": 16847
+  },
+  "grant_lines": 13861,
+  "entries_distinct": 12132,
+  "entries_joined_from_wrapped_lines": 920,
+  "entries_duplicated_in_record": 170,
+  "entries_incomplete": 2,
+  "entries_placeholder": 2,
+  "entries_no_funding_statement": 1,
+  "entries_counted": 12129,
+  "entries_us_federal": 7469,
+  "entries_by_country_class": {
+    "us": 7344,
+    "not recorded": 3819,
+    "foreign": 869,
+    "international": 97
+  },
+  "entries_by_decision": {
+    "US federal: agency named, grant country United States": 7301,
+    "other: no US federal agency named": 3701,
+    "other: grant country United Kingdom": 811,
+    "US federal: agency named, grant country not recorded": 168,
+    "other: federal name rejected by the identity check": 54,
+    "other: grant country Canada": 38,
+    "other: grant country United States, no federal agency named": 36,
+    "other: grant country Republic of Korea": 7,
+    "other: grant country Korea": 5,
+    "other: grant country Austria": 3,
+    "other: grant country Ireland": 3,
+    "not a grant: placeholder": 2,
+    "other: grant country Switzerland": 1,
+    "other: grant country Netherlands": 1,
+    "not a grant: no-funding statement": 1
+  },
+  "publication_series": {
+    "n": 16952,
+    "with_grant": 4180,
+    "by_category": {
+      "US federal": 2255,
+      "non-US or international": 1925,
+      "no grant recorded in PubMed": 12772
+    },
+    "by_category_detail": {
+      "US federal only": 2073,
+      "US federal and other grants": 182,
+      "non-US or international": 1925,
+      "no grant recorded in PubMed": 12772
+    },
+    "mixed": 182,
+    "mixed_entries": 188,
+    "awards": 11285,
+    "has_us_nonfederal": 56,
+    "has_us_nonfederal_in_non_us_category": 16,
+    "nih_number_only": 2,
+    "entries_counted": 12033,
+    "entries_merged_into_an_award": 748
+  },
+  "comparison": {
+    "may_publications": 16953,
+    "submitted_rule_reproduced": 16953,
+    "submitted_rule_not_reproduced": 0,
+    "may_not_in_cohort": 0,
+    "compared": 16953,
+    "changed": 682,
+    "by_transition": {
+      "US federal -> non-US or international": 675,
+      "non-US or international -> US federal": 6,
+      "non-US or international -> no grant recorded in PubMed": 1
+    },
+    "submitted_us_federal": 2939,
+    "submitted_us_federal_still_us_federal": 2264,
+    "submitted_us_federal_now_other": 675,
+    "share_of_submitted_us_federal_now_other": 0.22966995576726779,
+    "submitted_us_federal_2025": 485,
+    "submitted_us_federal_2025_now_other": 195
+  },
+  "check_draw": {
+    "frame": "publication series, at least one grant recorded",
+    "frame_size": 4180,
+    "n": 200,
+    "seed": 20261231,
+    "human_n": 50,
+    "human_seed": 20261232,
+    "method": "pandas Series(sorted frame).sample(n, random_state=seed); the human check the same draw from the sample's PMIDs",
+    "by_category": {
+      "US federal": 104,
+      "non-US or international": 96
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "set": "pilot",
+  "run_id": "bf97b3e508ebc8a4",
+  "run_started_at": "2026-11-27T15:35:07+00:00",
+  "this_invocation_started_at": "2026-11-27T15:35:07+00:00",
+  "finished_at": "2026-11-27T15:38:37+00:00",
+  "units": 696,
+  "by_status": {
+    "matched": 584,
+    "unresolved": 112
+  },
+  "by_source": {
+    "affiliation": 384,
+    "direct_ror_id": 200
+  },
+  "by_successor_rule": {
+    "active": 584,
+    "n/a": 112
+  },
+  "by_top_parent_rule": {
+    "self": 469,
+    "n/a": 112,
+    "followed": 101,
+    "several parents": 14
+  },
+  "direct_rule": {
+    "direct match": 200
+  },
+  "accept_errors": false,
+  "problems": {
+    "units_with_status_error": 0,
+    "status_error_by_reason": {},
+    "units_with_a_problem": 0,
+    "problems_by_kind": {},
+    "records_rounds_exhausted": false,
+    "units": []
+  },
+  "requests_this_run": {
+    "affiliation": {
+      "sent": 696,
+      "skipped": 0,
+      "ok": 696,
+      "final_errors": 0,
+      "failed": 0,
+      "failed_again": 0,
+      "stopped": false
+    },
+    "records_round_1": {
+      "sent": 35,
+      "skipped": 0,
+      "ok": 35,
+      "final_errors": 0,
+      "failed": 0,
+      "failed_again": 0,
+      "stopped": false
+    },
+    "records_round_2": {
+      "sent": 4,
+      "skipped": 0,
+      "ok": 4,
+      "final_errors": 0,
+      "failed": 0,
+      "failed_again": 0,
+      "stopped": false
+    },
+    "records_round_3": {
+      "sent": 2,
+      "skipped": 0,
+      "ok": 2,
+      "final_errors": 0,
+      "failed": 0,
+      "failed_again": 0,
+      "stopped": false
+    }
+  },
+  "archive": {
+    "path": "data/labels_v2/ror/archive_pilot.jsonl",
+    "sha256": "67e83881eac179122b37b0617e9fc624a3278dc7beb63d50d0d703e4cf836a9b",
+    "bytes": 11757902,
+    "unparsed_lines": 0,
+    "lines": 737,
+    "by_kind_and_status": {
+      "affiliation 200": 696,
+      "record 200": 41
+    },
+    "first_sent_at": "2026-11-27T15:35:07.719+00:00",
+    "last_sent_at": "2026-11-27T15:38:37.441+00:00"
+  },
+  "registry": {
+    "base_url": "https://api.ror.org/v2",
+    "api_version": "v2",
+    "strategy": "single_search"
+  },
+  "client_id_used": false,
+  "rate_limit": {
+    "requests": 1500,
+    "window_seconds": 300
+  },
+  "release": {
+    "expected": "v2.16",
+    "dump_file": "v2.16-2026-11-19-ror-data.zip",
+    "records_seen": 3890,
+    "latest_last_modified": "2026-11-19",
+    "expected_release_date": "2026-11-19",
+    "records_modified_after_release_date": 0
+  },
+  "matches_sha256": "6e150a860c0ca54c6034bd2c946464be1c452f3879d90fffff04240c34e0f2fb",
+  "run_start_sha256": "43f308c88521937a10605aa98ffe32fec35985a9278ed9638d9755aecb795df3",
+  "invocations_sha256": "0ffeea908966128b744abdb800f2b8077dd78f4f0858944fdb90ee6ec69af2ab",
+  "config_sha256": "d019bfe09b363219692c7f9fcb7c81b461b11c2d0ccdee146a11de97f330a7e5",
+  "settings_sha256": "a216e4a77712675dae443a02b9765bab238c74d0078889b111442a24ec3e4951",
+  "units_table_sha256": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+  "pilot_draw_manifest_sha256": "82277aa7807cc4c4660eb37a5ad71a79f5f8333005687b0401d52fcc9501398e",
+  "script_sha256": "86d45bfbfb945e4ec8072c5400b758c0e64aac7767b25025484e8a836aef9abf",
+  "module_sha256": "0d5377d47799c540f98be17fcb8eec8632d167365b09f34e48a3579bb3d4a901",
+  "versions": {
+    "python": "3.12.3",
+    "httpx": "0.28.1",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "commit": "95b434e75135a34098857e7e52c766f8086880b9"
+}

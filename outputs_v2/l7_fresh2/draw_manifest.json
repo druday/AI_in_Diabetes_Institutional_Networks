@@ -1,0 +1,33 @@
+{
+  "drawn_at": "2026-11-27T05:53:02+00:00",
+  "decided_by": "Uday (first author), 26 Nov 2026, after the final test missed",
+  "drawn_from": {
+    "data/labels_v2/fresh/fresh_1000_ids.txt": "3104a72664b0ca13e8c2e4dc4bfaf0536dbec6c57f3ed12a6037522c2961425f",
+    "data/labels_v2/fresh/fresh_100_ids.txt": "30cd563ebc400b1fbfc1be4ef60835461c70e7b90d51c5f196e33689d32dc4a8"
+  },
+  "first_draw_manifest_sha256": "672832d6813ea42af21ca33c33ca0c506da6df29cf2f3feed3edda61cfce8f50",
+  "pool": 900,
+  "n_gold": 100,
+  "seed_gold": 20261203,
+  "files_sha256": {
+    "data/labels_v2/fresh2/fresh2_100_ids.txt": "f140e58053dca40f1a199caa686cc3b84a658f899d0c2dbeb566e9ff3ebc312d"
+  },
+  "script": "scripts/revision/l7_draw_retest.py",
+  "script_sha256": "cd3f2101dcda5be1e2ee88e0524ed74366233f00b0179e6a0dd4f3151660fd8b",
+  "evaluation_config_sha256": "0a78f3b8a4d5969d09a462651f6c39cda2e9ae09eed01faa6f0c230abefad575",
+  "retest_settings": {
+    "status": "decided",
+    "sample": "fresh2_100",
+    "draw_from": "fresh_1000 less fresh_100",
+    "n_gold": 100,
+    "seed_gold": 20261203,
+    "seed_order": 20261204,
+    "raters": [
+      "A"
+    ],
+    "min_exact": 90,
+    "report_kappa_against": 0.85
+  },
+  "retest_sha256": "1ad7178ffb603a7159f8340b1b6f09b487e031106c83869a6cfdd618e64100d7",
+  "commit": "ae8f3b4b43b64a9bae006d1cde7868d7ae97bbb1"
+}

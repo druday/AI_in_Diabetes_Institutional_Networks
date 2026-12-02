@@ -1,0 +1,115 @@
+{
+  "set": "all",
+  "run_id": "1297dfee0233027e",
+  "run_started_at": "2026-11-27T15:39:35+00:00",
+  "this_invocation_started_at": "2026-11-27T15:39:35+00:00",
+  "finished_at": "2026-11-27T20:27:51+00:00",
+  "units": 61610,
+  "by_status": {
+    "matched": 45454,
+    "unresolved": 16139,
+    "no_candidates": 17
+  },
+  "by_source": {
+    "affiliation": 45254,
+    "direct_ror_id": 200
+  },
+  "by_successor_rule": {
+    "active": 45454,
+    "n/a": 16156
+  },
+  "by_top_parent_rule": {
+    "self": 36926,
+    "n/a": 16156,
+    "followed": 7910,
+    "several parents": 618
+  },
+  "direct_rule": {
+    "direct match": 200
+  },
+  "accept_errors": false,
+  "problems": {
+    "units_with_status_error": 0,
+    "status_error_by_reason": {},
+    "units_with_a_problem": 0,
+    "problems_by_kind": {},
+    "records_rounds_exhausted": false,
+    "units": []
+  },
+  "requests_this_run": {
+    "affiliation": {
+      "sent": 61610,
+      "skipped": 0,
+      "ok": 61610,
+      "final_errors": 0,
+      "failed": 0,
+      "failed_again": 0,
+      "stopped": false
+    },
+    "records_round_1": {
+      "sent": 115,
+      "skipped": 0,
+      "ok": 115,
+      "final_errors": 0,
+      "failed": 0,
+      "failed_again": 0,
+      "stopped": false
+    },
+    "records_round_2": {
+      "sent": 6,
+      "skipped": 0,
+      "ok": 6,
+      "final_errors": 0,
+      "failed": 0,
+      "failed_again": 0,
+      "stopped": false
+    }
+  },
+  "archive": {
+    "path": "data/labels_v2/ror/archive_all.jsonl",
+    "sha256": "04d9125d65f0b3e2800e25c48aa54f7bcb1b15c4724f66168a5a8687b0e92ae7",
+    "bytes": 1023884125,
+    "unparsed_lines": 0,
+    "lines": 61731,
+    "by_kind_and_status": {
+      "affiliation 200": 61610,
+      "record 200": 121
+    },
+    "first_sent_at": "2026-11-27T15:39:35.402+00:00",
+    "last_sent_at": "2026-11-27T20:27:18.488+00:00"
+  },
+  "registry": {
+    "base_url": "https://api.ror.org/v2",
+    "api_version": "v2",
+    "strategy": "single_search"
+  },
+  "client_id_used": false,
+  "rate_limit": {
+    "requests": 1500,
+    "window_seconds": 300
+  },
+  "release": {
+    "expected": "v2.16",
+    "dump_file": "v2.16-2026-11-19-ror-data.zip",
+    "records_seen": 43162,
+    "latest_last_modified": "2026-11-19",
+    "expected_release_date": "2026-11-19",
+    "records_modified_after_release_date": 0
+  },
+  "matches_sha256": "b162f3a0da5ff2a49fc9cb4ca16c175112b96e6fab745a3d681ce37237fa1b1d",
+  "run_start_sha256": "2f81cc9733598de822f24017d6593ebc784d64c75a49c18f987c562d0e32db26",
+  "invocations_sha256": "faa11e1fc833110473d4b5a09f69dbf979cfcf6bfab4882a3d8bf6ac611d2ee1",
+  "config_sha256": "d019bfe09b363219692c7f9fcb7c81b461b11c2d0ccdee146a11de97f330a7e5",
+  "settings_sha256": "a216e4a77712675dae443a02b9765bab238c74d0078889b111442a24ec3e4951",
+  "units_table_sha256": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+  "pilot_draw_manifest_sha256": null,
+  "script_sha256": "86d45bfbfb945e4ec8072c5400b758c0e64aac7767b25025484e8a836aef9abf",
+  "module_sha256": "0d5377d47799c540f98be17fcb8eec8632d167365b09f34e48a3579bb3d4a901",
+  "versions": {
+    "python": "3.12.3",
+    "httpx": "0.28.1",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "commit": "bd1539aeaf9f4b831a54f6dff0e6a209744a3a52"
+}

@@ -1,0 +1,386 @@
+{
+  "scored_at": "2026-11-27T07:42:48+00:00",
+  "random": {
+    "n": 100,
+    "agree": 94,
+    "agreement": 0.94,
+    "agreement_ci95": [
+      0.8752318455410406,
+      0.9722138760368118
+    ],
+    "kappa": 0.9356913183279743,
+    "kappa_ci95": [
+      0.8804997284084737,
+      0.9784459532277184
+    ]
+  },
+  "enriched": {
+    "n": 154,
+    "agree": 143,
+    "agreement": 0.9285714285714286,
+    "agreement_ci95": [
+      0.8766319291443342,
+      0.9596502554365264
+    ],
+    "kappa": 0.92498782269849,
+    "kappa_ci95": [
+      0.8832761157430113,
+      0.9657046142882595
+    ]
+  },
+  "all": {
+    "n": 254,
+    "agree": 237,
+    "agreement": 0.9330708661417323,
+    "agreement_ci95": [
+      0.895441231003348,
+      0.9577962623238617
+    ],
+    "kappa": 0.9298410944659279,
+    "kappa_ci95": [
+      0.8967412514635098,
+      0.9587173110991922
+    ]
+  },
+  "pass1_random": {
+    "n": 100,
+    "agree": 92,
+    "agreement": 0.92,
+    "agreement_ci95": [
+      0.8500189229905127,
+      0.9589065385156194
+    ],
+    "kappa": 0.914484233030465,
+    "kappa_ci95": [
+      0.8507303550485126,
+      0.9673806676090029
+    ]
+  },
+  "pass2_random": {
+    "n": 100,
+    "agree": 86,
+    "agreement": 0.86,
+    "agreement_ci95": [
+      0.7786281178903616,
+      0.9147365634006086
+    ],
+    "kappa": 0.850139156497538,
+    "kappa_ci95": [
+      0.7739504843918192,
+      0.9144476526574699
+    ]
+  },
+  "no_human_label_random": 0,
+  "no_human_label_all": 0,
+  "model_unresolved": 0,
+  "decided": {
+    "rater A": 254
+  },
+  "by_status": [
+    {
+      "status": "adjudicated",
+      "n": 49,
+      "correct": 41
+    },
+    {
+      "status": "agreed",
+      "n": 205,
+      "correct": 196
+    }
+  ],
+  "by_status_random": [
+    {
+      "status": "adjudicated",
+      "n": 20,
+      "correct": 17
+    },
+    {
+      "status": "agreed",
+      "n": 80,
+      "correct": 77
+    }
+  ],
+  "by_confidence": [
+    {
+      "band": "0.0\u20130.6",
+      "n": 19,
+      "correct": 12,
+      "mean_confidence": 0.46842105263157896
+    },
+    {
+      "band": "0.6\u20130.8",
+      "n": 42,
+      "correct": 38,
+      "mean_confidence": 0.6916666666666667
+    },
+    {
+      "band": "0.8\u20130.9",
+      "n": 57,
+      "correct": 54,
+      "mean_confidence": 0.8340350877192982
+    },
+    {
+      "band": "0.9\u20131.0",
+      "n": 136,
+      "correct": 133,
+      "mean_confidence": 0.9346323529411765
+    }
+  ],
+  "by_sample_stratum": [
+    {
+      "ss": "enriched V02",
+      "n": 8,
+      "correct": 7
+    },
+    {
+      "ss": "enriched V03",
+      "n": 9,
+      "correct": 9
+    },
+    {
+      "ss": "enriched V04",
+      "n": 3,
+      "correct": 3
+    },
+    {
+      "ss": "enriched V05",
+      "n": 6,
+      "correct": 6
+    },
+    {
+      "ss": "enriched V06",
+      "n": 3,
+      "correct": 3
+    },
+    {
+      "ss": "enriched V07",
+      "n": 7,
+      "correct": 7
+    },
+    {
+      "ss": "enriched V08",
+      "n": 5,
+      "correct": 5
+    },
+    {
+      "ss": "enriched V09",
+      "n": 7,
+      "correct": 6
+    },
+    {
+      "ss": "enriched V10",
+      "n": 7,
+      "correct": 7
+    },
+    {
+      "ss": "enriched V11",
+      "n": 8,
+      "correct": 8
+    },
+    {
+      "ss": "enriched V12",
+      "n": 10,
+      "correct": 8
+    },
+    {
+      "ss": "enriched V13",
+      "n": 9,
+      "correct": 8
+    },
+    {
+      "ss": "enriched V14",
+      "n": 10,
+      "correct": 10
+    },
+    {
+      "ss": "enriched V15",
+      "n": 10,
+      "correct": 10
+    },
+    {
+      "ss": "enriched V16",
+      "n": 9,
+      "correct": 8
+    },
+    {
+      "ss": "enriched V17",
+      "n": 8,
+      "correct": 7
+    },
+    {
+      "ss": "enriched V18",
+      "n": 3,
+      "correct": 2
+    },
+    {
+      "ss": "enriched V19",
+      "n": 10,
+      "correct": 9
+    },
+    {
+      "ss": "enriched V20",
+      "n": 5,
+      "correct": 5
+    },
+    {
+      "ss": "enriched V21",
+      "n": 8,
+      "correct": 6
+    },
+    {
+      "ss": "enriched V22",
+      "n": 9,
+      "correct": 9
+    },
+    {
+      "ss": "random V01",
+      "n": 18,
+      "correct": 18
+    },
+    {
+      "ss": "random V02",
+      "n": 2,
+      "correct": 1
+    },
+    {
+      "ss": "random V03",
+      "n": 1,
+      "correct": 1
+    },
+    {
+      "ss": "random V04",
+      "n": 5,
+      "correct": 5
+    },
+    {
+      "ss": "random V05",
+      "n": 7,
+      "correct": 7
+    },
+    {
+      "ss": "random V06",
+      "n": 6,
+      "correct": 6
+    },
+    {
+      "ss": "random V07",
+      "n": 2,
+      "correct": 2
+    },
+    {
+      "ss": "random V08",
+      "n": 5,
+      "correct": 5
+    },
+    {
+      "ss": "random V09",
+      "n": 5,
+      "correct": 5
+    },
+    {
+      "ss": "random V10",
+      "n": 4,
+      "correct": 4
+    },
+    {
+      "ss": "random V11",
+      "n": 2,
+      "correct": 2
+    },
+    {
+      "ss": "random V13",
+      "n": 4,
+      "correct": 3
+    },
+    {
+      "ss": "random V16",
+      "n": 2,
+      "correct": 2
+    },
+    {
+      "ss": "random V17",
+      "n": 3,
+      "correct": 3
+    },
+    {
+      "ss": "random V18",
+      "n": 6,
+      "correct": 4
+    },
+    {
+      "ss": "random V20",
+      "n": 7,
+      "correct": 6
+    },
+    {
+      "ss": "random V21",
+      "n": 1,
+      "correct": 1
+    },
+    {
+      "ss": "random V23",
+      "n": 20,
+      "correct": 19
+    }
+  ],
+  "kappa_reference": 0.85,
+  "domain_recall_floor": 0.7,
+  "codes_below_floor": [],
+  "gate": {
+    "min_exact": 90,
+    "n_expected": 100,
+    "n": 100,
+    "agree": 94,
+    "passed": true
+  },
+  "inputs": {
+    "protocol": "config/protocol_v2_1.yaml",
+    "protocol_lock_sha256": "be159dcdb508a3899dd681378461ada371a760e27906b3e60971128ec07c729b",
+    "final_labels_sha256": "de03d973ac969f534a86a2afa9f9512e188c8d4214ca5f01a1991677b3aab2ae",
+    "run_manifest_sha256": "d5dfae9cb03e29505a5aa302777c77cf0a1da92583ab62e5bf2d8ac658db4adc",
+    "draw_manifest_sha256": "75ad2b2f11ee18c056ddf12e0e93bc531a72f2f4b7d61f250226ad7fe5115b1a",
+    "workbooks_sha256": {
+      "A": "233c3c52aa6962b3a892b0dc747e272ad69ae60b298f02ec6af70f0839ffd6cd"
+    },
+    "rater_keys_sha256": "cce40143529478eee9dd1b5d4b82cd789dbbb916647c2b2d194d4daa9dd71ed0",
+    "rater_csv_sha256": {
+      "A": "ed38d8d990ac1807ccf36705a0004fd0a44824f3d5a4fdb25fa0a1c252b4eb54"
+    },
+    "adjudicated_sha256": null,
+    "evaluation_config_sha256": "4fa581d40e23858bf4af3f594959b1ad5fde4bb4d589fb3d60b7ae0fc551204b"
+  },
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 20261126,
+    "order": "rater A's item order"
+  },
+  "script": {
+    "path": "scripts/revision/l7_final_score.py",
+    "sha256": "d5ccc162ec7288b1b68d0ee3fdcdc4bf95698110e35e85279bffe06d73695184",
+    "commit": "0b63b62e1ba7aa34d4347c7f912f70509d13b2fc"
+  },
+  "modules_sha256": {
+    "l7_final_score": "d5ccc162ec7288b1b68d0ee3fdcdc4bf95698110e35e85279bffe06d73695184",
+    "l7_draw_final": "03ca29074f7466c8c83ec9cfc6d32a6e5eced03e6c81894aa995c7a6471fd103",
+    "l7_draw_gold": "7c9159b011eb8b055fe260e01e197b6c9c97aa8af4c078118599c37d08cd3e17",
+    "l7_draw_retest": "cd3f2101dcda5be1e2ee88e0524ed74366233f00b0179e6a0dd4f3151660fd8b",
+    "l7_fresh_score": "d01ff47644f2bc0ca3c6ffd121b77a2e21873d4b51dd7c766450c2bfa4604a72",
+    "l7_validate": "80937707e56450d626921ed494495b8f89b1f117cf3c30051f8c8be254f0deeb",
+    "l7_rater_agreement": "f59890a5113d59d7a51065c504e0f7608a7c17d103145353c5a16c8f2c4322ef",
+    "l7_gold_record": "92e8139da0557cab5cb7f8560498ad267e0f09c5bb75417f0d9c2d5356c9209a",
+    "l7_rater_page": "e5a258f001a4512e2be5587193ec576637548eb2d64be4c67fc9155945c11b15",
+    "l5_label": "ad1c4a6d1421caff68b03208134aa31c7090d029508676e00dabded18f0147f3",
+    "t0_codebook_audit": "f8b9a631236508cb6cb4a8f925a3c30ade4902f6b2f09b629689a6bae9c6708c"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "files": {
+    "by_code.csv": "4c48b4635f75bd0a474de3cd2073a618e5a566c913eeb604ed36c0d3e2ee406c",
+    "confusion_random.csv": "4091a06bb013b2efba8fb39c94f709fbe4c38335d534e209d5a6336bbca2e65a",
+    "confusion_enriched.csv": "730fce4d6605426f0fdfc63a81d24de39398acec25d0f1935a78e5010d258da9",
+    "cases.csv": "decc8f86a5780d0b04d29e0df94ea9cd3a6672f8454483b997b58dc0777a0ffb"
+  }
+}

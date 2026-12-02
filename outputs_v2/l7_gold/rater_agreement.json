@@ -1,0 +1,98 @@
+{
+  "computed_at": "2026-11-26T16:24:34+00:00",
+  "stage": "final ratings, before settling",
+  "a_csv_sha256": "b3319b8643b32c111acb16915f8d88dc0c177e303226d1630281a48fb0a15ade",
+  "b_csv_sha256": "742b6755f2d8b46fe66fa135707d6652a20a76f63ddd2e7146d5af318284e600",
+  "overall": {
+    "n": 254,
+    "agree": 222,
+    "agreement": 0.874,
+    "agreement_ci95": [
+      0.8276,
+      0.9093
+    ],
+    "kappa": 0.8672,
+    "flagged_unresolved_by_either": 12,
+    "neither_flagged": 242,
+    "neither_flagged_agree": 214,
+    "kappa_bootstrap_ci95": [
+      0.825,
+      0.9084
+    ]
+  },
+  "by_history": {
+    "b_items_1_to_split": {
+      "before_talk": {
+        "n": 117,
+        "agree": 81,
+        "agreement": 0.6923,
+        "agreement_ci95": [
+          0.6037,
+          0.7687
+        ],
+        "kappa": 0.677,
+        "kappa_bootstrap_ci95": [
+          0.5875,
+          0.757
+        ],
+        "source": "interim snapshot, logged in interim_agreement_log.jsonl"
+      },
+      "now": {
+        "n": 117,
+        "agree": 103,
+        "agreement": 0.8803,
+        "agreement_ci95": [
+          0.8091,
+          0.9274
+        ],
+        "kappa": 0.8739,
+        "flagged_unresolved_by_either": 7,
+        "neither_flagged": 110,
+        "neither_flagged_agree": 99,
+        "kappa_bootstrap_ci95": [
+          0.8098,
+          0.9277
+        ]
+      },
+      "resaved_after_snapshot": 32,
+      "resaved_agree_before_talk": 3,
+      "resaved_agree_now": 25,
+      "unchanged_since_snapshot": {
+        "n": 85,
+        "agree": 78,
+        "agreement": 0.9176,
+        "agreement_ci95": [
+          0.8396,
+          0.9595
+        ],
+        "kappa": 0.9125,
+        "flagged_unresolved_by_either": 4,
+        "neither_flagged": 81,
+        "neither_flagged_agree": 75,
+        "kappa_bootstrap_ci95": [
+          0.8454,
+          0.9625
+        ]
+      },
+      "resaved_earliest_last_save": "2026-11-26T05:13:21.521Z"
+    },
+    "b_items_after_split": {
+      "n": 137,
+      "agree": 119,
+      "agreement": 0.8686,
+      "agreement_ci95": [
+        0.8019,
+        0.9152
+      ],
+      "kappa": 0.8612,
+      "flagged_unresolved_by_either": 5,
+      "neither_flagged": 132,
+      "neither_flagged_agree": 115,
+      "kappa_bootstrap_ci95": [
+        0.7992,
+        0.9221
+      ]
+    },
+    "b_items_after_split_earliest_last_save": "2026-11-26T15:21:06.501Z"
+  }
+}

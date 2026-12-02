@@ -1,0 +1,7 @@
+group,pairs,shared,ours_only,theirs_only,micro_jaccard,ours_confirmed,ours_confirmed_ci_low,ours_confirmed_ci_high,theirs_confirmed,theirs_confirmed_ci_low,theirs_confirmed_ci_high,ours_local
+(OpenAlex only),18321,0,0,18321,0.0,,,,0.0,0.0,0.0002,0
+direct_id,184,178,6,0,0.9674,0.9674,0.9307,0.985,1.0,0.9789,1.0,0
+first_round,36334,35323,1011,0,0.9722,0.9722,0.9704,0.9738,1.0,0.9999,1.0,0
+local,7547,0,0,0,,,,,,,,7547
+mixed,623,623,0,0,1.0,1.0,0.9939,1.0,1.0,0.9939,1.0,0
+offline_ror,5747,5387,360,0,0.9374,0.9374,0.9308,0.9433,1.0,0.9993,1.0,0

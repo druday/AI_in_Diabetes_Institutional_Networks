@@ -1,0 +1,26 @@
+{
+  "all": {
+    "rows": 444,
+    "agree": 434,
+    "both_yes": 433,
+    "both_no": 1,
+    "only_uday_no": 5,
+    "only_second_reading_no": 5
+  },
+  "mappings": {
+    "rows": 222,
+    "agree": 220,
+    "both_yes": 219,
+    "both_no": 1,
+    "only_uday_no": 0,
+    "only_second_reading_no": 2
+  },
+  "splits": {
+    "rows": 222,
+    "agree": 214,
+    "both_yes": 214,
+    "both_no": 0,
+    "only_uday_no": 5,
+    "only_second_reading_no": 3
+  }
+}

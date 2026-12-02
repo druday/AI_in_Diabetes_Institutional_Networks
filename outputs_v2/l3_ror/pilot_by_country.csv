@@ -1,0 +1,42 @@
+country_code,country_name,units
+US,United States,96
+CN,China,46
+GB,United Kingdom,16
+IT,Italy,10
+CA,Canada,9
+ES,Spain,8
+AU,Australia,8
+TW,Taiwan,8
+SA,Saudi Arabia,8
+IR,Iran,6
+AE,United Arab Emirates,5
+JP,Japan,5
+HK,Hong Kong,5
+SG,Singapore,5
+KR,South Korea,5
+FR,France,4
+DK,Denmark,4
+NL,The Netherlands,4
+MY,Malaysia,4
+IN,India,4
+DE,Germany,4
+TR,Türkiye,3
+MX,Mexico,3
+HU,Hungary,3
+QA,Qatar,2
+PL,Poland,2
+BR,Brazil,2
+SE,Sweden,2
+CO,Colombia,2
+PT,Portugal,2
+EG,Egypt,2
+NG,Nigeria,2
+NO,Norway,1
+LU,Luxembourg,1
+RU,Russia,1
+ID,Indonesia,1
+IL,Israel,1
+SI,Slovenia,1
+ET,Ethiopia,1
+EC,Ecuador,1
+AR,Argentina,1

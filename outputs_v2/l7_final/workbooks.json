@@ -1,0 +1,15 @@
+{
+  "written_at": "2026-11-27T06:53:21+00:00",
+  "set": "final",
+  "units": 254,
+  "raters": [
+    "A"
+  ],
+  "seed": 20261206,
+  "codebook_prompt": "config/prompts/codebook_v2_1_prompt.md",
+  "codebook_prompt_sha256": "1bbefdcf46d3b27a46d3c1db56c78ecc9bbf84a1915e591f237552295c40db52",
+  "workbooks_sha256": {
+    "A": "233c3c52aa6962b3a892b0dc747e272ad69ae60b298f02ec6af70f0839ffd6cd"
+  },
+  "rater_keys_sha256": "cce40143529478eee9dd1b5d4b82cd789dbbb916647c2b2d194d4daa9dd71ed0"
+}

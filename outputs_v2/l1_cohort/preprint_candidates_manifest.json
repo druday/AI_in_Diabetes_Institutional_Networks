@@ -1,0 +1,56 @@
+{
+  "built_at": "2026-11-27T08:53:39+00:00",
+  "commit": "94e1e140d4a8cbc96b20fa4216485adcae5ee4b6",
+  "script": "scripts/revision/l1_build_cohort.py",
+  "script_sha256": "fe117068a12f8079fb7b7aadfd16afa6fe59ce414a3ad2752175522cb8a0dc5d",
+  "modules_sha256": {
+    "src/ai_diabetology/cohort_v2.py": "721b0fe059b4164619441aecc4bff437c5adffba1b81829d2021cedcd29f2b8c",
+    "src/ai_diabetology/affiliations.py": "42ab12f24d1efc24a485e2cf7676de482e72862212fadd4d790aeec6f630a7ac"
+  },
+  "inputs_sha256": {
+    "data/raw/pubmed_records_ai_diabetes_1972_2012.jsonl": "ded2779ab0ec77363c7c81021d0903796a15805cfd8ac0c742192e0262117038",
+    "data/raw/pubmed_records_ai_diabetes_2022_2025.jsonl": "972dc4618a5ace2e75fc3264e92cdbee20be2807d880fae0f993e31388210672",
+    "data/raw_v2/pubmed_records_block2_missing_69.jsonl": "fef37407387a468a1e2b4df1ed072a4840fe588186b3516c7fe063e6a9e96d1c",
+    "data/processed/publications.parquet": "fe31adedc6f7070fe4291a60322929635a03fdb819b4d4e150a581c2ae392a4e",
+    "config/analysis_v2_1.yaml": "e848323d3aea2f7ec3da87fed01f20e4ec0618561bca4748125a58489beb55cc",
+    "config/protocol.yaml": "0a48fd65c45a11e037e310cc3a7698d051e4b9d61933bb1ed1ea1e3d0be00ef0"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pyarrow": "21.0.0"
+  },
+  "mode": "screen",
+  "retrievals": {
+    "data/raw/pubmed_records_ai_diabetes_1972_2012.jsonl": "may2026_dp_1972-01-01_2022-01-01",
+    "data/raw/pubmed_records_ai_diabetes_2022_2025.jsonl": "may2026_dp_2022-01-02_2025-12-31",
+    "data/raw_v2/pubmed_records_block2_missing_69.jsonl": "nov2026_l1_missing_pmids"
+  },
+  "preprint_duplicate_screen": {
+    "methods": {
+      "update_in_pmid": "PMID in the preprint's PubMed 'Update in' (UIN) link",
+      "update_in_doi": "DOI in the preprint's 'Update in' link equals a cohort record's DOI",
+      "update_of_pmid": "a cohort record's 'Update of' (UOF) link names the preprint's PMID",
+      "update_of_doi": "a cohort record's 'Update of' link names the preprint's DOI",
+      "same_doi": "the preprint's own DOI equals a cohort record's own DOI",
+      "title_first_author": "normalized title and first-author surname equal a cohort record's"
+    },
+    "matched_against": "cohort records neither preprints, errata nor retraction notices",
+    "candidate_pairs": 39,
+    "pairs_by_method": {
+      "update_in_pmid": 39,
+      "update_in_doi": 26,
+      "update_of_pmid": 26,
+      "update_of_doi": 25,
+      "title_first_author": 16
+    },
+    "pairs_with_published_version_in_cohort": 26,
+    "preprints_in_a_pair": 39
+  },
+  "next_step": "answer duplicate_yes_no (yes/no) for every row of a copy of the candidate file, then run the build with --handcheck that copy",
+  "outputs_sha256": {
+    "outputs_v2/l1_cohort/preprint_candidates.csv": "736be2dfacb9df4e1c7bcb957fbbd747f0a755bf7c323369e6df43f6c8bf26a2"
+  },
+  "complete": true
+}

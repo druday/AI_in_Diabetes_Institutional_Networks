@@ -1,0 +1,248 @@
+may_short,v2_draft,raw_strings,share_of_may_label
+Beh,V16 Behavioral & Mental Health,761,0.7994
+Beh,V23 Unit Not Specified,64,0.0672
+Beh,V06 Diabetes Complications Specialties,60,0.0630
+Beh,V22 Other Fields,33,0.0347
+Beh,V07 Pediatrics & Maternal Health,11,0.0116
+Beh,"V18 Public Health, Epidemiology & Health Services",4,0.0042
+Beh,V20 Basic & Life Sciences,4,0.0042
+Beh,V11 Diagnostic Imaging & Laboratory Medicine,3,0.0032
+Beh,"V08 General & Internal Medicine, Primary Care",2,0.0021
+Beh,"V15 Exercise, Rehabilitation & Lifestyle",2,0.0021
+Beh,V17 Pharmacy & Pharmacology,2,0.0021
+Beh,V03 Statistics & Biostatistics,1,0.0011
+Beh,"V04 Endocrinology, Diabetes & Metabolism",1,0.0011
+Beh,"V09 Surgery, Anesthesia & Critical Care",1,0.0011
+Beh,V10 Other Medical Specialties,1,0.0011
+Beh,V19 Clinical & Translational Research,1,0.0011
+Beh,V21 Industry,1,0.0011
+Clin,V23 Unit Not Specified,5226,0.4702
+Clin,"V08 General & Internal Medicine, Primary Care",2633,0.2369
+Clin,"V09 Surgery, Anesthesia & Critical Care",1421,0.1279
+Clin,V11 Diagnostic Imaging & Laboratory Medicine,646,0.0581
+Clin,V10 Other Medical Specialties,441,0.0397
+Clin,"V18 Public Health, Epidemiology & Health Services",147,0.0132
+Clin,V20 Basic & Life Sciences,129,0.0116
+Clin,V12 Traditional & Integrative Medicine,128,0.0115
+Clin,V19 Clinical & Translational Research,121,0.0109
+Clin,V17 Pharmacy & Pharmacology,120,0.0108
+Clin,V21 Industry,38,0.0034
+Clin,V22 Other Fields,15,0.0013
+Clin,V02 Biomedical & Health Informatics,14,0.0013
+Clin,V06 Diabetes Complications Specialties,12,0.0011
+Clin,V07 Pediatrics & Maternal Health,12,0.0011
+Clin,"V01 Computing, AI & Engineering",7,0.0006
+Clin,"V04 Endocrinology, Diabetes & Metabolism",3,0.0003
+Clin,"V15 Exercise, Rehabilitation & Lifestyle",1,0.0001
+Compl,V06 Diabetes Complications Specialties,3818,0.9209
+Compl,V23 Unit Not Specified,78,0.0188
+Compl,"V08 General & Internal Medicine, Primary Care",72,0.0174
+Compl,V20 Basic & Life Sciences,48,0.0116
+Compl,"V09 Surgery, Anesthesia & Critical Care",41,0.0099
+Compl,"V18 Public Health, Epidemiology & Health Services",27,0.0065
+Compl,V10 Other Medical Specialties,13,0.0031
+Compl,"V04 Endocrinology, Diabetes & Metabolism",12,0.0029
+Compl,V11 Diagnostic Imaging & Laboratory Medicine,12,0.0029
+Compl,V12 Traditional & Integrative Medicine,11,0.0027
+Compl,V19 Clinical & Translational Research,4,0.0010
+Compl,"V15 Exercise, Rehabilitation & Lifestyle",3,0.0007
+Compl,"V01 Computing, AI & Engineering",2,0.0005
+Compl,V21 Industry,2,0.0005
+Compl,V22 Other Fields,2,0.0005
+Compl,V02 Biomedical & Health Informatics,1,0.0002
+Endo,"V04 Endocrinology, Diabetes & Metabolism",4151,0.9349
+Endo,"V08 General & Internal Medicine, Primary Care",104,0.0234
+Endo,V20 Basic & Life Sciences,70,0.0158
+Endo,V23 Unit Not Specified,45,0.0101
+Endo,"V18 Public Health, Epidemiology & Health Services",23,0.0052
+Endo,"V09 Surgery, Anesthesia & Critical Care",15,0.0034
+Endo,V10 Other Medical Specialties,9,0.0020
+Endo,V19 Clinical & Translational Research,5,0.0011
+Endo,V06 Diabetes Complications Specialties,3,0.0007
+Endo,V07 Pediatrics & Maternal Health,3,0.0007
+Endo,V11 Diagnostic Imaging & Laboratory Medicine,3,0.0007
+Endo,V14 Nutrition & Dietetics,3,0.0007
+Endo,V17 Pharmacy & Pharmacology,2,0.0005
+Endo,"V01 Computing, AI & Engineering",1,0.0002
+Endo,V12 Traditional & Integrative Medicine,1,0.0002
+Endo,"V15 Exercise, Rehabilitation & Lifestyle",1,0.0002
+Endo,V21 Industry,1,0.0002
+Exer,"V15 Exercise, Rehabilitation & Lifestyle",572,0.8230
+Exer,V23 Unit Not Specified,68,0.0978
+Exer,V20 Basic & Life Sciences,11,0.0158
+Exer,"V09 Surgery, Anesthesia & Critical Care",10,0.0144
+Exer,"V18 Public Health, Epidemiology & Health Services",7,0.0101
+Exer,V22 Other Fields,6,0.0086
+Exer,"V08 General & Internal Medicine, Primary Care",5,0.0072
+Exer,V16 Behavioral & Mental Health,4,0.0058
+Exer,V06 Diabetes Complications Specialties,3,0.0043
+Exer,V07 Pediatrics & Maternal Health,2,0.0029
+Exer,V17 Pharmacy & Pharmacology,2,0.0029
+Exer,V21 Industry,2,0.0029
+Exer,V02 Biomedical & Health Informatics,1,0.0014
+Exer,V12 Traditional & Integrative Medicine,1,0.0014
+Exer,V13 Nursing & Diabetes Education,1,0.0014
+FAILED,V23 Unit Not Specified,6063,0.3150
+FAILED,V20 Basic & Life Sciences,2534,0.1316
+FAILED,V10 Other Medical Specialties,1646,0.0855
+FAILED,V17 Pharmacy & Pharmacology,1241,0.0645
+FAILED,"V09 Surgery, Anesthesia & Critical Care",1093,0.0568
+FAILED,V06 Diabetes Complications Specialties,848,0.0441
+FAILED,V11 Diagnostic Imaging & Laboratory Medicine,753,0.0391
+FAILED,"V18 Public Health, Epidemiology & Health Services",752,0.0391
+FAILED,"V08 General & Internal Medicine, Primary Care",690,0.0358
+FAILED,"V04 Endocrinology, Diabetes & Metabolism",571,0.0297
+FAILED,"V01 Computing, AI & Engineering",529,0.0275
+FAILED,V22 Other Fields,438,0.0228
+FAILED,V02 Biomedical & Health Informatics,377,0.0196
+FAILED,V12 Traditional & Integrative Medicine,345,0.0179
+FAILED,V07 Pediatrics & Maternal Health,320,0.0166
+FAILED,V03 Statistics & Biostatistics,206,0.0107
+FAILED,V19 Clinical & Translational Research,189,0.0098
+FAILED,V21 Industry,173,0.0090
+FAILED,V16 Behavioral & Mental Health,121,0.0063
+FAILED,V13 Nursing & Diabetes Education,105,0.0055
+FAILED,V05 Ophthalmology & Vision,91,0.0047
+FAILED,V14 Nutrition & Dietetics,89,0.0046
+FAILED,"V15 Exercise, Rehabilitation & Lifestyle",76,0.0039
+Ind,V21 Industry,1075,0.4682
+Ind,V23 Unit Not Specified,652,0.2840
+Ind,"V01 Computing, AI & Engineering",128,0.0557
+Ind,V17 Pharmacy & Pharmacology,81,0.0353
+Ind,V20 Basic & Life Sciences,79,0.0344
+Ind,"V04 Endocrinology, Diabetes & Metabolism",68,0.0296
+Ind,V02 Biomedical & Health Informatics,43,0.0187
+Ind,V06 Diabetes Complications Specialties,42,0.0183
+Ind,V22 Other Fields,26,0.0113
+Ind,"V18 Public Health, Epidemiology & Health Services",23,0.0100
+Ind,V05 Ophthalmology & Vision,20,0.0087
+Ind,V10 Other Medical Specialties,13,0.0057
+Ind,V19 Clinical & Translational Research,13,0.0057
+Ind,V11 Diagnostic Imaging & Laboratory Medicine,11,0.0048
+Ind,V03 Statistics & Biostatistics,7,0.0030
+Ind,"V08 General & Internal Medicine, Primary Care",5,0.0022
+Ind,V14 Nutrition & Dietetics,3,0.0013
+Ind,"V09 Surgery, Anesthesia & Critical Care",2,0.0009
+Ind,V12 Traditional & Integrative Medicine,2,0.0009
+Ind,V16 Behavioral & Mental Health,2,0.0009
+Ind,V07 Pediatrics & Maternal Health,1,0.0004
+Nurs,V13 Nursing & Diabetes Education,986,0.9005
+Nurs,"V18 Public Health, Epidemiology & Health Services",24,0.0219
+Nurs,V16 Behavioral & Mental Health,17,0.0155
+Nurs,"V09 Surgery, Anesthesia & Critical Care",15,0.0137
+Nurs,"V08 General & Internal Medicine, Primary Care",12,0.0110
+Nurs,V23 Unit Not Specified,11,0.0100
+Nurs,"V04 Endocrinology, Diabetes & Metabolism",8,0.0073
+Nurs,V20 Basic & Life Sciences,5,0.0046
+Nurs,V07 Pediatrics & Maternal Health,4,0.0037
+Nurs,V10 Other Medical Specialties,4,0.0037
+Nurs,V06 Diabetes Complications Specialties,3,0.0027
+Nurs,V22 Other Fields,3,0.0027
+Nurs,"V01 Computing, AI & Engineering",1,0.0009
+Nurs,"V15 Exercise, Rehabilitation & Lifestyle",1,0.0009
+Nurs,V19 Clinical & Translational Research,1,0.0009
+Nutr,V14 Nutrition & Dietetics,503,0.8355
+Nutr,V20 Basic & Life Sciences,25,0.0415
+Nutr,V23 Unit Not Specified,22,0.0365
+Nutr,V22 Other Fields,21,0.0349
+Nutr,"V04 Endocrinology, Diabetes & Metabolism",12,0.0199
+Nutr,"V18 Public Health, Epidemiology & Health Services",5,0.0083
+Nutr,V11 Diagnostic Imaging & Laboratory Medicine,4,0.0066
+Nutr,"V01 Computing, AI & Engineering",3,0.0050
+Nutr,V07 Pediatrics & Maternal Health,3,0.0050
+Nutr,V10 Other Medical Specialties,2,0.0033
+Nutr,V17 Pharmacy & Pharmacology,2,0.0033
+Oph,V05 Ophthalmology & Vision,3309,0.9187
+Oph,V23 Unit Not Specified,151,0.0419
+Oph,"V09 Surgery, Anesthesia & Critical Care",51,0.0142
+Oph,"V01 Computing, AI & Engineering",15,0.0042
+Oph,V20 Basic & Life Sciences,14,0.0039
+Oph,V06 Diabetes Complications Specialties,13,0.0036
+Oph,"V18 Public Health, Epidemiology & Health Services",11,0.0031
+Oph,V19 Clinical & Translational Research,10,0.0028
+Oph,"V08 General & Internal Medicine, Primary Care",9,0.0025
+Oph,V07 Pediatrics & Maternal Health,6,0.0017
+Oph,"V04 Endocrinology, Diabetes & Metabolism",3,0.0008
+Oph,V17 Pharmacy & Pharmacology,3,0.0008
+Oph,V12 Traditional & Integrative Medicine,2,0.0006
+Oph,V21 Industry,2,0.0006
+Oph,V02 Biomedical & Health Informatics,1,0.0003
+Oph,V13 Nursing & Diabetes Education,1,0.0003
+Oph,V22 Other Fields,1,0.0003
+Other,V22 Other Fields,460,0.2771
+Other,V20 Basic & Life Sciences,434,0.2614
+Other,V23 Unit Not Specified,322,0.1940
+Other,V10 Other Medical Specialties,176,0.1060
+Other,V17 Pharmacy & Pharmacology,138,0.0831
+Other,V12 Traditional & Integrative Medicine,82,0.0494
+Other,"V01 Computing, AI & Engineering",30,0.0181
+Other,"V18 Public Health, Epidemiology & Health Services",7,0.0042
+Other,V02 Biomedical & Health Informatics,2,0.0012
+Other,"V04 Endocrinology, Diabetes & Metabolism",2,0.0012
+Other,"V09 Surgery, Anesthesia & Critical Care",2,0.0012
+Other,V03 Statistics & Biostatistics,1,0.0006
+Other,V11 Diagnostic Imaging & Laboratory Medicine,1,0.0006
+Other,V14 Nutrition & Dietetics,1,0.0006
+Other,"V15 Exercise, Rehabilitation & Lifestyle",1,0.0006
+Other,V19 Clinical & Translational Research,1,0.0006
+PH,"V18 Public Health, Epidemiology & Health Services",3768,0.7294
+PH,V23 Unit Not Specified,693,0.1341
+PH,V03 Statistics & Biostatistics,213,0.0412
+PH,V10 Other Medical Specialties,86,0.0166
+PH,"V08 General & Internal Medicine, Primary Care",65,0.0126
+PH,V22 Other Fields,62,0.0120
+PH,V20 Basic & Life Sciences,58,0.0112
+PH,V16 Behavioral & Mental Health,48,0.0093
+PH,V19 Clinical & Translational Research,34,0.0066
+PH,V17 Pharmacy & Pharmacology,23,0.0045
+PH,"V04 Endocrinology, Diabetes & Metabolism",20,0.0039
+PH,V07 Pediatrics & Maternal Health,19,0.0037
+PH,V02 Biomedical & Health Informatics,18,0.0035
+PH,V21 Industry,18,0.0035
+PH,V06 Diabetes Complications Specialties,17,0.0033
+PH,V14 Nutrition & Dietetics,11,0.0021
+PH,"V01 Computing, AI & Engineering",5,0.0010
+PH,"V09 Surgery, Anesthesia & Critical Care",2,0.0004
+PH,"V15 Exercise, Rehabilitation & Lifestyle",2,0.0004
+PH,V05 Ophthalmology & Vision,1,0.0002
+PH,V11 Diagnostic Imaging & Laboratory Medicine,1,0.0002
+PH,V12 Traditional & Integrative Medicine,1,0.0002
+PH,V13 Nursing & Diabetes Education,1,0.0002
+Ped,V07 Pediatrics & Maternal Health,2010,0.8653
+Ped,V23 Unit Not Specified,94,0.0405
+Ped,"V04 Endocrinology, Diabetes & Metabolism",74,0.0319
+Ped,"V09 Surgery, Anesthesia & Critical Care",28,0.0121
+Ped,V10 Other Medical Specialties,22,0.0095
+Ped,V11 Diagnostic Imaging & Laboratory Medicine,20,0.0086
+Ped,V20 Basic & Life Sciences,19,0.0082
+Ped,V19 Clinical & Translational Research,12,0.0052
+Ped,V13 Nursing & Diabetes Education,11,0.0047
+Ped,V06 Diabetes Complications Specialties,8,0.0034
+Ped,"V18 Public Health, Epidemiology & Health Services",8,0.0034
+Ped,"V08 General & Internal Medicine, Primary Care",6,0.0026
+Ped,V02 Biomedical & Health Informatics,3,0.0013
+Ped,V12 Traditional & Integrative Medicine,3,0.0013
+Ped,V22 Other Fields,2,0.0009
+Ped,V16 Behavioral & Mental Health,1,0.0004
+Ped,V17 Pharmacy & Pharmacology,1,0.0004
+Ped,V21 Industry,1,0.0004
+Tech,"V01 Computing, AI & Engineering",7290,0.6857
+Tech,V02 Biomedical & Health Informatics,1225,0.1152
+Tech,V23 Unit Not Specified,1000,0.0941
+Tech,V03 Statistics & Biostatistics,454,0.0427
+Tech,V20 Basic & Life Sciences,221,0.0208
+Tech,V22 Other Fields,195,0.0183
+Tech,V21 Industry,90,0.0085
+Tech,V11 Diagnostic Imaging & Laboratory Medicine,74,0.0070
+Tech,"V18 Public Health, Epidemiology & Health Services",19,0.0018
+Tech,V06 Diabetes Complications Specialties,16,0.0015
+Tech,V10 Other Medical Specialties,11,0.0010
+Tech,V17 Pharmacy & Pharmacology,10,0.0009
+Tech,"V08 General & Internal Medicine, Primary Care",9,0.0008
+Tech,"V04 Endocrinology, Diabetes & Metabolism",5,0.0005
+Tech,V05 Ophthalmology & Vision,3,0.0003
+Tech,V07 Pediatrics & Maternal Health,3,0.0003
+Tech,V12 Traditional & Integrative Medicine,3,0.0003
+Tech,"V15 Exercise, Rehabilitation & Lifestyle",2,0.0002
+Tech,V16 Behavioral & Mental Health,1,0.0001
+Tech,V19 Clinical & Translational Research,1,0.0001

@@ -1,0 +1,341 @@
+{
+  "set": "pilot",
+  "step": "L3 second ROR pass (l3b)",
+  "run_id": "97e7fe1e29caad98",
+  "run_started_at": "2026-11-27T21:15:15+00:00",
+  "this_invocation_started_at": "2026-11-27T21:15:15+00:00",
+  "finished_at": "2026-11-27T21:15:38+00:00",
+  "units": 112,
+  "accepted": 13,
+  "still_unmatched": 99,
+  "by_status": {
+    "unresolved": 54,
+    "not_queried": 45,
+    "matched": 13
+  },
+  "by_country_check": {
+    "no_chosen": 53,
+    "not_checked": 44,
+    "pass": 13,
+    "no_country": 1,
+    "fail": 1
+  },
+  "by_why": {
+    "no_chosen_item": 53,
+    "no_org_segment": 23,
+    "same_as_first_round": 21,
+    "accepted": 13,
+    "no_country": 1,
+    "country_mismatch": 1
+  },
+  "by_accepted_rank": {
+    "1": 7,
+    "2": 6
+  },
+  "by_top_parent_rule": {
+    "n/a": 99,
+    "self": 12,
+    "followed": 1
+  },
+  "accept_errors": false,
+  "by_blocked": {
+    "sendable": 67,
+    "same_as_first_round": 21,
+    "no_org_segment": 23,
+    "no_country": 1
+  },
+  "by_risk_flag": {
+    "later_segment": 6
+  },
+  "pilot_gate": null,
+  "lead_vocabulary": {
+    "n": 1850,
+    "min_units": 2,
+    "sha256": "4832c049574d84adf0fb74d4f3831c91036cb10fad5fe8bd001844a2fd9f2895"
+  },
+  "problems": {
+    "units_with_status_error": 0,
+    "status_error_by_reason": {},
+    "units_with_a_problem": 0,
+    "problems_by_kind": {},
+    "records_rounds_exhausted": false,
+    "units": []
+  },
+  "requests_this_run": {
+    "affiliation": {
+      "sent": 83,
+      "skipped": 0,
+      "ok": 83,
+      "final_errors": 0,
+      "failed": 0,
+      "failed_again": 0,
+      "stopped": false,
+      "units_pending": 0
+    },
+    "records_round_1": {
+      "sent": 1,
+      "skipped": 0,
+      "ok": 1,
+      "final_errors": 0,
+      "failed": 0,
+      "failed_again": 0,
+      "stopped": false
+    }
+  },
+  "input": {
+    "path": "data/labels_v2/ror/matches_pilot.parquet",
+    "sha256": "6e150a860c0ca54c6034bd2c946464be1c452f3879d90fffff04240c34e0f2fb",
+    "manifest": "outputs_v2/l3_ror/match_pilot_manifest.json",
+    "manifest_sha256": "7a399ec7cad02a48035202a1ad8e07921e8dbe854b3d9e0b0a19c0f1b051e59a",
+    "units": 696,
+    "by_status": {
+      "matched": 584,
+      "unresolved": 112
+    }
+  },
+  "archive": {
+    "path": "data/labels_v2/ror/archive_pass2_pilot.jsonl",
+    "sha256": "ceef18828ffff97c07dfb34edee8e3744897a7a794fd44b523d87adeaa00d2fc",
+    "bytes": 1279651,
+    "unparsed_lines": 0,
+    "unique_queries_sent": 83,
+    "lines": 84,
+    "by_kind_and_status": {
+      "affiliation 200": 83,
+      "record 200": 1
+    },
+    "first_sent_at": "2026-11-27T21:15:15.755+00:00",
+    "last_sent_at": "2026-11-27T21:15:38.467+00:00"
+  },
+  "registry": {
+    "base_url": "https://api.ror.org/v2",
+    "api_version": "v2",
+    "strategy": "single_search"
+  },
+  "client_id_used": false,
+  "rate_limit": {
+    "requests": 1500,
+    "window_seconds": 300
+  },
+  "release": {
+    "expected": "v2.16",
+    "dump_file": "v2.16-2026-11-19-ror-data.zip",
+    "records_seen": 714,
+    "latest_last_modified": "2026-11-19",
+    "expected_release_date": "2026-11-19",
+    "records_modified_after_release_date": 0
+  },
+  "matches_sha256": "35b45d6179227d7362fe2c8910ccd0335e6c9007f9d66cc57335e408c5351c81",
+  "details_sha256": "43a3ba7be051e1dcd196a78112c75349b1a763da6b8fb096d74eae39341ff6a1",
+  "unmatched_sha256": "4a49475068dfbd2293ca907116738dd795648254618aa429b00978f440407a55",
+  "files_sha256": {
+    "data/labels_v2/ror/matches_pass2_pilot.parquet": "35b45d6179227d7362fe2c8910ccd0335e6c9007f9d66cc57335e408c5351c81",
+    "data/labels_v2/ror/pass2_details_pilot.parquet": "43a3ba7be051e1dcd196a78112c75349b1a763da6b8fb096d74eae39341ff6a1",
+    "data/labels_v2/ror/unmatched_after_pass2_pilot.txt": "4a49475068dfbd2293ca907116738dd795648254618aa429b00978f440407a55"
+  },
+  "run_start_sha256": "b83ba256c3aeddcc8640584c562851a170677249c7a33026b0315f9dd4e4409f",
+  "invocations_sha256": "51e294b551762ad7d25cea1d1c1dcd5e5db27c7073a748df0bb9e09d59ad1bf1",
+  "settings": {
+    "second_pass": {
+      "input": "units the first round left without an accepted match (status other than matched)",
+      "segments": "the unit text split at commas (and semicolons) into segments; a segment \"names an organization\" when it holds a whole-word organization term (organization_terms) and is not a sub-unit phrase alone (Department of, Division of, Section of, Unit of, Laboratory of, Lab of, Program in, Group). Each such segment is sent with the location segments that follow it in the text (city, region, country), as one query",
+      "order": "left to right; the first segment whose query returns a chosen item passing the country check is the match (the leftmost organization is the most specific one named, the level rule r2 and r3 already apply to it)",
+      "organization_terms": [
+        "university",
+        "universidad",
+        "universidade",
+        "universita",
+        "universit\u00e0",
+        "universit\u00e4t",
+        "universitat",
+        "universit\u00e9",
+        "universite",
+        "universiteit",
+        "universitet",
+        "uniwersytet",
+        "college",
+        "hospital",
+        "h\u00f4pital",
+        "hopital",
+        "ospedale",
+        "hospital universitario",
+        "klinikum",
+        "klinik",
+        "clinic",
+        "clinique",
+        "institute",
+        "institut",
+        "instituto",
+        "istituto",
+        "center",
+        "centre",
+        "centro",
+        "foundation",
+        "fundaci\u00f3n",
+        "fundacion",
+        "ministry",
+        "academy",
+        "akademie",
+        "school of medicine",
+        "medical school",
+        "faculty of medicine",
+        "polytechnic",
+        "politecnico",
+        "inc",
+        "ltd",
+        "llc",
+        "gmbh",
+        "ag",
+        "corporation",
+        "company",
+        "laboratories",
+        "nhs",
+        "trust",
+        "agency",
+        "council",
+        "organization",
+        "organisation",
+        "society"
+      ],
+      "acceptance": "chosen_only and country_agrees",
+      "country_check": "the chosen record's country (ROR locations[0].geonames_details.country_code) must be named in the unit text, by the L8 country parser's explicit names and aliases (no fuzzy matching); a unit text naming no country, or naming a different one, is not accepted",
+      "api": "same endpoint, strategy, rate limit, retries and archive rules as the first round; its own archive file (archive_pass2_{set}.jsonl)",
+      "pilot": {
+        "set": "the first-round pilot's units without an accepted match",
+        "judge_model": "claude-opus-5-5"
+      },
+      "refinements": {
+        "decided_by": "Uday (first author), 27 Nov 2026, answering the session's plain-language list of four refinements: \"Accept all (Recommended)\"",
+        "subunit_phrases_other_languages": [
+          "Clinic of",
+          "Clinic for",
+          "Klinik f\u00fcr",
+          "Klinika",
+          "Servicio de",
+          "Servi\u00e7o de",
+          "Service de",
+          "Service d'",
+          "Unidad de",
+          "Unidade de",
+          "Unit\u00e9 de",
+          "Departamento de",
+          "D\u00e9partement de",
+          "Departement",
+          "Dipartimento di",
+          "Abteilung f\u00fcr",
+          "Divisione di",
+          "Reparto di"
+        ],
+        "group_rule": "(b) a segment whose last word is Group (or that opens with Group of, for, on or in) is a sub-unit phrase (a research group) unless it also holds an organization term (organization_terms) other than the word group itself: \"Aier Eye Hospital Group\" and \"Ireland East Hospital Group\" name organizations and are queried; \"Diabetes Research Group\" is not",
+        "country_check_reading": "(c) \"named in the unit text\" means the country of the site the address ends with (geography_v2.site_names_country: a country name or code, a postal code, or a state or province; a city alone does not count; other countries the text names do not count); a unit whose text names two sites in different countries (the L8 multi_site flag) is not sent and goes to the web search",
+        "full_set_check": {
+          "reader_model": "claude-opus-5-5",
+          "readers": "two independent blind readers (they see the unit text and the matched record, not the method or each other); a third Opus reading settles their disagreements",
+          "verdicts": [
+            "correct",
+            "wrong_level",
+            "wrong_institution",
+            "unsure"
+          ],
+          "strata": "the risk flags of the details table (subunit_tail, generic_segment, corporate, non_english_lead, center_first, key_laboratory, later_segment) and none",
+          "per_stratum": 40,
+          "seed": 20261233,
+          "threshold": 0.9,
+          "below_threshold": "every accepted second-pass match in that stratum is not accepted; those units go to the web search; a unit in several strata is kept only if every one of its strata meets the threshold"
+        }
+      }
+    },
+    "first_round_api": {
+      "registry": {
+        "name": "Research Organization Registry (ROR)",
+        "base_url": "https://api.ror.org/v2",
+        "api_version": "v2",
+        "affiliation_path": "/organizations",
+        "record_path": "/organizations/{ror_id}",
+        "strategy": "single_search",
+        "client_id_env": "ROR_CLIENT_ID",
+        "client_id_header": "Client-Id",
+        "user_agent": "ai-diabetology-revision-l3/1.0"
+      },
+      "acceptance": {
+        "accept": "chosen_only",
+        "not_chosen": "unresolved",
+        "no_items": "no_candidates",
+        "more_than_one_chosen": "error",
+        "never_send_email": true
+      },
+      "rate_limit": {
+        "with_client_id": {
+          "requests": 1500,
+          "window_seconds": 300
+        },
+        "without_client_id": {
+          "requests": 1500,
+          "window_seconds": 300
+        }
+      },
+      "retries": {
+        "max_attempts": 5,
+        "retry_status": [
+          429,
+          500,
+          502,
+          503,
+          504
+        ],
+        "retry_network_errors": true,
+        "backoff_base_seconds": 2,
+        "backoff_max_seconds": 120,
+        "honor_retry_after": true,
+        "retry_after_max_seconds": 300,
+        "stop_after_consecutive_failures": 5
+      },
+      "timeouts": {
+        "connect_seconds": 10,
+        "read_seconds": 30
+      },
+      "archive": {
+        "dir": "data/labels_v2/ror",
+        "file": "archive_{set}.jsonl",
+        "read_only_when_finished": true
+      },
+      "release": {
+        "expected": "v2.16",
+        "release_date": "2026-11-19",
+        "zenodo_record": "https://zenodo.org/records/24378467",
+        "zenodo_doi": "10.5281/zenodo.24378467",
+        "zenodo_all_versions_doi": "10.5281/zenodo.6347574",
+        "dump_file": "v2.16-2026-11-19-ror-data.zip",
+        "dump_md5": "0769f596ca9e8ebf87224a1ad93a7722",
+        "dump_path": "data/labels_v2/ror/dump/"
+      }
+    }
+  },
+  "settings_sha256": "471a0628c0154a65a3d104285a91bb7ccf7835dd5eec6b14f063676d603ffa36",
+  "l3b_config_sha256": "255ca0af7be7876f586712bec9f27d0c131aad07dcf40833219d1b1646023693",
+  "ror_config_sha256": "d019bfe09b363219692c7f9fcb7c81b461b11c2d0ccdee146a11de97f330a7e5",
+  "units_table_sha256": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+  "script_sha256": "5dfa35a14c4af75c5d68a656db1840a71da3a775ae7a80314132e0b463fd0f1a",
+  "modules_sha256": {
+    "ror_pass2.py": "e7a92aefd6859d7a97fcf67f114325b59d867d4fe4f035b8241fd37392979a73",
+    "ror.py": "0d5377d47799c540f98be17fcb8eec8632d167365b09f34e48a3579bb3d4a901",
+    "units_v2.py": "1d773381756f7a1a4838271885cb952644388547432e21dcc39da47856648627",
+    "geography_v2.py": "88452ccf57988edfc97ac56d8d264e7b51a52a4505f6ea155c5cf6976b642264",
+    "l3_ror.py": "86d45bfbfb945e4ec8072c5400b758c0e64aac7767b25025484e8a836aef9abf"
+  },
+  "country_tables_sha256": "33137711339ebfce9e252e7651f9544261e1f8527981f0ff3ab2c9b994234c3a",
+  "rules": {
+    "settings_sha256": "471a0628c0154a65a3d104285a91bb7ccf7835dd5eec6b14f063676d603ffa36",
+    "rules_module_sha256": "e7a92aefd6859d7a97fcf67f114325b59d867d4fe4f035b8241fd37392979a73",
+    "country_tables_sha256": "33137711339ebfce9e252e7651f9544261e1f8527981f0ff3ab2c9b994234c3a",
+    "units_table_sha256": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "httpx": "0.28.1",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "pyyaml": "6.0.2"
+  },
+  "commit": "1e0ccac412150fc8f57cc4a811031f1687ffa373"
+}

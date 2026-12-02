@@ -1,0 +1,13 @@
+{
+  "written_at": "2026-11-27T01:56:17+00:00",
+  "units": 100,
+  "raters": [
+    "A"
+  ],
+  "seed": 20261202,
+  "codebook_prompt": "config/prompts/codebook_v2_1_prompt.md",
+  "codebook_prompt_sha256": "1bbefdcf46d3b27a46d3c1db56c78ecc9bbf84a1915e591f237552295c40db52",
+  "workbooks_sha256": {
+    "A": "84a2b687aee6fe7addc4cb1fe27a68b8f0ebb56a0ba2b80b607a7342c4b17659"
+  }
+}

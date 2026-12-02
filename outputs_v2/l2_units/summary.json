@@ -1,0 +1,33 @@
+{
+  "built_at": "2026-11-25T22:39:03+00:00",
+  "cohort_publications": 16953,
+  "additions_file": "data/raw_v2/pubmed_records_block2_missing_69.jsonl",
+  "additions_records": 69,
+  "additions_passing_screening": 69,
+  "additions_new_publications": 4,
+  "strings_changed_since_last_build": 349,
+  "occurrence_rows": 138042,
+  "publications_with_units": 16948,
+  "raw_strings": 67980,
+  "strings_with_semicolon": 3181,
+  "strings_split": 2977,
+  "strings_without_unit": 19,
+  "units": 61610,
+  "units_in_2016_2025": 58410,
+  "units_with_ror_id_in_text": 200,
+  "no_loss_failures": 0,
+  "rule_strings": {
+    "email": 10714,
+    "email_intro": 3513,
+    "footnote_marker": 1134,
+    "grid_tag": 1070,
+    "isni_tag": 970,
+    "ringgold_tag": 435,
+    "ror_tag": 200,
+    "part_connector": 151,
+    "html_entity": 22
+  },
+  "handcheck_mappings_strings": 200,
+  "handcheck_split_strings": 100,
+  "seed": 20261125
+}

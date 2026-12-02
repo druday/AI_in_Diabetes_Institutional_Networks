@@ -1,0 +1,133 @@
+{
+  "scored_at": "2026-11-27T05:31:24+00:00",
+  "fresh_100": {
+    "n": 100,
+    "agree": 67,
+    "agreement": 0.67,
+    "agreement_ci95": [
+      0.5730534379509052,
+      0.7543687726587197
+    ],
+    "kappa": 0.6481501226143512,
+    "kappa_ci95": [
+      0.5486782720825274,
+      0.7445721583652618
+    ]
+  },
+  "pass1": {
+    "n": 100,
+    "agree": 71,
+    "agreement": 0.71,
+    "agreement_ci95": [
+      0.6146110882442888,
+      0.7898516425087772
+    ],
+    "kappa": 0.6912923142431339,
+    "kappa_ci95": [
+      0.5944503735325506,
+      0.7848074026253498
+    ]
+  },
+  "pass2": {
+    "n": 100,
+    "agree": 70,
+    "agreement": 0.7,
+    "agreement_ci95": [
+      0.6041514536665332,
+      0.7810511470506724
+    ],
+    "kappa": 0.6805111821086262,
+    "kappa_ci95": [
+      0.5839556219330062,
+      0.7743391360412637
+    ]
+  },
+  "no_human_label": 0,
+  "model_unresolved_100": 0,
+  "decided": {
+    "rater A": 100
+  },
+  "by_status": [
+    {
+      "status": "adjudicated",
+      "n": 24,
+      "correct": 10
+    },
+    {
+      "status": "agreed",
+      "n": 76,
+      "correct": 57
+    }
+  ],
+  "by_confidence": [
+    {
+      "band": "0.0\u20130.6",
+      "n": 10,
+      "correct": 2,
+      "mean_confidence": 0.45000000000000007
+    },
+    {
+      "band": "0.6\u20130.8",
+      "n": 13,
+      "correct": 7,
+      "mean_confidence": 0.6615384615384616
+    },
+    {
+      "band": "0.8\u20130.9",
+      "n": 16,
+      "correct": 9,
+      "mean_confidence": 0.825
+    },
+    {
+      "band": "0.9\u20131.0",
+      "n": 61,
+      "correct": 49,
+      "mean_confidence": 0.9326229508196723
+    }
+  ],
+  "kappa_reference": 0.85,
+  "run_1000": {
+    "units": 1000,
+    "by_status": {
+      "adjudicated": 189,
+      "agreed": 811
+    },
+    "model_unresolved": 0
+  },
+  "gate": {
+    "min_exact": 90,
+    "n_expected": 100,
+    "n": 100,
+    "agree": 67,
+    "passed": false
+  },
+  "inputs": {
+    "protocol": "config/protocol_v2_1.yaml",
+    "protocol_lock_sha256": "be159dcdb508a3899dd681378461ada371a760e27906b3e60971128ec07c729b",
+    "final_labels_sha256": "6435362b8a0d538c39ac24f588be7a251c5bb25d6eb6f0f3cfa82e7bb091b943",
+    "run_manifest_sha256": "30674fd28157bcd6ae074343dbcfef01d625f82bddc603105d48695628714fd7",
+    "draw_manifest_sha256": "672832d6813ea42af21ca33c33ca0c506da6df29cf2f3feed3edda61cfce8f50",
+    "workbooks_sha256": {
+      "A": "84a2b687aee6fe7addc4cb1fe27a68b8f0ebb56a0ba2b80b607a7342c4b17659"
+    },
+    "rater_csv_sha256": {
+      "A": "af0a86c69e90a3d2098388a6c6d11833ed7983526681e42162ac26cbf2e368b4"
+    },
+    "adjudicated_sha256": null,
+    "evaluation_config_sha256": "b9a69e47f00a02bc3a5d04c8ab5695d00def68f65de14109d36c4e7ff4e71fee"
+  },
+  "bootstrap": {
+    "resamples": 2000,
+    "seed": 20261126,
+    "order": "rater A's item order"
+  },
+  "script": {
+    "path": "scripts/revision/l7_fresh_score.py",
+    "sha256": "434a027a4da0231355c6103ffb1c959dd84d43415f7cf39bdf2351dfb0cc19e5",
+    "commit": "2dda566061ae222414f6c8115c6e20c0278a2eb5"
+  },
+  "files": {
+    "confusion.csv": "756c72c5f659dd1e4560135c0d7f4bccc0e0b20359d91cc5e12a1028e83a8274",
+    "cases.csv": "bea37db5b41a2ec46c61c9ce3db70d12d19be9dea00c684f5cb5c923bbea429a"
+  }
+}

@@ -1,0 +1,7 @@
+sample,status,units
+common,matched,2
+common,not_queried,5
+common,unresolved,3
+random,matched,11
+random,not_queried,40
+random,unresolved,51

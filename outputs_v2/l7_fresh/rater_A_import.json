@@ -1,0 +1,12 @@
+{
+  "rater": "A",
+  "n": 100,
+  "coded": 100,
+  "unresolved": 4,
+  "with_note": 0,
+  "earliest_last_save": "2026-11-27T02:22:48.117Z",
+  "last_save": "2026-11-27T05:30:19.688Z",
+  "items_sha256": "5989445cff43ccf82afe6317e227609dccd5568600e5ef66ee107cce22b016c1",
+  "csv_sha256": "af0a86c69e90a3d2098388a6c6d11833ed7983526681e42162ac26cbf2e368b4",
+  "imported_at": "2026-11-27T05:31:05+00:00"
+}

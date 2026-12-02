@@ -1,0 +1,101 @@
+item_a,unit_id,affiliation,gold_code,decided,model_code,match,status,code_1,code_2,code_adj,confidence,model_note
+2,u292cb3cec25e,"Radiation Oncology Department, Coimbra Hospital and Universitary Centre, 3000-075 Coimbra, Portugal",V11,rater A,V10,False,adjudicated,V19,V10,V10,0.85,"Radiation oncology department is the oncology specialty, V10."
+5,ue63987dd987b,"Sydney Local Health District, Sydney, New South Wales, Australia",V08,rater A,V23,False,agreed,V23,V23,,0.7,
+6,uc3d515d1315b,"Innovation Research Institute, Shandong University of Traditional Chinese Medicine, Jinan 250355, Shandong, China",V12,rater A,V19,False,adjudicated,V19,V12,V19,0.55,"Rule 5: the set-aside research institute is the most specific name, so V19 rather than the TCM university."
+9,u5431c6271f59,"School of Intelligent Medicine, Chengdu University of Traditional Chinese Medicine, Chengdu 611137, China",V12,rater A,V08,False,adjudicated,V02,V12,V08,0.4,'Intelligent medicine' school is set aside as medicine-only (medicine with any field). Rule 5 gives a medicine-only school V08.
+10,u81b24e66f15d,"Xiangtan Chinese Medicine Hospital, Xiangtan, China",V08,rater A,V12,False,agreed,V12,V12,,0.9,
+11,uc1bd08d182df,"Faculty of Medicine, Department of Gynecology and Obstetrics, Recep Tayyip Erdogan University, Rize, Turkey",V08,rater A,V10,False,agreed,V10,V10,,0.9,
+13,u87f5df76a8c5,"Interamerican Development Bank, 1300 New York Ave NW, Washington DC, 20577E, USA",V21,rater A,V23,False,adjudicated,V22,V23,V23,0.65,"Rule 5: an international development bank (a funder), not a company. Its name states no field."
+17,ua4da1bd3422e,"UPMC, Pittsburgh, PA, United States",V21,rater A,V23,False,agreed,V23,V23,,0.85,
+20,ude9726d908c4,"INRA, Nutrition and Integrative Neurobiology-NutriNeuro, UMR 1286, F-33076 Bordeaux, France",V21,rater A,V14,False,agreed,V14,V14,,0.8,NutriNeuro lab
+27,u2c5d331920ae,"Department of Gerontology, Affiliated Banan Hospital of Chongqing Medical University, Chongqing, China",V08,rater A,V18,False,agreed,V18,V18,,0.85,Gerontology
+33,u72833109e7bb,"University of Ilorin Teaching Hospital, Nigeria (K.W.W., S.A.A.)",V08,rater A,V23,False,agreed,V23,V23,,0.9,
+37,u44d4459c243a,"Key Laboratory of Aging and Vascular Homeostasis of Sichuan Higher Education Institutes, Chengdu, Sichuan, 610500, PR China",V20,rater A,V18,False,adjudicated,V18,V18,V18,0.6,Rule 4: first-named field is aging (V18).
+39,ucca82e74b468,"Laboratory of Natural Products, Institute of Bioscience, Universiti Putra Malaysia, 43400, Serdang, Selangor, Malaysia",V02,rater A,V17,False,adjudicated,V17,V20,V17,0.45,"The lab is the most specific unit. Natural products read as pharmacognosy / drug discovery, V17."
+42,u37470c8cb519,"Center for Global Noncommunicable Diseases, RTI International, Research Triangle Park, North Carolina, United States of America",V18,rater A,V08,False,adjudicated,V18,V18,V08,0.45,"Center named for noncommunicable (chronic) diseases in general, V08. The name states no epidemiology, prevention or control; 'global' is a qualifier."
+43,u7cc6e8033dc2,"School for Public Health and Primary Care (CAPHRI), Department of Family Medicine, Maastricht University, P.O. Box 616, 6200 MD, Maastricht, The Netherlands",V18,rater A,V08,False,adjudicated,V18,V08,V08,0.65,Rule 3: the department is more specific than the school; family medicine is V08.
+45,ued980697c8c3,"Center for the Study of Race, Politics and Culture, University of Chicago, Chicago, Illinois (Dr Peek)",V18,rater A,V22,False,agreed,V22,V22,,0.8,"Race, politics and culture: social sciences"
+48,u7c32e1bf807d,"Shanghai Sixth People's Hospital, Shanghai Jiao Tong University, Shanghai 200233, China",V08,rater A,V23,False,agreed,V23,V23,,0.9,
+49,uecd230a41ec8,"Lancashire Teaching Hospitals NHS Foundation Trust, Preston, PR2 9HT, UK",V08,rater A,V23,False,agreed,V23,V23,,0.95,
+51,uee9d605fcbe5,"Department for Vascular and Endovascular Surgery, Klinikum rechts der Isar, Technical University of Munich (TUM), Munich, Germany",V09,rater A,V06,False,agreed,V06,V06,,0.92,
+58,u492050000172,"MD/PhD (PECEM) Program, Facultad de Medicina, Universidad Nacional Autonoma de Mexico, Mexico City, Mexico",V08,rater A,V23,False,adjudicated,V08,V08,V23,0.4,"Degree ignored; program and medicine-only faculty both set aside. Rule 5: the program comes first, names no field or research."
+62,u2978c8a7ce80,"Health Equity and Rural Outreach Innovation Center (HEROIC), Ralph H. Johnson Veterans Affairs Medical Center, USA",V18,rater A,V23,False,adjudicated,V18,V23,V23,0.45,"Health equity/rural outreach named by no cover; set-aside centre, no research word; V23."
+66,uc2f43d352182,"School of Biomedical Engineering, Health Science Center, Shenzhen University, Shenzhen University Xili Campus, Room 208, Block A2, Taoyuan Street, Shenzhen, 518055, China",V01,rater A,V02,False,agreed,V02,V02,,0.95,
+68,u162d16d71a76,"Biophysics Group, Institute of Physics, University of Antioquia, Medellin, Colombia",V01,rater A,V20,False,agreed,V20,V20,,0.8,Biophysics group
+69,ufa7d2751a7da,"Unit of Biostatistics, Fondazione IRCCS Casa Sollievo della Sofferenza, San Giovanni Rotondo, Italy",V02,rater A,V03,False,agreed,V03,V03,,0.95,
+70,ube0aed4a35e2,"Health Data Research UK Cambridge, Wellcome Genome Campus and University of Cambridge, Cambridge, UK",V19,rater A,V02,False,adjudicated,V02,V19,V02,0.55,"Rule 4: a research unit named for a field takes it, and health data science is V02."
+72,u17e1646f30a3,"Department of Urology, Kaohsiung Medical University Hospital, Kaohsiung Medical University, Kaohsiung, Taiwan",V10,rater A,V09,False,agreed,V09,V09,,0.95,
+73,u5ea4a67f57da,"Division of Vascular and Endovascular Surgery, Boston University School of Medicine, Boston, Mass",V09,rater A,V06,False,adjudicated,V09,V06,V06,0.9,Rule 3: vascular surgery is in the V06 cover.
+74,u86a64b35228f,"Department of Administration, King Khaled Eye Specialist Hospital, Riyadh, Saudi Arabia",V22,rater A,V18,False,adjudicated,V05,V05,V18,0.4,Rule 3: administration (management) names a field. As a health-care department it is health management (V18) rather than set aside.
+75,ue0772287bd68,"Department of Hospital Services, Federal Ministry of Health, Abuja, Nigeria",V08,rater A,V18,False,agreed,V18,V18,,0.8,Ministry of health
+76,ua85fc3b6782e,"Spy Hop Youth Media, Salt Lake City, UT, United States",V21,rater A,V22,False,agreed,V22,V22,,0.7,Youth media org
+81,u6c80ff99c0ec,"Department of Computer and Information Sciences, University of Strathclyde, Glasgow, United Kingdom",V02,rater A,V01,False,agreed,V01,V01,,0.95,
+84,u9941dc1f7100,"Advanced Analytics Institute and Centre for Health Technologies, University of Technology Sydney, Ultimo, NSW 2007, Australia",V02,rater A,V01,False,adjudicated,V01,V01,V01,0.65,Rule 3: the first-named of two coequal units decides. Advanced analytics is data science (V01).
+98,u4ddcfdcdbfd2,"Department of Information Systems, College of Computer Sciences and Information Technology (CCSIT), King Faisal University, Al-Ahsa, Kingdom of Saudi Arabia",V02,rater A,V01,False,agreed,V01,V01,,0.92,
+1,u2c92ad2774ec,"Department of Internal Medicine, Diabetology and Nephrology Faculty of Medical Sciences in Zabrze, Medical University of Silesia, 40-055 Katowice, Poland",V08,rater A,V08,True,agreed,V08,V08,,0.85,
+3,u07e82fe1ccd2,"University of Texas at Austin, Department of Oncology, Dell Medical School, Austin, Texas, United States",V10,rater A,V10,True,adjudicated,V19,V19,V10,0.8,"A Department of Oncology is a clinical specialty, V10. V19 covers only cancer research, not oncology departments."
+4,u9c1a7ba4569d,"Department of Electronic Engineering and Information Technology, Faculty of Engineering, University of Naples Federico II, Naples, Italy",V01,rater A,V01,True,agreed,V01,V01,,0.9,
+7,uf14440350372,"Department of Computer Science, College of Computing, Khon Kaen University, Khon Kaen 40002, Thailand",V01,rater A,V01,True,agreed,V01,V01,,0.95,
+8,ue4d0425b57f2,"Department of Academic Services, 4DIN Ltd, Tokyo, Japan",V21,rater A,V21,True,agreed,V21,V21,,0.9,
+12,u1661d9633f64,"Abionic SA, Lausanne, Switzerland",V21,rater A,V21,True,agreed,V21,V21,,0.9,
+14,uc71ad4d90324,"Faculty of Engineering, Universiti Malaysia Sarawak (UNIMAS), Kota Samarahan, Sarawak, 94300, Malaysia",V01,rater A,V01,True,agreed,V01,V01,,0.95,
+15,uf372a6237a2a,"Department of Radiology, University Medical Center Utrecht, The Netherlands",V11,rater A,V11,True,agreed,V11,V11,,0.95,
+16,u0c86e9d3f3ae,"Science of Care Institute, Hennick Bridgepoint Hospital, Sinai Health, Toronto, ON, Canada",V23,rater A,V23,True,adjudicated,V23,V23,V23,0.65,"Science and care name no field, and the institute does not say 'research'. Rule 5 gives V23."
+18,uc34d2bad59b5,"School of Nursing, Health Science Center, Xi 'an Jiaotong University, Xi 'an, China",V13,rater A,V13,True,agreed,V13,V13,,0.95,
+19,u15774e804c21,"William Harvey Research Institute, NIHR Barts Biomedical Research Centre, Queen Mary University of London, London, United Kingdom",V19,rater A,V19,True,adjudicated,V19,V19,V19,0.8,The person-named institute is set aside; the Biomedical Research Centre is V19.
+21,u0343eb36cf30,"Division of Cardiovascular Medicine, University of Virginia Health System, Charlottesville, VA",V06,rater A,V06,True,agreed,V06,V06,,0.95,
+22,u7ed71bdd5255,"Department of Computer Engineering, Gachon University, Seongnam 13120, Korea",V01,rater A,V01,True,agreed,V01,V01,,0.95,
+23,u5f331a9d91ce,"Department of Orthopedic Surgery, Hainan General Hospital (Hainan Affiliated Hospital of Hainan Medical University), Haikou, Hainan, China",V09,rater A,V09,True,agreed,V09,V09,,0.95,
+24,u65e8394d7b22,"Department for Diagnostic Laboratory Medicine, Institute for Clinical Chemistry and Pathobiochemistry, University Hospital Tubingen, Tubingen, Germany",V11,rater A,V11,True,agreed,V11,V11,,0.9,
+25,u2b982458a98b,"National Institute for Health Research, Leicester Research Biomedical Centre, Leicester LE3 9QP, UK",V19,rater A,V19,True,adjudicated,V19,V19,V19,0.8,Health research and biomedical research are both V19 fields.
+26,udf380a117278,"Graduate School of Medical Care and Technology, Teikyo University, Tokyo, 173-8605, Japan",V02,rater A,V02,True,adjudicated,V02,V02,V02,0.45,Medical care and technology read as medical technology V02; V08 via medicine-only school possible.
+28,u6df822c43eb8,"University of Vermont Children's Hospital, Burlington, Vermont",V07,rater A,V07,True,agreed,V07,V07,,0.95,
+29,u2c49d0880df7,"Department of Internal Medicine, LKH Hartberg, Austria",V08,rater A,V08,True,agreed,V08,V08,,0.95,
+30,ucc414e6b6532,"Department of Pediatrics, Kyung Hee University College of Medicine, 23 Kyungheedae-ro, Dongdaemun-gu, Seoul, 02447, South Korea",V07,rater A,V07,True,agreed,V07,V07,,0.97,
+31,u64921fed34ad,"Department of Pharmacology, University of California, Irvine, Orange, California 92868, USA",V17,rater A,V17,True,agreed,V17,V17,,0.97,
+32,u3b66fff124f2,"Family Medicine, College of Medicine, University of Nigeria Teaching Hospital, Enugu, NGA",V08,rater A,V08,True,agreed,V08,V08,,0.95,
+34,u6a49404351e9,"University of Louisville, Louisville, 40202, KY, USA",V23,rater A,V23,True,agreed,V23,V23,,0.97,
+35,ube290c66e27a,"Addiction Data Science Laboratory, Department of Psychiatry & Behavioral Sciences, Rush University Medical Center, Chicago, IL, United States",V16,rater A,V16,True,adjudicated,V16,V01,V16,0.65,Rule 4: the lab is first named for addiction (V16); the health-qualifier exception needs computing named first.
+36,u2c2bc2600eb3,"Anatomy, Faculty of Medicine, University of Tabuk, Tabuk, SAU",V20,rater A,V20,True,agreed,V20,V20,,0.9,
+38,u1401fccbc758,"South Riverdale Community Health Centre, Toronto, ON, Canada",V08,rater A,V08,True,agreed,V08,V08,,0.8,Community health centre primary care
+40,uef31f5a0cd8f,"School of Nursing, University of California, San Francisco",V13,rater A,V13,True,agreed,V13,V13,,0.95,
+41,u9ec0302dbb8c,"Department of Epidemiology and Biostatistics, School of Public Health, Health Science Center, Xi'an Jiaotong University, Xi'an, Shaanxi, China",V03,rater A,V03,True,agreed,V03,V03,,0.7,Epidemiology and biostatistics: statistics with epidemiology takes V03
+44,u4150953c5ee8,"Gynecological Clinic, Cangzhou Central Hospital, 16 Xinhua West Road, Cangzhou, 061000, Hebei, People's Republic of China",V10,rater A,V10,True,agreed,V10,V10,,0.9,
+46,u8a5a2d0cf639,"School of Electrical Engineering, Kookmin University, Seoul 02707, Republic of Korea",V01,rater A,V01,True,agreed,V01,V01,,0.95,
+47,ueb3e3a838e80,"Department of Electrical and Computer Engineering, Faculty of Engineering, King Abdulaziz University, Jeddah 21589, Saudi Arabia",V01,rater A,V01,True,agreed,V01,V01,,0.95,
+50,u7e3f1db0a575,"Ophtalmology Department, CHRU Brest, Brest, France",V05,rater A,V05,True,agreed,V05,V05,,0.95,
+52,u4892f4f374ee,"Medical School, Universidade Federal dos Vales do Jequitinhonha e Mucuri, Teofilo Otoni, Brazil",V08,rater A,V08,True,agreed,V08,V08,,0.85,Medicine-only school; organization medicine-only university
+53,u58489f5ad018,"Department of Ophthalmology, Fremantle Hospital, Perth, WA 6004, Australia",V05,rater A,V05,True,agreed,V05,V05,,0.95,
+54,u9f34581be929,"Department of Ophthalmology, No. 1 People's Hospital of Huaihua, Huaihua, China",V05,rater A,V05,True,agreed,V05,V05,,0.95,
+55,uaf77853f31c2,"Department of Learning and Structure, King Khalid University, Abha, Saudi Arabia",V22,rater A,V22,True,adjudicated,V22,V22,V22,0.4,"Learning read as education; V22, weak."
+56,u5e3ddb48ba6d,"Analytic and Translational Genetics Unit, Massachusetts General Hospital and Harvard Medical School, Boston",V20,rater A,V20,True,adjudicated,V20,V20,V20,0.7,Rule 4: unit named for genetics; translational research yields to field; V20.
+57,udcd87d043115,"Moorfields Eye Hospital NHS Foundation Trust, London, UK",V05,rater A,V05,True,agreed,V05,V05,,0.95,
+59,u3b435f83b5d7,"Universitatsklinik fur Diabetologie, Endokrinologie, Ernahrungsmedizin und Metabolismus (UDEM), Universitatsspital Bern, Inselspital, Bern, Schweiz",V04,rater A,V04,True,agreed,V04,V04,,0.95,
+60,uca445a60ecc5,"Department of Ophthalmology and Visual Sciences, Faculty of Medicine, University of British Columbia, Vancouver, BC, Canada",V05,rater A,V05,True,agreed,V05,V05,,0.95,
+61,u117140d3c220,"Department of Cardiovascular Surgery, Faculty of Medicine, Gazi University, Besevler/Ankara, Turkey",V06,rater A,V06,True,agreed,V06,V06,,0.95,
+63,u697f2bee4bc8,"Department of Ophthalmology, ""Victor Babes"" University of Medicine and Pharmacy, Timisoara, Romania",V05,rater A,V05,True,agreed,V05,V05,,0.95,
+64,u41a9d3ec4f87,"Department of Cardiovascular Research, Translation and Implementation, La Trobe University, Melbourne, Victoria, Australia",V06,rater A,V06,True,agreed,V06,V06,,0.85,
+65,u783436e78a6b,"Department of Medical Informatics, College of Medicine, The Catholic University of Korea, Seoul, Republic of Korea",V02,rater A,V02,True,agreed,V02,V02,,0.95,
+67,u85c33dd38d0c,"Department of Medicine, Tri-Service General Hospital, National Defense Medical Center, Taipei, Taiwan",V08,rater A,V08,True,agreed,V08,V08,,0.9,
+71,u2633fa49e9f9,"School of Public Health, Zhejiang University, Hangzhou, China",V18,rater A,V18,True,agreed,V18,V18,,0.95,
+77,u5be8dc64b503,"Department of Biology, University of Copenhagen, Copenhagen DK-2200, Denmark",V20,rater A,V20,True,agreed,V20,V20,,0.95,
+78,u624aa4d31f5a,"Department of Clinical Assay Laboratory, Xinhua Hospital, Shanghai Jiao-Tong University School of Medicine, Shanghai, 200092, China",V11,rater A,V11,True,agreed,V11,V11,,0.9,
+79,ua75fc13255e3,"McGill University, Montreal, Quebec, Canada",V23,rater A,V23,True,agreed,V23,V23,,0.95,
+80,u078d09dc2af1,"Department of Kinesiology and Nutrition, College of Applied Health Sciences",V15,rater A,V15,True,agreed,V15,V15,,0.7,Kinesiology first
+82,ufa90f3090524,"Department of Endocrinology, Chinese PLA General Hospital, Beijing, China",V04,rater A,V04,True,agreed,V04,V04,,0.95,
+83,u3b18be5d3b3c,"Department of Gastrointestinal Surgery, The Eighth Affiliated Hospital, Sun Yat-Sen University, Shenzhen, 518033, China",V09,rater A,V09,True,agreed,V09,V09,,0.9,
+85,uc4cf307aa8e8,"Department of Obstetrics and Gynecology, Women and Children's Hospital of Chongqing Medical University, Chongqing, China",V10,rater A,V10,True,agreed,V10,V10,,0.9,
+86,u96ef407f05f6,"State Key Laboratory of Trauma, Burn and Combined Injury, Institute of Burn Research, Southwest Hospital, Third Military Medical University (Army Medical University), No. 29 Gaotanyan Street, Shapingba District, Chongqing 400038, China",V09,rater A,V09,True,adjudicated,V09,V09,V09,0.6,"Rule 3: the state key lab is named first. Trauma and burn care in a hospital is traumatology, surgery and critical care (V09)."
+87,udf2c3f7cb289,"Diagnostic Image Analysis Group, Department of Radiology and Nuclear Medicine, Radboud University Medical Center, Nijmegen, The Netherlands",V11,rater A,V11,True,adjudicated,V11,V11,V11,0.65,Rule 3: the group is the most specific unit. Diagnostic image analysis is medical imaging (V11).
+88,u33f6d8e75066,"Xijing Hospital of Digestive Diseases, Fourth Military Medical University, Xi'an, Shaanxi, China",V10,rater A,V10,True,agreed,V10,V10,,0.9,
+89,u3db8d7d63aaf,"Department of Biomedical Engineering, College of Engineering, University of Florida, Gainesville, FL, USA",V02,rater A,V02,True,agreed,V02,V02,,0.92,
+90,u3482881ba679,"Department of Epidemiology & Population Health, Albert Einstein College of Medicine, 1300 Morris Park Avenue, Bronx, NY 10461 United States of America",V18,rater A,V18,True,agreed,V18,V18,,0.95,
+91,u122ea1adcde4,"Azores University, Sao Miguel, 9501-855 Ponta Delgada Portugal",V23,rater A,V23,True,agreed,V23,V23,,0.9,
+92,u34927ceffe16,"iLAC Co., Ltd, Tsukuba, 305-0821, Japan",V21,rater A,V21,True,agreed,V21,V21,,0.95,
+93,u77f082f8b1ff,"Department of Clinical Pharmacy and Pharmacology, University of Groningen, Groningen, The Netherlands",V17,rater A,V17,True,agreed,V17,V17,,0.85,
+94,uf1a2b6a9434e,"Geisel School of Medicine at Dartmouth, 1 Rope Ferry Rd, Hanover, NH 03755, USA",V08,rater A,V08,True,agreed,V08,V08,,0.85,Medicine-only school
+95,u5c4add8efdb5,"Institute for Health Policy, Management, and Evaluation, University of Toronto, Toronto, ON, Canada",V18,rater A,V18,True,agreed,V18,V18,,0.9,
+96,u3321be5c5aee,"Computational Science Lab, University of Amsterdam, Amsterdam 1098 XH, the Netherlands",V01,rater A,V01,True,agreed,V01,V01,,0.9,
+97,u28224f14b461,"Telehealth Center, National Taiwan University Hospital, Taipei, Taiwan",V02,rater A,V02,True,agreed,V02,V02,,0.9,
+99,uedbc5e9ea9ff,"Department of Psychiatry, Sir Run Run Shaw Hospital, Zhejiang University School of Medicine, Hangzhou, 310016, China",V16,rater A,V16,True,agreed,V16,V16,,0.97,
+100,u76c84860aac4,"Department of Automation, Tsinghua University, Beijing, China",V01,rater A,V01,True,agreed,V01,V01,,0.9,
