@@ -1,0 +1,58 @@
+{
+  "window": "2016-2025",
+  "n_eligible": 12546,
+  "outcome": "span_ge_3",
+  "year_linear_log_odds": -0.02472592931523469,
+  "year_linear_odds_ratio": 0.9755772525172026,
+  "year_linear_boot_lo": -0.04210020755582817,
+  "year_linear_boot_hi": -0.004929160036177634,
+  "year_linear_boot_n": 1000,
+  "year_center": 2020.5,
+  "standardized_first_year": 0.5335823923668775,
+  "standardized_last_year": 0.48686498867101924,
+  "standardized_diff_last_minus_first": -0.046717403695858306,
+  "standardized_diff_boot_lo": -0.08868778402544751,
+  "standardized_diff_boot_hi": 0.0019923815898018095,
+  "standardized_diff_boot_n": 1000,
+  "reference_distribution": {
+    "2": {
+      "0-1": 0.06591742388012116,
+      "2": 0.13980551570221583,
+      "3-4": 0.0,
+      "5+": 0.0
+    },
+    "3-4": {
+      "0-1": 0.046229874063446516,
+      "2": 0.11398055157022158,
+      "3-4": 0.2244540092459748,
+      "5+": 0.0
+    },
+    "5-7": {
+      "0-1": 0.008369201339072214,
+      "2": 0.02757851107922844,
+      "3-4": 0.12187151283277539,
+      "5+": 0.11772676550294915
+    },
+    "8+": {
+      "0-1": 0.0009564801530368245,
+      "2": 0.0027100271002710027,
+      "3-4": 0.013390722142515544,
+      "5+": 0.11700940538817153
+    }
+  },
+  "structural_zero_strata": [
+    "2"
+  ],
+  "structural_one_strata": [],
+  "structural_zero_institution_strata": [],
+  "structural_one_institution_strata": [],
+  "degenerate_years": [],
+  "main_fit_converged": true,
+  "n_boot": 1000,
+  "seed": 20261210,
+  "boot_not_converged": 0,
+  "boot_skipped_missing_level": 0,
+  "boot_level_pattern_changed": 0,
+  "structural_zero_stratum_protocol": "2",
+  "institutions_term": "strata: k, the distinct identified institutions (A3 nodes), as 0-1, 2, 3-4, 5+ (institution_level.a6_institutions_term); reference: the joint pooled distribution of unit stratum x institution stratum"
+}

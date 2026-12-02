@@ -1,0 +1,18 @@
+{
+  "definition": "the country of the units of a publication's e-mail-bearing affiliation strings (string_removals rule email or email_intro), when they resolve to exactly one country",
+  "window": "2016-2025",
+  "series": "network",
+  "threshold": 0.8,
+  "n": 14456,
+  "n_with_proxy": 4749,
+  "coverage": 0.32851411178749307,
+  "counts_by_reason": {
+    "one_country": 4749,
+    "several": 394,
+    "none_resolved": 2,
+    "no_email": 9311
+  },
+  "meets_threshold": false,
+  "runs": false,
+  "s12": "not run (lean-path cut: institution_level.acceptance.s12_corresponding_author)"
+}

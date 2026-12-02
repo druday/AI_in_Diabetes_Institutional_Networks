@@ -1,0 +1,1001 @@
+window,variant,rank_by,rank,institution_id,id_kind,institution_name,country_code,n_publications,partners,strength
+2016-2019,main,partners,1,00f54p054,ror,Stanford University,US,56,147,48.0
+2016-2019,main,partners,2,043mz5j54,ror,"University of California, San Francisco",US,42,140,38.0
+2016-2019,main,partners,3,03vek6s52,ror,Harvard University,US,40,123,40.0
+2016-2019,main,partners,4,04b6nzv94,ror,Brigham and Women's Hospital,US,25,79,23.000000000000004
+2016-2019,main,partners,5,00240q980,ror,University of Padua,IT,17,74,14.0
+2016-2019,main,partners,6,00jmfr291,ror,University of Michigan,US,33,74,31.0
+2016-2019,main,partners,7,00cvxb145,ror,University of Washington,US,22,72,19.999999999999993
+2016-2019,main,partners,8,001w7jn25,ror,Charité – Universitätsmedizin Berlin,DE,7,70,6.999999999999998
+2016-2019,main,partners,9,01q9sj412,ror,University Hospital of Bern,CH,7,70,7.000000000000001
+2016-2019,main,partners,10,03taz7m60,ror,University of Southern California,US,21,69,17.0
+2016-2019,main,partners,11,02jx3x895,ror,University College London,GB,26,67,24.000000000000004
+2016-2019,main,partners,12,00za53h95,ror,Johns Hopkins University,US,29,65,25.0
+2016-2019,main,partners,13,052gg0110,ror,University of Oxford,GB,25,64,21.999999999999996
+2016-2019,main,partners,14,0384j8v12,ror,The University of Sydney,AU,26,63,25.0
+2016-2019,main,partners,15,04a9tmd77,ror,Icahn School of Medicine at Mount Sinai,US,23,63,19.000000000000004
+2016-2019,main,partners,16,044knj408,ror,Complexo Hospitalario Universitario A Coruña,ES,7,59,6.999999999999999
+2016-2019,main,partners,17,05290cv24,ror,University of Naples Federico II,IT,6,58,5.999999999999998
+2016-2019,main,partners,18,04mhzgx49,ror,Tel Aviv University,IL,10,57,7.999999999999999
+2016-2019,main,partners,19,027m9bs27,ror,University of Manchester,GB,15,56,14.999999999999996
+2016-2019,main,partners,20,05f950310,ror,KU Leuven,BE,9,56,7.999999999999999
+2016-2019,main,partners,21,00py81415,ror,Duke University,US,25,55,24.0
+2016-2019,main,partners,22,0153tk833,ror,University of Virginia,US,15,54,12.999999999999998
+2016-2019,main,partners,23,05wg1m734,ror,Radboud University Medical Center,NL,11,54,11.0
+2016-2019,main,partners,24,041kmwe10,ror,Imperial College London,GB,17,53,14.999999999999998
+2016-2019,main,partners,25,000e0be47,ror,Northwestern University,US,22,52,19.0
+2016-2019,main,strength,1,00f54p054,ror,Stanford University,US,56,147,48.0
+2016-2019,main,strength,2,03vek6s52,ror,Harvard University,US,40,123,40.0
+2016-2019,main,strength,3,043mz5j54,ror,"University of California, San Francisco",US,42,140,38.0
+2016-2019,main,strength,4,00jmfr291,ror,University of Michigan,US,33,74,31.0
+2016-2019,main,strength,5,03dbr7087,ror,University of Toronto,CA,30,51,29.000000000000004
+2016-2019,main,strength,6,00za53h95,ror,Johns Hopkins University,US,29,65,25.0
+2016-2019,main,strength,7,0384j8v12,ror,The University of Sydney,AU,26,63,25.0
+2016-2019,main,strength,8,02jx3x895,ror,University College London,GB,26,67,24.000000000000004
+2016-2019,main,strength,9,00py81415,ror,Duke University,US,25,55,24.0
+2016-2019,main,strength,10,046rm7j60,ror,"University of California, Los Angeles",US,28,44,24.0
+2016-2019,main,strength,11,04b6nzv94,ror,Brigham and Women's Hospital,US,25,79,23.000000000000004
+2016-2019,main,strength,12,05dq2gs74,ror,Vanderbilt University Medical Center,US,25,35,23.0
+2016-2019,main,strength,13,00hj8s172,ror,Columbia University,US,27,40,22.999999999999996
+2016-2019,main,strength,14,052gg0110,ror,University of Oxford,GB,25,64,21.999999999999996
+2016-2019,main,strength,15,002pd6e78,ror,Massachusetts General Hospital,US,22,45,21.0
+2016-2019,main,strength,16,03v76x132,ror,Yale University,US,24,45,20.999999999999996
+2016-2019,main,strength,17,00cvxb145,ror,University of Washington,US,22,72,19.999999999999993
+2016-2019,main,strength,18,04a9tmd77,ror,Icahn School of Medicine at Mount Sinai,US,23,63,19.000000000000004
+2016-2019,main,strength,19,000e0be47,ror,Northwestern University,US,22,52,19.0
+2016-2019,main,strength,20,01an7q238,ror,"University of California, Berkeley",US,20,44,19.0
+2016-2019,main,strength,21,02vm5rt34,ror,Vanderbilt University,US,20,52,19.0
+2016-2019,main,strength,22,02qp3tb03,ror,Mayo Clinic,US,23,38,18.0
+2016-2019,main,strength,23,01ej9dk98,ror,The University of Melbourne,AU,20,51,17.999999999999996
+2016-2019,main,strength,24,00b30xv10,ror,University of Pennsylvania,US,23,49,17.0
+2016-2019,main,strength,25,0190ak572,ror,New York University,US,22,33,17.0
+2020-2021,main,partners,1,02qp3tb03,ror,Mayo Clinic,US,32,188,28.0
+2020-2021,main,partners,2,00za53h95,ror,Johns Hopkins University,US,42,180,37.0
+2020-2021,main,partners,3,052gg0110,ror,University of Oxford,GB,42,172,38.00000000000001
+2020-2021,main,partners,4,00cvxb145,ror,University of Washington,US,34,153,33.0
+2020-2021,main,partners,5,00f54p054,ror,Stanford University,US,35,146,34.0
+2020-2021,main,partners,6,041kmwe10,ror,Imperial College London,GB,28,139,25.0
+2020-2021,main,partners,7,04b6nzv94,ror,Brigham and Women's Hospital,US,35,134,30.999999999999993
+2020-2021,main,partners,8,01tgyzw49,ror,National University of Singapore,SG,33,131,33.0
+2020-2021,main,partners,9,02jx3x895,ror,University College London,GB,26,130,26.0
+2020-2021,main,partners,10,02y3ad647,ror,University of Florida,US,21,129,18.999999999999996
+2020-2021,main,partners,11,035b05819,ror,University of Copenhagen,DK,22,128,22.0
+2020-2021,main,partners,12,03czfpz43,ror,Emory University,US,25,128,22.0
+2020-2021,main,partners,13,056d84691,ror,Karolinska Institutet,SE,17,128,15.999999999999998
+2020-2021,main,partners,14,00t33hh48,ror,Chinese University of Hong Kong,HK,26,125,26.0
+2020-2021,main,partners,15,043mz5j54,ror,"University of California, San Francisco",US,32,124,30.999999999999996
+2020-2021,main,partners,16,0130frc33,ror,University of North Carolina at Chapel Hill,US,23,122,23.0
+2020-2021,main,partners,17,03vek6s52,ror,Harvard University,US,36,119,36.00000000000002
+2020-2021,main,partners,18,03dbr7087,ror,University of Toronto,CA,35,116,34.00000000000001
+2020-2021,main,partners,19,046rm7j60,ror,"University of California, Los Angeles",US,26,116,24.999999999999996
+2020-2021,main,partners,20,0220qvk04,ror,Shanghai Jiao Tong University,CN,30,114,26.0
+2020-2021,main,partners,21,05f82e368,ror,Université Paris Cité,FR,9,112,8.999999999999996
+2020-2021,main,partners,22,02dgjyy92,ror,University of Miami,US,15,110,14.999999999999998
+2020-2021,main,partners,23,03xjacd83,ror,Cleveland Clinic,US,21,110,19.999999999999996
+2020-2021,main,partners,24,05qwgg493,ror,Boston University,US,12,109,9.999999999999996
+2020-2021,main,partners,25,05n3x4p02,ror,Medical University of Vienna,AT,14,107,13.999999999999996
+2020-2021,main,strength,1,052gg0110,ror,University of Oxford,GB,42,172,38.00000000000001
+2020-2021,main,strength,2,00za53h95,ror,Johns Hopkins University,US,42,180,37.0
+2020-2021,main,strength,3,03vek6s52,ror,Harvard University,US,36,119,36.00000000000002
+2020-2021,main,strength,4,03dbr7087,ror,University of Toronto,CA,35,116,34.00000000000001
+2020-2021,main,strength,5,00f54p054,ror,Stanford University,US,35,146,34.0
+2020-2021,main,strength,6,00cvxb145,ror,University of Washington,US,34,153,33.0
+2020-2021,main,strength,7,01tgyzw49,ror,National University of Singapore,SG,33,131,33.0
+2020-2021,main,strength,8,043mz5j54,ror,"University of California, San Francisco",US,32,124,30.999999999999996
+2020-2021,main,strength,9,04b6nzv94,ror,Brigham and Women's Hospital,US,35,134,30.999999999999993
+2020-2021,main,strength,10,02qp3tb03,ror,Mayo Clinic,US,32,188,28.0
+2020-2021,main,strength,11,00t33hh48,ror,Chinese University of Hong Kong,HK,26,125,26.0
+2020-2021,main,strength,12,0220qvk04,ror,Shanghai Jiao Tong University,CN,30,114,26.0
+2020-2021,main,strength,13,02jx3x895,ror,University College London,GB,26,130,26.0
+2020-2021,main,strength,14,041kmwe10,ror,Imperial College London,GB,28,139,25.0
+2020-2021,main,strength,15,046rm7j60,ror,"University of California, Los Angeles",US,26,116,24.999999999999996
+2020-2021,main,strength,16,000e0be47,ror,Northwestern University,US,28,95,23.000000000000004
+2020-2021,main,strength,17,0130frc33,ror,University of North Carolina at Chapel Hill,US,23,122,23.0
+2020-2021,main,strength,18,03taz7m60,ror,University of Southern California,US,26,96,23.0
+2020-2021,main,strength,19,0190ak572,ror,New York University,US,24,68,22.999999999999996
+2020-2021,main,strength,20,01ej9dk98,ror,The University of Melbourne,AU,23,86,22.999999999999996
+2020-2021,main,strength,21,04a9tmd77,ror,Icahn School of Medicine at Mount Sinai,US,24,95,22.999999999999996
+2020-2021,main,strength,22,035b05819,ror,University of Copenhagen,DK,22,128,22.0
+2020-2021,main,strength,23,03czfpz43,ror,Emory University,US,25,128,22.0
+2020-2021,main,strength,24,00jmfr291,ror,University of Michigan,US,26,96,21.999999999999996
+2020-2021,main,strength,25,0384j8v12,ror,The University of Sydney,AU,22,76,21.999999999999996
+2022-2023,main,partners,1,041kmwe10,ror,Imperial College London,GB,39,248,32.0
+2022-2023,main,partners,2,035b05819,ror,University of Copenhagen,DK,26,235,25.999999999999996
+2022-2023,main,partners,3,0384j8v12,ror,The University of Sydney,AU,24,212,21.999999999999996
+2022-2023,main,partners,4,05bpbnx46,ror,Copenhagen University Hospital,DK,11,188,11.0
+2022-2023,main,partners,5,043mz5j54,ror,"University of California, San Francisco",US,48,186,43.00000000000001
+2022-2023,main,partners,6,056d84691,ror,Karolinska Institutet,SE,23,184,23.000000000000004
+2022-2023,main,partners,7,01nrxwf90,ror,University of Edinburgh,GB,20,181,20.0
+2022-2023,main,partners,8,05290cv24,ror,University of Naples Federico II,IT,15,181,12.000000000000002
+2022-2023,main,partners,9,02bfwt286,ror,Monash University,AU,23,178,21.000000000000004
+2022-2023,main,partners,10,05njb9z20,ror,University of Ljubljana,SI,9,174,9.0
+2022-2023,main,partners,11,02t4ekc95,ror,Medical University of Lodz,PL,5,172,5.0
+2022-2023,main,partners,12,05vghhr25,ror,University of Turku,FI,10,172,10.0
+2022-2023,main,partners,13,03vek6s52,ror,Harvard University,US,43,171,42.0
+2022-2023,main,partners,14,01tgyzw49,ror,National University of Singapore,SG,42,167,41.99999999999999
+2022-2023,main,partners,15,02fa3aq29,ror,McMaster University,CA,14,163,13.0
+2022-2023,main,partners,16,040af2s02,ror,University of Helsinki,FI,12,159,12.000000000000002
+2022-2023,main,partners,17,05grdyy37,ror,Amsterdam UMC,NL,9,159,9.0
+2022-2023,main,partners,18,04gnjpq42,ror,National and Kapodistrian University of Athens,GR,6,158,6.0
+2022-2023,main,partners,19,02a2kzf50,ror,Hospital Clínic de Barcelona,ES,8,157,8.0
+2022-2023,main,partners,20,00za53h95,ror,Johns Hopkins University,US,45,155,41.0
+2022-2023,main,partners,21,021018s57,ror,Universitat de Barcelona,ES,10,155,10.0
+2022-2023,main,partners,22,03xjwb503,ror,Université Paris-Saclay,FR,6,153,6.0
+2022-2023,main,partners,23,LOC-618ace42bd,local,Hospital Vall d'Hebron,ES,6,151,6.0
+2022-2023,main,partners,24,00f54p054,ror,Stanford University,US,56,150,46.00000000000001
+2022-2023,main,partners,25,04sjchr03,ror,Université Laval,CA,9,149,9.0
+2022-2023,main,strength,1,00f54p054,ror,Stanford University,US,56,150,46.00000000000001
+2022-2023,main,strength,2,0220qvk04,ror,Shanghai Jiao Tong University,CN,54,127,45.0
+2022-2023,main,strength,3,043mz5j54,ror,"University of California, San Francisco",US,48,186,43.00000000000001
+2022-2023,main,strength,4,03vek6s52,ror,Harvard University,US,43,171,42.0
+2022-2023,main,strength,5,01tgyzw49,ror,National University of Singapore,SG,42,167,41.99999999999999
+2022-2023,main,strength,6,00za53h95,ror,Johns Hopkins University,US,45,155,41.0
+2022-2023,main,strength,7,03dbr7087,ror,University of Toronto,CA,39,121,37.0
+2022-2023,main,strength,8,0064kty71,ror,Sun Yat-sen University,CN,37,99,35.0
+2022-2023,main,strength,9,02jx3x895,ror,University College London,GB,36,144,32.99999999999999
+2022-2023,main,strength,10,041kmwe10,ror,Imperial College London,GB,39,248,32.0
+2022-2023,main,strength,11,02drdmm93,ror,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,38,90,31.000000000000004
+2022-2023,main,strength,12,052gg0110,ror,University of Oxford,GB,32,138,31.0
+2022-2023,main,strength,13,03v76x132,ror,Yale University,US,28,118,28.000000000000004
+2022-2023,main,strength,14,00jmfr291,ror,University of Michigan,US,32,93,28.0
+2022-2023,main,strength,15,002pd6e78,ror,Massachusetts General Hospital,US,28,108,27.0
+2022-2023,main,strength,16,02j1m6098,ror,Duke-NUS Medical School,SG,27,99,27.0
+2022-2023,main,strength,17,04b6nzv94,ror,Brigham and Women's Hospital,US,28,119,27.0
+2022-2023,main,strength,18,059gcgy73,ror,Nanjing Medical University,CN,30,56,26.999999999999996
+2022-2023,main,strength,19,02qp3tb03,ror,Mayo Clinic,US,30,147,26.0
+2022-2023,main,strength,20,035b05819,ror,University of Copenhagen,DK,26,235,25.999999999999996
+2022-2023,main,strength,21,03taz7m60,ror,University of Southern California,US,28,85,25.999999999999993
+2022-2023,main,strength,22,013q1eq08,ror,Fudan University,CN,35,69,24.999999999999996
+2022-2023,main,strength,23,00b30xv10,ror,University of Pennsylvania,US,25,87,24.0
+2022-2023,main,strength,24,0190ak572,ror,New York University,US,25,72,24.0
+2022-2023,main,strength,25,0220mzb33,ror,King's College London,GB,24,101,24.0
+2024-2024,main,partners,1,02jx3x895,ror,University College London,GB,29,188,28.0
+2024-2024,main,partners,2,03czfpz43,ror,Emory University,US,27,161,25.999999999999996
+2024-2024,main,partners,3,00py81415,ror,Duke University,US,17,142,14.000000000000004
+2024-2024,main,partners,4,041kmwe10,ror,Imperial College London,GB,23,140,22.0
+2024-2024,main,partners,5,01tgyzw49,ror,National University of Singapore,SG,27,136,26.000000000000004
+2024-2024,main,partners,6,013meh722,ror,University of Cambridge,GB,12,128,11.999999999999996
+2024-2024,main,partners,7,00za53h95,ror,Johns Hopkins University,US,26,127,21.999999999999996
+2024-2024,main,partners,8,0220qvk04,ror,Shanghai Jiao Tong University,CN,36,119,30.0
+2024-2024,main,partners,9,0384j8v12,ror,The University of Sydney,AU,15,112,15.0
+2024-2024,main,partners,10,01ej9dk98,ror,The University of Melbourne,AU,20,111,19.0
+2024-2024,main,partners,11,02bfwt286,ror,Monash University,AU,24,109,23.0
+2024-2024,main,partners,12,035b05819,ror,University of Copenhagen,DK,15,108,15.0
+2024-2024,main,partners,13,040af2s02,ror,University of Helsinki,FI,9,108,9.0
+2024-2024,main,partners,14,00p991c53,ror,Huazhong University of Science and Technology,CN,21,104,14.999999999999998
+2024-2024,main,partners,15,03dbr7087,ror,University of Toronto,CA,30,101,29.0
+2024-2024,main,partners,16,001w7jn25,ror,Charité – Universitätsmedizin Berlin,DE,9,99,8.999999999999998
+2024-2024,main,partners,17,02kkvpp62,ror,Technical University of Munich,DE,11,93,9.999999999999996
+2024-2024,main,partners,18,043mz5j54,ror,"University of California, San Francisco",US,17,92,17.000000000000004
+2024-2024,main,partners,19,024d6js02,ror,Charles University,CZ,8,91,6.0
+2024-2024,main,partners,20,02qp3tb03,ror,Mayo Clinic,US,19,91,15.000000000000002
+2024-2024,main,partners,21,00ca2c886,ror,Instituto de Salud Carlos III,ES,11,89,11.0
+2024-2024,main,partners,22,00t33hh48,ror,Chinese University of Hong Kong,HK,16,88,14.000000000000002
+2024-2024,main,partners,23,00jmfr291,ror,University of Michigan,US,25,87,20.999999999999996
+2024-2024,main,partners,24,00f54p054,ror,Stanford University,US,23,85,19.999999999999996
+2024-2024,main,partners,25,03rke0285,ror,Baker Heart and Diabetes Institute,AU,10,85,10.000000000000004
+2024-2024,main,strength,1,0220qvk04,ror,Shanghai Jiao Tong University,CN,36,119,30.0
+2024-2024,main,strength,2,03dbr7087,ror,University of Toronto,CA,30,101,29.0
+2024-2024,main,strength,3,02jx3x895,ror,University College London,GB,29,188,28.0
+2024-2024,main,strength,4,01tgyzw49,ror,National University of Singapore,SG,27,136,26.000000000000004
+2024-2024,main,strength,5,03czfpz43,ror,Emory University,US,27,161,25.999999999999996
+2024-2024,main,strength,6,03vek6s52,ror,Harvard University,US,24,71,23.000000000000004
+2024-2024,main,strength,7,02bfwt286,ror,Monash University,AU,24,109,23.0
+2024-2024,main,strength,8,041kmwe10,ror,Imperial College London,GB,23,140,22.0
+2024-2024,main,strength,9,00za53h95,ror,Johns Hopkins University,US,26,127,21.999999999999996
+2024-2024,main,strength,10,013xs5b60,ror,Capital Medical University,CN,25,76,21.000000000000004
+2024-2024,main,strength,11,00jmfr291,ror,University of Michigan,US,25,87,20.999999999999996
+2024-2024,main,strength,12,0064kty71,ror,Sun Yat-sen University,CN,23,84,20.000000000000004
+2024-2024,main,strength,13,0190ak572,ror,New York University,US,24,81,20.0
+2024-2024,main,strength,14,00f54p054,ror,Stanford University,US,23,85,19.999999999999996
+2024-2024,main,strength,15,02j1m6098,ror,Duke-NUS Medical School,SG,19,76,19.000000000000004
+2024-2024,main,strength,16,01ej9dk98,ror,The University of Melbourne,AU,20,111,19.0
+2024-2024,main,strength,17,02v51f717,ror,Peking University,CN,19,63,18.999999999999996
+2024-2024,main,strength,18,00b30xv10,ror,University of Pennsylvania,US,19,77,18.000000000000004
+2024-2024,main,strength,19,043mz5j54,ror,"University of California, San Francisco",US,17,92,17.000000000000004
+2024-2024,main,strength,20,00a2xv884,ror,Zhejiang University,CN,20,42,17.0
+2024-2024,main,strength,21,0220mzb33,ror,King's College London,GB,17,84,17.0
+2024-2024,main,strength,22,04m5j1k67,ror,Aalborg University,DK,19,22,16.000000000000004
+2024-2024,main,strength,23,052gg0110,ror,University of Oxford,GB,16,72,15.999999999999998
+2024-2024,main,strength,24,02qp3tb03,ror,Mayo Clinic,US,19,91,15.000000000000002
+2024-2024,main,strength,25,00f1zfq44,ror,Central South University,CN,15,44,15.0
+2025-2025,main,partners,1,00za53h95,ror,Johns Hopkins University,US,47,220,44.0
+2025-2025,main,partners,2,00f54p054,ror,Stanford University,US,47,215,43.99999999999999
+2025-2025,main,partners,3,00t33hh48,ror,Chinese University of Hong Kong,HK,30,200,25.000000000000004
+2025-2025,main,partners,4,03vek6s52,ror,Harvard University,US,36,187,35.0
+2025-2025,main,partners,5,0220qvk04,ror,Shanghai Jiao Tong University,CN,64,178,51.00000000000001
+2025-2025,main,partners,6,01tgyzw49,ror,National University of Singapore,SG,30,163,29.999999999999996
+2025-2025,main,partners,7,041kmwe10,ror,Imperial College London,GB,28,144,26.0
+2025-2025,main,partners,8,043mz5j54,ror,"University of California, San Francisco",US,26,139,25.999999999999996
+2025-2025,main,partners,9,0384j8v12,ror,The University of Sydney,AU,19,136,19.0
+2025-2025,main,partners,10,0064kty71,ror,Sun Yat-sen University,CN,34,133,31.000000000000004
+2025-2025,main,partners,11,02j1m6098,ror,Duke-NUS Medical School,SG,21,132,21.0
+2025-2025,main,partners,12,00se2k293,ror,National Yang Ming Chiao Tung University,TW,14,131,14.000000000000002
+2025-2025,main,partners,13,02jx3x895,ror,University College London,GB,23,131,23.0
+2025-2025,main,partners,14,03cve4549,ror,Tsinghua University,CN,23,130,22.0
+2025-2025,main,partners,15,03dbr7087,ror,University of Toronto,CA,40,125,40.000000000000014
+2025-2025,main,partners,16,01an3r305,ror,University of Pittsburgh,US,19,122,17.0
+2025-2025,main,partners,17,02drdmm93,ror,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,41,119,39.00000000000001
+2025-2025,main,partners,18,01ej9dk98,ror,The University of Melbourne,AU,19,118,18.999999999999996
+2025-2025,main,partners,19,0168r3w48,ror,University of California San Diego,US,22,115,21.000000000000004
+2025-2025,main,partners,20,03angcq70,ror,University of Birmingham,GB,14,114,13.999999999999998
+2025-2025,main,partners,21,03czfpz43,ror,Emory University,US,23,112,19.999999999999993
+2025-2025,main,partners,22,04a9tmd77,ror,Icahn School of Medicine at Mount Sinai,US,23,111,21.999999999999996
+2025-2025,main,partners,23,00d80zx46,ror,Chang Gung University,TW,11,110,11.000000000000002
+2025-2025,main,partners,24,00jmfr291,ror,University of Michigan,US,26,108,23.999999999999996
+2025-2025,main,partners,25,013q1eq08,ror,Fudan University,CN,25,107,22.000000000000004
+2025-2025,main,strength,1,0220qvk04,ror,Shanghai Jiao Tong University,CN,64,178,51.00000000000001
+2025-2025,main,strength,2,00za53h95,ror,Johns Hopkins University,US,47,220,44.0
+2025-2025,main,strength,3,00f54p054,ror,Stanford University,US,47,215,43.99999999999999
+2025-2025,main,strength,4,03dbr7087,ror,University of Toronto,CA,40,125,40.000000000000014
+2025-2025,main,strength,5,02drdmm93,ror,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,41,119,39.00000000000001
+2025-2025,main,strength,6,03vek6s52,ror,Harvard University,US,36,187,35.0
+2025-2025,main,strength,7,0064kty71,ror,Sun Yat-sen University,CN,34,133,31.000000000000004
+2025-2025,main,strength,8,01tgyzw49,ror,National University of Singapore,SG,30,163,29.999999999999996
+2025-2025,main,strength,9,05damtm70,ror,Beijing University of Chinese Medicine,CN,30,46,29.999999999999996
+2025-2025,main,strength,10,013xs5b60,ror,Capital Medical University,CN,38,75,29.0
+2025-2025,main,strength,11,01vjw4z39,ror,Southern Medical University,CN,29,86,28.0
+2025-2025,main,strength,12,059gcgy73,ror,Nanjing Medical University,CN,34,53,27.999999999999996
+2025-2025,main,strength,13,041kmwe10,ror,Imperial College London,GB,28,144,26.0
+2025-2025,main,strength,14,043mz5j54,ror,"University of California, San Francisco",US,26,139,25.999999999999996
+2025-2025,main,strength,15,00t33hh48,ror,Chinese University of Hong Kong,HK,30,200,25.000000000000004
+2025-2025,main,strength,16,00a2xv884,ror,Zhejiang University,CN,27,70,24.0
+2025-2025,main,strength,17,00jmfr291,ror,University of Michigan,US,26,108,23.999999999999996
+2025-2025,main,strength,18,02jx3x895,ror,University College London,GB,23,131,23.0
+2025-2025,main,strength,19,013q1eq08,ror,Fudan University,CN,25,107,22.000000000000004
+2025-2025,main,strength,20,02bfwt286,ror,Monash University,AU,22,100,22.0
+2025-2025,main,strength,21,02f81g417,ror,King Saud University,SA,26,84,22.0
+2025-2025,main,strength,22,03cve4549,ror,Tsinghua University,CN,23,130,22.0
+2025-2025,main,strength,23,04a9tmd77,ror,Icahn School of Medicine at Mount Sinai,US,23,111,21.999999999999996
+2025-2025,main,strength,24,0168r3w48,ror,University of California San Diego,US,22,115,21.000000000000004
+2025-2025,main,strength,25,02j1m6098,ror,Duke-NUS Medical School,SG,21,132,21.0
+2016-2019,s02,partners,1,00f54p054,ror,Stanford University,US,56,147,48.0
+2016-2019,s02,partners,2,043mz5j54,ror,"University of California, San Francisco",US,42,140,38.0
+2016-2019,s02,partners,3,03vek6s52,ror,Harvard University,US,40,123,40.0
+2016-2019,s02,partners,4,04b6nzv94,ror,Brigham and Women's Hospital,US,25,79,23.000000000000004
+2016-2019,s02,partners,5,00240q980,ror,University of Padua,IT,17,74,14.0
+2016-2019,s02,partners,6,00jmfr291,ror,University of Michigan,US,33,74,31.0
+2016-2019,s02,partners,7,00cvxb145,ror,University of Washington,US,22,72,19.999999999999993
+2016-2019,s02,partners,8,001w7jn25,ror,Charité – Universitätsmedizin Berlin,DE,7,70,6.999999999999998
+2016-2019,s02,partners,9,01q9sj412,ror,University Hospital of Bern,CH,7,70,7.000000000000001
+2016-2019,s02,partners,10,03taz7m60,ror,University of Southern California,US,21,69,17.0
+2016-2019,s02,partners,11,02jx3x895,ror,University College London,GB,26,67,24.000000000000004
+2016-2019,s02,partners,12,00za53h95,ror,Johns Hopkins University,US,29,65,25.0
+2016-2019,s02,partners,13,052gg0110,ror,University of Oxford,GB,25,64,21.999999999999996
+2016-2019,s02,partners,14,0384j8v12,ror,The University of Sydney,AU,26,63,25.0
+2016-2019,s02,partners,15,04a9tmd77,ror,Icahn School of Medicine at Mount Sinai,US,23,63,19.000000000000004
+2016-2019,s02,partners,16,044knj408,ror,Complexo Hospitalario Universitario A Coruña,ES,7,59,6.999999999999999
+2016-2019,s02,partners,17,05290cv24,ror,University of Naples Federico II,IT,6,58,5.999999999999998
+2016-2019,s02,partners,18,04mhzgx49,ror,Tel Aviv University,IL,10,57,7.999999999999999
+2016-2019,s02,partners,19,027m9bs27,ror,University of Manchester,GB,15,56,14.999999999999996
+2016-2019,s02,partners,20,05f950310,ror,KU Leuven,BE,9,56,7.999999999999999
+2016-2019,s02,partners,21,00py81415,ror,Duke University,US,25,55,24.0
+2016-2019,s02,partners,22,0153tk833,ror,University of Virginia,US,15,54,12.999999999999998
+2016-2019,s02,partners,23,05wg1m734,ror,Radboud University Medical Center,NL,11,54,11.0
+2016-2019,s02,partners,24,041kmwe10,ror,Imperial College London,GB,17,53,14.999999999999998
+2016-2019,s02,partners,25,000e0be47,ror,Northwestern University,US,22,52,19.0
+2016-2019,s02,strength,1,00f54p054,ror,Stanford University,US,56,147,48.0
+2016-2019,s02,strength,2,03vek6s52,ror,Harvard University,US,40,123,40.0
+2016-2019,s02,strength,3,043mz5j54,ror,"University of California, San Francisco",US,42,140,38.0
+2016-2019,s02,strength,4,00jmfr291,ror,University of Michigan,US,33,74,31.0
+2016-2019,s02,strength,5,03dbr7087,ror,University of Toronto,CA,30,51,29.000000000000004
+2016-2019,s02,strength,6,00za53h95,ror,Johns Hopkins University,US,29,65,25.0
+2016-2019,s02,strength,7,0384j8v12,ror,The University of Sydney,AU,26,63,25.0
+2016-2019,s02,strength,8,02jx3x895,ror,University College London,GB,26,67,24.000000000000004
+2016-2019,s02,strength,9,00py81415,ror,Duke University,US,25,55,24.0
+2016-2019,s02,strength,10,046rm7j60,ror,"University of California, Los Angeles",US,28,44,24.0
+2016-2019,s02,strength,11,04b6nzv94,ror,Brigham and Women's Hospital,US,25,79,23.000000000000004
+2016-2019,s02,strength,12,05dq2gs74,ror,Vanderbilt University Medical Center,US,25,35,23.0
+2016-2019,s02,strength,13,00hj8s172,ror,Columbia University,US,27,40,22.999999999999996
+2016-2019,s02,strength,14,052gg0110,ror,University of Oxford,GB,25,64,21.999999999999996
+2016-2019,s02,strength,15,002pd6e78,ror,Massachusetts General Hospital,US,22,45,21.0
+2016-2019,s02,strength,16,03v76x132,ror,Yale University,US,24,45,20.999999999999996
+2016-2019,s02,strength,17,00cvxb145,ror,University of Washington,US,22,72,19.999999999999993
+2016-2019,s02,strength,18,04a9tmd77,ror,Icahn School of Medicine at Mount Sinai,US,23,63,19.000000000000004
+2016-2019,s02,strength,19,000e0be47,ror,Northwestern University,US,22,52,19.0
+2016-2019,s02,strength,20,01an7q238,ror,"University of California, Berkeley",US,20,44,19.0
+2016-2019,s02,strength,21,02vm5rt34,ror,Vanderbilt University,US,20,52,19.0
+2016-2019,s02,strength,22,02qp3tb03,ror,Mayo Clinic,US,23,38,18.0
+2016-2019,s02,strength,23,01ej9dk98,ror,The University of Melbourne,AU,20,51,17.999999999999996
+2016-2019,s02,strength,24,00b30xv10,ror,University of Pennsylvania,US,23,49,17.0
+2016-2019,s02,strength,25,0190ak572,ror,New York University,US,22,33,17.0
+2020-2021,s02,partners,1,00za53h95,ror,Johns Hopkins University,US,42,180,37.0
+2020-2021,s02,partners,2,052gg0110,ror,University of Oxford,GB,42,172,38.00000000000001
+2020-2021,s02,partners,3,00cvxb145,ror,University of Washington,US,34,153,33.0
+2020-2021,s02,partners,4,00f54p054,ror,Stanford University,US,35,146,34.0
+2020-2021,s02,partners,5,041kmwe10,ror,Imperial College London,GB,28,139,25.0
+2020-2021,s02,partners,6,04b6nzv94,ror,Brigham and Women's Hospital,US,35,134,30.999999999999993
+2020-2021,s02,partners,7,01tgyzw49,ror,National University of Singapore,SG,33,131,33.0
+2020-2021,s02,partners,8,02jx3x895,ror,University College London,GB,26,130,26.0
+2020-2021,s02,partners,9,02qp3tb03,ror,Mayo Clinic,US,31,129,27.0
+2020-2021,s02,partners,10,02y3ad647,ror,University of Florida,US,21,129,18.999999999999996
+2020-2021,s02,partners,11,035b05819,ror,University of Copenhagen,DK,22,128,22.0
+2020-2021,s02,partners,12,03czfpz43,ror,Emory University,US,25,128,22.0
+2020-2021,s02,partners,13,00t33hh48,ror,Chinese University of Hong Kong,HK,26,125,26.0
+2020-2021,s02,partners,14,043mz5j54,ror,"University of California, San Francisco",US,32,124,30.999999999999996
+2020-2021,s02,partners,15,0130frc33,ror,University of North Carolina at Chapel Hill,US,23,122,23.0
+2020-2021,s02,partners,16,03vek6s52,ror,Harvard University,US,36,119,36.00000000000002
+2020-2021,s02,partners,17,03dbr7087,ror,University of Toronto,CA,35,116,34.00000000000001
+2020-2021,s02,partners,18,046rm7j60,ror,"University of California, Los Angeles",US,26,116,24.999999999999996
+2020-2021,s02,partners,19,0220qvk04,ror,Shanghai Jiao Tong University,CN,30,114,26.0
+2020-2021,s02,partners,20,02dgjyy92,ror,University of Miami,US,15,110,14.999999999999998
+2020-2021,s02,partners,21,03rmrcq20,ror,University of British Columbia,CA,18,106,17.0
+2020-2021,s02,partners,22,02kzqn938,ror,Université de Lille,FR,5,99,4.999999999999999
+2020-2021,s02,partners,23,00jmfr291,ror,University of Michigan,US,26,96,21.999999999999996
+2020-2021,s02,partners,24,03taz7m60,ror,University of Southern California,US,26,96,23.0
+2020-2021,s02,partners,25,000e0be47,ror,Northwestern University,US,28,95,23.000000000000004
+2020-2021,s02,strength,1,052gg0110,ror,University of Oxford,GB,42,172,38.00000000000001
+2020-2021,s02,strength,2,00za53h95,ror,Johns Hopkins University,US,42,180,37.0
+2020-2021,s02,strength,3,03vek6s52,ror,Harvard University,US,36,119,36.00000000000002
+2020-2021,s02,strength,4,03dbr7087,ror,University of Toronto,CA,35,116,34.00000000000001
+2020-2021,s02,strength,5,00f54p054,ror,Stanford University,US,35,146,34.0
+2020-2021,s02,strength,6,00cvxb145,ror,University of Washington,US,34,153,33.0
+2020-2021,s02,strength,7,01tgyzw49,ror,National University of Singapore,SG,33,131,33.0
+2020-2021,s02,strength,8,043mz5j54,ror,"University of California, San Francisco",US,32,124,30.999999999999996
+2020-2021,s02,strength,9,04b6nzv94,ror,Brigham and Women's Hospital,US,35,134,30.999999999999993
+2020-2021,s02,strength,10,02qp3tb03,ror,Mayo Clinic,US,31,129,27.0
+2020-2021,s02,strength,11,00t33hh48,ror,Chinese University of Hong Kong,HK,26,125,26.0
+2020-2021,s02,strength,12,0220qvk04,ror,Shanghai Jiao Tong University,CN,30,114,26.0
+2020-2021,s02,strength,13,02jx3x895,ror,University College London,GB,26,130,26.0
+2020-2021,s02,strength,14,041kmwe10,ror,Imperial College London,GB,28,139,25.0
+2020-2021,s02,strength,15,046rm7j60,ror,"University of California, Los Angeles",US,26,116,24.999999999999996
+2020-2021,s02,strength,16,000e0be47,ror,Northwestern University,US,28,95,23.000000000000004
+2020-2021,s02,strength,17,0130frc33,ror,University of North Carolina at Chapel Hill,US,23,122,23.0
+2020-2021,s02,strength,18,03taz7m60,ror,University of Southern California,US,26,96,23.0
+2020-2021,s02,strength,19,0190ak572,ror,New York University,US,24,68,22.999999999999996
+2020-2021,s02,strength,20,01ej9dk98,ror,The University of Melbourne,AU,23,86,22.999999999999996
+2020-2021,s02,strength,21,04a9tmd77,ror,Icahn School of Medicine at Mount Sinai,US,24,95,22.999999999999996
+2020-2021,s02,strength,22,035b05819,ror,University of Copenhagen,DK,22,128,22.0
+2020-2021,s02,strength,23,03czfpz43,ror,Emory University,US,25,128,22.0
+2020-2021,s02,strength,24,00jmfr291,ror,University of Michigan,US,26,96,21.999999999999996
+2020-2021,s02,strength,25,0384j8v12,ror,The University of Sydney,AU,22,76,21.999999999999996
+2022-2023,s02,partners,1,043mz5j54,ror,"University of California, San Francisco",US,48,186,43.00000000000001
+2022-2023,s02,partners,2,03vek6s52,ror,Harvard University,US,43,171,42.0
+2022-2023,s02,partners,3,01tgyzw49,ror,National University of Singapore,SG,42,167,41.99999999999999
+2022-2023,s02,partners,4,00za53h95,ror,Johns Hopkins University,US,45,155,41.0
+2022-2023,s02,partners,5,00f54p054,ror,Stanford University,US,56,150,46.00000000000001
+2022-2023,s02,partners,6,02qp3tb03,ror,Mayo Clinic,US,30,147,26.0
+2022-2023,s02,partners,7,041kmwe10,ror,Imperial College London,GB,38,147,31.000000000000004
+2022-2023,s02,partners,8,02jx3x895,ror,University College London,GB,36,144,32.99999999999999
+2022-2023,s02,partners,9,052gg0110,ror,University of Oxford,GB,32,138,31.0
+2022-2023,s02,partners,10,00cvxb145,ror,University of Washington,US,25,137,23.999999999999996
+2022-2023,s02,partners,11,035b05819,ror,University of Copenhagen,DK,25,134,25.0
+2022-2023,s02,partners,12,03wmf1y16,ror,University of Colorado Anschutz,US,26,133,24.0
+2022-2023,s02,partners,13,05xvt9f17,ror,Leiden University Medical Center,NL,10,128,9.000000000000002
+2022-2023,s02,partners,14,0220qvk04,ror,Shanghai Jiao Tong University,CN,54,127,45.0
+2022-2023,s02,partners,15,04h9pn542,ror,Seoul National University,KR,21,124,18.999999999999996
+2022-2023,s02,partners,16,03dbr7087,ror,University of Toronto,CA,39,121,37.0
+2022-2023,s02,partners,17,04b6nzv94,ror,Brigham and Women's Hospital,US,28,119,27.0
+2022-2023,s02,partners,18,03v76x132,ror,Yale University,US,28,118,28.000000000000004
+2022-2023,s02,partners,19,027m9bs27,ror,University of Manchester,GB,25,112,23.999999999999996
+2022-2023,s02,partners,20,013meh722,ror,University of Cambridge,GB,18,111,18.0
+2022-2023,s02,partners,21,002pd6e78,ror,Massachusetts General Hospital,US,28,108,27.0
+2022-2023,s02,partners,22,04a9tmd77,ror,Icahn School of Medicine at Mount Sinai,US,21,108,20.999999999999996
+2022-2023,s02,partners,23,00py81415,ror,Duke University,US,23,106,22.999999999999996
+2022-2023,s02,partners,24,0384j8v12,ror,The University of Sydney,AU,23,106,21.0
+2022-2023,s02,partners,25,0153tk833,ror,University of Virginia,US,22,104,15.999999999999998
+2022-2023,s02,strength,1,00f54p054,ror,Stanford University,US,56,150,46.00000000000001
+2022-2023,s02,strength,2,0220qvk04,ror,Shanghai Jiao Tong University,CN,54,127,45.0
+2022-2023,s02,strength,3,043mz5j54,ror,"University of California, San Francisco",US,48,186,43.00000000000001
+2022-2023,s02,strength,4,03vek6s52,ror,Harvard University,US,43,171,42.0
+2022-2023,s02,strength,5,01tgyzw49,ror,National University of Singapore,SG,42,167,41.99999999999999
+2022-2023,s02,strength,6,00za53h95,ror,Johns Hopkins University,US,45,155,41.0
+2022-2023,s02,strength,7,03dbr7087,ror,University of Toronto,CA,39,121,37.0
+2022-2023,s02,strength,8,0064kty71,ror,Sun Yat-sen University,CN,37,99,35.0
+2022-2023,s02,strength,9,02jx3x895,ror,University College London,GB,36,144,32.99999999999999
+2022-2023,s02,strength,10,02drdmm93,ror,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,38,90,31.000000000000004
+2022-2023,s02,strength,11,041kmwe10,ror,Imperial College London,GB,38,147,31.000000000000004
+2022-2023,s02,strength,12,052gg0110,ror,University of Oxford,GB,32,138,31.0
+2022-2023,s02,strength,13,03v76x132,ror,Yale University,US,28,118,28.000000000000004
+2022-2023,s02,strength,14,00jmfr291,ror,University of Michigan,US,32,93,28.0
+2022-2023,s02,strength,15,002pd6e78,ror,Massachusetts General Hospital,US,28,108,27.0
+2022-2023,s02,strength,16,02j1m6098,ror,Duke-NUS Medical School,SG,27,99,27.0
+2022-2023,s02,strength,17,04b6nzv94,ror,Brigham and Women's Hospital,US,28,119,27.0
+2022-2023,s02,strength,18,059gcgy73,ror,Nanjing Medical University,CN,30,56,26.999999999999996
+2022-2023,s02,strength,19,02qp3tb03,ror,Mayo Clinic,US,30,147,26.0
+2022-2023,s02,strength,20,03taz7m60,ror,University of Southern California,US,28,85,25.999999999999993
+2022-2023,s02,strength,21,035b05819,ror,University of Copenhagen,DK,25,134,25.0
+2022-2023,s02,strength,22,013q1eq08,ror,Fudan University,CN,35,69,24.999999999999996
+2022-2023,s02,strength,23,00b30xv10,ror,University of Pennsylvania,US,25,87,24.0
+2022-2023,s02,strength,24,0190ak572,ror,New York University,US,25,72,24.0
+2022-2023,s02,strength,25,0220mzb33,ror,King's College London,GB,24,101,24.0
+2024-2024,s02,partners,1,041kmwe10,ror,Imperial College London,GB,23,140,22.0
+2024-2024,s02,partners,2,01tgyzw49,ror,National University of Singapore,SG,26,122,25.0
+2024-2024,s02,partners,3,03czfpz43,ror,Emory University,US,26,113,25.0
+2024-2024,s02,partners,4,02jx3x895,ror,University College London,GB,27,112,26.0
+2024-2024,s02,partners,5,02bfwt286,ror,Monash University,AU,24,109,23.0
+2024-2024,s02,partners,6,0220qvk04,ror,Shanghai Jiao Tong University,CN,35,105,28.999999999999996
+2024-2024,s02,partners,7,03dbr7087,ror,University of Toronto,CA,30,101,29.0
+2024-2024,s02,partners,8,043mz5j54,ror,"University of California, San Francisco",US,17,92,17.000000000000004
+2024-2024,s02,partners,9,01ej9dk98,ror,The University of Melbourne,AU,19,91,17.999999999999996
+2024-2024,s02,partners,10,00jmfr291,ror,University of Michigan,US,25,87,20.999999999999996
+2024-2024,s02,partners,11,00f54p054,ror,Stanford University,US,23,85,19.999999999999996
+2024-2024,s02,partners,12,0220mzb33,ror,King's College London,GB,17,84,17.0
+2024-2024,s02,partners,13,03r8z3t63,ror,UNSW Sydney,AU,14,83,13.0
+2024-2024,s02,partners,14,013meh722,ror,University of Cambridge,GB,11,82,10.999999999999998
+2024-2024,s02,partners,15,0190ak572,ror,New York University,US,24,81,20.0
+2024-2024,s02,partners,16,00p991c53,ror,Huazhong University of Science and Technology,CN,20,80,13.999999999999998
+2024-2024,s02,partners,17,00za53h95,ror,Johns Hopkins University,US,25,80,20.999999999999996
+2024-2024,s02,partners,18,0384j8v12,ror,The University of Sydney,AU,14,79,13.999999999999998
+2024-2024,s02,partners,19,00b30xv10,ror,University of Pennsylvania,US,19,77,18.000000000000004
+2024-2024,s02,partners,20,013xs5b60,ror,Capital Medical University,CN,25,76,21.000000000000004
+2024-2024,s02,partners,21,00t33hh48,ror,Chinese University of Hong Kong,HK,15,74,12.999999999999998
+2024-2024,s02,partners,22,002pd6e78,ror,Massachusetts General Hospital,US,15,72,13.999999999999998
+2024-2024,s02,partners,23,052gg0110,ror,University of Oxford,GB,16,72,15.999999999999998
+2024-2024,s02,partners,24,03rmrcq20,ror,University of British Columbia,CA,12,71,11.999999999999996
+2024-2024,s02,partners,25,03vek6s52,ror,Harvard University,US,24,71,23.000000000000004
+2024-2024,s02,strength,1,03dbr7087,ror,University of Toronto,CA,30,101,29.0
+2024-2024,s02,strength,2,0220qvk04,ror,Shanghai Jiao Tong University,CN,35,105,28.999999999999996
+2024-2024,s02,strength,3,02jx3x895,ror,University College London,GB,27,112,26.0
+2024-2024,s02,strength,4,01tgyzw49,ror,National University of Singapore,SG,26,122,25.0
+2024-2024,s02,strength,5,03czfpz43,ror,Emory University,US,26,113,25.0
+2024-2024,s02,strength,6,03vek6s52,ror,Harvard University,US,24,71,23.000000000000004
+2024-2024,s02,strength,7,02bfwt286,ror,Monash University,AU,24,109,23.0
+2024-2024,s02,strength,8,041kmwe10,ror,Imperial College London,GB,23,140,22.0
+2024-2024,s02,strength,9,013xs5b60,ror,Capital Medical University,CN,25,76,21.000000000000004
+2024-2024,s02,strength,10,00jmfr291,ror,University of Michigan,US,25,87,20.999999999999996
+2024-2024,s02,strength,11,00za53h95,ror,Johns Hopkins University,US,25,80,20.999999999999996
+2024-2024,s02,strength,12,0190ak572,ror,New York University,US,24,81,20.0
+2024-2024,s02,strength,13,00f54p054,ror,Stanford University,US,23,85,19.999999999999996
+2024-2024,s02,strength,14,0064kty71,ror,Sun Yat-sen University,CN,22,65,19.0
+2024-2024,s02,strength,15,02v51f717,ror,Peking University,CN,19,63,18.999999999999996
+2024-2024,s02,strength,16,00b30xv10,ror,University of Pennsylvania,US,19,77,18.000000000000004
+2024-2024,s02,strength,17,02j1m6098,ror,Duke-NUS Medical School,SG,18,59,18.0
+2024-2024,s02,strength,18,01ej9dk98,ror,The University of Melbourne,AU,19,91,17.999999999999996
+2024-2024,s02,strength,19,043mz5j54,ror,"University of California, San Francisco",US,17,92,17.000000000000004
+2024-2024,s02,strength,20,00a2xv884,ror,Zhejiang University,CN,20,42,17.0
+2024-2024,s02,strength,21,0220mzb33,ror,King's College London,GB,17,84,17.0
+2024-2024,s02,strength,22,04m5j1k67,ror,Aalborg University,DK,19,22,16.000000000000004
+2024-2024,s02,strength,23,052gg0110,ror,University of Oxford,GB,16,72,15.999999999999998
+2024-2024,s02,strength,24,00f1zfq44,ror,Central South University,CN,15,44,15.0
+2024-2024,s02,strength,25,02e7b5302,ror,Nanyang Technological University,SG,14,55,14.000000000000002
+2025-2025,s02,partners,1,00za53h95,ror,Johns Hopkins University,US,47,220,44.0
+2025-2025,s02,partners,2,00f54p054,ror,Stanford University,US,47,215,43.99999999999999
+2025-2025,s02,partners,3,03vek6s52,ror,Harvard University,US,36,187,35.0
+2025-2025,s02,partners,4,0220qvk04,ror,Shanghai Jiao Tong University,CN,64,178,51.00000000000001
+2025-2025,s02,partners,5,01tgyzw49,ror,National University of Singapore,SG,30,163,29.999999999999996
+2025-2025,s02,partners,6,00t33hh48,ror,Chinese University of Hong Kong,HK,29,157,24.0
+2025-2025,s02,partners,7,041kmwe10,ror,Imperial College London,GB,28,144,26.0
+2025-2025,s02,partners,8,043mz5j54,ror,"University of California, San Francisco",US,26,139,25.999999999999996
+2025-2025,s02,partners,9,0384j8v12,ror,The University of Sydney,AU,19,136,19.0
+2025-2025,s02,partners,10,0064kty71,ror,Sun Yat-sen University,CN,34,133,31.000000000000004
+2025-2025,s02,partners,11,02j1m6098,ror,Duke-NUS Medical School,SG,21,132,21.0
+2025-2025,s02,partners,12,02jx3x895,ror,University College London,GB,23,131,23.0
+2025-2025,s02,partners,13,03cve4549,ror,Tsinghua University,CN,23,130,22.0
+2025-2025,s02,partners,14,03dbr7087,ror,University of Toronto,CA,40,125,40.000000000000014
+2025-2025,s02,partners,15,01an3r305,ror,University of Pittsburgh,US,19,122,17.0
+2025-2025,s02,partners,16,02drdmm93,ror,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,41,119,39.00000000000001
+2025-2025,s02,partners,17,01ej9dk98,ror,The University of Melbourne,AU,19,118,18.999999999999996
+2025-2025,s02,partners,18,0168r3w48,ror,University of California San Diego,US,22,115,21.000000000000004
+2025-2025,s02,partners,19,03angcq70,ror,University of Birmingham,GB,14,114,13.999999999999998
+2025-2025,s02,partners,20,03czfpz43,ror,Emory University,US,23,112,19.999999999999993
+2025-2025,s02,partners,21,04a9tmd77,ror,Icahn School of Medicine at Mount Sinai,US,23,111,21.999999999999996
+2025-2025,s02,partners,22,00jmfr291,ror,University of Michigan,US,26,108,23.999999999999996
+2025-2025,s02,partners,23,013q1eq08,ror,Fudan University,CN,25,107,22.000000000000004
+2025-2025,s02,partners,24,02bfwt286,ror,Monash University,AU,22,100,22.0
+2025-2025,s02,partners,25,02fa3aq29,ror,McMaster University,CA,14,100,13.000000000000002
+2025-2025,s02,strength,1,0220qvk04,ror,Shanghai Jiao Tong University,CN,64,178,51.00000000000001
+2025-2025,s02,strength,2,00za53h95,ror,Johns Hopkins University,US,47,220,44.0
+2025-2025,s02,strength,3,00f54p054,ror,Stanford University,US,47,215,43.99999999999999
+2025-2025,s02,strength,4,03dbr7087,ror,University of Toronto,CA,40,125,40.000000000000014
+2025-2025,s02,strength,5,02drdmm93,ror,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,41,119,39.00000000000001
+2025-2025,s02,strength,6,03vek6s52,ror,Harvard University,US,36,187,35.0
+2025-2025,s02,strength,7,0064kty71,ror,Sun Yat-sen University,CN,34,133,31.000000000000004
+2025-2025,s02,strength,8,01tgyzw49,ror,National University of Singapore,SG,30,163,29.999999999999996
+2025-2025,s02,strength,9,05damtm70,ror,Beijing University of Chinese Medicine,CN,30,46,29.999999999999996
+2025-2025,s02,strength,10,013xs5b60,ror,Capital Medical University,CN,38,75,29.0
+2025-2025,s02,strength,11,01vjw4z39,ror,Southern Medical University,CN,29,86,28.0
+2025-2025,s02,strength,12,059gcgy73,ror,Nanjing Medical University,CN,34,53,27.999999999999996
+2025-2025,s02,strength,13,041kmwe10,ror,Imperial College London,GB,28,144,26.0
+2025-2025,s02,strength,14,043mz5j54,ror,"University of California, San Francisco",US,26,139,25.999999999999996
+2025-2025,s02,strength,15,00a2xv884,ror,Zhejiang University,CN,27,70,24.0
+2025-2025,s02,strength,16,00t33hh48,ror,Chinese University of Hong Kong,HK,29,157,24.0
+2025-2025,s02,strength,17,00jmfr291,ror,University of Michigan,US,26,108,23.999999999999996
+2025-2025,s02,strength,18,02jx3x895,ror,University College London,GB,23,131,23.0
+2025-2025,s02,strength,19,013q1eq08,ror,Fudan University,CN,25,107,22.000000000000004
+2025-2025,s02,strength,20,02bfwt286,ror,Monash University,AU,22,100,22.0
+2025-2025,s02,strength,21,02f81g417,ror,King Saud University,SA,26,84,22.0
+2025-2025,s02,strength,22,03cve4549,ror,Tsinghua University,CN,23,130,22.0
+2025-2025,s02,strength,23,04a9tmd77,ror,Icahn School of Medicine at Mount Sinai,US,23,111,21.999999999999996
+2025-2025,s02,strength,24,0168r3w48,ror,University of California San Diego,US,22,115,21.000000000000004
+2025-2025,s02,strength,25,02j1m6098,ror,Duke-NUS Medical School,SG,21,132,21.0
+2016-2019,s03_parent,partners,1,00pjdza24,ror,University of California System,US,106,221,85.99999999999999
+2016-2019,s03_parent,partners,2,02rcrvv70,ror,,,86,171,75.0
+2016-2019,s03_parent,partners,3,04cw6st05,ror,University of London,GB,54,152,47.0
+2016-2019,s03_parent,partners,4,04tfzc498,ror,Istituti di Ricovero e Cura a Carattere Scientifico,IT,25,134,24.0
+2016-2019,s03_parent,partners,5,00f54p054,ror,Stanford University,US,57,130,49.0
+2016-2019,s03_parent,partners,6,03vek6s52,ror,Harvard University,US,40,117,40.000000000000014
+2016-2019,s03_parent,partners,7,01gek1696,ror,The University of Texas System,US,32,84,28.000000000000004
+2016-2019,s03_parent,partners,8,04b6nzv94,ror,Brigham and Women's Hospital,US,25,74,23.0
+2016-2019,s03_parent,partners,9,00240q980,ror,University of Padua,IT,17,71,14.000000000000002
+2016-2019,s03_parent,partners,10,001w7jn25,ror,Charité – Universitätsmedizin Berlin,DE,7,69,6.999999999999998
+2016-2019,s03_parent,partners,11,01q9sj412,ror,University Hospital of Bern,CH,7,69,7.0
+2016-2019,s03_parent,partners,12,04kfn4587,ror,Mount Sinai Health System,US,26,67,22.0
+2016-2019,s03_parent,partners,13,00cvxb145,ror,University of Washington,US,22,66,19.999999999999996
+2016-2019,s03_parent,partners,14,03taz7m60,ror,University of Southern California,US,21,66,17.0
+2016-2019,s03_parent,partners,15,00jmfr291,ror,University of Michigan,US,33,63,31.0
+2016-2019,s03_parent,partners,16,00py81415,ror,Duke University,US,26,63,24.999999999999996
+2016-2019,s03_parent,partners,17,0384j8v12,ror,The University of Sydney,AU,26,60,25.0
+2016-2019,s03_parent,partners,18,052gg0110,ror,University of Oxford,GB,25,60,21.999999999999996
+2016-2019,s03_parent,partners,19,05sqd3t97,ror,,,23,59,19.0
+2016-2019,s03_parent,partners,20,05290cv24,ror,University of Naples Federico II,IT,6,58,5.999999999999999
+2016-2019,s03_parent,partners,21,044wq1q96,ror,,,7,57,5.999999999999999
+2016-2019,s03_parent,partners,22,04mhzgx49,ror,Tel Aviv University,IL,10,56,7.999999999999999
+2016-2019,s03_parent,partners,23,05f950310,ror,KU Leuven,BE,9,56,7.999999999999999
+2016-2019,s03_parent,partners,24,00za53h95,ror,Johns Hopkins University,US,29,55,24.999999999999996
+2016-2019,s03_parent,partners,25,027m9bs27,ror,University of Manchester,GB,15,55,14.999999999999998
+2016-2019,s03_parent,strength,1,00pjdza24,ror,University of California System,US,106,221,85.99999999999999
+2016-2019,s03_parent,strength,2,02rcrvv70,ror,,,86,171,75.0
+2016-2019,s03_parent,strength,3,00f54p054,ror,Stanford University,US,57,130,49.0
+2016-2019,s03_parent,strength,4,04cw6st05,ror,University of London,GB,54,152,47.0
+2016-2019,s03_parent,strength,5,03vek6s52,ror,Harvard University,US,40,117,40.000000000000014
+2016-2019,s03_parent,strength,6,00jmfr291,ror,University of Michigan,US,33,63,31.0
+2016-2019,s03_parent,strength,7,03dbr7087,ror,University of Toronto,CA,30,48,29.000000000000004
+2016-2019,s03_parent,strength,8,01gek1696,ror,The University of Texas System,US,32,84,28.000000000000004
+2016-2019,s03_parent,strength,9,0384j8v12,ror,The University of Sydney,AU,26,60,25.0
+2016-2019,s03_parent,strength,10,00py81415,ror,Duke University,US,26,63,24.999999999999996
+2016-2019,s03_parent,strength,11,00za53h95,ror,Johns Hopkins University,US,29,55,24.999999999999996
+2016-2019,s03_parent,strength,12,04tfzc498,ror,Istituti di Ricovero e Cura a Carattere Scientifico,IT,25,134,24.0
+2016-2019,s03_parent,strength,13,04b6nzv94,ror,Brigham and Women's Hospital,US,25,74,23.0
+2016-2019,s03_parent,strength,14,00hj8s172,ror,Columbia University,US,27,40,22.999999999999996
+2016-2019,s03_parent,strength,15,05grhsk96,ror,,,25,33,22.999999999999996
+2016-2019,s03_parent,strength,16,04kfn4587,ror,Mount Sinai Health System,US,26,67,22.0
+2016-2019,s03_parent,strength,17,052gg0110,ror,University of Oxford,GB,25,60,21.999999999999996
+2016-2019,s03_parent,strength,18,03v76x132,ror,Yale University,US,24,42,21.0
+2016-2019,s03_parent,strength,19,04py2rh25,ror,Mass General Brigham,US,22,44,21.0
+2016-2019,s03_parent,strength,20,036h6g940,ror,Government of India,IN,21,41,20.0
+2016-2019,s03_parent,strength,21,00cvxb145,ror,University of Washington,US,22,66,19.999999999999996
+2016-2019,s03_parent,strength,22,000e0be47,ror,Northwestern University,US,22,48,19.000000000000004
+2016-2019,s03_parent,strength,23,02vm5rt34,ror,Vanderbilt University,US,20,47,19.0
+2016-2019,s03_parent,strength,24,05sqd3t97,ror,,,23,59,19.0
+2016-2019,s03_parent,strength,25,02qp3tb03,ror,Mayo Clinic,US,24,38,18.999999999999996
+2020-2021,s03_parent,partners,1,04cw6st05,ror,University of London,GB,66,292,65.0
+2020-2021,s03_parent,partners,2,00pjdza24,ror,University of California System,US,100,268,85.0
+2020-2021,s03_parent,partners,3,02qp3tb03,ror,Mayo Clinic,US,33,187,28.0
+2020-2021,s03_parent,partners,4,02rcrvv70,ror,,,76,185,69.0
+2020-2021,s03_parent,partners,5,00za53h95,ror,Johns Hopkins University,US,42,165,37.0
+2020-2021,s03_parent,partners,6,052gg0110,ror,University of Oxford,GB,42,164,38.0
+2020-2021,s03_parent,partners,7,00f54p054,ror,Stanford University,US,37,144,36.0
+2020-2021,s03_parent,partners,8,00cvxb145,ror,University of Washington,US,34,142,33.0
+2020-2021,s03_parent,partners,9,01tgyzw49,ror,National University of Singapore,SG,36,139,34.99999999999999
+2020-2021,s03_parent,partners,10,05sqd3t97,ror,,,31,138,26.999999999999996
+2020-2021,s03_parent,partners,11,0566a8c54,ror,,,33,133,31.0
+2020-2021,s03_parent,partners,12,05r0vyz12,ror,,,32,133,32.0
+2020-2021,s03_parent,partners,13,041kmwe10,ror,Imperial College London,GB,28,132,24.999999999999996
+2020-2021,s03_parent,partners,14,044wq1q96,ror,,,21,131,20.999999999999996
+2020-2021,s03_parent,partners,15,04b6nzv94,ror,Brigham and Women's Hospital,US,35,130,30.999999999999996
+2020-2021,s03_parent,partners,16,056d84691,ror,Karolinska Institutet,SE,17,126,15.999999999999998
+2020-2021,s03_parent,partners,17,03czfpz43,ror,Emory University,US,26,125,23.000000000000004
+2020-2021,s03_parent,partners,18,035b05819,ror,University of Copenhagen,DK,22,124,21.999999999999996
+2020-2021,s03_parent,partners,19,01gek1696,ror,The University of Texas System,US,38,123,32.0
+2020-2021,s03_parent,partners,20,00t33hh48,ror,Chinese University of Hong Kong,HK,26,117,25.999999999999996
+2020-2021,s03_parent,partners,21,0220qvk04,ror,Shanghai Jiao Tong University,CN,30,111,26.000000000000007
+2020-2021,s03_parent,partners,22,03xjacd83,ror,Cleveland Clinic,US,22,111,20.999999999999996
+2020-2021,s03_parent,partners,23,05f82e368,ror,Université Paris Cité,FR,9,109,8.999999999999996
+2020-2021,s03_parent,partners,24,05qwgg493,ror,Boston University,US,12,108,9.999999999999998
+2020-2021,s03_parent,partners,25,02drdmm93,ror,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,20,107,17.999999999999996
+2020-2021,s03_parent,strength,1,00pjdza24,ror,University of California System,US,100,268,85.0
+2020-2021,s03_parent,strength,2,02rcrvv70,ror,,,76,185,69.0
+2020-2021,s03_parent,strength,3,04cw6st05,ror,University of London,GB,66,292,65.0
+2020-2021,s03_parent,strength,4,052gg0110,ror,University of Oxford,GB,42,164,38.0
+2020-2021,s03_parent,strength,5,00za53h95,ror,Johns Hopkins University,US,42,165,37.0
+2020-2021,s03_parent,strength,6,00f54p054,ror,Stanford University,US,37,144,36.0
+2020-2021,s03_parent,strength,7,03vek6s52,ror,Harvard University,US,36,105,36.0
+2020-2021,s03_parent,strength,8,01tgyzw49,ror,National University of Singapore,SG,36,139,34.99999999999999
+2020-2021,s03_parent,strength,9,03dbr7087,ror,University of Toronto,CA,35,106,34.00000000000001
+2020-2021,s03_parent,strength,10,00cvxb145,ror,University of Washington,US,34,142,33.0
+2020-2021,s03_parent,strength,11,01gek1696,ror,The University of Texas System,US,38,123,32.0
+2020-2021,s03_parent,strength,12,05r0vyz12,ror,,,32,133,32.0
+2020-2021,s03_parent,strength,13,0566a8c54,ror,,,33,133,31.0
+2020-2021,s03_parent,strength,14,04b6nzv94,ror,Brigham and Women's Hospital,US,35,130,30.999999999999996
+2020-2021,s03_parent,strength,15,02qp3tb03,ror,Mayo Clinic,US,33,187,28.0
+2020-2021,s03_parent,strength,16,05sqd3t97,ror,,,31,138,26.999999999999996
+2020-2021,s03_parent,strength,17,0220qvk04,ror,Shanghai Jiao Tong University,CN,30,111,26.000000000000007
+2020-2021,s03_parent,strength,18,00py81415,ror,Duke University,US,27,105,26.0
+2020-2021,s03_parent,strength,19,0190ak572,ror,New York University,US,27,69,26.0
+2020-2021,s03_parent,strength,20,04kfn4587,ror,Mount Sinai Health System,US,27,97,26.0
+2020-2021,s03_parent,strength,21,00t33hh48,ror,Chinese University of Hong Kong,HK,26,117,25.999999999999996
+2020-2021,s03_parent,strength,22,041kmwe10,ror,Imperial College London,GB,28,132,24.999999999999996
+2020-2021,s03_parent,strength,23,03czfpz43,ror,Emory University,US,26,125,23.000000000000004
+2020-2021,s03_parent,strength,24,000e0be47,ror,Northwestern University,US,28,85,23.0
+2020-2021,s03_parent,strength,25,01ej9dk98,ror,The University of Melbourne,AU,23,85,23.0
+2022-2023,s03_parent,partners,1,00pjdza24,ror,University of California System,US,119,337,104.99999999999999
+2022-2023,s03_parent,partners,2,04tfzc498,ror,Istituti di Ricovero e Cura a Carattere Scientifico,IT,33,287,33.0
+2022-2023,s03_parent,partners,3,05r0vyz12,ror,,,33,251,32.0
+2022-2023,s03_parent,partners,4,04cw6st05,ror,University of London,GB,75,246,71.00000000000001
+2022-2023,s03_parent,partners,5,041kmwe10,ror,Imperial College London,GB,40,240,32.99999999999999
+2022-2023,s03_parent,partners,6,05sqd3t97,ror,,,47,237,40.0
+2022-2023,s03_parent,partners,7,035b05819,ror,University of Copenhagen,DK,26,226,25.999999999999996
+2022-2023,s03_parent,partners,8,02rcrvv70,ror,,,84,206,81.0
+2022-2023,s03_parent,partners,9,0384j8v12,ror,The University of Sydney,AU,24,204,21.999999999999993
+2022-2023,s03_parent,partners,10,02bfwt286,ror,Monash University,AU,28,194,25.999999999999996
+2022-2023,s03_parent,partners,11,04zaypm56,ror,National Research Council,IT,14,187,14.000000000000002
+2022-2023,s03_parent,partners,12,05bpbnx46,ror,Copenhagen University Hospital,DK,13,187,13.000000000000002
+2022-2023,s03_parent,partners,13,056d84691,ror,Karolinska Institutet,SE,23,181,23.0
+2022-2023,s03_parent,partners,14,01nrxwf90,ror,University of Edinburgh,GB,20,176,20.0
+2022-2023,s03_parent,partners,15,05290cv24,ror,University of Naples Federico II,IT,15,176,12.0
+2022-2023,s03_parent,partners,16,01tgyzw49,ror,National University of Singapore,SG,46,173,46.0
+2022-2023,s03_parent,partners,17,05njb9z20,ror,University of Ljubljana,SI,9,173,9.000000000000002
+2022-2023,s03_parent,partners,18,05vghhr25,ror,University of Turku,FI,10,169,10.0
+2022-2023,s03_parent,partners,19,02t4ekc95,ror,Medical University of Lodz,PL,5,168,5.000000000000001
+2022-2023,s03_parent,partners,20,05grdyy37,ror,Amsterdam UMC,NL,12,167,12.0
+2022-2023,s03_parent,partners,21,03vek6s52,ror,Harvard University,US,43,161,42.0
+2022-2023,s03_parent,partners,22,01gek1696,ror,The University of Texas System,US,49,158,45.0
+2022-2023,s03_parent,partners,23,02fa3aq29,ror,McMaster University,CA,14,158,13.0
+2022-2023,s03_parent,partners,24,04gnjpq42,ror,National and Kapodistrian University of Athens,GR,6,158,6.0
+2022-2023,s03_parent,partners,25,040af2s02,ror,University of Helsinki,FI,13,154,13.000000000000002
+2022-2023,s03_parent,strength,1,00pjdza24,ror,University of California System,US,119,337,104.99999999999999
+2022-2023,s03_parent,strength,2,02rcrvv70,ror,,,84,206,81.0
+2022-2023,s03_parent,strength,3,04cw6st05,ror,University of London,GB,75,246,71.00000000000001
+2022-2023,s03_parent,strength,4,00f54p054,ror,Stanford University,US,57,143,46.0
+2022-2023,s03_parent,strength,5,01tgyzw49,ror,National University of Singapore,SG,46,173,46.0
+2022-2023,s03_parent,strength,6,01gek1696,ror,The University of Texas System,US,49,158,45.0
+2022-2023,s03_parent,strength,7,0220qvk04,ror,Shanghai Jiao Tong University,CN,54,126,45.0
+2022-2023,s03_parent,strength,8,03vek6s52,ror,Harvard University,US,43,161,42.0
+2022-2023,s03_parent,strength,9,00za53h95,ror,Johns Hopkins University,US,45,151,41.0
+2022-2023,s03_parent,strength,10,05sqd3t97,ror,,,47,237,40.0
+2022-2023,s03_parent,strength,11,03dbr7087,ror,University of Toronto,CA,39,111,37.000000000000014
+2022-2023,s03_parent,strength,12,0064kty71,ror,Sun Yat-sen University,CN,38,99,36.0
+2022-2023,s03_parent,strength,13,034t30j35,ror,Chinese Academy of Sciences,CN,34,71,34.0
+2022-2023,s03_parent,strength,14,04tfzc498,ror,Istituti di Ricovero e Cura a Carattere Scientifico,IT,33,287,33.0
+2022-2023,s03_parent,strength,15,041kmwe10,ror,Imperial College London,GB,40,240,32.99999999999999
+2022-2023,s03_parent,strength,16,05r0vyz12,ror,,,33,251,32.0
+2022-2023,s03_parent,strength,17,02drdmm93,ror,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,39,93,31.999999999999996
+2022-2023,s03_parent,strength,18,052gg0110,ror,University of Oxford,GB,32,128,30.999999999999996
+2022-2023,s03_parent,strength,19,04py2rh25,ror,Mass General Brigham,US,30,108,29.0
+2022-2023,s03_parent,strength,20,00jmfr291,ror,University of Michigan,US,32,87,28.000000000000004
+2022-2023,s03_parent,strength,21,03v76x132,ror,Yale University,US,28,106,28.0
+2022-2023,s03_parent,strength,22,0566a8c54,ror,,,29,94,28.0
+2022-2023,s03_parent,strength,23,02j1m6098,ror,Duke-NUS Medical School,SG,27,96,27.000000000000007
+2022-2023,s03_parent,strength,24,04b6nzv94,ror,Brigham and Women's Hospital,US,28,110,26.999999999999996
+2022-2023,s03_parent,strength,25,059gcgy73,ror,Nanjing Medical University,CN,30,56,26.999999999999996
+2024-2024,s03_parent,partners,1,04cw6st05,ror,University of London,GB,57,273,56.0
+2024-2024,s03_parent,partners,2,02rcrvv70,ror,,,48,161,47.0
+2024-2024,s03_parent,partners,3,00pjdza24,ror,University of California System,US,49,156,46.0
+2024-2024,s03_parent,partners,4,03czfpz43,ror,Emory University,US,27,153,26.0
+2024-2024,s03_parent,partners,5,00py81415,ror,Duke University,US,18,146,15.000000000000002
+2024-2024,s03_parent,partners,6,041kmwe10,ror,Imperial College London,GB,23,129,21.999999999999996
+2024-2024,s03_parent,partners,7,01tgyzw49,ror,National University of Singapore,SG,31,125,30.000000000000004
+2024-2024,s03_parent,partners,8,013meh722,ror,University of Cambridge,GB,12,123,12.0
+2024-2024,s03_parent,partners,9,00za53h95,ror,Johns Hopkins University,US,26,122,21.999999999999993
+2024-2024,s03_parent,partners,10,0220qvk04,ror,Shanghai Jiao Tong University,CN,36,114,29.999999999999996
+2024-2024,s03_parent,partners,11,00f54p054,ror,Stanford University,US,27,109,24.0
+2024-2024,s03_parent,partners,12,02bfwt286,ror,Monash University,AU,24,106,23.000000000000004
+2024-2024,s03_parent,partners,13,035b05819,ror,University of Copenhagen,DK,15,106,15.0
+2024-2024,s03_parent,partners,14,0384j8v12,ror,The University of Sydney,AU,15,105,14.999999999999998
+2024-2024,s03_parent,partners,15,001w7jn25,ror,Charité – Universitätsmedizin Berlin,DE,11,104,11.0
+2024-2024,s03_parent,partners,16,01ej9dk98,ror,The University of Melbourne,AU,20,103,19.0
+2024-2024,s03_parent,partners,17,040af2s02,ror,University of Helsinki,FI,9,102,9.000000000000002
+2024-2024,s03_parent,partners,18,00p991c53,ror,Huazhong University of Science and Technology,CN,21,98,15.0
+2024-2024,s03_parent,partners,19,03dbr7087,ror,University of Toronto,CA,30,92,29.0
+2024-2024,s03_parent,partners,20,0281dp749,ror,,,14,90,14.0
+2024-2024,s03_parent,partners,21,02qp3tb03,ror,Mayo Clinic,US,21,90,16.0
+2024-2024,s03_parent,partners,22,03zaddr67,ror,Moorfields Eye Hospital NHS Foundation Trust,GB,15,90,15.0
+2024-2024,s03_parent,partners,23,024d6js02,ror,Charles University,CZ,8,89,6.0
+2024-2024,s03_parent,partners,24,05r0vyz12,ror,,,16,89,16.0
+2024-2024,s03_parent,partners,25,02kkvpp62,ror,Technical University of Munich,DE,11,87,10.000000000000002
+2024-2024,s03_parent,strength,1,04cw6st05,ror,University of London,GB,57,273,56.0
+2024-2024,s03_parent,strength,2,02rcrvv70,ror,,,48,161,47.0
+2024-2024,s03_parent,strength,3,00pjdza24,ror,University of California System,US,49,156,46.0
+2024-2024,s03_parent,strength,4,01tgyzw49,ror,National University of Singapore,SG,31,125,30.000000000000004
+2024-2024,s03_parent,strength,5,0220qvk04,ror,Shanghai Jiao Tong University,CN,36,114,29.999999999999996
+2024-2024,s03_parent,strength,6,03dbr7087,ror,University of Toronto,CA,30,92,29.0
+2024-2024,s03_parent,strength,7,03czfpz43,ror,Emory University,US,27,153,26.0
+2024-2024,s03_parent,strength,8,00f54p054,ror,Stanford University,US,27,109,24.0
+2024-2024,s03_parent,strength,9,02bfwt286,ror,Monash University,AU,24,106,23.000000000000004
+2024-2024,s03_parent,strength,10,03vek6s52,ror,Harvard University,US,24,69,23.000000000000004
+2024-2024,s03_parent,strength,11,05sqd3t97,ror,,,27,64,22.999999999999996
+2024-2024,s03_parent,strength,12,034t30j35,ror,Chinese Academy of Sciences,CN,26,77,22.0
+2024-2024,s03_parent,strength,13,041kmwe10,ror,Imperial College London,GB,23,129,21.999999999999996
+2024-2024,s03_parent,strength,14,00za53h95,ror,Johns Hopkins University,US,26,122,21.999999999999993
+2024-2024,s03_parent,strength,15,0064kty71,ror,Sun Yat-sen University,CN,24,84,21.000000000000004
+2024-2024,s03_parent,strength,16,00jmfr291,ror,University of Michigan,US,25,79,21.0
+2024-2024,s03_parent,strength,17,013xs5b60,ror,Capital Medical University,CN,25,75,21.0
+2024-2024,s03_parent,strength,18,0190ak572,ror,New York University,US,24,73,19.999999999999996
+2024-2024,s03_parent,strength,19,02j1m6098,ror,Duke-NUS Medical School,SG,19,70,19.000000000000004
+2024-2024,s03_parent,strength,20,01ej9dk98,ror,The University of Melbourne,AU,20,103,19.0
+2024-2024,s03_parent,strength,21,02v51f717,ror,Peking University,CN,19,61,18.999999999999996
+2024-2024,s03_parent,strength,22,00a2xv884,ror,Zhejiang University,CN,21,47,18.0
+2024-2024,s03_parent,strength,23,00b30xv10,ror,University of Pennsylvania,US,19,70,18.0
+2024-2024,s03_parent,strength,24,01gek1696,ror,The University of Texas System,US,20,82,18.0
+2024-2024,s03_parent,strength,25,02qp3tb03,ror,Mayo Clinic,US,21,90,16.0
+2025-2025,s03_parent,partners,1,00pjdza24,ror,University of California System,US,82,269,72.99999999999999
+2025-2025,s03_parent,partners,2,04cw6st05,ror,University of London,GB,59,256,56.00000000000001
+2025-2025,s03_parent,partners,3,00f54p054,ror,Stanford University,US,48,210,42.99999999999999
+2025-2025,s03_parent,partners,4,00za53h95,ror,Johns Hopkins University,US,47,202,44.0
+2025-2025,s03_parent,partners,5,00t33hh48,ror,Chinese University of Hong Kong,HK,30,196,25.0
+2025-2025,s03_parent,partners,6,03vek6s52,ror,Harvard University,US,36,176,35.0
+2025-2025,s03_parent,partners,7,01gek1696,ror,The University of Texas System,US,38,174,35.0
+2025-2025,s03_parent,partners,8,0220qvk04,ror,Shanghai Jiao Tong University,CN,64,173,51.0
+2025-2025,s03_parent,partners,9,01tgyzw49,ror,National University of Singapore,SG,32,172,31.0
+2025-2025,s03_parent,partners,10,02rcrvv70,ror,,,61,148,57.0
+2025-2025,s03_parent,partners,11,04tfzc498,ror,Istituti di Ricovero e Cura a Carattere Scientifico,IT,23,146,21.0
+2025-2025,s03_parent,partners,12,054kvr030,ror,,,17,140,17.0
+2025-2025,s03_parent,partners,13,034t30j35,ror,Chinese Academy of Sciences,CN,35,138,34.0
+2025-2025,s03_parent,partners,14,041kmwe10,ror,Imperial College London,GB,28,137,26.0
+2025-2025,s03_parent,partners,15,0064kty71,ror,Sun Yat-sen University,CN,34,130,31.0
+2025-2025,s03_parent,partners,16,0384j8v12,ror,The University of Sydney,AU,19,130,19.0
+2025-2025,s03_parent,partners,17,05sqd3t97,ror,,,40,129,35.00000000000001
+2025-2025,s03_parent,partners,18,02j1m6098,ror,Duke-NUS Medical School,SG,21,127,21.0
+2025-2025,s03_parent,partners,19,03cve4549,ror,Tsinghua University,CN,23,125,22.000000000000007
+2025-2025,s03_parent,partners,20,03dbr7087,ror,University of Toronto,CA,41,116,41.0
+2025-2025,s03_parent,partners,21,02drdmm93,ror,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,41,115,39.0
+2025-2025,s03_parent,partners,22,01an3r305,ror,University of Pittsburgh,US,19,111,17.0
+2025-2025,s03_parent,partners,23,01ej9dk98,ror,The University of Melbourne,AU,19,110,19.000000000000004
+2025-2025,s03_parent,partners,24,03angcq70,ror,University of Birmingham,GB,14,110,14.0
+2025-2025,s03_parent,partners,25,05r0vyz12,ror,,,24,110,23.999999999999993
+2025-2025,s03_parent,strength,1,00pjdza24,ror,University of California System,US,82,269,72.99999999999999
+2025-2025,s03_parent,strength,2,02rcrvv70,ror,,,61,148,57.0
+2025-2025,s03_parent,strength,3,04cw6st05,ror,University of London,GB,59,256,56.00000000000001
+2025-2025,s03_parent,strength,4,0220qvk04,ror,Shanghai Jiao Tong University,CN,64,173,51.0
+2025-2025,s03_parent,strength,5,00za53h95,ror,Johns Hopkins University,US,47,202,44.0
+2025-2025,s03_parent,strength,6,00f54p054,ror,Stanford University,US,48,210,42.99999999999999
+2025-2025,s03_parent,strength,7,03dbr7087,ror,University of Toronto,CA,41,116,41.0
+2025-2025,s03_parent,strength,8,02drdmm93,ror,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,41,115,39.0
+2025-2025,s03_parent,strength,9,05sqd3t97,ror,,,40,129,35.00000000000001
+2025-2025,s03_parent,strength,10,01gek1696,ror,The University of Texas System,US,38,174,35.0
+2025-2025,s03_parent,strength,11,03vek6s52,ror,Harvard University,US,36,176,35.0
+2025-2025,s03_parent,strength,12,034t30j35,ror,Chinese Academy of Sciences,CN,35,138,34.0
+2025-2025,s03_parent,strength,13,0064kty71,ror,Sun Yat-sen University,CN,34,130,31.0
+2025-2025,s03_parent,strength,14,01tgyzw49,ror,National University of Singapore,SG,32,172,31.0
+2025-2025,s03_parent,strength,15,05damtm70,ror,Beijing University of Chinese Medicine,CN,30,46,30.0
+2025-2025,s03_parent,strength,16,013xs5b60,ror,Capital Medical University,CN,38,74,29.0
+2025-2025,s03_parent,strength,17,059gcgy73,ror,Nanjing Medical University,CN,35,55,28.999999999999996
+2025-2025,s03_parent,strength,18,01vjw4z39,ror,Southern Medical University,CN,29,86,27.999999999999996
+2025-2025,s03_parent,strength,19,041kmwe10,ror,Imperial College London,GB,28,137,26.0
+2025-2025,s03_parent,strength,20,036h6g940,ror,Government of India,IN,31,100,25.999999999999996
+2025-2025,s03_parent,strength,21,00t33hh48,ror,Chinese University of Hong Kong,HK,30,196,25.0
+2025-2025,s03_parent,strength,22,00jmfr291,ror,University of Michigan,US,26,101,24.0
+2025-2025,s03_parent,strength,23,00a2xv884,ror,Zhejiang University,CN,27,69,23.999999999999996
+2025-2025,s03_parent,strength,24,05r0vyz12,ror,,,24,110,23.999999999999993
+2025-2025,s03_parent,strength,25,02bfwt286,ror,Monash University,AU,24,96,23.0
+2016-2019,s06_ror_only,partners,1,00f54p054,ror,Stanford University,US,56,122,46.0
+2016-2019,s06_ror_only,partners,2,043mz5j54,ror,"University of California, San Francisco",US,42,114,37.0
+2016-2019,s06_ror_only,partners,3,03vek6s52,ror,Harvard University,US,40,104,40.00000000000001
+2016-2019,s06_ror_only,partners,4,04b6nzv94,ror,Brigham and Women's Hospital,US,25,69,22.999999999999996
+2016-2019,s06_ror_only,partners,5,00jmfr291,ror,University of Michigan,US,33,66,29.0
+2016-2019,s06_ror_only,partners,6,00240q980,ror,University of Padua,IT,17,61,12.999999999999996
+2016-2019,s06_ror_only,partners,7,04a9tmd77,ror,Icahn School of Medicine at Mount Sinai,US,23,61,19.000000000000004
+2016-2019,s06_ror_only,partners,8,00cvxb145,ror,University of Washington,US,22,60,20.0
+2016-2019,s06_ror_only,partners,9,01q9sj412,ror,University Hospital of Bern,CH,7,60,7.000000000000001
+2016-2019,s06_ror_only,partners,10,02jx3x895,ror,University College London,GB,26,60,21.0
+2016-2019,s06_ror_only,partners,11,052gg0110,ror,University of Oxford,GB,25,59,22.0
+2016-2019,s06_ror_only,partners,12,001w7jn25,ror,Charité – Universitätsmedizin Berlin,DE,7,58,7.000000000000001
+2016-2019,s06_ror_only,partners,13,00za53h95,ror,Johns Hopkins University,US,29,56,22.999999999999996
+2016-2019,s06_ror_only,partners,14,0384j8v12,ror,The University of Sydney,AU,26,55,25.0
+2016-2019,s06_ror_only,partners,15,03taz7m60,ror,University of Southern California,US,21,55,17.000000000000004
+2016-2019,s06_ror_only,partners,16,0153tk833,ror,University of Virginia,US,15,48,12.999999999999998
+2016-2019,s06_ror_only,partners,17,01tgyzw49,ror,National University of Singapore,SG,18,48,17.0
+2016-2019,s06_ror_only,partners,18,05290cv24,ror,University of Naples Federico II,IT,6,48,6.0
+2016-2019,s06_ror_only,partners,19,01ej9dk98,ror,The University of Melbourne,AU,20,47,17.999999999999993
+2016-2019,s06_ror_only,partners,20,03dbr7087,ror,University of Toronto,CA,30,47,28.999999999999996
+2016-2019,s06_ror_only,partners,21,044knj408,ror,Complexo Hospitalario Universitario A Coruña,ES,7,47,7.000000000000002
+2016-2019,s06_ror_only,partners,22,000e0be47,ror,Northwestern University,US,22,46,18.999999999999996
+2016-2019,s06_ror_only,partners,23,00b30xv10,ror,University of Pennsylvania,US,23,46,17.0
+2016-2019,s06_ror_only,partners,24,02vjkv261,ror,Inserm,FR,13,46,13.0
+2016-2019,s06_ror_only,partners,25,04cw6st05,ror,University of London,GB,5,46,3.9999999999999996
+2016-2019,s06_ror_only,strength,1,00f54p054,ror,Stanford University,US,56,122,46.0
+2016-2019,s06_ror_only,strength,2,03vek6s52,ror,Harvard University,US,40,104,40.00000000000001
+2016-2019,s06_ror_only,strength,3,043mz5j54,ror,"University of California, San Francisco",US,42,114,37.0
+2016-2019,s06_ror_only,strength,4,00jmfr291,ror,University of Michigan,US,33,66,29.0
+2016-2019,s06_ror_only,strength,5,03dbr7087,ror,University of Toronto,CA,30,47,28.999999999999996
+2016-2019,s06_ror_only,strength,6,0384j8v12,ror,The University of Sydney,AU,26,55,25.0
+2016-2019,s06_ror_only,strength,7,05dq2gs74,ror,Vanderbilt University Medical Center,US,25,30,23.0
+2016-2019,s06_ror_only,strength,8,00za53h95,ror,Johns Hopkins University,US,29,56,22.999999999999996
+2016-2019,s06_ror_only,strength,9,04b6nzv94,ror,Brigham and Women's Hospital,US,25,69,22.999999999999996
+2016-2019,s06_ror_only,strength,10,00hj8s172,ror,Columbia University,US,27,38,22.0
+2016-2019,s06_ror_only,strength,11,052gg0110,ror,University of Oxford,GB,25,59,22.0
+2016-2019,s06_ror_only,strength,12,002pd6e78,ror,Massachusetts General Hospital,US,22,41,21.0
+2016-2019,s06_ror_only,strength,13,02jx3x895,ror,University College London,GB,26,60,21.0
+2016-2019,s06_ror_only,strength,14,03v76x132,ror,Yale University,US,24,42,21.0
+2016-2019,s06_ror_only,strength,15,046rm7j60,ror,"University of California, Los Angeles",US,28,39,21.0
+2016-2019,s06_ror_only,strength,16,00py81415,ror,Duke University,US,25,45,20.999999999999996
+2016-2019,s06_ror_only,strength,17,00cvxb145,ror,University of Washington,US,22,60,20.0
+2016-2019,s06_ror_only,strength,18,04a9tmd77,ror,Icahn School of Medicine at Mount Sinai,US,23,61,19.000000000000004
+2016-2019,s06_ror_only,strength,19,02vm5rt34,ror,Vanderbilt University,US,20,44,19.0
+2016-2019,s06_ror_only,strength,20,000e0be47,ror,Northwestern University,US,22,46,18.999999999999996
+2016-2019,s06_ror_only,strength,21,01an7q238,ror,"University of California, Berkeley",US,20,32,18.999999999999996
+2016-2019,s06_ror_only,strength,22,01ej9dk98,ror,The University of Melbourne,AU,20,47,17.999999999999993
+2016-2019,s06_ror_only,strength,23,01xtthb56,ror,University of Oslo,NO,17,31,17.000000000000004
+2016-2019,s06_ror_only,strength,24,03taz7m60,ror,University of Southern California,US,21,55,17.000000000000004
+2016-2019,s06_ror_only,strength,25,00b30xv10,ror,University of Pennsylvania,US,23,46,17.0
+2020-2021,s06_ror_only,partners,1,02qp3tb03,ror,Mayo Clinic,US,32,152,27.999999999999996
+2020-2021,s06_ror_only,partners,2,052gg0110,ror,University of Oxford,GB,42,151,35.0
+2020-2021,s06_ror_only,partners,3,00za53h95,ror,Johns Hopkins University,US,42,139,35.0
+2020-2021,s06_ror_only,partners,4,00f54p054,ror,Stanford University,US,35,130,34.0
+2020-2021,s06_ror_only,partners,5,041kmwe10,ror,Imperial College London,GB,28,127,25.0
+2020-2021,s06_ror_only,partners,6,00cvxb145,ror,University of Washington,US,34,126,33.0
+2020-2021,s06_ror_only,partners,7,01tgyzw49,ror,National University of Singapore,SG,33,116,33.00000000000001
+2020-2021,s06_ror_only,partners,8,035b05819,ror,University of Copenhagen,DK,22,115,22.0
+2020-2021,s06_ror_only,partners,9,04b6nzv94,ror,Brigham and Women's Hospital,US,35,115,31.0
+2020-2021,s06_ror_only,partners,10,00t33hh48,ror,Chinese University of Hong Kong,HK,26,110,24.999999999999996
+2020-2021,s06_ror_only,partners,11,02jx3x895,ror,University College London,GB,26,110,26.0
+2020-2021,s06_ror_only,partners,12,02y3ad647,ror,University of Florida,US,21,110,19.0
+2020-2021,s06_ror_only,partners,13,043mz5j54,ror,"University of California, San Francisco",US,32,105,31.000000000000004
+2020-2021,s06_ror_only,partners,14,0130frc33,ror,University of North Carolina at Chapel Hill,US,23,103,21.0
+2020-2021,s06_ror_only,partners,15,03czfpz43,ror,Emory University,US,25,101,20.999999999999996
+2020-2021,s06_ror_only,partners,16,03dbr7087,ror,University of Toronto,CA,35,100,33.00000000000001
+2020-2021,s06_ror_only,partners,17,056d84691,ror,Karolinska Institutet,SE,17,99,15.0
+2020-2021,s06_ror_only,partners,18,0220qvk04,ror,Shanghai Jiao Tong University,CN,30,97,25.0
+2020-2021,s06_ror_only,partners,19,03vek6s52,ror,Harvard University,US,36,95,36.0
+2020-2021,s06_ror_only,partners,20,02dgjyy92,ror,University of Miami,US,15,94,14.0
+2020-2021,s06_ror_only,partners,21,03rmrcq20,ror,University of British Columbia,CA,18,90,17.0
+2020-2021,s06_ror_only,partners,22,000e0be47,ror,Northwestern University,US,28,89,22.999999999999996
+2020-2021,s06_ror_only,partners,23,00jmfr291,ror,University of Michigan,US,26,86,21.999999999999996
+2020-2021,s06_ror_only,partners,24,03xjacd83,ror,Cleveland Clinic,US,21,86,19.999999999999993
+2020-2021,s06_ror_only,partners,25,046rm7j60,ror,"University of California, Los Angeles",US,26,85,24.000000000000004
+2020-2021,s06_ror_only,strength,1,03vek6s52,ror,Harvard University,US,36,95,36.0
+2020-2021,s06_ror_only,strength,2,00za53h95,ror,Johns Hopkins University,US,42,139,35.0
+2020-2021,s06_ror_only,strength,3,052gg0110,ror,University of Oxford,GB,42,151,35.0
+2020-2021,s06_ror_only,strength,4,00f54p054,ror,Stanford University,US,35,130,34.0
+2020-2021,s06_ror_only,strength,5,01tgyzw49,ror,National University of Singapore,SG,33,116,33.00000000000001
+2020-2021,s06_ror_only,strength,6,03dbr7087,ror,University of Toronto,CA,35,100,33.00000000000001
+2020-2021,s06_ror_only,strength,7,00cvxb145,ror,University of Washington,US,34,126,33.0
+2020-2021,s06_ror_only,strength,8,043mz5j54,ror,"University of California, San Francisco",US,32,105,31.000000000000004
+2020-2021,s06_ror_only,strength,9,04b6nzv94,ror,Brigham and Women's Hospital,US,35,115,31.0
+2020-2021,s06_ror_only,strength,10,02qp3tb03,ror,Mayo Clinic,US,32,152,27.999999999999996
+2020-2021,s06_ror_only,strength,11,02jx3x895,ror,University College London,GB,26,110,26.0
+2020-2021,s06_ror_only,strength,12,0220qvk04,ror,Shanghai Jiao Tong University,CN,30,97,25.0
+2020-2021,s06_ror_only,strength,13,041kmwe10,ror,Imperial College London,GB,28,127,25.0
+2020-2021,s06_ror_only,strength,14,00t33hh48,ror,Chinese University of Hong Kong,HK,26,110,24.999999999999996
+2020-2021,s06_ror_only,strength,15,046rm7j60,ror,"University of California, Los Angeles",US,26,85,24.000000000000004
+2020-2021,s06_ror_only,strength,16,03taz7m60,ror,University of Southern California,US,26,73,23.000000000000004
+2020-2021,s06_ror_only,strength,17,0190ak572,ror,New York University,US,24,55,23.0
+2020-2021,s06_ror_only,strength,18,01ej9dk98,ror,The University of Melbourne,AU,23,75,23.0
+2020-2021,s06_ror_only,strength,19,000e0be47,ror,Northwestern University,US,28,89,22.999999999999996
+2020-2021,s06_ror_only,strength,20,00py81415,ror,Duke University,US,23,75,22.000000000000004
+2020-2021,s06_ror_only,strength,21,035b05819,ror,University of Copenhagen,DK,22,115,22.0
+2020-2021,s06_ror_only,strength,22,0384j8v12,ror,The University of Sydney,AU,22,69,22.0
+2020-2021,s06_ror_only,strength,23,00jmfr291,ror,University of Michigan,US,26,86,21.999999999999996
+2020-2021,s06_ror_only,strength,24,0130frc33,ror,University of North Carolina at Chapel Hill,US,23,103,21.0
+2020-2021,s06_ror_only,strength,25,02crz6e12,ror,Singapore Eye Research Institute,SG,21,58,21.0
+2022-2023,s06_ror_only,partners,1,041kmwe10,ror,Imperial College London,GB,39,201,32.0
+2022-2023,s06_ror_only,partners,2,035b05819,ror,University of Copenhagen,DK,26,200,25.0
+2022-2023,s06_ror_only,partners,3,0384j8v12,ror,The University of Sydney,AU,24,174,21.999999999999996
+2022-2023,s06_ror_only,partners,4,043mz5j54,ror,"University of California, San Francisco",US,48,156,41.0
+2022-2023,s06_ror_only,partners,5,05bpbnx46,ror,Copenhagen University Hospital,DK,11,152,11.0
+2022-2023,s06_ror_only,partners,6,01nrxwf90,ror,University of Edinburgh,GB,20,151,20.0
+2022-2023,s06_ror_only,partners,7,056d84691,ror,Karolinska Institutet,SE,23,148,21.0
+2022-2023,s06_ror_only,partners,8,02bfwt286,ror,Monash University,AU,23,145,21.0
+2022-2023,s06_ror_only,partners,9,03vek6s52,ror,Harvard University,US,43,144,41.0
+2022-2023,s06_ror_only,partners,10,05vghhr25,ror,University of Turku,FI,10,144,10.0
+2022-2023,s06_ror_only,partners,11,05290cv24,ror,University of Naples Federico II,IT,15,138,11.0
+2022-2023,s06_ror_only,partners,12,05njb9z20,ror,University of Ljubljana,SI,9,137,7.000000000000001
+2022-2023,s06_ror_only,partners,13,02t4ekc95,ror,Medical University of Lodz,PL,5,136,4.999999999999999
+2022-2023,s06_ror_only,partners,14,02fa3aq29,ror,McMaster University,CA,14,134,13.0
+2022-2023,s06_ror_only,partners,15,01tgyzw49,ror,National University of Singapore,SG,42,133,42.0
+2022-2023,s06_ror_only,partners,16,040af2s02,ror,University of Helsinki,FI,12,133,12.0
+2022-2023,s06_ror_only,partners,17,02jx3x895,ror,University College London,GB,36,128,33.000000000000014
+2022-2023,s06_ror_only,partners,18,00za53h95,ror,Johns Hopkins University,US,45,127,38.0
+2022-2023,s06_ror_only,partners,19,00f54p054,ror,Stanford University,US,56,125,45.0
+2022-2023,s06_ror_only,partners,20,021018s57,ror,Universitat de Barcelona,ES,10,125,9.999999999999996
+2022-2023,s06_ror_only,partners,21,04gnjpq42,ror,National and Kapodistrian University of Athens,GR,6,124,6.000000000000003
+2022-2023,s06_ror_only,partners,22,052gg0110,ror,University of Oxford,GB,32,124,30.000000000000004
+2022-2023,s06_ror_only,partners,23,02a2kzf50,ror,Hospital Clínic de Barcelona,ES,8,123,8.000000000000002
+2022-2023,s06_ror_only,partners,24,05grdyy37,ror,Amsterdam UMC,NL,9,121,8.0
+2022-2023,s06_ror_only,partners,25,04sjchr03,ror,Université Laval,CA,9,119,8.999999999999998
+2022-2023,s06_ror_only,strength,1,00f54p054,ror,Stanford University,US,56,125,45.0
+2022-2023,s06_ror_only,strength,2,01tgyzw49,ror,National University of Singapore,SG,42,133,42.0
+2022-2023,s06_ror_only,strength,3,0220qvk04,ror,Shanghai Jiao Tong University,CN,54,99,41.0
+2022-2023,s06_ror_only,strength,4,03vek6s52,ror,Harvard University,US,43,144,41.0
+2022-2023,s06_ror_only,strength,5,043mz5j54,ror,"University of California, San Francisco",US,48,156,41.0
+2022-2023,s06_ror_only,strength,6,00za53h95,ror,Johns Hopkins University,US,45,127,38.0
+2022-2023,s06_ror_only,strength,7,03dbr7087,ror,University of Toronto,CA,39,104,37.00000000000002
+2022-2023,s06_ror_only,strength,8,02jx3x895,ror,University College London,GB,36,128,33.000000000000014
+2022-2023,s06_ror_only,strength,9,041kmwe10,ror,Imperial College London,GB,39,201,32.0
+2022-2023,s06_ror_only,strength,10,0064kty71,ror,Sun Yat-sen University,CN,37,75,31.999999999999996
+2022-2023,s06_ror_only,strength,11,052gg0110,ror,University of Oxford,GB,32,124,30.000000000000004
+2022-2023,s06_ror_only,strength,12,02drdmm93,ror,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,38,66,30.0
+2022-2023,s06_ror_only,strength,13,03v76x132,ror,Yale University,US,28,100,27.999999999999996
+2022-2023,s06_ror_only,strength,14,02j1m6098,ror,Duke-NUS Medical School,SG,27,83,27.000000000000004
+2022-2023,s06_ror_only,strength,15,002pd6e78,ror,Massachusetts General Hospital,US,28,100,27.0
+2022-2023,s06_ror_only,strength,16,00jmfr291,ror,University of Michigan,US,32,81,27.0
+2022-2023,s06_ror_only,strength,17,04b6nzv94,ror,Brigham and Women's Hospital,US,28,102,27.0
+2022-2023,s06_ror_only,strength,18,03taz7m60,ror,University of Southern California,US,28,70,25.999999999999996
+2022-2023,s06_ror_only,strength,19,035b05819,ror,University of Copenhagen,DK,26,200,25.0
+2022-2023,s06_ror_only,strength,20,03wmf1y16,ror,University of Colorado Anschutz,US,26,104,24.000000000000007
+2022-2023,s06_ror_only,strength,21,00b30xv10,ror,University of Pennsylvania,US,25,77,24.0
+2022-2023,s06_ror_only,strength,22,013q1eq08,ror,Fudan University,CN,35,54,24.0
+2022-2023,s06_ror_only,strength,23,0190ak572,ror,New York University,US,25,64,24.0
+2022-2023,s06_ror_only,strength,24,027m9bs27,ror,University of Manchester,GB,25,92,24.0
+2022-2023,s06_ror_only,strength,25,02qp3tb03,ror,Mayo Clinic,US,30,115,24.0
+2024-2024,s06_ror_only,partners,1,02jx3x895,ror,University College London,GB,29,167,28.000000000000004
+2024-2024,s06_ror_only,partners,2,03czfpz43,ror,Emory University,US,27,140,26.0
+2024-2024,s06_ror_only,partners,3,00py81415,ror,Duke University,US,17,122,12.000000000000002
+2024-2024,s06_ror_only,partners,4,013meh722,ror,University of Cambridge,GB,12,120,12.0
+2024-2024,s06_ror_only,partners,5,041kmwe10,ror,Imperial College London,GB,23,120,22.0
+2024-2024,s06_ror_only,partners,6,01tgyzw49,ror,National University of Singapore,SG,27,117,25.999999999999996
+2024-2024,s06_ror_only,partners,7,00za53h95,ror,Johns Hopkins University,US,26,112,21.999999999999993
+2024-2024,s06_ror_only,partners,8,0384j8v12,ror,The University of Sydney,AU,15,102,15.000000000000002
+2024-2024,s06_ror_only,partners,9,0220qvk04,ror,Shanghai Jiao Tong University,CN,36,98,27.999999999999996
+2024-2024,s06_ror_only,partners,10,01ej9dk98,ror,The University of Melbourne,AU,20,97,19.0
+2024-2024,s06_ror_only,partners,11,040af2s02,ror,University of Helsinki,FI,9,97,9.0
+2024-2024,s06_ror_only,partners,12,035b05819,ror,University of Copenhagen,DK,15,94,15.000000000000002
+2024-2024,s06_ror_only,partners,13,02bfwt286,ror,Monash University,AU,24,93,23.0
+2024-2024,s06_ror_only,partners,14,00p991c53,ror,Huazhong University of Science and Technology,CN,21,88,14.999999999999998
+2024-2024,s06_ror_only,partners,15,03dbr7087,ror,University of Toronto,CA,30,86,28.999999999999996
+2024-2024,s06_ror_only,partners,16,001w7jn25,ror,Charité – Universitätsmedizin Berlin,DE,9,84,9.0
+2024-2024,s06_ror_only,partners,17,02kkvpp62,ror,Technical University of Munich,DE,11,84,10.000000000000002
+2024-2024,s06_ror_only,partners,18,02qp3tb03,ror,Mayo Clinic,US,19,80,15.000000000000005
+2024-2024,s06_ror_only,partners,19,024d6js02,ror,Charles University,CZ,8,78,5.999999999999999
+2024-2024,s06_ror_only,partners,20,043mz5j54,ror,"University of California, San Francisco",US,17,78,17.0
+2024-2024,s06_ror_only,partners,21,00cfam450,ror,Helmholtz Munich,DE,11,77,11.0
+2024-2024,s06_ror_only,partners,22,00t33hh48,ror,Chinese University of Hong Kong,HK,16,77,14.000000000000002
+2024-2024,s06_ror_only,partners,23,05591te55,ror,Ludwig-Maximilians-Universität München,DE,12,77,12.000000000000004
+2024-2024,s06_ror_only,partners,24,031t5w623,ror,German Centre for Cardiovascular Research,DE,7,76,6.999999999999999
+2024-2024,s06_ror_only,partners,25,00ca2c886,ror,Instituto de Salud Carlos III,ES,11,75,11.000000000000002
+2024-2024,s06_ror_only,strength,1,03dbr7087,ror,University of Toronto,CA,30,86,28.999999999999996
+2024-2024,s06_ror_only,strength,2,02jx3x895,ror,University College London,GB,29,167,28.000000000000004
+2024-2024,s06_ror_only,strength,3,0220qvk04,ror,Shanghai Jiao Tong University,CN,36,98,27.999999999999996
+2024-2024,s06_ror_only,strength,4,03czfpz43,ror,Emory University,US,27,140,26.0
+2024-2024,s06_ror_only,strength,5,01tgyzw49,ror,National University of Singapore,SG,27,117,25.999999999999996
+2024-2024,s06_ror_only,strength,6,02bfwt286,ror,Monash University,AU,24,93,23.0
+2024-2024,s06_ror_only,strength,7,03vek6s52,ror,Harvard University,US,24,60,22.999999999999996
+2024-2024,s06_ror_only,strength,8,041kmwe10,ror,Imperial College London,GB,23,120,22.0
+2024-2024,s06_ror_only,strength,9,00za53h95,ror,Johns Hopkins University,US,26,112,21.999999999999993
+2024-2024,s06_ror_only,strength,10,00jmfr291,ror,University of Michigan,US,25,72,20.999999999999996
+2024-2024,s06_ror_only,strength,11,00f54p054,ror,Stanford University,US,23,73,20.0
+2024-2024,s06_ror_only,strength,12,0190ak572,ror,New York University,US,24,67,19.000000000000004
+2024-2024,s06_ror_only,strength,13,01ej9dk98,ror,The University of Melbourne,AU,20,97,19.0
+2024-2024,s06_ror_only,strength,14,02j1m6098,ror,Duke-NUS Medical School,SG,19,65,18.999999999999996
+2024-2024,s06_ror_only,strength,15,02v51f717,ror,Peking University,CN,19,50,18.999999999999996
+2024-2024,s06_ror_only,strength,16,013xs5b60,ror,Capital Medical University,CN,25,55,18.000000000000004
+2024-2024,s06_ror_only,strength,17,0064kty71,ror,Sun Yat-sen University,CN,23,65,18.0
+2024-2024,s06_ror_only,strength,18,00b30xv10,ror,University of Pennsylvania,US,19,69,17.000000000000004
+2024-2024,s06_ror_only,strength,19,0220mzb33,ror,King's College London,GB,17,75,17.0
+2024-2024,s06_ror_only,strength,20,043mz5j54,ror,"University of California, San Francisco",US,17,78,17.0
+2024-2024,s06_ror_only,strength,21,04m5j1k67,ror,Aalborg University,DK,19,22,16.000000000000004
+2024-2024,s06_ror_only,strength,22,02qp3tb03,ror,Mayo Clinic,US,19,80,15.000000000000005
+2024-2024,s06_ror_only,strength,23,035b05819,ror,University of Copenhagen,DK,15,94,15.000000000000002
+2024-2024,s06_ror_only,strength,24,0384j8v12,ror,The University of Sydney,AU,15,102,15.000000000000002
+2024-2024,s06_ror_only,strength,25,00f1zfq44,ror,Central South University,CN,15,38,14.999999999999998
+2025-2025,s06_ror_only,partners,1,00za53h95,ror,Johns Hopkins University,US,47,194,43.0
+2025-2025,s06_ror_only,partners,2,00f54p054,ror,Stanford University,US,47,175,43.99999999999999
+2025-2025,s06_ror_only,partners,3,00t33hh48,ror,Chinese University of Hong Kong,HK,30,173,25.0
+2025-2025,s06_ror_only,partners,4,03vek6s52,ror,Harvard University,US,36,159,34.0
+2025-2025,s06_ror_only,partners,5,0220qvk04,ror,Shanghai Jiao Tong University,CN,64,143,48.0
+2025-2025,s06_ror_only,partners,6,01tgyzw49,ror,National University of Singapore,SG,30,141,30.0
+2025-2025,s06_ror_only,partners,7,041kmwe10,ror,Imperial College London,GB,28,128,25.0
+2025-2025,s06_ror_only,partners,8,043mz5j54,ror,"University of California, San Francisco",US,26,121,26.0
+2025-2025,s06_ror_only,partners,9,0064kty71,ror,Sun Yat-sen University,CN,34,114,28.0
+2025-2025,s06_ror_only,partners,10,02jx3x895,ror,University College London,GB,23,114,23.0
+2025-2025,s06_ror_only,partners,11,0384j8v12,ror,The University of Sydney,AU,19,114,19.0
+2025-2025,s06_ror_only,partners,12,03dbr7087,ror,University of Toronto,CA,40,110,40.00000000000001
+2025-2025,s06_ror_only,partners,13,00se2k293,ror,National Yang Ming Chiao Tung University,TW,14,109,14.0
+2025-2025,s06_ror_only,partners,14,02j1m6098,ror,Duke-NUS Medical School,SG,21,109,21.0
+2025-2025,s06_ror_only,partners,15,03cve4549,ror,Tsinghua University,CN,23,108,22.0
+2025-2025,s06_ror_only,partners,16,01an3r305,ror,University of Pittsburgh,US,19,107,17.0
+2025-2025,s06_ror_only,partners,17,0168r3w48,ror,University of California San Diego,US,22,101,21.000000000000004
+2025-2025,s06_ror_only,partners,18,01ej9dk98,ror,The University of Melbourne,AU,19,101,19.0
+2025-2025,s06_ror_only,partners,19,03angcq70,ror,University of Birmingham,GB,14,101,14.0
+2025-2025,s06_ror_only,partners,20,02drdmm93,ror,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,41,99,37.0
+2025-2025,s06_ror_only,partners,21,00d80zx46,ror,Chang Gung University,TW,11,94,11.000000000000004
+2025-2025,s06_ror_only,partners,22,00jmfr291,ror,University of Michigan,US,26,94,22.0
+2025-2025,s06_ror_only,partners,23,03czfpz43,ror,Emory University,US,23,92,19.0
+2025-2025,s06_ror_only,partners,24,04a9tmd77,ror,Icahn School of Medicine at Mount Sinai,US,23,91,20.0
+2025-2025,s06_ror_only,partners,25,02fa3aq29,ror,McMaster University,CA,14,90,13.0
+2025-2025,s06_ror_only,strength,1,0220qvk04,ror,Shanghai Jiao Tong University,CN,64,143,48.0
+2025-2025,s06_ror_only,strength,2,00f54p054,ror,Stanford University,US,47,175,43.99999999999999
+2025-2025,s06_ror_only,strength,3,00za53h95,ror,Johns Hopkins University,US,47,194,43.0
+2025-2025,s06_ror_only,strength,4,03dbr7087,ror,University of Toronto,CA,40,110,40.00000000000001
+2025-2025,s06_ror_only,strength,5,02drdmm93,ror,Chinese Academy of Medical Sciences & Peking Union Medical College,CN,41,99,37.0
+2025-2025,s06_ror_only,strength,6,03vek6s52,ror,Harvard University,US,36,159,34.0
+2025-2025,s06_ror_only,strength,7,01tgyzw49,ror,National University of Singapore,SG,30,141,30.0
+2025-2025,s06_ror_only,strength,8,0064kty71,ror,Sun Yat-sen University,CN,34,114,28.0
+2025-2025,s06_ror_only,strength,9,059gcgy73,ror,Nanjing Medical University,CN,34,46,27.0
+2025-2025,s06_ror_only,strength,10,043mz5j54,ror,"University of California, San Francisco",US,26,121,26.0
+2025-2025,s06_ror_only,strength,11,00t33hh48,ror,Chinese University of Hong Kong,HK,30,173,25.0
+2025-2025,s06_ror_only,strength,12,013xs5b60,ror,Capital Medical University,CN,38,57,25.0
+2025-2025,s06_ror_only,strength,13,041kmwe10,ror,Imperial College London,GB,28,128,25.0
+2025-2025,s06_ror_only,strength,14,05damtm70,ror,Beijing University of Chinese Medicine,CN,30,33,24.999999999999996
+2025-2025,s06_ror_only,strength,15,01vjw4z39,ror,Southern Medical University,CN,29,62,23.999999999999996
+2025-2025,s06_ror_only,strength,16,02jx3x895,ror,University College London,GB,23,114,23.0
+2025-2025,s06_ror_only,strength,17,00a2xv884,ror,Zhejiang University,CN,27,52,22.999999999999996
+2025-2025,s06_ror_only,strength,18,00jmfr291,ror,University of Michigan,US,26,94,22.0
+2025-2025,s06_ror_only,strength,19,03cve4549,ror,Tsinghua University,CN,23,108,22.0
+2025-2025,s06_ror_only,strength,20,02bfwt286,ror,Monash University,AU,22,85,21.999999999999993
+2025-2025,s06_ror_only,strength,21,0168r3w48,ror,University of California San Diego,US,22,101,21.000000000000004
+2025-2025,s06_ror_only,strength,22,013q1eq08,ror,Fudan University,CN,25,85,21.0
+2025-2025,s06_ror_only,strength,23,02j1m6098,ror,Duke-NUS Medical School,SG,21,109,21.0
+2025-2025,s06_ror_only,strength,24,02f81g417,ror,King Saud University,SA,26,70,20.999999999999996
+2025-2025,s06_ror_only,strength,25,035b05819,ror,University of Copenhagen,DK,21,69,20.999999999999993
