@@ -1,0 +1,68 @@
+{
+  "window": "2016-2025",
+  "units": "distinct units of a publication, as listed (before standardization): n_units of ai_diabetology.analysis_v2_1.publication_table, the paper size of A6",
+  "estimate": "least-squares slope of the yearly means on the year",
+  "interval_reported": "percentile bootstrap over publications (2.5th and 97.5th percentiles): each resample draws, with replacement, as many publications as the population has in the window, and the yearly means and their slope are computed again",
+  "interval_beside_it": "linear_model_of_yearly_means: the t interval of the simple linear model of the yearly means (it reflects the scatter of the yearly means about the line, not the sampling of publications)",
+  "n_boot": 1000,
+  "populations": {
+    "network_series": {
+      "rule": "all",
+      "n_publications": 14456,
+      "first_year": 2016,
+      "last_year": 2025,
+      "mean_first_year": 3.2789598108747047,
+      "mean_last_year": 4.346274621752784,
+      "difference_last_minus_first": 1.067314810878079,
+      "difference_boot_lo": 0.796975378610094,
+      "difference_boot_hi": 1.331542917080083,
+      "slope_per_year": 0.12420059231446842,
+      "slope_boot_lo": 0.10145283888791622,
+      "slope_boot_hi": 0.14559253082525347,
+      "boot_n": 1000,
+      "boot_skipped_empty_year": 0,
+      "seed": [
+        20261130,
+        0
+      ],
+      "linear_model_of_yearly_means": {
+        "n_points": 10,
+        "slope_se": 0.025369234835158332,
+        "slope_lo": 0.06569903187762774,
+        "slope_hi": 0.1827021527513091,
+        "degrees_of_freedom": 8,
+        "r_squared": 0.7497500957017631
+      },
+      "line": "Mean units per publication, all network-series publications (n = 14,456): 3.28 in 2016 and 4.35 in 2025; slope of the yearly means 0.124 per year (95% CI 0.101 to 0.146; percentile bootstrap over publications, 1,000 resamples)."
+    },
+    "eligible": {
+      "rule": "at_least_2_units",
+      "n_publications": 12546,
+      "first_year": 2016,
+      "last_year": 2025,
+      "mean_first_year": 4.133116883116883,
+      "mean_last_year": 4.835732984293194,
+      "difference_last_minus_first": 0.7026161011763108,
+      "difference_boot_lo": 0.39472181460940736,
+      "difference_boot_hi": 0.9861235739751558,
+      "slope_per_year": 0.09377718821514584,
+      "slope_boot_lo": 0.06805094933452528,
+      "slope_boot_hi": 0.11681242926071445,
+      "boot_n": 1000,
+      "boot_skipped_empty_year": 0,
+      "seed": [
+        20261130,
+        1
+      ],
+      "linear_model_of_yearly_means": {
+        "n_points": 10,
+        "slope_se": 0.01890173654419914,
+        "slope_lo": 0.05018970558168293,
+        "slope_hi": 0.13736467084860876,
+        "degrees_of_freedom": 8,
+        "r_squared": 0.7547103215087115
+      },
+      "line": "Mean units per publication, eligible publications of the interdisciplinarity analysis (n = 12,546): 4.13 in 2016 and 4.84 in 2025; slope of the yearly means 0.094 per year (95% CI 0.068 to 0.117; percentile bootstrap over publications, 1,000 resamples)."
+    }
+  }
+}

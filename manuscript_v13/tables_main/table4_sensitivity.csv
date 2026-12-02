@@ -1,0 +1,22 @@
+"a, Network connectivity","In the largest component in 2025, %","Change from 2016–2019 to 2025 in equal-size samples, percentage points (2.5th–97.5th percentiles)"
+"Institutions, main analysis",86.8,2.9 (0.2 to 5.6)
+Institutions with a ROR record only (no local identifiers),87.3,3.6 (1.0 to 6.3)
+Institutions merged into their parent organization,87.1,1.8 (−0.9 to 4.5)
+"Institutions, without the five publications with 50 or more affiliations",86.8,2.8 (0.02 to 5.5)
+"Institutions, 2019–2025 only",86.8,−0.7 (−8.2 to 6.2)†
+"Standardized units, main analysis",31.7,−3.0 (−9.4 to 3.7)
+"Standardized units, close pairs merged",43.4,−6.8 (−12.7 to −1.0)
+"Standardized units, 2019–2025 only",31.7,0.8 (−4.0 to 7.4)†
+Institution × domain as nodes,68.5,1.6 (−2.7 to 5.8)
+Raw affiliation text as nodes,5.2,1.8 (0.3 to 3.8)
+"¶ b, Interdisciplinarity (publications spanning three or more domains)",Odds ratio per year (95% CI),"Difference between 2025 and 2016, percentage points (95% CI)"
+Main analysis (adjusted for units and institutions per publication),0.976 (0.959–0.995),−4.7 (−8.9 to 0.2)
+Adjusted for units per publication only,0.977 (0.960–0.997),−4.8 (−9.0 to 0.2)
+2019–2025 only,0.988 (0.965–1.012),−1.2 (−4.1 to 2.0)†
+Without the five publications with 50 or more affiliations,0.977 (0.961–0.996),−4.8 (−9.4 to −0.1)
+Without retracted publications,0.977 (0.958–0.996),−5.1 (−9.8 to −0.3)
+"Without listed units coded ""unit not specified""",0.960 (0.943–0.978),−7.8 (−12.2 to −3.4)
+"""Unit not specified"" at healthcare institutions counted as general and internal medicine",0.975 (0.958–0.995),−5.1 (−9.4 to −0.3)
+13 broader labels,0.968 (0.951–0.986),−5.1 (−9.7 to −0.1)
+Merged specialties,0.977 (0.961–0.997),−3.7 (−8.0 to 1.2)
+Eight analysis groups,0.976 (0.959–0.994),−3.9 (−8.7 to 1.4)

@@ -1,0 +1,10 @@
+pmid,in_cohort,in_network_series,n_raw_strings,n_units,listed_meeting_abstract,listed_large_record,at_or_over_threshold
+27294413,True,False,301,300,True,False,True
+27409075,True,False,521,513,True,False,True
+27490260,True,False,252,252,True,False,True
+27885969,True,False,636,631,True,False,True
+32920811,True,True,71,71,False,True,True
+37042071,True,True,130,130,False,True,True
+38839884,True,True,75,73,False,True,True
+39030266,True,True,57,50,False,True,True
+40307701,True,True,56,54,False,True,True

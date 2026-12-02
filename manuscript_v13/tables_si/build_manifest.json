@@ -1,0 +1,191 @@
+{
+  "script": "scripts/revision/build_si_tables_v13.py",
+  "built_at": "2026-12-02T04:47:32+00:00",
+  "layered_on": "scripts/revision/build_si_tables_v12.py",
+  "inputs_sha256": {
+    "config/analysis_v2_1.yaml": "bd640cfb0f2296a927535517408d1de665c256a3ce489cfccef0099c44e94ed1",
+    "outputs_v2/analysis_v2_1/institutions_validated/MANIFEST.json": "2c31eca305341ef7733273d622e0aef38b265795e4d908427b0d9e698dd042cb",
+    "outputs_v2/analysis_v2_1/institutions_validated/a10_funding/grant_reporting_by_country.csv": "6d025b4786c9b630c349a52732297554646331038089ea0be8d5fe1f76b78ffd",
+    "outputs_v2/analysis_v2_1/institutions_validated/a10_funding/grant_reporting_trend.json": "b111b0f2ff0d181eb233d8f23c5c52bae942b16a354b4cba67827a9777aa5312",
+    "outputs_v2/analysis_v2_1/institutions_validated/a11_sensitivity/network_material_change.csv": "1f636e4527bcf604ef727e67678ca602508829de3dc4137c39e1da00eaf5664b",
+    "outputs_v2/analysis_v2_1/institutions_validated/a11_sensitivity/summary.csv": "7367c5af457f56c5d452d33fc1a2bfbbc1590f97e4de7cae71bfe8da0adc5d9e",
+    "outputs_v2/analysis_v2_1/institutions_validated/a11_sensitivity/summary_deferred.csv": "c11373e79e40ee0916458474e2b772bb5cde866acdb786be9e87a6a346e7b880",
+    "outputs_v2/analysis_v2_1/institutions_validated/a13_within_between/pairs_by_window.csv": "5178fa45a6e220a7e389f1db62b123994a1734d0a5872a9a728251b317471509",
+    "outputs_v2/analysis_v2_1/institutions_validated/a13_within_between/same_domain_by_kind.csv": "b295e31a037890918ec3decbef1bcfd196ea9dba950cb04da7483e8d5038e91e",
+    "outputs_v2/analysis_v2_1/institutions_validated/a13_within_between/submitted_ties.csv": "fa3af880fb4b93e07b07cd97b46782e53d3c2e55fc831f2eefc0504b9140493d",
+    "outputs_v2/analysis_v2_1/institutions_validated/a13_within_between/within_between_trend.json": "956ca4af48588564cda5ea516049bbbb7486c87936291ca9d4d24bcf97cd0604",
+    "outputs_v2/analysis_v2_1/institutions_validated/a1_a2_counts/affiliation_coverage_by_year.csv": "499975331384488caa828cafbac7a02131ca676b510e08ed18894a5e2f59aad0",
+    "outputs_v2/analysis_v2_1/institutions_validated/a1_a2_counts/annual_counts.csv": "6da287bed0aa4d4a045887fbb9d6ad9be29bfa92ced2989c13bdc092daa1ec30",
+    "outputs_v2/analysis_v2_1/institutions_validated/a2_structure/subsample_differences.csv": "d36e342c5d5dffb2a8e5186f137120b9cb9e1dba68cfffdcafb3192125773a1d",
+    "outputs_v2/analysis_v2_1/institutions_validated/a2_structure/subsample_summary.csv": "70127a50291031f3a08998eaf1db2a0c9ec2a4e8cbf9afb85b849c4fe2580a29",
+    "outputs_v2/analysis_v2_1/institutions_validated/a2_structure/windows.csv": "2513c69384cf183be2d6340f5ff10fa667d41c2cec89a5d8404a82e5b0b6ba7a",
+    "outputs_v2/analysis_v2_1/institutions_validated/a3_network/network_by_window.csv": "2a8f1185431e82e577f505fd7864b1324bece73f69b8596b711bd03d2cef243b",
+    "outputs_v2/analysis_v2_1/institutions_validated/a4_null/null_by_window.csv": "db47b26c99cddabbd248c23eff54a8babae55357b7e5097327579199cff49874",
+    "outputs_v2/analysis_v2_1/institutions_validated/a6_size/trend.json": "05b32401a5510538b62b5f2c3a9f8c5a51278a0e3519248fc28ee4b6af3c8bd1",
+    "outputs_v2/analysis_v2_1/institutions_validated/a6_size_units_only/trend.json": "0c2ed77c22526d8b2ebad2c3d51d24c5fb3fe9df615225e430c6b27f19db985c",
+    "outputs_v2/analysis_v2_1/institutions_validated/a7_participation/retention.csv": "66c55cae3c47671254a2ef7bd806fc12b1f0a941c46b60a91f468650ca3e5d51",
+    "outputs_v2/analysis_v2_1/institutions_validated/a7_participation/tiers_by_window.csv": "df60294e2c82b35d589e1227c64e55fa02a5aef3fa6299e0f92d86093a6ef81c",
+    "outputs_v2/analysis_v2_1/institutions_validated/a9_geography/leading_countries.json": "2eda657f21680886cf6c0d34b0bf9689cf94f17e1c4bae1d9a112bf62d868338",
+    "outputs_v2/analysis_v2_1/institutions_validated/a9_geography/who_region_by_window.csv": "f1722072676cde0845a6a33f9d73e4fd3b24339f7a3656a6b32f726ea9cf7b7d",
+    "outputs_v2/analysis_v2_1/institutions_validated/a9_geography/who_region_map.csv": "5db0f1047e55b956d2fed1c3a59fd1f63c6106ff1c6f09f4189fa1888ba71bf4",
+    "outputs_v2/analysis_v2_1/institutions_validated/domain_composition/missingness_by_country.csv": "f227ef96b7580996a6795968e50bf64b0cf842df4c11c8ef39b1e553d2ce1493",
+    "outputs_v2/analysis_v2_1/institutions_validated/domain_composition/missingness_by_institution_type.csv": "cca2a7f7914f3a7b98b73d7fb3a660401d1e10610ce3fedbb53451ff3ab4a475",
+    "outputs_v2/analysis_v2_1/institutions_validated/domain_composition/missingness_by_year.csv": "2180c5f79dbded7ee448b5894a8f68c5e7822785563e16045300a565fc164aba",
+    "outputs_v2/analysis_v2_1/s12_corresponding_author_openalex/manifest.json": "5641fa5d14d42894fe4728181e97ad904ed19735c68ca008a35e6cad57048c51",
+    "outputs_v2/analysis_v2_1/s12_corresponding_author_openalex/summary.json": "1beaa775bea30d531080d7584d053d945290ed257ffb5abbd707beaacff6b1d1",
+    "outputs_v2/analysis_v2_1/units_std_v2/MANIFEST.json": "9d635762af6e315851a474729105b8e5c1d2169af1e3d0f90791b68c4fda8d11",
+    "outputs_v2/analysis_v2_1/units_std_v2/a13_within_between/tie_kinds_by_window.csv": "eb988df4c47b0f39380b788e70a2880e387d2d070623dedfb50ff65f4afa458b",
+    "outputs_v2/analysis_v2_1/units_std_v2/a2_structure/subsample_differences.csv": "f7f9f5cc3c044882a9a50cb71e9aae675aa98f8ecd67565c7e950955c209dfb0",
+    "outputs_v2/analysis_v2_1/units_std_v2/a2_structure/subsample_summary.csv": "1b64174af67f2053b8d364c42f9dc7541456027a12b9cf1690dccab2373b310c",
+    "outputs_v2/analysis_v2_1/units_std_v2/a2_structure/windows.csv": "f8970a9200dd396175afadd741c3d3d03057c683f38fee5464e008a6b075382b",
+    "outputs_v2/analysis_v2_1/units_std_v2/a3_network/network_by_window.csv": "49f1fbd9b41c15ca08fa29290cff718dffaf9a24702f9d1566ea1b5931f79941",
+    "outputs_v2/analysis_v2_1/units_std_v2/a4_null/null_by_window.csv": "29dfeac858a3a6ed27d49f0ad7c8e3461c3cedc80dc90df7d3095db54605c14e",
+    "outputs_v2/analysis_v2_1/units_std_v2/a7_participation/retention.csv": "7f4a3db4c67db040965a106cc52f0c9e1d743ceddd15a5696c4a333db3f6697e",
+    "outputs_v2/analysis_v2_1/units_std_v2/a7_participation/tiers_by_window.csv": "b1730ed16eef87c34fd3fa931a9e61ef15d9f2c42049157cbd834a8df720c46a",
+    "outputs_v2/analysis_v2_1/units_std_v2/levels/levels_by_period.csv": "d9bf9b09641975ff39113382451811b7308b421cfea5da4c991aa63fefd3585d",
+    "outputs_v2/analysis_v2_1/units_std_v2_close_merged/MANIFEST.json": "a14e6b157b7fdf3cb9c39ec616333eb0eef6ef9165743ce0188663cd67f2d829",
+    "outputs_v2/analysis_v2_1/units_std_v2_close_merged/a2_structure/subsample_differences.csv": "1a5683ea1c536178432950f8f0d4d1fafac641b52169414a14329141cf3c6ccb",
+    "outputs_v2/analysis_v2_1/units_std_v2_close_merged/a2_structure/windows.csv": "e5615165bdba5f52c46fcf11ec623cce8cb1b23bb393cb05c9981e817c000b4c",
+    "outputs_v2/analysis_v2_1/units_std_v2_close_merged/a3_network/network_by_window.csv": "0fa3fecbb425c788c279c594f8cd48a0c8fe9acc623c55d440bcca61172421bc",
+    "outputs_v2/analysis_v2_1/units_std_v2_close_merged/a4_null/null_by_window.csv": "3bb983d94b0b5dbe49c72c31b96d882f19f75a598cc929bce655de1e1e5fb161",
+    "outputs_v2/analysis_v2_1/units_std_v2_close_merged/close_merge/summary.json": "4dc81cfc611489e0aa96f55efd0e191447b1847a9e0c6dcb36dca6ec09ab33c3",
+    "outputs_v2/analysis_v2_1/units_std_v2_close_merged/levels/levels_by_period.csv": "5b3a2d04246e058f9b74099f86dce1baeabd6f10f16d89ee29b145fdf612c3c8",
+    "outputs_v2/analysis_v2_1/units_std_v2_common_publications/MANIFEST.json": "75be60f794536352ab6e7d5de512fe72ffb0367716f33d7371c6d5e566448da8",
+    "outputs_v2/analysis_v2_1/units_std_v2_common_publications/common_publications.csv": "44ac576cd2c756a10c4158b2a1b9eb360abcd7db313cc8ab264eb4fd92c050a7",
+    "outputs_v2/analysis_v2_1/units_std_v2_common_publications/rows_by_level.csv": "03f8913b65fc04a17cef59398f730b425431c8f221d6c09149826ebed83a7dda",
+    "outputs_v2/checks_v2_1/score/results.json": "fd246ee040ad19a409f82be5040b0c521524c6ef7525ddb6c9b2de469913a35d",
+    "outputs_v2/l1_cohort/manifest.json": "ce5b410561ce46eaf38762742cb9ef1816396c56b171527226370f8fa6d1a01e",
+    "outputs_v2/l1_cohort/reconciliation.csv": "810a237ef2705b64de2846344d0699f78141bd6bed63c35431c8fe9025bab0fd",
+    "outputs_v2/l3_openalex/compare_final/strings_overall.csv": "e240013af687932c2f9ac25afc76e520f7a95d86613e1b62d15c911ce12e694e",
+    "outputs_v2/l6_audit/score/results.json": "70e6ce57b93bc790e49e129bcaa714e4ec4af778970692732fa023a6dfcf6d1b",
+    "outputs_v2/l7_final/validation/result.json": "89679a8b705a2768c511876f401b9d9c8def5d3f769fa7f409f74bb018e3de2c",
+    "outputs_v2/l7_gold/rater_agreement.json": "28652fa9a2c4874e311f485a573aaac33e2093f1b3030f8f18c32964b1999a52",
+    "outputs_v2/l7_gold/record_v4/MANIFEST.txt": "9da312f4a948ae905249359f75a86bedb55c7fdb8176334a75abcfaa5579cd85",
+    "outputs_v2/l7_gold/record_v4/data/final_validation_by_code.csv": "268cd4725e3d7ba5595c6a79b14340262a5b01531fcea0f4155ab37c7632e921",
+    "outputs_v2/l7_gold/record_v4/data/quantified_results.csv": "c72701ecb4037fdcb1d3b498061986c5bc63160eab91a8c53a76b78a8f3d68f5",
+    "outputs_v2/unit_std/v2/check/breakdown_r2/breakdown.json": "744fef9bb2c6cb4ecab2ab6480cc5bee1ed5c3d1ea28f66c51412d0af6000baa",
+    "outputs_v2/unit_std/v2/check/draw_manifest.json": "716b08694d9470387ceb99c8e9dc7322d2a74d37cf777caa1cd58786ff54f42c",
+    "outputs_v2/unit_std/v2/check/score.json": "3794eeba37d03f3c35199002e7fcbe2ef1c02b9da0f7503ffdc7c9609bc7f480",
+    "outputs_v2/v2_1/l5_full/metrics.json": "775d856be62ac5028e99d7f1670ee5768d3ccbd700c586a896c52ec45a988cbf",
+    "config/crosswalk_v2_to_v1.yaml": "7450cf844e45df36be97e1dff1ee9ee07deadd0137441ef3ece67d24f80ef17d",
+    "data/labels_v2/ror/dump/v2.16-2026-11-19-ror-data.zip": "40bdfe53bcf8c5216ce9f1af35ab07b4851aa6083738654ac6c570834f98136b",
+    "data/labels_v2/ror/unit_institution_all.parquet": "421d451ea6c837376d99f40256997d12d2a5b45a36473b91f122f1cbc9b6380c",
+    "docs/revision/V13_SI_NOTES_REMOVED.md": "333283874d3134fbabb41531d3b8c6f06898d067dbaf62d81765ff0bfe1fb6f9",
+    "docs/revision/codebook_v2_1_changes.md": "4e36e89ab8f58d4bc9d9f172fcb67473e855115636d1bdad61ec623f67360075",
+    "outputs_v2/analysis_v2_1/units_std_v2_close_merged/a7_participation/retention.csv": "ab54781c7dd8eb817a4e4054b8229b1772c081f3e32ca30b0871891b1ffa410b",
+    "outputs_v2/analysis_v2_1/units_std_v2_null_check_2019/null_2019.csv": "aadb7032c701f6d4d6a7110c1eaf189abfeb2627d43fb5737139f45815db04b9",
+    "outputs_v2/l2_units/summary.json": "83817969f1e109ba78836eb28dd9ff5a29ee3b68278cf02bd002a989b55b4c2f",
+    "outputs_v2/l3_ror/pilot_ai_check/verdicts.csv": "a052b81992e2b2b9e00b183873d5808c9434b7ee356cab478fcd818497162798",
+    "outputs_v2/l3_ror/pilot_overall.csv": "87f8730f3d7be03075be5ac5f1f1180684d8c53be85ecc10b489ced1c4680455",
+    "outputs_v2/l7_final/validation/by_code.csv": "4c48b4635f75bd0a474de3cd2073a618e5a566c913eeb604ed36c0d3e2ee406c",
+    "outputs_v2/l7_fresh/final_test/result.json": "e79662eb8f8317e4501898c5dd9fc227711ba1676f0363ab5fa118b897dafed5",
+    "outputs_v2/l7_fresh2/final_test/result.json": "e59cc5c8cb303c573993398cbf2d911757f6a36ca18f0d435c36faeb095b120f",
+    "outputs_v2/l7_validation/first_test/validation.json": "eb67dfd4dad314ce797f574c093c2a0e44327223619afdc94a365bf5b971651c",
+    "outputs_v2/l7a_anchor/cases.csv": "71b72f3d9cc201cbfd861472490ef5979d46224154142032ddda77f52e80d187",
+    "outputs_v2/l7a_anchor/results.json": "f799005a19aa9adec62ec2e6242e68a97cf69a130b464cd04d499cb8cc1b8524",
+    "outputs_v2/may_run/summary.json": "6678556771c01eac39d3a4cde7a1af77b8bdde43b2ff864fe282e4be17b906cc",
+    "outputs_v2/may_run_by_institution_type/by_institution_type.csv": "c0de05100b2340b9eea997d60b03b1b8fe1252299a50279ea5a1272e3a01ed42",
+    "outputs_v2/t0_codebook_audit/may_failure_by_codebook_coverage.csv": "29598efcc180cf98e27eb738498e581aeb5628adb9cf2c6c5f223a209a9e5171",
+    "outputs_v2/v2_1/refine_gold2/scores.json": "2fddba498152b8a5f3de23d1847a0c42c5e1ec8fd358f9b287792afab04aad5d",
+    "tests/test_funding_v2.py": "0e24bf01e671bf3c2c4ed0215490617a724f630f0ca13743c7b1db116c166422",
+    "tests/test_geography_v2.py": "0a6a2850037e033cd904f40648d341e344e25013c985a99498fd6ed28dfc2be8"
+  },
+  "outputs_sha256": {
+    "tables_si/table1.md": "65daea6eaef68eff56ab0633939d1853472cde6d4c6edbc0cab0f0ffbe103de9",
+    "tables_si/table2.md": "139c1b21466847fea6a813e5df2bee724a357e01d78cd84f9fcfecd807d94449",
+    "tables_si/table3.md": "989c2d900585a12779047db8e9d335694fb01547c6c3ae54059f293c21163926",
+    "tables_si/table4.md": "a1cb3008f454f8a2ec92d7919fae56d6d9dc975a99243e805396970c9abe2df0",
+    "tables_si/table5.md": "d7b8499dce6fbbfca809b4c802e9683582a475e3e17f10c83a8a9480bd2f885e",
+    "tables_si/table6.md": "13f4fc2be4ae48ec925ba966bc5ad86ccf33a9f1f4bbb1c7663865a8f89e8372",
+    "tables_si/table7.md": "d6155231cea2bffd28f82b0cb73478a724f0dc06564db44529b1058d1ec9fbff",
+    "tables_si/table8.md": "7e6dfaf8483044551f1a35724f485a9735c0fba8d66f49cd6e7b58a34e0879b2",
+    "tables_si/table9.md": "4d05645a35f1ee4bb2d2632561bcf8729cc7e0fa51106ded21511d663f64b22f",
+    "tables_si/table10.md": "b0432559f6e24f2727e0f18f23c2316805b34d2f83fffe1cab143ba50afbf22e",
+    "tables_si/table11.md": "1e7c7e76fb5b5c62d5865cc76f5d996d6a97d5b5143732dcdf0d450e7a3b1235",
+    "tables_si/table12.md": "06ea17ce743391a34cab60a984a7ec82d979279d7c270d97a6aa4139d6d9d8cc",
+    "tables_main/table4_sensitivity.csv": "ad7e4b92f0ebb705e548afc86a80cb8097b36697c91cfec7787bf2407c603917",
+    "tables_main/table4_sensitivity_sources.md": "14fb73469359e25c53fc21870de6c56fb51fdfed2fcc7f9fb519cd4f0ebf9ba7"
+  },
+  "tables": {
+    "1": {
+      "slug": "cohort",
+      "rows": 24,
+      "columns": 2,
+      "dropped": {}
+    },
+    "2": {
+      "slug": "network",
+      "rows": 54,
+      "columns": 6,
+      "dropped": {}
+    },
+    "3": {
+      "slug": "participation",
+      "rows": 18,
+      "columns": 6,
+      "dropped": {}
+    },
+    "4": {
+      "slug": "within_between",
+      "rows": 6,
+      "columns": 7,
+      "dropped": {}
+    },
+    "5": {
+      "slug": "regions",
+      "rows": 15,
+      "columns": 6,
+      "dropped": {}
+    },
+    "6": {
+      "slug": "grants",
+      "rows": 12,
+      "columns": 3,
+      "dropped": {}
+    },
+    "7": {
+      "slug": "sensitivity",
+      "rows": 21,
+      "columns": 7,
+      "dropped": {
+        "Network nodes": "a settings column: it repeats the analysis's name or holds one value",
+        "Publications and years": "a settings column: it repeats the analysis's name or holds one value",
+        "Domains": "a settings column: it repeats the analysis's name or holds one value",
+        "Category": "now the block rows"
+      }
+    },
+    "8": {
+      "slug": "hand_check",
+      "rows": 8,
+      "columns": 6,
+      "dropped": {}
+    },
+    "9": {
+      "slug": "levels",
+      "rows": 33,
+      "columns": 7,
+      "dropped": {
+        "Standardized units": "repeats Supplementary Table 2",
+        "Institutions": "repeats Supplementary Table 2"
+      }
+    },
+    "10": {
+      "slug": "labels",
+      "rows": 23,
+      "columns": 3,
+      "dropped": {}
+    },
+    "11": {
+      "slug": "domains",
+      "rows": 18,
+      "columns": 4,
+      "dropped": {}
+    },
+    "12": {
+      "slug": "missing",
+      "rows": 25,
+      "columns": 3,
+      "dropped": {}
+    }
+  }
+}

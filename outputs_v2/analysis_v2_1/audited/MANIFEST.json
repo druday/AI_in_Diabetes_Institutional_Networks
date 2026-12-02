@@ -1,0 +1,335 @@
+{
+  "stage": "audited",
+  "label": "audited: human audit overrides applied; otherwise identical to interim",
+  "created_at": "2026-11-27T16:56:18+00:00",
+  "script": "scripts/revision/a_run_v2_1.py",
+  "commit": "7b7ae8449b6a1b8557976ee08f8145d425e75bc6",
+  "uncommitted_under_checked_paths": false,
+  "analysis_protocol": {
+    "path": "config/analysis_v2_1.yaml",
+    "sha256": "e848323d3aea2f7ec3da87fed01f20e4ec0618561bca4748125a58489beb55cc",
+    "status": "committed_before_results"
+  },
+  "inputs_sha256": {
+    "data/labels_v2/runs_v2_1/full/final_labels.parquet": "e983d7f99c48257cae5a0382e0084055ab37c43eacdf7b8193866bd849c1912c",
+    "data/labels_v2/runs_v2_1/full/manifest.json": "15676c4255ebfb104eacc0c85410a090397cee2158896856d0b05d63d212fdf5",
+    "config/protocol_v2_1.yaml": "183e1931152fb3c2bbce684bfdc38ca81295768c3bc79b4bacb679c173e189e0",
+    "config/protocol_v2_1.lock.json": "be159dcdb508a3899dd681378461ada371a760e27906b3e60971128ec07c729b",
+    "data/labels_v2/units.parquet": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+    "data/labels_v2/unit_occurrences.parquet": "4cb2e26ad43e3110d867b88cff14c4815e8cffb9013efe6b03ac84b4afb24caa",
+    "data/labels_v2/cohort.parquet": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+    "outputs_v2/l1_cohort/manifest.json": "ce5b410561ce46eaf38762742cb9ef1816396c56b171527226370f8fa6d1a01e",
+    "data/labels_v2/audit_v2_1/overrides.parquet": "1eddce7754049242ea70c52b564a74885b1931e8689b42b1e75347aecc830fcf"
+  },
+  "guards": {
+    "run": "full",
+    "units_labeled": 61610,
+    "status_counts": {
+      "adjudicated": 11731,
+      "agreed": 49861,
+      "unresolved": 18
+    },
+    "overrides_applied": 35,
+    "checks_passed": [
+      "run finished (no unlabeled, awaiting_adjudication or UNCLASSIFIED)",
+      "manifest hashes equal the lock (protocol, labeler and adjudicator prompts)",
+      "unit table: run manifest, lock and file on disk agree",
+      "protocol file on disk equals the lock",
+      "one label row per prepared unit"
+    ],
+    "l1_cohort": "complete; preprint hand check applied; cohort and occurrences match",
+    "interim_match": "protocol, inputs other than overrides, and modules equal the interim run's"
+  },
+  "seeds": {
+    "bootstrap": 20261210,
+    "permutation": "not run (protocol domain_mixing.permutation.status: open; seed 20261211 reserved)"
+  },
+  "n_boot": 1000,
+  "rules": {
+    "institutions_term_in_a6": "after_L3",
+    "large_record_basis": "raw_strings",
+    "retracted": "keep_flagged",
+    "retraction_notices": "exclude_everywhere",
+    "doi_duplicates": "keep_lower_pmid",
+    "preprint_hand_check": "required",
+    "growth": "log-linear OLS on annual counts, t-based 95% CI",
+    "structural_zero_stratum": "2",
+    "proportions": "wilson_95 (clipped to [0, 1]) with a percentile bootstrap 95% beside",
+    "material_change": "direction_or_ci_excludes_null; a sign change counts only when a 95% CI excludes 0",
+    "mixing_tables": [
+      "pair counts by window",
+      "triple counts by window",
+      "partner profiles by domain"
+    ]
+  },
+  "settings": {
+    "domains": [
+      "V01",
+      "V02",
+      "V03",
+      "V04",
+      "V05",
+      "V06",
+      "V07",
+      "V08",
+      "V09",
+      "V10",
+      "V11",
+      "V12",
+      "V13",
+      "V14",
+      "V15",
+      "V16",
+      "V17",
+      "V18",
+      "V19",
+      "V20",
+      "V21",
+      "V22"
+    ],
+    "v23": "V23",
+    "procedural": [
+      "UNRESOLVED",
+      "UNCLASSIFIED"
+    ],
+    "max_year": 2025,
+    "primary": [
+      2016,
+      2025
+    ],
+    "descriptive": [
+      1988,
+      2015
+    ],
+    "check": [
+      2019,
+      2025
+    ],
+    "n_bins": 5,
+    "strata": [
+      "2",
+      "3-4",
+      "5-7",
+      "8+"
+    ],
+    "eligible_rule": "at_least_2_units",
+    "coverage_rules": [
+      "at_least_1_domain_unit",
+      "at_least_2_domain_units",
+      "all"
+    ],
+    "n_boot": 1000,
+    "seed": 20261210,
+    "groups": {
+      "A": [
+        "V01",
+        "V02",
+        "V03"
+      ],
+      "B": [
+        "V04",
+        "V05",
+        "V06",
+        "V07"
+      ],
+      "C": [
+        "V08",
+        "V09",
+        "V10",
+        "V11",
+        "V12"
+      ],
+      "D": [
+        "V13",
+        "V14",
+        "V15",
+        "V16",
+        "V17"
+      ],
+      "E": [
+        "V18",
+        "V19"
+      ],
+      "F": [
+        "V20"
+      ],
+      "G": [
+        "V21"
+      ],
+      "H": [
+        "V22"
+      ]
+    },
+    "merge": [
+      "V04",
+      "V06",
+      "V07"
+    ],
+    "meeting_abstract_pmids": [
+      27885969,
+      27409075,
+      27294413,
+      27490260
+    ],
+    "large_record_pmids": [
+      37042071,
+      38839884,
+      32920811,
+      39030266,
+      40307701
+    ],
+    "large_record_threshold": 50,
+    "material_rule": "direction_or_ci_excludes_null",
+    "sign_change_needs_ci": true,
+    "structural_zero_stratum": "2",
+    "permutation_status": "open",
+    "permutation_seed": 20261211,
+    "institutions_term": "after_L3",
+    "large_record_basis": "raw_strings",
+    "retracted_rule": "keep_flagged",
+    "retraction_notice_rule": "exclude_everywhere",
+    "doi_duplicate_rule": "keep_lower_pmid",
+    "hand_check": "required",
+    "growth_method": "log-linear OLS on annual counts, t-based 95% CI",
+    "mixing_tables": [
+      "pair counts by window",
+      "triple counts by window",
+      "partner profiles by domain"
+    ]
+  },
+  "deferred": {
+    "institutions_term_in_a6": "after_L3",
+    "within_between_institutions": "after_L3",
+    "permutation_and_hub_test": "permutation open; hub test after_D8",
+    "sensitivities": [
+      "s03_parent_rollup",
+      "s05_healthcare_v23",
+      "s06_registry_matched",
+      "s07_string_network",
+      "s08_v1_crosswalk",
+      "s12_corresponding_author"
+    ]
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.16.1",
+    "sklearn": "1.7.1"
+  },
+  "modules_sha256": {
+    "src/ai_diabetology/analysis_v2_1.py": "ce3ca7cecd1a0ad8e902cfef58df8d27480105a28d5701d6e02d54c0f10c54a3",
+    "src/ai_diabetology/config.py": "4a1effb08f72f783dd26d4750d244629899b8c9965325610dc2ed3588b7db418",
+    "src/ai_diabetology/labeling_v2.py": "a6ff88bcf2e3f156b3ba8feef2c21cae67ee77bb171a54169425179903349d39",
+    "src/ai_diabetology/cohort_v2.py": "721b0fe059b4164619441aecc4bff437c5adffba1b81829d2021cedcd29f2b8c",
+    "scripts/revision/a_run_v2_1.py": "23fe062f1e3da283527bada252acea33a75ba57550bf07d68653d63c3baa01eb",
+    "scripts/revision/l7_draw_final.py": "03ca29074f7466c8c83ec9cfc6d32a6e5eced03e6c81894aa995c7a6471fd103"
+  },
+  "outputs_sha256": {
+    "a11_sensitivity/s01_2019_2025/eligible_denominator_by_year.csv": "c4868fb8f70a93efc6cd6f086a42cebf9a2dcce6386173a233bb32bc45637c98",
+    "a11_sensitivity/s01_2019_2025/logit_units_only_coefs.csv": "ac5e8144d03b025ee575caf99f2296abb9b56513a446b013d84346235c84f3b9",
+    "a11_sensitivity/s01_2019_2025/reference_size_distribution.csv": "d5eb4df0686f1df64b218c54cdb1e84cad4d3bae75506f46ac49ba91822d17ed",
+    "a11_sensitivity/s01_2019_2025/span_by_year.csv": "0092f0fdf7246788a154edba4b303184e7edd11b85392dd4a7d65a2eac8fe21a",
+    "a11_sensitivity/s01_2019_2025/standardized_by_year.csv": "a74b2f881334875817fc906cca14d27aa399aea422e3843b1af189a87e333348",
+    "a11_sensitivity/s01_2019_2025/state_shares_by_year.csv": "339288ba0ea5a9d4d1a3b1e3b41b7a51924b44250c93985a68b65cbae3239d80",
+    "a11_sensitivity/s01_2019_2025/strata_share_by_year.csv": "a45c45f7ab4026f305b8ee13c58699cf8c4738e1e28b646d930b666a795fc846",
+    "a11_sensitivity/s01_2019_2025/trend.json": "5d098c21e24bde2e8c319278a8d4b31753848a8e9ba3fb718df872cc2ea0d9ec",
+    "a11_sensitivity/s02_large_records_excluded/eligible_denominator_by_year.csv": "6ec5e8ec5673d5d1829829113595ffbee3295ed82eb041a77955dca53f6bab0f",
+    "a11_sensitivity/s02_large_records_excluded/large_record_check.csv": "2f49b7ad44794a8e9da1bd5f952f0e240fdad68736df953746ea2ec5b8604d4f",
+    "a11_sensitivity/s02_large_records_excluded/logit_units_only_coefs.csv": "70875c80ce632608ce04ec8cb8ccefa908909d52c977cf84cd86421d2fcbcd67",
+    "a11_sensitivity/s02_large_records_excluded/reference_size_distribution.csv": "42a1e98e2f93d39477bb0b4228ddcfaf44343265aa435abb5c9a934df57cd815",
+    "a11_sensitivity/s02_large_records_excluded/span_by_year.csv": "7b80be610162a22092744803b100b7572628da44e33c599a08a4a67adbcf7f25",
+    "a11_sensitivity/s02_large_records_excluded/standardized_by_year.csv": "81265d2b530d86d4a618b373eb7215fbdaa542792d8f85c0937103260d5aef3d",
+    "a11_sensitivity/s02_large_records_excluded/state_shares_by_year.csv": "ea96ed2da08116e544edb5d2a49cc6d159ec7e4a10e15792eb9db0438c4ba3e7",
+    "a11_sensitivity/s02_large_records_excluded/strata_share_by_year.csv": "b7e0b6104def75f123d85c41733c8ee4a0e49ff9549ee93563ee02250a848ea2",
+    "a11_sensitivity/s02_large_records_excluded/trend.json": "651e78e9325f3f4e9b0f0c291d7f525c9c5d88c50c4030ea22c34d81e3e47156",
+    "a11_sensitivity/s04_v23_and_unclassified_excluded/eligible_denominator_by_year.csv": "f52c979d0d9df57c27012cc3629d4cee545a8e218ce3687b4e9b928b31286606",
+    "a11_sensitivity/s04_v23_and_unclassified_excluded/logit_units_only_coefs.csv": "1292d28f2e0ee71b83e0dabc0fe182e49c1cd758a620cb9723bfea11b96a8285",
+    "a11_sensitivity/s04_v23_and_unclassified_excluded/reference_size_distribution.csv": "f4cda0eef18947e08fd5e44bec1dee931414517ac9572ecdce3b6863b042f75b",
+    "a11_sensitivity/s04_v23_and_unclassified_excluded/span_by_year.csv": "fab3ea9732b3b0a50b9b7ca87da6cfa8a21c82a74bd7a0f8dfd1f065f0c5ad8a",
+    "a11_sensitivity/s04_v23_and_unclassified_excluded/standardized_by_year.csv": "c637000e878f6229c066d4b3a5890d0bc1257466ca5606fb58fda11cd346f054",
+    "a11_sensitivity/s04_v23_and_unclassified_excluded/state_shares_by_year.csv": "3f435fee0373dba0dcfac0d193468be084ceb2b08f9aefdf4adcf9f83c0a87ec",
+    "a11_sensitivity/s04_v23_and_unclassified_excluded/strata_share_by_year.csv": "6679de4b6afe58e0c153dc5bec40e87cbf64cbabd77133083df8e4b168c99908",
+    "a11_sensitivity/s04_v23_and_unclassified_excluded/trend.json": "8417cdccb8ca98e2e4a1843a40d6276cd9a7152723e16c83d6b378f19d8d2884",
+    "a11_sensitivity/s09_eight_groups/eligible_denominator_by_year.csv": "82d2f51276fa8ccd2cd34dbf5f703f6c87a338680cacfb0482f3d5b8b394ad2b",
+    "a11_sensitivity/s09_eight_groups/logit_units_only_coefs.csv": "c370ce6d3cb1c36c73bc2eb05b9668268036904171b2b791eee2c7a963210454",
+    "a11_sensitivity/s09_eight_groups/reference_size_distribution.csv": "d5eb4df0686f1df64b218c54cdb1e84cad4d3bae75506f46ac49ba91822d17ed",
+    "a11_sensitivity/s09_eight_groups/span_by_year.csv": "a6d71efcf100357f5c3d47ecb0a295a8254e2592b8a88a7033a5ca22793193e1",
+    "a11_sensitivity/s09_eight_groups/standardized_by_year.csv": "76be90f39b535b15dd0194e436571adb148e7b9379d5aa0334dbda06b29c7aac",
+    "a11_sensitivity/s09_eight_groups/state_shares_by_year.csv": "315bd62e6a747b40b220aded9dca0655ae85fa1d51d91fb7571fba4adb79e009",
+    "a11_sensitivity/s09_eight_groups/strata_share_by_year.csv": "b84dc9e08ef07a822192db6933323ac9451c9971239b74126fcb830f5a3c6eae",
+    "a11_sensitivity/s09_eight_groups/trend.json": "1ad675c51ff95d89b044b64f11f2e9f9b320a92abc611cb37a2ae4451d454d0d",
+    "a11_sensitivity/s10_merged_specialties/eligible_denominator_by_year.csv": "d81c4e2b93884ff204282f5e2c53e4d24c9b5045c2aab0f92b8549a9dc17f5c4",
+    "a11_sensitivity/s10_merged_specialties/logit_units_only_coefs.csv": "1e1632ae48f76f1b835effe1bdf4015bad5e02a98d48e87d93ae5e7c80871442",
+    "a11_sensitivity/s10_merged_specialties/reference_size_distribution.csv": "d5eb4df0686f1df64b218c54cdb1e84cad4d3bae75506f46ac49ba91822d17ed",
+    "a11_sensitivity/s10_merged_specialties/span_by_year.csv": "2a248fb1d3cb8094b4d3238a530edc36d9cbcdf188f75039eb8a7de0f32070c0",
+    "a11_sensitivity/s10_merged_specialties/standardized_by_year.csv": "ec17c0c27b3d791558fa912d0e5d055e51444e3d0317f010e4e2e5fdbbbf8903",
+    "a11_sensitivity/s10_merged_specialties/state_shares_by_year.csv": "315bd62e6a747b40b220aded9dca0655ae85fa1d51d91fb7571fba4adb79e009",
+    "a11_sensitivity/s10_merged_specialties/strata_share_by_year.csv": "a0e8a04d49bd3bb04dd7baf0ce51eb7d53b00d67fdc37064092ff9c2c37ddb05",
+    "a11_sensitivity/s10_merged_specialties/trend.json": "3808a1f94958d6c50167a247dd5e6f96bd1640168d87a4685526a8fb884accc0",
+    "a11_sensitivity/s11_retracted_excluded/eligible_denominator_by_year.csv": "fcc6052a0633b1fbec0119d267fa1eec53d1b456575186a55ce3d5887fe0e1ff",
+    "a11_sensitivity/s11_retracted_excluded/logit_units_only_coefs.csv": "2339249423b502d3ddcbf0bbd43861b23f8e26a5ae73646e63b574b67cdf9642",
+    "a11_sensitivity/s11_retracted_excluded/reference_size_distribution.csv": "30c42c88f968cd680b57b55e82a5672567c16978ede8a35c4ad39aacbee0a50c",
+    "a11_sensitivity/s11_retracted_excluded/span_by_year.csv": "91abcf3dd9eef0613d27dae0725d4cb57f241c7d0e10928a40ed4e3cf05db54a",
+    "a11_sensitivity/s11_retracted_excluded/standardized_by_year.csv": "92ab53fe8b701a8003196bff0d1321059d8718e431cfb7fd0d5d6ee282dc229b",
+    "a11_sensitivity/s11_retracted_excluded/state_shares_by_year.csv": "e9d422d6a1898ea69c87dad5140272c5d824ed4ec2a77f6d43335cedc82ac644",
+    "a11_sensitivity/s11_retracted_excluded/strata_share_by_year.csv": "7b29f8e2754e6c8a664d951723c3457e093222b2d9dce97a7dfa2c7873878d51",
+    "a11_sensitivity/s11_retracted_excluded/trend.json": "592496f2e53d306b4662d4f7d4a4979870731b9b197aa4d89543f17490b1f2c5",
+    "a11_sensitivity/summary.csv": "7367c5af457f56c5d452d33fc1a2bfbbc1590f97e4de7cae71bfe8da0adc5d9e",
+    "a1_a2_counts/affiliation_coverage_by_year.csv": "499975331384488caa828cafbac7a02131ca676b510e08ed18894a5e2f59aad0",
+    "a1_a2_counts/annual_counts.csv": "6da287bed0aa4d4a045887fbb9d6ad9be29bfa92ced2989c13bdc092daa1ec30",
+    "a1_a2_counts/growth.json": "d032964366bc35b9eb7baa8e06bc1865f8503f379772a2003119b8ff1d26c41f",
+    "a1_a2_counts/periods.csv": "dd6d21ec2ef76f0b51dba99d547613b4889df140d2f0a5f2a2674768b6c84604",
+    "a5_mixing/pair_counts_by_window.csv": "4da23c3ec622d7e865dc83d4af6c1c8d2ca46853600f08d18c8d5014eb0c642f",
+    "a5_mixing/partner_profiles_by_window.csv": "8cbe8aa857905e11db3ef1ba80f5ca76ff8a55a4574e0745f48a10a38e9e16a5",
+    "a5_mixing/triples_by_window.csv": "530e3f058325e11d11c381eb6d0660bd830a3d6d089eabb08c26f29c2900241c",
+    "a5_span/eligible_denominator_by_year.csv": "3301d3f4ba81ba0862a06048e226b567c0bfe80dd69908e37863b4b33014b4ab",
+    "a5_span/span_by_year.csv": "9137b666e8e4db4a48f9e5928f07c17393fbb24a9f1ab53da031ec9554f4de06",
+    "a5_span/state_shares_by_year.csv": "315bd62e6a747b40b220aded9dca0655ae85fa1d51d91fb7571fba4adb79e009",
+    "a6_size/logit_units_only_coefs.csv": "a3409104be4bb3fc64e97bf5330c5fef0bd3a35ba42138ee01b2c22df54acf94",
+    "a6_size/reference_size_distribution.csv": "d5eb4df0686f1df64b218c54cdb1e84cad4d3bae75506f46ac49ba91822d17ed",
+    "a6_size/standardized_by_year.csv": "3a9fd59e0d49f8494031aa150565d34e734e95c3cc2f0ce57be20beffc8f65f0",
+    "a6_size/strata_share_by_year.csv": "65b57af9a156f88412fa55d69edc1037dba24047b56d52fbf6442f304110dbcf",
+    "a6_size/trend.json": "0c2ed77c22526d8b2ebad2c3d51d24c5fb3fe9df615225e430c6b27f19db985c",
+    "domain_composition/code_share_by_year.csv": "1963c15d5757c49db6dc80bf26514e57463d44b6919ab24de72f4b76fecf0f0a",
+    "domain_composition/fig3b_domain_counts.csv": "2c4c5c6bf52b1b82845a9a664572c4c0f21b032026969c0a9a9dc05b8d8f8648",
+    "domain_composition/missingness_by_year.csv": "2180c5f79dbded7ee448b5894a8f68c5e7822785563e16045300a565fc164aba",
+    "domain_composition/pub_share_by_code_year.csv": "7ac36ad96636886566d5a9f5629f90c358d585effa20bbc28e415477f1cdb699"
+  },
+  "summary": {
+    "cohort_publications": 17006,
+    "publication_series": 16952,
+    "network_series": 16847,
+    "occurrences_dedup_in_cohort": 68776,
+    "units_in_cohort": 61610,
+    "eligible_primary": 12546,
+    "periods": [
+      "2016-2019",
+      "2020-2021",
+      "2022-2023",
+      "2024-2024",
+      "2025-2025"
+    ],
+    "annual_growth": 0.2566288398116978,
+    "structural_zero_strata": [
+      "2"
+    ],
+    "main_fit_converged": true,
+    "sensitivity_fits_converged": {
+      "s01_2019_2025": true,
+      "s02_large_records_excluded": true,
+      "s04_v23_and_unclassified_excluded": true,
+      "s09_eight_groups": true,
+      "s10_merged_specialties": true,
+      "s11_retracted_excluded": true
+    },
+    "boot_not_converged_main": 0,
+    "material_changes": [
+      "s01_2019_2025:year_linear_log_odds_span_ge_3",
+      "s02_large_records_excluded:standardized_diff_last_minus_first_span_ge_3",
+      "s04_v23_and_unclassified_excluded:standardized_diff_last_minus_first_span_ge_3",
+      "s11_retracted_excluded:standardized_diff_last_minus_first_span_ge_3"
+    ],
+    "not_estimable": []
+  }
+}

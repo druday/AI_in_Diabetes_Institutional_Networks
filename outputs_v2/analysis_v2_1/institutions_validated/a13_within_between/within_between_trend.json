@@ -1,0 +1,95 @@
+{
+  "measure": "share of eligible publications with each kind of pair",
+  "has_within": {
+    "window": "2016-2025",
+    "model": "logit(indicator) ~ linear year; sklearn LogisticRegression, no penalty, cells",
+    "n_publications": 12546,
+    "n_with_indicator": 7302,
+    "ci_method": "percentile bootstrap over publications, 1000 resamples",
+    "n_boot": 1000,
+    "seed_key": [
+      20261303,
+      2016,
+      2025,
+      131
+    ],
+    "estimable": true,
+    "log_odds_slope": 0.03556307511728543,
+    "odds_ratio_per_year": 1.0362030046929092,
+    "ci_low": 1.0203005509954575,
+    "ci_high": 1.0509721870855768,
+    "log_ci_low": 0.020097241731768342,
+    "log_ci_high": 0.04971562825785862,
+    "converged": true,
+    "n_boot_not_estimable": 0
+  },
+  "has_between": {
+    "window": "2016-2025",
+    "model": "logit(indicator) ~ linear year; sklearn LogisticRegression, no penalty, cells",
+    "n_publications": 12546,
+    "n_with_indicator": 11022,
+    "ci_method": "percentile bootstrap over publications, 1000 resamples",
+    "n_boot": 1000,
+    "seed_key": [
+      20261303,
+      2016,
+      2025,
+      132
+    ],
+    "estimable": true,
+    "log_odds_slope": -0.019018666367735346,
+    "odds_ratio_per_year": 0.9811610473589527,
+    "ci_low": 0.9585995294517277,
+    "ci_high": 1.003229171851989,
+    "log_ci_low": -0.04228188312702945,
+    "log_ci_high": 0.003223969273568592,
+    "converged": true,
+    "n_boot_not_estimable": 0
+  },
+  "has_both": {
+    "window": "2016-2025",
+    "model": "logit(indicator) ~ linear year; sklearn LogisticRegression, no penalty, cells",
+    "n_publications": 12546,
+    "n_with_indicator": 5836,
+    "ci_method": "percentile bootstrap over publications, 1000 resamples",
+    "n_boot": 1000,
+    "seed_key": [
+      20261303,
+      2016,
+      2025,
+      133
+    ],
+    "estimable": true,
+    "log_odds_slope": 0.02564288888941495,
+    "odds_ratio_per_year": 1.0259744961534858,
+    "ci_low": 1.01010838588101,
+    "ci_high": 1.040817147204313,
+    "log_ci_low": 0.010057637849041734,
+    "log_ci_high": 0.04000612310380677,
+    "converged": true,
+    "n_boot_not_estimable": 0
+  },
+  "has_within_cross_domain": {
+    "window": "2016-2025",
+    "model": "logit(indicator) ~ linear year; sklearn LogisticRegression, no penalty, cells",
+    "n_publications": 12546,
+    "n_with_indicator": 5821,
+    "ci_method": "percentile bootstrap over publications, 1000 resamples",
+    "n_boot": 1000,
+    "seed_key": [
+      20261303,
+      2016,
+      2025,
+      134
+    ],
+    "estimable": true,
+    "log_odds_slope": 0.020327166109911615,
+    "odds_ratio_per_year": 1.0205351699364378,
+    "ci_low": 1.0081644586764973,
+    "ci_high": 1.0349084703516287,
+    "log_ci_low": 0.008131309790006367,
+    "log_ci_high": 0.034312988363905686,
+    "converged": true,
+    "n_boot_not_estimable": 0
+  }
+}

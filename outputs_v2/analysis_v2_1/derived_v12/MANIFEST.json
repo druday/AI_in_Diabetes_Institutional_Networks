@@ -1,0 +1,92 @@
+{
+  "script": "scripts/revision/units_per_publication_v12.py",
+  "script_sha256": "8ff774343d38bd78a20d8df9ab434821379075f940da1b485e237dc2242e2479",
+  "driver": {
+    "path": "scripts/revision/a_run_v2_1.py",
+    "sha256": "85ef766a62009320511fdfbb47965e72ff547ee6a52b774bb00e4b88c6e4256a"
+  },
+  "created_at": "2026-12-01T04:26:44+00:00",
+  "commit": "e5575d1553ef9efed0db40d941059413646690cd",
+  "script_committed_unchanged": true,
+  "run": "outputs_v2/analysis_v2_1/institutions_validated",
+  "run_label": "validated",
+  "run_commit": "4a8931af22c95e7e0904b23de2dd8fdda1a8679d",
+  "run_created_at": "2026-11-28T18:28:50+00:00",
+  "run_manifest_sha256": "2c31eca305341ef7733273d622e0aef38b265795e4d908427b0d9e698dd042cb",
+  "analysis_protocol": {
+    "path": "config/analysis_v2_1.yaml",
+    "sha256": "bd640cfb0f2296a927535517408d1de665c256a3ce489cfccef0099c44e94ed1"
+  },
+  "inputs_sha256": {
+    "data/labels_v2/runs_v2_1/full/final_labels.parquet": "e983d7f99c48257cae5a0382e0084055ab37c43eacdf7b8193866bd849c1912c",
+    "data/labels_v2/runs_v2_1/full/manifest.json": "15676c4255ebfb104eacc0c85410a090397cee2158896856d0b05d63d212fdf5",
+    "config/protocol_v2_1.yaml": "183e1931152fb3c2bbce684bfdc38ca81295768c3bc79b4bacb679c173e189e0",
+    "config/protocol_v2_1.lock.json": "be159dcdb508a3899dd681378461ada371a760e27906b3e60971128ec07c729b",
+    "data/labels_v2/units.parquet": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+    "data/labels_v2/unit_occurrences.parquet": "4cb2e26ad43e3110d867b88cff14c4815e8cffb9013efe6b03ac84b4afb24caa",
+    "data/labels_v2/cohort.parquet": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+    "outputs_v2/l1_cohort/manifest.json": "ce5b410561ce46eaf38762742cb9ef1816396c56b171527226370f8fa6d1a01e",
+    "data/labels_v2/audit_v2_1/overrides.parquet": "1eddce7754049242ea70c52b564a74885b1931e8689b42b1e75347aecc830fcf"
+  },
+  "inputs_equal_the_run": true,
+  "run_outputs_checked_sha256": {
+    "outputs_v2/analysis_v2_1/institutions_validated/a5_span/span_by_year.csv": "9137b666e8e4db4a48f9e5928f07c17393fbb24a9f1ab53da031ec9554f4de06",
+    "outputs_v2/analysis_v2_1/institutions_validated/a5_span/eligible_denominator_by_year.csv": "3301d3f4ba81ba0862a06048e226b567c0bfe80dd69908e37863b4b33014b4ab",
+    "outputs_v2/analysis_v2_1/institutions_validated/a6_size_units_only/strata_share_by_year.csv": "65b57af9a156f88412fa55d69edc1037dba24047b56d52fbf6442f304110dbcf",
+    "outputs_v2/analysis_v2_1/institutions_validated/a10_funding/stratum_measures.csv": "e69314847008af9c3612c317a3c9921ac4c109f4d320bf142e0baacf5bc34b2a"
+  },
+  "labeling_guards": {
+    "run": "full",
+    "units_labeled": 61610,
+    "status_counts": {
+      "adjudicated": 11731,
+      "agreed": 49861,
+      "unresolved": 18
+    },
+    "overrides_applied": 35,
+    "checks_passed": [
+      "run finished (no unlabeled, awaiting_adjudication or UNCLASSIFIED)",
+      "manifest hashes equal the lock (protocol, labeler and adjudicator prompts)",
+      "unit table: run manifest, lock and file on disk agree",
+      "protocol file on disk equals the lock",
+      "one label row per prepared unit"
+    ]
+  },
+  "definition": {
+    "units": "analysis_v2_1.publication_table: n_units (distinct units on the de-duplicated occurrences), the paper size of A6",
+    "populations": {
+      "network_series": "analysis_v2_1.eligible, rule 'all'",
+      "eligible": "analysis_v2_1.eligible, rule 'at_least_2_units'"
+    },
+    "window": [
+      2016,
+      2025
+    ],
+    "many_units": 5
+  },
+  "analysis_module": {
+    "path": "src/ai_diabetology/analysis_v2_1.py",
+    "sha256": "2afa5331ad574703779e23b10cdf76a649887611aa1b01a4ef766333ff7d1a3e",
+    "equals_the_run": true
+  },
+  "checks_passed": [
+    "eligible publications per year and pooled equal a5_span/span_by_year.csv (n_eligible)",
+    "network-series publications per year and pooled equal a5_span/eligible_denominator_by_year.csv (rule all)",
+    "eligible publications with five or more units per year and pooled equal the strata 5-7 and 8+ of a6_size_units_only/strata_share_by_year.csv",
+    "the pooled mean over network-series publications equals a10_funding/stratum_measures.csv (n_units per publication, the three funding categories)"
+  ],
+  "bootstrap": {
+    "n_boot": 1000,
+    "seed": 20261130,
+    "streams": "[seed, population]"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "outputs_sha256": {
+    "units_per_publication_by_year.csv": "47516fc891fb6f84fe185fe2223456430d6db32800afdfc1f338763618f06cdf",
+    "units_per_publication_trend.json": "0c08c53ad85abca2f4e627aba6dc1a234abff6239a2b0181918cd388a4e45aed"
+  }
+}

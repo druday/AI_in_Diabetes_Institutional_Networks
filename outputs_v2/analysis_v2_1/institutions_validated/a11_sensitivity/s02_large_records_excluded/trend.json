@@ -1,0 +1,36 @@
+{
+  "window": "2016-2025",
+  "n_eligible": 12541,
+  "outcome": "span_ge_3",
+  "year_linear_log_odds": -0.023136464361875372,
+  "year_linear_odds_ratio": 0.9771291313711764,
+  "year_linear_boot_lo": -0.03976980334720357,
+  "year_linear_boot_hi": -0.004323881969943734,
+  "year_linear_boot_n": 1000,
+  "year_center": 2020.5,
+  "standardized_first_year": 0.535551999313767,
+  "standardized_last_year": 0.48730333656731795,
+  "standardized_diff_last_minus_first": -0.04824866274644901,
+  "standardized_diff_boot_lo": -0.09366390638656313,
+  "standardized_diff_boot_hi": -0.0011751534551132945,
+  "standardized_diff_boot_n": 1000,
+  "reference_distribution": {
+    "2": 0.20580495973207877,
+    "3-4": 0.384817797623794,
+    "5-7": 0.2756558488158839,
+    "8+": 0.13372139382824336
+  },
+  "structural_zero_strata": [
+    "2"
+  ],
+  "structural_one_strata": [],
+  "degenerate_years": [],
+  "main_fit_converged": true,
+  "n_boot": 1000,
+  "seed": 20261210,
+  "boot_not_converged": 0,
+  "boot_skipped_missing_level": 0,
+  "boot_level_pattern_changed": 0,
+  "structural_zero_stratum_protocol": "2",
+  "institutions_term": "not included (protocol: after_L3; L3 not built); interim"
+}

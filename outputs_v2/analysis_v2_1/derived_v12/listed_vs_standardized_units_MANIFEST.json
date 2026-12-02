@@ -1,0 +1,257 @@
+{
+  "script": "scripts/revision/listed_vs_standardized_units_v12.py",
+  "script_sha256": "ad1404fed6bde236c01f948225bedd752e208ff3d550b0762629d38cca9331a0",
+  "drivers": {
+    "scripts/revision/a_run_v2_1.py": "85ef766a62009320511fdfbb47965e72ff547ee6a52b774bb00e4b88c6e4256a",
+    "scripts/revision/a_run_units_std_v2.py": "b127ff56b255300b471c8d4cfc94538d804487b26749c84eb72e38a49dd3e340"
+  },
+  "created_at": "2026-12-01T04:26:46+00:00",
+  "created_at_local": "2026-11-30T22:26:46-06:00",
+  "commit": "e5575d1553ef9efed0db40d941059413646690cd",
+  "script_committed_unchanged": true,
+  "question": "Do the two analyses that count a publication's units as listed (collaboration within and between institutions; interdisciplinarity) change when the listed units of one standardized unit are counted once?",
+  "runs": {
+    "institutions": {
+      "folder": "outputs_v2/analysis_v2_1/institutions_validated",
+      "label": "validated",
+      "commit": "4a8931af22c95e7e0904b23de2dd8fdda1a8679d",
+      "created_at": "2026-11-28T18:28:50+00:00",
+      "manifest_sha256": "2c31eca305341ef7733273d622e0aef38b265795e4d908427b0d9e698dd042cb"
+    },
+    "standardized_units": {
+      "folder": "outputs_v2/analysis_v2_1/units_std_v2",
+      "stage": "units_std_v2",
+      "commit": "495752d235287b6dfc6087f007f0ea4d7de81f33",
+      "created_at": "2026-11-30T16:20:27+00:00",
+      "manifest_sha256": "9d635762af6e315851a474729105b8e5c1d2169af1e3d0f90791b68c4fda8d11"
+    }
+  },
+  "analysis_protocol": {
+    "path": "config/analysis_v2_1.yaml",
+    "sha256": "bd640cfb0f2296a927535517408d1de665c256a3ce489cfccef0099c44e94ed1"
+  },
+  "inputs_sha256": {
+    "data/labels_v2/runs_v2_1/full/final_labels.parquet": "e983d7f99c48257cae5a0382e0084055ab37c43eacdf7b8193866bd849c1912c",
+    "data/labels_v2/runs_v2_1/full/manifest.json": "15676c4255ebfb104eacc0c85410a090397cee2158896856d0b05d63d212fdf5",
+    "config/protocol_v2_1.yaml": "183e1931152fb3c2bbce684bfdc38ca81295768c3bc79b4bacb679c173e189e0",
+    "config/protocol_v2_1.lock.json": "be159dcdb508a3899dd681378461ada371a760e27906b3e60971128ec07c729b",
+    "data/labels_v2/units.parquet": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+    "data/labels_v2/unit_occurrences.parquet": "4cb2e26ad43e3110d867b88cff14c4815e8cffb9013efe6b03ac84b4afb24caa",
+    "data/labels_v2/cohort.parquet": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+    "outputs_v2/l1_cohort/manifest.json": "ce5b410561ce46eaf38762742cb9ef1816396c56b171527226370f8fa6d1a01e",
+    "data/labels_v2/audit_v2_1/overrides.parquet": "1eddce7754049242ea70c52b564a74885b1931e8689b42b1e75347aecc830fcf",
+    "data/labels_v2/ror/unit_institution_all.parquet": "421d451ea6c837376d99f40256997d12d2a5b45a36473b91f122f1cbc9b6380c",
+    "config/analysis_v2_1.yaml": "bd640cfb0f2296a927535517408d1de665c256a3ce489cfccef0099c44e94ed1",
+    "config/units_std_v2.yaml": "ca149522fd62024fe51df68eb7357b9c1b70e84d443cd3dfbd3a10716362ebcf",
+    "config/units_std_v2.lock.json": "cbf8c40640f6afce5ed5758fea058ccddd2e788e1e86c58521f2dd4ca1ec25d8",
+    "data/labels_v2/units_std/v2/std_units.parquet": "72e5fc8928223c2865af540abf9d3d7fc8faba6dce889a7cc8210a79f5595e2c",
+    "data/labels_v2/units_std/v2/std_unit_table.parquet": "b48bdf928ccc6dd1512fa419c7078a8782abe441f83ad777213f39b4ad071aa4",
+    "outputs_v2/unit_std/v2/manifest.json": "349e0d59da917196e8847c37aa8e758f4e8a6ab82c2d682f76c4b95ac2c17ef5",
+    "outputs_v2/unit_std/v2/summary.json": "8c4bdbaf26c9cc8444a1094ae5cf45bdf612ef78c8d11595fe503ea14669fc05"
+  },
+  "inputs_equal_the_runs": true,
+  "run_outputs_checked_sha256": {
+    "outputs_v2/analysis_v2_1/institutions_validated/a13_within_between/pairs_by_window.csv": "5178fa45a6e220a7e389f1db62b123994a1734d0a5872a9a728251b317471509",
+    "outputs_v2/analysis_v2_1/institutions_validated/a5_span/span_by_year.csv": "9137b666e8e4db4a48f9e5928f07c17393fbb24a9f1ab53da031ec9554f4de06",
+    "outputs_v2/analysis_v2_1/units_std_v2/a13_within_between/pairs_by_window.csv": "d212f3f1916551a2b39879fe6b31ab71048f953e0a59062b14f318e7e8f757a9"
+  },
+  "guards": {
+    "labeling": {
+      "run": "full",
+      "units_labeled": 61610,
+      "status_counts": {
+        "adjudicated": 11731,
+        "agreed": 49861,
+        "unresolved": 18
+      },
+      "overrides_applied": 35,
+      "checks_passed": [
+        "run finished (no unlabeled, awaiting_adjudication or UNCLASSIFIED)",
+        "manifest hashes equal the lock (protocol, labeler and adjudicator prompts)",
+        "unit table: run manifest, lock and file on disk agree",
+        "protocol file on disk equals the lock",
+        "one label row per prepared unit"
+      ]
+    },
+    "standardization_rules": {
+      "lock_sha256": "ca149522fd62024fe51df68eb7357b9c1b70e84d443cd3dfbd3a10716362ebcf",
+      "build_commit": "5752c3639c93206677bd7629f0dbd26f7777b3ff",
+      "build_inputs_current": true
+    },
+    "standardized_unit_tables": "std_units.parquet and std_unit_table.parquet agree on 40826 standardized units, their institutions and their domains; each unit's code and institution are the validated run's"
+  },
+  "window": [
+    2016,
+    2025
+  ],
+  "eligible_rule": "at_least_2_units",
+  "definitions": {
+    "publications": "the eligible publications of the two analyses: network-series publications of the window with two or more distinct listed units (analysis_v2_1.eligible); the same denominator for every column",
+    "listed": "a publication's distinct units as listed, before standardization (analysis_v2_1.publication_table, n_units)",
+    "standardized": "the same units with the listed units of one standardized unit counted once (unit_level_v2.std_unit_node_map); a listed unit without a standardized unit (coded unit not specified, or with no institution) stays as it is and counts as one unit",
+    "fewer_units_standardized": "the count with standardized units is smaller than as listed",
+    "two_or_more_units_standardized": "the publication still has two or more units with standardized units counted once (analysis_v2_1.eligible on that count)",
+    "within_pair": "two distinct units of one institution (network_v2_1.unit_pair_table, has_within). Standardized: two different standardized units of the institution, a standardized unit and a listed unit without one, or two listed units without one; two listed units of one standardized unit are not a pair",
+    "between_pair": "two units of different institutions (has_between); the same both ways for every publication, because a standardized unit belongs to one institution",
+    "institution": "network_v2_1.node_map, main; a standardized unit's institution is its listed units' (unit_level_v2.std_unit_institutions); a unit with no institution makes no pair",
+    "span": "distinct domains V01-V22 among the publication's units (analysis_v2_1.publication_table: span_ge_2, span_ge_3). Standardized: each listed unit with a standardized unit takes that standardized unit's domain (unit_level_v2.std_unit_domains, rule S5); every other unit keeps its own code",
+    "shares": "number / n_eligible, as fractions of 1"
+  },
+  "unit_table": {
+    "listed_units": 61610,
+    "with_a_standardized_unit": 55328,
+    "standardized_units": 40826,
+    "without_one": 6282
+  },
+  "reproduction_checks": [
+    {
+      "check": "eligible publications (two or more distinct listed units)",
+      "scope": "2016-2025",
+      "manuscript": 12546,
+      "value": 12546,
+      "saved_outputs": [
+        "outputs_v2/analysis_v2_1/institutions_validated/a5_span/span_by_year.csv (n_eligible): equal in every year and pooled",
+        "outputs_v2/analysis_v2_1/institutions_validated/a13_within_between/pairs_by_window.csv (n_eligible; main analysis, all publications): equal in every year and pooled"
+      ],
+      "passed": true
+    },
+    {
+      "check": "publications with a within-institution pair as listed, share of the eligible publications",
+      "scope": "2016-2025",
+      "manuscript_percent": 58.2,
+      "value_percent": 58.2,
+      "n": 7302,
+      "n_eligible": 12546,
+      "share": 0.5820181731229077,
+      "saved_outputs": [
+        "outputs_v2/analysis_v2_1/institutions_validated/a13_within_between/pairs_by_window.csv (n_with_within): equal in every year and pooled"
+      ],
+      "passed": true
+    },
+    {
+      "check": "publications spanning two or more domains as listed, share of the eligible publications",
+      "scope": "2016-2025",
+      "manuscript_percent": 82.3,
+      "value_percent": 82.3,
+      "n": 10324,
+      "n_eligible": 12546,
+      "share": 0.822891758329348,
+      "saved_outputs": [
+        "outputs_v2/analysis_v2_1/institutions_validated/a5_span/span_by_year.csv (n_span_ge_2): equal in every year and pooled"
+      ],
+      "passed": true
+    },
+    {
+      "check": "publications spanning three or more domains as listed, share of the eligible publications",
+      "scope": "2016-2025",
+      "manuscript_percent": 49.8,
+      "value_percent": 49.8,
+      "n": 6251,
+      "n_eligible": 12546,
+      "share": 0.4982464530527658,
+      "saved_outputs": [
+        "outputs_v2/analysis_v2_1/institutions_validated/a5_span/span_by_year.csv (n_span_ge_3): equal in every year and pooled"
+      ],
+      "passed": true
+    }
+  ],
+  "between_institution_pair": {
+    "scope": "2016-2025",
+    "manuscript_percent": 87.9,
+    "value_percent": 87.9,
+    "n_listed": 11022,
+    "n_standardized": 11022,
+    "n_eligible": 12546,
+    "saved_outputs": [
+      "outputs_v2/analysis_v2_1/institutions_validated/a13_within_between/pairs_by_window.csv (n_with_between): equal in every year and pooled"
+    ],
+    "same_both_ways_in_every_scope": true,
+    "passed": true
+  },
+  "checks_for_every_publication": [
+    "no publication has more units with standardized units counted once, and none has none",
+    "no publication gains a within-institution pair",
+    "the between-institution pair is the same both ways for every publication"
+  ],
+  "standardized_unit_run_check": {
+    "network_series": {
+      "meaning": "over the network series, recomputed here from the occurrences and the unit table; each equals the summary of outputs_v2/analysis_v2_1/units_std_v2/MANIFEST.json",
+      "network_series": 16847,
+      "publications_with_a_standardized_unit": 16432,
+      "publications_with_two_or_more_standardized_units": 12359,
+      "standardized_units_in_network_series": 39944
+    },
+    "pairs_by_window": {
+      "meaning": "units without a standardized unit left out, as in that run; each count equals outputs_v2/analysis_v2_1/units_std_v2/a13_within_between/pairs_by_window.csv (n_eligible, n_with_within, n_with_between) in every year and pooled",
+      "scope": "2016-2025",
+      "publications_with_two_or_more_standardized_units": 11978,
+      "with_two_standardized_units_of_one_institution": 6868,
+      "with_standardized_units_of_two_institutions": 10451
+    },
+    "passed": true
+  },
+  "detail_pooled": {
+    "listed_units_on_eligible_publications": {
+      "meaning": "publication x distinct listed unit",
+      "n": 60998,
+      "with_a_standardized_unit": 55320,
+      "without_one": 5678,
+      "without_one_coded_unit_not_specified": 5037,
+      "without_one_with_no_institution": 798,
+      "without_one_both": 157
+    },
+    "publications_by_units_fewer": {
+      "0": 12148,
+      "1": 332,
+      "2": 59,
+      "3": 6,
+      "8": 1
+    },
+    "span": {
+      "publications_with_a_lower_span_standardized": 151,
+      "publications_with_a_higher_span_standardized": 120,
+      "why_a_span_can_rise": "a listed unit takes its standardized unit's domain (the most common domain of the standardized unit's member units), which can differ from the unit's own code"
+    },
+    "within_pair_reading": {
+      "in_the_table": "two listed units without a standardized unit at one institution still count as a pair (the listed definition)",
+      "n_within_pair_standardized": 7161,
+      "stricter_reading": "a pair needs at least one standardized unit: publications whose only within-institution pairs join two listed units without a standardized unit are left out",
+      "n_within_pair_standardized_stricter": 7128,
+      "share_within_pair_standardized_stricter": 0.5681492109038737
+    }
+  },
+  "analysis_modules": {
+    "src/ai_diabetology/analysis_v2_1.py": {
+      "sha256": "2afa5331ad574703779e23b10cdf76a649887611aa1b01a4ef766333ff7d1a3e",
+      "same_as_recorded_by": {
+        "outputs_v2/analysis_v2_1/institutions_validated": true,
+        "outputs_v2/analysis_v2_1/units_std_v2": true,
+        "outputs_v2/analysis_v2_1/units_std_v2_close_merged": true
+      }
+    },
+    "src/ai_diabetology/network_v2_1.py": {
+      "sha256": "cd9e33aff5c6eb5ba3de163ccdb858a8ec779cb3064acc39c5a541edd63bf338",
+      "same_as_recorded_by": {
+        "outputs_v2/analysis_v2_1/institutions_validated": true,
+        "outputs_v2/analysis_v2_1/units_std_v2": true,
+        "outputs_v2/analysis_v2_1/units_std_v2_close_merged": true
+      }
+    },
+    "src/ai_diabetology/unit_level_v2.py": {
+      "sha256": "d3f474d7b29f4891b4c776225f16cbc868cada9c99942cffcf7dd4f380cffaea",
+      "same_as_recorded_by": {
+        "outputs_v2/analysis_v2_1/institutions_validated": null,
+        "outputs_v2/analysis_v2_1/units_std_v2": false,
+        "outputs_v2/analysis_v2_1/units_std_v2_close_merged": true
+      }
+    }
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "outputs_sha256": {
+    "listed_vs_standardized_units.csv": "5e84dde9dda412a0939a800004148f7dfc9ab73ed00f0200c9c278996ed40dfc"
+  }
+}

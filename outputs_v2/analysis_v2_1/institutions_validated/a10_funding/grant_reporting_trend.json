@@ -1,0 +1,24 @@
+{
+  "measure": "any grant recorded in PubMed",
+  "publication": {
+    "window": "2016-2025",
+    "model": "logit(indicator) ~ linear year; sklearn LogisticRegression, no penalty, cells",
+    "n_publications": 14535,
+    "n_with_indicator": 3708,
+    "ci_method": "percentile bootstrap over publications, 1000 resamples",
+    "n_boot": 1000,
+    "seed_key": [
+      20261304,
+      2016,
+      2025,
+      6
+    ],
+    "estimable": true,
+    "log_odds_slope": 0.012821691555156028,
+    "odds_ratio_per_year": 1.0129042418766183,
+    "ci_low": 0.9980113765233273,
+    "ci_high": 1.0277407402681171,
+    "converged": true,
+    "n_boot_not_estimable": 0
+  }
+}

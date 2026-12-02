@@ -1,0 +1,42 @@
+{
+  "2016-2019": {
+    "nodes_equal": true,
+    "edges_equal": true,
+    "weights_equal": true,
+    "n_nodes": 11158,
+    "n_edges": 439972,
+    "total_weight": 440321.0
+  },
+  "2020-2021": {
+    "nodes_equal": true,
+    "edges_equal": true,
+    "weights_equal": true,
+    "n_nodes": 12194,
+    "n_edges": 42862,
+    "total_weight": 43122.0
+  },
+  "2022-2023": {
+    "nodes_equal": true,
+    "edges_equal": true,
+    "weights_equal": true,
+    "n_nodes": 17051,
+    "n_edges": 65180,
+    "total_weight": 66985.0
+  },
+  "2024-2024": {
+    "nodes_equal": true,
+    "edges_equal": true,
+    "weights_equal": true,
+    "n_nodes": 10881,
+    "n_edges": 40300,
+    "total_weight": 40559.0
+  },
+  "2025-2025": {
+    "nodes_equal": true,
+    "edges_equal": true,
+    "weights_equal": true,
+    "n_nodes": 16256,
+    "n_edges": 54301,
+    "total_weight": 54595.0
+  }
+}

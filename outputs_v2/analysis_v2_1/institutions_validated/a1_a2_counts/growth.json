@@ -1,0 +1,13 @@
+{
+  "window": "2016-2025",
+  "series": "publication",
+  "n_years": 10,
+  "slope_log": 0.22843261139316856,
+  "slope_se": 0.0116548954054131,
+  "t_critical": 2.306004135204166,
+  "df": 8,
+  "annual_growth": 0.2566288398116978,
+  "annual_growth_ci_low": 0.22330519820686745,
+  "annual_growth_ci_high": 0.29086023942445194,
+  "doubling_years": 3.0343617591751366
+}

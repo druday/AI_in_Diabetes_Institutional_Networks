@@ -1,0 +1,283 @@
+{
+  "script": "scripts/revision/clinical_technical_cooccurrence_v12.py",
+  "script_sha256": "72a2f0f2ac541fb9aa424302b4bff1d71dc150497fc96dc2bb038fde0dce6fe6",
+  "driver": {
+    "path": "scripts/revision/a_run_v2_1.py",
+    "sha256": "85ef766a62009320511fdfbb47965e72ff547ee6a52b774bb00e4b88c6e4256a"
+  },
+  "created_at": "2026-12-01T05:30:01+00:00",
+  "commit": "1adf5cd378fda3dc61bdcafd0ac38526cb9d9013",
+  "script_committed_unchanged": true,
+  "run": "outputs_v2/analysis_v2_1/institutions_validated",
+  "run_label": "validated",
+  "run_commit": "4a8931af22c95e7e0904b23de2dd8fdda1a8679d",
+  "run_created_at": "2026-11-28T18:28:50+00:00",
+  "run_manifest_sha256": "2c31eca305341ef7733273d622e0aef38b265795e4d908427b0d9e698dd042cb",
+  "analysis_protocol": {
+    "path": "config/analysis_v2_1.yaml",
+    "sha256": "bd640cfb0f2296a927535517408d1de665c256a3ce489cfccef0099c44e94ed1"
+  },
+  "inputs_sha256": {
+    "data/labels_v2/runs_v2_1/full/final_labels.parquet": "e983d7f99c48257cae5a0382e0084055ab37c43eacdf7b8193866bd849c1912c",
+    "data/labels_v2/runs_v2_1/full/manifest.json": "15676c4255ebfb104eacc0c85410a090397cee2158896856d0b05d63d212fdf5",
+    "config/protocol_v2_1.yaml": "183e1931152fb3c2bbce684bfdc38ca81295768c3bc79b4bacb679c173e189e0",
+    "config/protocol_v2_1.lock.json": "be159dcdb508a3899dd681378461ada371a760e27906b3e60971128ec07c729b",
+    "data/labels_v2/units.parquet": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+    "data/labels_v2/unit_occurrences.parquet": "4cb2e26ad43e3110d867b88cff14c4815e8cffb9013efe6b03ac84b4afb24caa",
+    "data/labels_v2/cohort.parquet": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+    "outputs_v2/l1_cohort/manifest.json": "ce5b410561ce46eaf38762742cb9ef1816396c56b171527226370f8fa6d1a01e",
+    "data/labels_v2/audit_v2_1/overrides.parquet": "1eddce7754049242ea70c52b564a74885b1931e8689b42b1e75347aecc830fcf"
+  },
+  "inputs_equal_the_run": true,
+  "run_outputs_checked_sha256": {
+    "outputs_v2/analysis_v2_1/institutions_validated/a5_span/span_by_year.csv": "9137b666e8e4db4a48f9e5928f07c17393fbb24a9f1ab53da031ec9554f4de06",
+    "outputs_v2/analysis_v2_1/institutions_validated/a5_span/eligible_denominator_by_year.csv": "3301d3f4ba81ba0862a06048e226b567c0bfe80dd69908e37863b4b33014b4ab",
+    "outputs_v2/analysis_v2_1/institutions_validated/domain_composition/pub_share_by_code_year.csv": "7ac36ad96636886566d5a9f5629f90c358d585effa20bbc28e415477f1cdb699",
+    "outputs_v2/analysis_v2_1/institutions_validated/domain_composition/missingness_by_year.csv": "2180c5f79dbded7ee448b5894a8f68c5e7822785563e16045300a565fc164aba",
+    "outputs_v2/analysis_v2_1/institutions_validated/a5_mixing/pair_counts_by_window.csv": "4da23c3ec622d7e865dc83d4af6c1c8d2ca46853600f08d18c8d5014eb0c642f",
+    "outputs_v2/analysis_v2_1/institutions_validated/a11_sensitivity/s09_eight_groups/span_by_year.csv": "a6d71efcf100357f5c3d47ecb0a295a8254e2592b8a88a7033a5ca22793193e1",
+    "outputs_v2/analysis_v2_1/institutions_validated/a5_hub/group_C/paper_level/hub_by_window.csv": "750336e03bf31dd45fb08f3fb6f316e278341c89bd88f5e9d5a0fe6103ab2b5e",
+    "outputs_v2/analysis_v2_1/institutions_validated/a5_hub/group_C/paper_level/pair_oe_by_window.csv": "979b007e0be478ce4c1ba15b224e6bf72920a3bb2eed47a77a2708baf356b813"
+  },
+  "labeling_guards": {
+    "run": "full",
+    "units_labeled": 61610,
+    "status_counts": {
+      "adjudicated": 11731,
+      "agreed": 49861,
+      "unresolved": 18
+    },
+    "overrides_applied": 35,
+    "checks_passed": [
+      "run finished (no unlabeled, awaiting_adjudication or UNCLASSIFIED)",
+      "manifest hashes equal the lock (protocol, labeler and adjudicator prompts)",
+      "unit table: run manifest, lock and file on disk agree",
+      "protocol file on disk equals the lock",
+      "one label row per prepared unit"
+    ]
+  },
+  "definition": {
+    "groups": {
+      "A": [
+        "V01",
+        "V02",
+        "V03"
+      ],
+      "B": [
+        "V04",
+        "V05",
+        "V06",
+        "V07"
+      ],
+      "C": [
+        "V08",
+        "V09",
+        "V10",
+        "V11",
+        "V12"
+      ]
+    },
+    "domains": "distinct V01-V22 codes of a publication's listed units (analysis_v2_1.domain_matrix on the de-duplicated occurrences); audited codes (driver DOMAIN_SOURCE 'audited', 35 overrides); V23 and procedural states carry no domain",
+    "populations": {
+      "network_series": "analysis_v2_1.eligible, rule 'all': all network-series publications",
+      "eligible": "analysis_v2_1.eligible, rule 'at_least_2_units': eligible publications of the interdisciplinarity analysis (two or more units)"
+    },
+    "window": [
+      2016,
+      2025
+    ],
+    "measures": {
+      "any_domain_unit": "at least one unit with a V01-V22 domain",
+      "A": "at least one unit of group A (technical and quantitative)",
+      "BC": "at least one unit of group B or C (clinical or diabetes-specialty unit)",
+      "A_and_BC": "units of group A and of group B or C",
+      "A_not_BC": "units of group A but none of B or C",
+      "BC_not_A": "units of group B or C but none of A",
+      "neither": "no unit of group A, B or C",
+      "V01_and_BC": "a V01 unit (computing, AI and engineering) and a unit of group B or C",
+      "A_and_B": "units of group A and of group B (C may or may not be present)",
+      "A_and_C": "units of group A and of group C (B may or may not be present)"
+    },
+    "partition": [
+      "A_and_BC",
+      "A_not_BC",
+      "BC_not_A",
+      "neither"
+    ],
+    "intervals": "wilson_lo/hi: Wilson 95% (analysis_v2_1.wilson_clipped); boot_lo/hi: percentile bootstrap 95% (analysis_v2_1.bootstrap_proportion, 1000 resamples, protocol seed 20261210)"
+  },
+  "analysis_module": {
+    "path": "src/ai_diabetology/analysis_v2_1.py",
+    "sha256": "2afa5331ad574703779e23b10cdf76a649887611aa1b01a4ef766333ff7d1a3e",
+    "equals_the_run": true
+  },
+  "checks_passed": [
+    "eligible publications per year and pooled equal a5_span/span_by_year.csv (n_eligible)",
+    "network-series publications per year and pooled equal a5_span/eligible_denominator_by_year.csv (rule all)",
+    "network-series publications with a domain-bearing unit equal a5_span/eligible_denominator_by_year.csv (rule at_least_1_domain_unit) and domain_composition/missingness_by_year.csv (publications - n_no_domain_unit)",
+    "eligible publications with two and with three or more distinct domains, from the matrix, equal a5_span/span_by_year.csv (n_span_ge_2, n_span_ge_3)",
+    "network-series presence of each of the 22 V01-V22 codes per year and pooled equals domain_composition/pub_share_by_code_year.csv (n_with_code; publications)",
+    "all 1386 pair counts of a5_mixing/pair_counts_by_window.csv (n_papers_pair, n_papers_a, n_papers_b, n_eligible) are reproduced from the matrix",
+    "eligible publications with two and with three or more of the eight analysis groups, from the group presence, equal a11_sensitivity/s09_eight_groups/span_by_year.csv (n_eligible, n_span_ge_2, n_span_ge_3)",
+    "eligible publications with a unit of group C in each of the 6 windows (2016-2019, 2020-2021, 2022-2023, 2024-2024, 2025-2025, 2016-2025) equal the run's saved group C presence, a5_hub/group_C/paper_level/hub_by_window.csv (papers_with_domain of C, n_eligible), and those with V01, V02 and V03 each beside group C equal a5_hub/group_C/paper_level/pair_oe_by_window.csv (observed)",
+    "the four exclusive measures (A_and_BC, A_not_BC, BC_not_A, neither) partition every population"
+  ],
+  "results": {
+    "trend": {
+      "population": "eligible",
+      "measure": "A_and_BC",
+      "description": "units of group A and of group B or C",
+      "unadjusted_model": "logit(outcome) ~ (year - center); unpenalized (analysis_v2_1._fit_cells on year cells)",
+      "adjusted_model": "logit(outcome) ~ (year - center) + C(size stratum 2, 3-4, 5-7, 8+): the A6 linear-year model, units only (analysis_v2_1._fit_both); the standardized annual shares are its categorical-year model standardized to the pooled eligible publications' stratum distribution",
+      "interval": "percentile bootstrap over publications, 2.5th and 97.5th percentiles; the same resamples for both models; a resample that empties a year or a reference stratum is skipped and counted; an adjusted slope is kept only when the resample keeps the main fit's levels",
+      "window": "2016-2025",
+      "n_publications": 12546,
+      "n_with_outcome": 3837,
+      "year_center": 2020.5,
+      "unadjusted": {
+        "log_odds_per_year": -0.012140451378674057,
+        "odds_ratio_per_year": 0.9879329465728167,
+        "odds_ratio_boot_lo": 0.9730226391115758,
+        "odds_ratio_boot_hi": 1.0026719688538208,
+        "boot_n": 1000,
+        "main_fit_converged": true
+      },
+      "adjusted_for_size_strata": {
+        "log_odds_per_year": -0.02529368176674565,
+        "odds_ratio_per_year": 0.9750235233458692,
+        "odds_ratio_boot_lo": 0.9601388787302352,
+        "odds_ratio_boot_hi": 0.9907154001825853,
+        "boot_n": 1000,
+        "main_fit_converged": true,
+        "stratum_log_odds": {
+          "stratum[3-4]": 1.0206873582695895,
+          "stratum[5-7]": 1.747641313498372,
+          "stratum[8+]": 2.3227611378178175
+        },
+        "reference_stratum": "2",
+        "structural_zero_strata": [],
+        "structural_one_strata": [],
+        "degenerate_years": []
+      },
+      "standardized_by_year": [
+        {
+          "year": 2016,
+          "n_publications": 308,
+          "crude_share": 0.30844155844155846,
+          "standardized_share": 0.3440677610706897,
+          "boot_lo": 0.29229518208652266,
+          "boot_hi": 0.39860091514632234,
+          "boot_n": 1000
+        },
+        {
+          "year": 2017,
+          "n_publications": 410,
+          "crude_share": 0.2707317073170732,
+          "standardized_share": 0.2845304231931982,
+          "boot_lo": 0.24486009953229426,
+          "boot_hi": 0.3270878185103321,
+          "boot_n": 1000
+        },
+        {
+          "year": 2018,
+          "n_publications": 515,
+          "crude_share": 0.3087378640776699,
+          "standardized_share": 0.3243374562647401,
+          "boot_lo": 0.28728509832297017,
+          "boot_hi": 0.3643189158935609,
+          "boot_n": 1000
+        },
+        {
+          "year": 2019,
+          "n_publications": 691,
+          "crude_share": 0.3024602026049204,
+          "standardized_share": 0.312978606478131,
+          "boot_lo": 0.2798774455675531,
+          "boot_hi": 0.34489729294460003,
+          "boot_n": 1000
+        },
+        {
+          "year": 2020,
+          "n_publications": 1024,
+          "crude_share": 0.3154296875,
+          "standardized_share": 0.3218422343207297,
+          "boot_lo": 0.29472759259672254,
+          "boot_hi": 0.35033083712467883,
+          "boot_n": 1000
+        },
+        {
+          "year": 2021,
+          "n_publications": 1328,
+          "crude_share": 0.3117469879518072,
+          "standardized_share": 0.30719896562113747,
+          "boot_lo": 0.2826761985359341,
+          "boot_hi": 0.33077605907715324,
+          "boot_n": 1000
+        },
+        {
+          "year": 2022,
+          "n_publications": 1601,
+          "crude_share": 0.33416614615865087,
+          "standardized_share": 0.33034513461949744,
+          "boot_lo": 0.30800059611734193,
+          "boot_hi": 0.3509640808886853,
+          "boot_n": 1000
+        },
+        {
+          "year": 2023,
+          "n_publications": 1628,
+          "crude_share": 0.3286240786240786,
+          "standardized_share": 0.31498786937751416,
+          "boot_lo": 0.2939447906096587,
+          "boot_hi": 0.33724458568831783,
+          "boot_n": 1000
+        },
+        {
+          "year": 2024,
+          "n_publications": 1985,
+          "crude_share": 0.3163727959697733,
+          "standardized_share": 0.3097951058544819,
+          "boot_lo": 0.2910221178222626,
+          "boot_hi": 0.32897679243357913,
+          "boot_n": 1000
+        },
+        {
+          "year": 2025,
+          "n_publications": 3056,
+          "crude_share": 0.2709424083769634,
+          "standardized_share": 0.2736562432088512,
+          "boot_lo": 0.2583656819463962,
+          "boot_hi": 0.28892839912096563,
+          "boot_n": 1000
+        }
+      ],
+      "standardized_diff_last_minus_first": -0.07041151786183852,
+      "standardized_diff_boot_lo": -0.12359897373855173,
+      "standardized_diff_boot_hi": -0.019040475393559728,
+      "standardized_diff_boot_n": 1000,
+      "reference_distribution": {
+        "2": 0.205722939582337,
+        "3-4": 0.3846644348796429,
+        "5-7": 0.2755459907540252,
+        "8+": 0.1340666347839949
+      },
+      "n_boot": 1000,
+      "seed": 20261210,
+      "boot_skipped_missing_level": 0,
+      "boot_level_pattern_changed": 0,
+      "boot_not_converged": 0,
+      "lines": [
+        "Both A and (B or C), eligible publications 2016-2025 (n = 12,546): odds ratio per year 0.988 (95% CI 0.973 to 1.003), unadjusted;",
+        "  0.975 (95% CI 0.960 to 0.991) adjusted for the size strata (percentile bootstrap over publications, 1,000 resamples)."
+      ]
+    }
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3"
+  },
+  "outputs_sha256": {
+    "clinical_technical_cooccurrence.csv": "e492f1399264cad92ef7187c1f16703951eff3564729787a41ad012f1d36efd4"
+  }
+}

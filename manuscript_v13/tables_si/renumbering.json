@@ -1,0 +1,120 @@
+{
+  "script": "scripts/revision/build_si_tables_v12.py",
+  "applied": [
+    {
+      "at": "20261201T043332Z",
+      "old_to_new": {
+        "Fig.": {
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5,
+          "7": 6,
+          "6": 7
+        },
+        "Table": {
+          "1": 1,
+          "2": 2,
+          "4": 3,
+          "5": 4,
+          "12": 5,
+          "7": 6,
+          "11": 7,
+          "8": 8,
+          "3": 9,
+          "9": 10,
+          "10": 11,
+          "6": 12
+        },
+        "Note": {
+          "1": 1,
+          "2": 2,
+          "3": 3,
+          "4": 4,
+          "5": 5,
+          "6": 6
+        },
+        "Data": {
+          "1": 1,
+          "8": 2,
+          "4": 3,
+          "5": 4,
+          "3": 5,
+          "2": 6,
+          "6": 7,
+          "9": 8,
+          "10": 9,
+          "11": 10,
+          "12": 11,
+          "13": 12,
+          "14": 13,
+          "7": 14,
+          "15": 15
+        }
+      },
+      "first_cited": {
+        "Fig. 1": "main text: Growth of the field and levels of analysis",
+        "Table 1": "main text: Growth of the field and levels of analysis",
+        "Table 2": "main text: Institutions were connected and units were not",
+        "Fig. 2": "main text: Institutions persisted and units turned over",
+        "Table 4": "main text: Institutions persisted and units turned over",
+        "Table 5": "main text: Collaboration within and between institutions",
+        "Fig. 3": "main text: Which disciplines work together",
+        "Table 12": "main text: Geography",
+        "Fig. 4": "main text: Geography",
+        "Table 7": "main text: Funding",
+        "Fig. 5": "main text: Funding",
+        "Note 1": "main text: Sensitivity analyses",
+        "Table 11": "main text: Sensitivity analyses",
+        "Table 8": "main text: Sensitivity analyses",
+        "Table 3": "main text: Sensitivity analyses",
+        "Fig. 7": "main text: Sensitivity analyses",
+        "Fig. 6": "main text: Sensitivity analyses",
+        "Data 1": "main text: Discussion",
+        "Table 9": "main text: Discussion",
+        "Table 10": "main text: Discussion",
+        "Note 2": "main text: Discussion",
+        "Note 3": "main text: Discussion",
+        "Note 4": "main text: Discussion",
+        "Note 5": "main text: Discussion",
+        "Data 8": "Methods: Standardized units",
+        "Data 4": "Methods: Domains",
+        "Data 5": "Methods: Domains",
+        "Table 6": "Methods: Domains",
+        "Data 3": "Methods: Domains",
+        "Data 2": "Methods: Domains",
+        "Data 6": "Methods: Domains",
+        "Note 6": "Methods: Networks and the null model",
+        "Data 9": "Methods: Networks and the null model",
+        "Data 10": "Methods: Sensitivity analyses",
+        "Data 11": "Methods: Statistical analysis",
+        "Data 12": "Methods: Reproducibility",
+        "Data 13": "Methods: Reproducibility",
+        "Data 14": "Methods: Reproducibility",
+        "Data 7": "Methods: Reproducibility",
+        "Data 15": "Methods: Use of AI-assisted tools"
+      },
+      "citations_rewritten": {
+        "main_text.md": 11,
+        "methods_main.md": 26,
+        "supplementary_information.md": 88
+      },
+      "tables": {
+        "cohort": 1,
+        "network": 2,
+        "participation": 3,
+        "within_between": 4,
+        "regions": 5,
+        "grants": 6,
+        "sensitivity": 7,
+        "hand_check": 8,
+        "levels": 9,
+        "labels": 10,
+        "domains": 11,
+        "missing": 12
+      },
+      "copies_of_the_files_before": "manuscript_v12/tables_si/before_renumber/20261201T043332Z"
+    }
+  ]
+}

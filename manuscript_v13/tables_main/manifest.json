@@ -1,0 +1,46 @@
+{
+  "script": "scripts/revision/make_figures_v12.py",
+  "run": "outputs_v2/analysis_v2_1/institutions_validated",
+  "run_label": "validated",
+  "run_commit": "4a8931af22c95e7e0904b23de2dd8fdda1a8679d",
+  "run_created_at": "2026-11-28T18:28:50+00:00",
+  "units_run": "outputs_v2/analysis_v2_1/units_std_v2",
+  "units_run_stage": "units_std_v2",
+  "units_run_commit": "495752d235287b6dfc6087f007f0ea4d7de81f33",
+  "units_run_created_at": "2026-11-30T16:20:27+00:00",
+  "samples": {
+    "periods": {
+      "publications_per_equal_size_sample": 2000,
+      "equal_size_samples": 1000,
+      "randomized_networks": 1000
+    },
+    "funding_categories_2016_2025": {
+      "publications_per_equal_size_sample": 1500,
+      "equal_size_samples": 1000
+    }
+  },
+  "inputs": {
+    "config/analysis_v2_1.yaml": "bd640cfb0f2296a927535517408d1de665c256a3ce489cfccef0099c44e94ed1",
+    "config/prompts/codebook_v2_1_prompt.md": "1bbefdcf46d3b27a46d3c1db56c78ecc9bbf84a1915e591f237552295c40db52",
+    "config/protocol_v2_1.yaml": "183e1931152fb3c2bbce684bfdc38ca81295768c3bc79b4bacb679c173e189e0",
+    "docs/revision/codebook_v2_draft.md": "ecdb625f96314a0ff238f7061a0b1e5ebfffd2a9e5721366fc00c70857d502d0",
+    "outputs_v2/analysis_v2_1/institutions_validated/MANIFEST.json": "2c31eca305341ef7733273d622e0aef38b265795e4d908427b0d9e698dd042cb",
+    "outputs_v2/analysis_v2_1/institutions_validated/a10_funding/network_by_stratum.csv": "4ff32f09049796d90171514ddfa7211239eef1248ce561d75bdd5d9fdec08ad8",
+    "outputs_v2/analysis_v2_1/institutions_validated/a10_funding/network_by_stratum_size_matched.csv": "efa92191476120138f50429694d25a241ea8aa3959cceba2eef76099b3f05489",
+    "outputs_v2/analysis_v2_1/institutions_validated/a10_funding/stratum_measures.csv": "e69314847008af9c3612c317a3c9921ac4c109f4d320bf142e0baacf5bc34b2a",
+    "outputs_v2/analysis_v2_1/institutions_validated/a1_a2_counts/periods.csv": "dd6d21ec2ef76f0b51dba99d547613b4889df140d2f0a5f2a2674768b6c84604",
+    "outputs_v2/analysis_v2_1/institutions_validated/a2_structure/subsample_summary.csv": "70127a50291031f3a08998eaf1db2a0c9ec2a4e8cbf9afb85b849c4fe2580a29",
+    "outputs_v2/analysis_v2_1/institutions_validated/a3_network/network_by_window.csv": "2a8f1185431e82e577f505fd7864b1324bece73f69b8596b711bd03d2cef243b",
+    "outputs_v2/analysis_v2_1/institutions_validated/a4_null/null_by_window.csv": "db47b26c99cddabbd248c23eff54a8babae55357b7e5097327579199cff49874",
+    "outputs_v2/analysis_v2_1/units_std_v2/MANIFEST.json": "9d635762af6e315851a474729105b8e5c1d2169af1e3d0f90791b68c4fda8d11",
+    "outputs_v2/analysis_v2_1/units_std_v2/a10_funding/network_by_stratum_size_matched.csv": "529fdc9158eeefc9838698bb5e8811e9541c71e1ba5ca14e02ebfbaada9b8cba",
+    "outputs_v2/analysis_v2_1/units_std_v2/a2_structure/subsample_summary.csv": "1b64174af67f2053b8d364c42f9dc7541456027a12b9cf1690dccab2373b310c",
+    "outputs_v2/analysis_v2_1/units_std_v2/a3_network/network_by_window.csv": "49f1fbd9b41c15ca08fa29290cff718dffaf9a24702f9d1566ea1b5931f79941",
+    "outputs_v2/analysis_v2_1/units_std_v2/a4_null/null_by_window.csv": "29dfeac858a3a6ed27d49f0ad7c8e3461c3cedc80dc90df7d3095db54605c14e"
+  },
+  "outputs": {
+    "manuscript_v12/tables_main/table1_domains.csv": "0bc8ab1d35407ec9b3065a483030f491d2398260b0abddb8ccbe6b6f1d1d3018",
+    "manuscript_v12/tables_main/table2_networks.csv": "ca01266a3b1ded7909de753ca173b6022259130000fcd88bb083533ddebcaa6f",
+    "manuscript_v12/tables_main/table3_funding.csv": "f5248c0f6d5eb2041d144ed942d685ab72787b89290e2c671d8ab27bc9b91bb4"
+  }
+}
