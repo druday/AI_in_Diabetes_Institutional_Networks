@@ -1,0 +1,1522 @@
+{
+  "analysis": "s12: country by the corresponding author's affiliation (e-mail proxy)",
+  "status": "descriptive check on the covered subset; deviation from the lean-path cut (institution_level.acceptance.s12_corresponding_author) and from the 0.80 coverage threshold (a9_geography.corresponding_author.threshold)",
+  "deviation": {
+    "step": "A11 (s12); A9 corresponding_author",
+    "plan": "country by the corresponding author's affiliation, run only if coverage is adequate (threshold 0.80 of 2016-2025 network-series publications); cut on the lean path (institution_level.acceptance.s12_corresponding_author)",
+    "done": "run as a descriptive check on the covered subset (the publications with a proxy country), beside the whole and fractional counts of all publications, which stay the main geography results",
+    "reason": "reinstated by the first author, 28 Nov 2026, about 14:45 CST (\"lets add the corrosponding author related analysis as well please\"), as a descriptive check on the covered subset",
+    "protocol_edited": false
+  },
+  "proxy_rule": "the country of the units of a publication's e-mail-bearing affiliation strings (string_removals rule email or email_intro; each string linked to its units on that publication, the links checked against string_units), when they resolve to exactly one L8 country; units in two or more countries, units none of which resolved, or no e-mail-bearing string: no proxy (geofund_v2_1.corresponding_proxy)",
+  "denominators": {
+    "coverage": "the series' publications in the window",
+    "proxy_share": "the covered publications (one proxy country each; shares sum to 1)",
+    "covered_share_whole": "the covered publications, every country they list",
+    "share_whole": "all resolved publications of the series (the run's A9 denominator)",
+    "coverage_among_listing": "the publications listing the country",
+    "proxy_given_listing": "the covered publications listing the country (the share whose e-mail-bearing affiliation is in it)"
+  },
+  "threshold": 0.8,
+  "run_coverage": {
+    "window": "2016-2025",
+    "series": "network",
+    "n": 14456,
+    "n_with_proxy": 4749,
+    "coverage": 0.32851411178749307,
+    "counts_by_reason": {
+      "one_country": 4749,
+      "several": 394,
+      "none_resolved": 2,
+      "no_email": 9311
+    }
+  },
+  "run_s12_was": "cut (lean path): not run; the e-mail proxy covers about 35% of publications, so the 80% threshold could not be met; the Methods and Limitations say so, and that PubMed has no corresponding-author field (question 6 superseded by the cut)",
+  "email_links": {
+    "n_email_strings": 10722,
+    "n_with_a_unit": 10704,
+    "n_without_a_unit": 18,
+    "n_split_into_several_units": 1005,
+    "n_in_occurrences": 10704,
+    "n_pairs_in_occurrences": 12123,
+    "n_pairs_not_in_string_units": 0
+  },
+  "leading_countries": [
+    "US",
+    "CN",
+    "GB",
+    "IN",
+    "AU",
+    "DE",
+    "IT",
+    "CA",
+    "ES",
+    "KR"
+  ],
+  "headline": {
+    "network": {
+      "coverage_pooled": {
+        "n_publications": 14456,
+        "n_with_proxy": 4749,
+        "coverage": 0.32851411178749307,
+        "coverage_lo": 0.32090424141741825,
+        "coverage_hi": 0.3362150973997059,
+        "n_several": 394,
+        "n_none_resolved": 2,
+        "n_no_email": 9311,
+        "n_with_email_string": 5145
+      },
+      "coverage_by_year_min": {
+        "year": 2022,
+        "coverage": 0.2770753161077515
+      },
+      "coverage_by_year_max": {
+        "year": 2016,
+        "coverage": 0.4515366430260047
+      },
+      "coverage_by_period": {
+        "2016-2019": {
+          "n": 2353,
+          "k": 858,
+          "coverage": 0.36464088397790057,
+          "lo": 0.34542791055943634,
+          "hi": 0.3842951059735725
+        },
+        "2020-2021": {
+          "n": 2688,
+          "k": 876,
+          "coverage": 0.32589285714285715,
+          "lo": 0.3084333830447905,
+          "hi": 0.34384925903545105
+        },
+        "2022-2023": {
+          "n": 3646,
+          "k": 1037,
+          "coverage": 0.2844212835984641,
+          "lo": 0.27001047404034456,
+          "hi": 0.2992858864355618
+        },
+        "2024-2024": {
+          "n": 2266,
+          "k": 769,
+          "coverage": 0.3393645189761695,
+          "lo": 0.3201555770466384,
+          "hi": 0.35911717692877126
+        },
+        "2025-2025": {
+          "n": 3503,
+          "k": 1209,
+          "coverage": 0.34513274336283184,
+          "lo": 0.32956672703207646,
+          "hi": 0.361038048592747
+        }
+      },
+      "pooled_shares": {
+        "US": {
+          "proxy": 1009,
+          "proxy_share": 0.21246578226995158,
+          "proxy_share_lo": 0.2010666369059209,
+          "proxy_share_hi": 0.22432972363718182,
+          "covered_share_whole": 0.2779532533164877,
+          "share_whole": 0.3014599045180931,
+          "share_whole_lo": 0.29403212590726074,
+          "share_whole_hi": 0.3089931949176828,
+          "share_fractional": 0.2314543274199523,
+          "coverage_among_listing": 0.3029607528115676,
+          "coverage_among_listing_lo": 0.28949415045753774,
+          "coverage_among_listing_hi": 0.3167744983311,
+          "proxy_given_listing": 0.7643939393939394,
+          "proxy_given_listing_lo": 0.7407535623737325,
+          "proxy_given_listing_hi": 0.7864999054409054
+        },
+        "CN": {
+          "proxy": 1079,
+          "proxy_share": 0.2272057275215835,
+          "proxy_share_lo": 0.2155113948277522,
+          "proxy_share_hi": 0.2393410292539684,
+          "covered_share_whole": 0.24468309117708992,
+          "share_whole": 0.23676745312391892,
+          "share_whole_lo": 0.22990756318436095,
+          "share_whole_hi": 0.24376723489143542,
+          "share_fractional": 0.2083445471620021,
+          "coverage_among_listing": 0.3395675043834015,
+          "coverage_among_listing_lo": 0.32388862362686527,
+          "coverage_among_listing_hi": 0.3556061769358047,
+          "proxy_given_listing": 0.9285714285714286,
+          "proxy_given_listing_lo": 0.9123086682903762,
+          "proxy_given_listing_hi": 0.9420098948935948
+        },
+        "GB": {
+          "proxy": 233,
+          "proxy_share": 0.04906296062328911,
+          "proxy_share_lo": 0.04327583254151794,
+          "proxy_share_hi": 0.05557902363062002,
+          "covered_share_whole": 0.09812592124657822,
+          "share_whole": 0.09354459281810004,
+          "share_whole_lo": 0.08890464358467903,
+          "share_whole_hi": 0.09840054797696265,
+          "share_fractional": 0.05076871998557299,
+          "coverage_among_listing": 0.34467455621301774,
+          "coverage_among_listing_lo": 0.319813355858901,
+          "coverage_among_listing_hi": 0.37041591300759735,
+          "proxy_given_listing": 0.5,
+          "proxy_given_listing_lo": 0.4547891755029345,
+          "proxy_given_listing_hi": 0.5452108244970655
+        },
+        "IN": {
+          "proxy": 266,
+          "proxy_share": 0.056011791956201304,
+          "proxy_share_lo": 0.04982356095957611,
+          "proxy_share_hi": 0.06291772516648175,
+          "covered_share_whole": 0.07033059591492946,
+          "share_whole": 0.06752923268525565,
+          "share_whole_lo": 0.06355204863538462,
+          "share_whole_hi": 0.0717362482164396,
+          "share_fractional": 0.04846086616592231,
+          "coverage_among_listing": 0.3422131147540984,
+          "coverage_among_listing_lo": 0.3131181180890443,
+          "coverage_among_listing_hi": 0.372545315288536,
+          "proxy_given_listing": 0.7964071856287425,
+          "proxy_given_listing_lo": 0.7499669255093764,
+          "proxy_given_listing_hi": 0.8361067928884784
+        },
+        "AU": {
+          "proxy": 114,
+          "proxy_share": 0.024005053695514846,
+          "proxy_share_lo": 0.020021224927664786,
+          "proxy_share_hi": 0.028758323228822668,
+          "covered_share_whole": 0.04674668351231838,
+          "share_whole": 0.04898636961184529,
+          "share_whole_lo": 0.04558579503484655,
+          "share_whole_hi": 0.05262663005572483,
+          "share_fractional": 0.02763686172260008,
+          "coverage_among_listing": 0.3135593220338983,
+          "coverage_among_listing_lo": 0.28046917236865754,
+          "coverage_among_listing_hi": 0.3486617292827183,
+          "proxy_given_listing": 0.5135135135135135,
+          "proxy_given_listing_lo": 0.4480967614544488,
+          "proxy_given_listing_hi": 0.5784705483359278
+        },
+        "DE": {
+          "proxy": 125,
+          "proxy_share": 0.026321330806485577,
+          "proxy_share_lo": 0.022136829030426384,
+          "proxy_share_hi": 0.03127152911070104,
+          "covered_share_whole": 0.043798694461992,
+          "share_whole": 0.04379713554279388,
+          "share_whole_lo": 0.0405802844890943,
+          "share_whole_hi": 0.047256430220529444,
+          "share_fractional": 0.025006230872354738,
+          "coverage_among_listing": 0.3285939968404423,
+          "coverage_among_listing_lo": 0.29313327552842133,
+          "coverage_among_listing_hi": 0.36612257693783995,
+          "proxy_given_listing": 0.6009615384615384,
+          "proxy_given_listing_lo": 0.5331616250298539,
+          "proxy_given_listing_hi": 0.6650998495361302
+        },
+        "IT": {
+          "proxy": 170,
+          "proxy_share": 0.035797009896820386,
+          "proxy_share_lo": 0.03087712590231298,
+          "proxy_share_hi": 0.04146727308506884,
+          "covered_share_whole": 0.05074752579490419,
+          "share_whole": 0.041237113402061855,
+          "share_whole_lo": 0.03811548446070379,
+          "share_whole_hi": 0.04460254646098579,
+          "share_fractional": 0.027515619148538836,
+          "coverage_among_listing": 0.40436241610738255,
+          "coverage_among_listing_lo": 0.3656960112382541,
+          "coverage_among_listing_hi": 0.4442537707856038,
+          "proxy_given_listing": 0.7053941908713693,
+          "proxy_given_listing_lo": 0.64497997972346,
+          "proxy_given_listing_hi": 0.7593633062414437
+        },
+        "CA": {
+          "proxy": 115,
+          "proxy_share": 0.02421562434196673,
+          "proxy_share_lo": 0.020213139478813712,
+          "proxy_share_hi": 0.028987209585368285,
+          "covered_share_whole": 0.04000842282585808,
+          "share_whole": 0.04040683595101363,
+          "share_whole_lo": 0.03731680375424938,
+          "share_whole_hi": 0.043741113506488585,
+          "share_fractional": 0.02533422187702187,
+          "coverage_among_listing": 0.3253424657534247,
+          "coverage_among_listing_lo": 0.28859360325620614,
+          "coverage_among_listing_hi": 0.3643740516464316,
+          "proxy_given_listing": 0.6052631578947368,
+          "proxy_given_listing_lo": 0.5343356235355735,
+          "proxy_given_listing_hi": 0.6720185807886961
+        },
+        "ES": {
+          "proxy": 155,
+          "proxy_share": 0.032638450200042114,
+          "proxy_share_lo": 0.02795047007622356,
+          "proxy_share_hi": 0.03808191529574012,
+          "covered_share_whole": 0.04274584122973257,
+          "share_whole": 0.03743167508475749,
+          "share_whole_lo": 0.034457959283702766,
+          "share_whole_hi": 0.040651217358625216,
+          "share_fractional": 0.026170678015450727,
+          "coverage_among_listing": 0.3752310536044362,
+          "coverage_among_listing_lo": 0.335445469775226,
+          "coverage_among_listing_hi": 0.416776029131618,
+          "proxy_given_listing": 0.7635467980295566,
+          "proxy_given_listing_lo": 0.7005402251378713,
+          "proxy_given_listing_hi": 0.8167641905728867
+        },
+        "KR": {
+          "proxy": 129,
+          "proxy_share": 0.027163613392293114,
+          "proxy_share_lo": 0.022908483716301505,
+          "proxy_share_hi": 0.03218307805560408,
+          "covered_share_whole": 0.029901031796167613,
+          "share_whole": 0.0327959593164049,
+          "share_whole_lo": 0.030014226893342964,
+          "share_whole_hi": 0.03582598180867181,
+          "share_fractional": 0.025624011453332457,
+          "coverage_among_listing": 0.29957805907172996,
+          "coverage_among_listing_lo": 0.2600861514646422,
+          "coverage_among_listing_hi": 0.3422924272612028,
+          "proxy_given_listing": 0.9084507042253521,
+          "proxy_given_listing_lo": 0.8496672408321313,
+          "proxy_given_listing_hi": 0.9457170136727353
+        },
+        "other countries": {
+          "proxy": 1354,
+          "proxy_share": 0.2851126552958518,
+          "proxy_share_lo": 0.27245008477283467,
+          "proxy_share_hi": 0.29812258892488513,
+          "covered_share_whole": 0.36197094125078966,
+          "share_whole": 0.38863903687815676,
+          "share_whole_lo": 0.3807228490760247,
+          "share_whole_hi": 0.3966144061488389,
+          "share_fractional": 0.30368391617725154,
+          "coverage_among_listing": 0.30603525013352323,
+          "coverage_among_listing_lo": 0.2941194459517153,
+          "coverage_among_listing_hi": 0.3182161774662818,
+          "proxy_given_listing": 0.7876672484002327,
+          "proxy_given_listing_lo": 0.767704155926568,
+          "proxy_given_listing_hi": 0.8063475044490667
+        }
+      },
+      "rank_by_proxy": [
+        "CN",
+        "US",
+        "IN",
+        "GB",
+        "IT",
+        "ES",
+        "KR",
+        "DE",
+        "CA",
+        "AU"
+      ],
+      "rank_by_whole": [
+        "US",
+        "CN",
+        "GB",
+        "IN",
+        "AU",
+        "DE",
+        "IT",
+        "CA",
+        "ES",
+        "KR"
+      ],
+      "years_cn_share_above_us": {
+        "proxy": [
+          2023,
+          2024,
+          2025
+        ],
+        "whole": [
+          2024,
+          2025
+        ],
+        "fractional": [
+          2024,
+          2025
+        ]
+      },
+      "us_first_last": {
+        "2016": {
+          "n_with_proxy": 191,
+          "us_proxy": 67,
+          "us_proxy_share": 0.3507853403141361,
+          "us_proxy_share_lo": 0.28665535510489043,
+          "us_proxy_share_hi": 0.42079910379209856,
+          "us_share_whole": 0.4323040380047506,
+          "us_share_fractional": 0.3696979979640312,
+          "us_coverage_among_listing": 0.4340659340659341
+        },
+        "2025": {
+          "n_with_proxy": 1209,
+          "us_proxy": 144,
+          "us_proxy_share": 0.11910669975186104,
+          "us_proxy_share_lo": 0.10204369064815759,
+          "us_proxy_share_hi": 0.13858253192875367,
+          "us_share_whole": 0.21581501570082787,
+          "us_share_fractional": 0.15456585128882824,
+          "us_coverage_among_listing": 0.2830687830687831
+        }
+      },
+      "cn_first_last": {
+        "2016": {
+          "proxy_share": 0.02617801047120419,
+          "proxy_share_lo": 0.01123237628656731,
+          "proxy_share_hi": 0.05980722126352053,
+          "share_whole": 0.0831353919239905,
+          "share_fractional": 0.06848772763262075,
+          "coverage_among_listing": 0.2
+        },
+        "2025": {
+          "proxy_share": 0.3730355665839537,
+          "proxy_share_lo": 0.34621758310533457,
+          "proxy_share_hi": 0.4006578244203025,
+          "share_whole": 0.35655152726234657,
+          "share_fractional": 0.3254099360745345,
+          "coverage_among_listing": 0.3755004003202562
+        }
+      }
+    },
+    "publication": {
+      "coverage_pooled": {
+        "n_publications": 14535,
+        "n_with_proxy": 4749,
+        "coverage": 0.3267285861713106,
+        "coverage_lo": 0.3191504244049897,
+        "coverage_hi": 0.3343983116296783,
+        "n_several": 394,
+        "n_none_resolved": 2,
+        "n_no_email": 9390,
+        "n_with_email_string": 5145
+      },
+      "coverage_by_year_min": {
+        "year": 2022,
+        "coverage": 0.27661909989023054
+      },
+      "coverage_by_year_max": {
+        "year": 2016,
+        "coverage": 0.44730679156908665
+      },
+      "coverage_by_period": {
+        "2016-2019": {
+          "n": 2362,
+          "k": 858,
+          "coverage": 0.3632514817950889,
+          "lo": 0.3440927341777046,
+          "hi": 0.38285431141088155
+        },
+        "2020-2021": {
+          "n": 2693,
+          "k": 876,
+          "coverage": 0.3252877831414779,
+          "lo": 0.3078536232805063,
+          "hi": 0.34321967325228603
+        },
+        "2022-2023": {
+          "n": 3662,
+          "k": 1037,
+          "coverage": 0.2831785909339159,
+          "lo": 0.26881934848473726,
+          "hi": 0.2979922504787211
+        },
+        "2024-2024": {
+          "n": 2276,
+          "k": 769,
+          "coverage": 0.3378734622144112,
+          "lo": 0.3187294541677629,
+          "hi": 0.3575638261633399
+        },
+        "2025-2025": {
+          "n": 3542,
+          "k": 1209,
+          "coverage": 0.34133258046301523,
+          "lo": 0.32589685400706864,
+          "hi": 0.35711209801363736
+        }
+      },
+      "pooled_shares": {
+        "US": {
+          "proxy": 1009,
+          "proxy_share": 0.21246578226995158,
+          "proxy_share_lo": 0.2010666369059209,
+          "proxy_share_hi": 0.22432972363718182,
+          "covered_share_whole": 0.2779532533164877,
+          "share_whole": 0.30378437995450475,
+          "share_whole_lo": 0.2963534772987096,
+          "share_whole_hi": 0.31131917103420975,
+          "share_fractional": 0.23295300612741685,
+          "coverage_among_listing": 0.2995234853641933,
+          "coverage_among_listing_lo": 0.28617935523915095,
+          "coverage_among_listing_hi": 0.3132168106632992,
+          "proxy_given_listing": 0.7643939393939394,
+          "proxy_given_listing_lo": 0.7407535623737325,
+          "proxy_given_listing_hi": 0.7864999054409054
+        },
+        "CN": {
+          "proxy": 1079,
+          "proxy_share": 0.2272057275215835,
+          "proxy_share_lo": 0.2155113948277522,
+          "proxy_share_hi": 0.2393410292539684,
+          "covered_share_whole": 0.24468309117708992,
+          "share_whole": 0.2360929206589922,
+          "share_whole_lo": 0.22925266244730244,
+          "share_whole_hi": 0.24307290724972255,
+          "share_fractional": 0.20758949118904152,
+          "coverage_among_listing": 0.33927007299270073,
+          "coverage_among_listing_lo": 0.3236016803168778,
+          "coverage_among_listing_hi": 0.3552986091182965,
+          "proxy_given_listing": 0.9285714285714286,
+          "proxy_given_listing_lo": 0.9123086682903762,
+          "proxy_given_listing_hi": 0.9420098948935948
+        },
+        "GB": {
+          "proxy": 233,
+          "proxy_share": 0.04906296062328911,
+          "proxy_share_lo": 0.04327583254151794,
+          "proxy_share_hi": 0.05557902363062002,
+          "covered_share_whole": 0.09812592124657822,
+          "share_whole": 0.0938167781071207,
+          "share_whole_lo": 0.08917902988295152,
+          "share_whole_hi": 0.09866958431052374,
+          "share_fractional": 0.05070677271881356,
+          "coverage_among_listing": 0.3423952975753123,
+          "coverage_among_listing_lo": 0.3176609166639098,
+          "coverage_among_listing_hi": 0.36801686134652517,
+          "proxy_given_listing": 0.5,
+          "proxy_given_listing_lo": 0.4547891755029345,
+          "proxy_given_listing_hi": 0.5452108244970655
+        },
+        "IN": {
+          "proxy": 266,
+          "proxy_share": 0.056011791956201304,
+          "proxy_share_lo": 0.04982356095957611,
+          "proxy_share_hi": 0.06291772516648175,
+          "covered_share_whole": 0.07033059591492946,
+          "share_whole": 0.06748466257668712,
+          "share_whole_lo": 0.06351593908134881,
+          "share_whole_hi": 0.0716823858667989,
+          "share_fractional": 0.04829356616708767,
+          "coverage_among_listing": 0.3411644535240041,
+          "coverage_among_listing_lo": 0.31213886367942256,
+          "coverage_among_listing_hi": 0.371431668262558,
+          "proxy_given_listing": 0.7964071856287425,
+          "proxy_given_listing_lo": 0.7499669255093764,
+          "proxy_given_listing_hi": 0.8361067928884784
+        },
+        "AU": {
+          "proxy": 114,
+          "proxy_share": 0.024005053695514846,
+          "proxy_share_lo": 0.020021224927664786,
+          "proxy_share_hi": 0.028758323228822668,
+          "covered_share_whole": 0.04674668351231838,
+          "share_whole": 0.04914868684083546,
+          "share_whole_lo": 0.04574867876588043,
+          "share_whole_hi": 0.05278740288578268,
+          "share_fractional": 0.02758585015279552,
+          "coverage_among_listing": 0.31136044880785413,
+          "coverage_among_listing_lo": 0.278459040922305,
+          "coverage_among_listing_hi": 0.34628364563694747,
+          "proxy_given_listing": 0.5135135135135135,
+          "proxy_given_listing_lo": 0.4480967614544488,
+          "proxy_given_listing_hi": 0.5784705483359278
+        },
+        "DE": {
+          "proxy": 125,
+          "proxy_share": 0.026321330806485577,
+          "proxy_share_lo": 0.022136829030426384,
+          "proxy_share_hi": 0.03127152911070104,
+          "covered_share_whole": 0.043798694461992,
+          "share_whole": 0.04390983663059213,
+          "share_whole_lo": 0.04069464864277391,
+          "share_whole_hi": 0.04736650635275073,
+          "share_fractional": 0.02493448427277532,
+          "coverage_among_listing": 0.32653061224489793,
+          "coverage_among_listing_lo": 0.2912482927767788,
+          "coverage_among_listing_hi": 0.36389262084841895,
+          "proxy_given_listing": 0.6009615384615384,
+          "proxy_given_listing_lo": 0.5331616250298539,
+          "proxy_given_listing_hi": 0.6650998495361302
+        },
+        "IT": {
+          "proxy": 170,
+          "proxy_share": 0.035797009896820386,
+          "proxy_share_lo": 0.03087712590231298,
+          "proxy_share_hi": 0.04146727308506884,
+          "covered_share_whole": 0.05074752579490419,
+          "share_whole": 0.04135934376507893,
+          "share_whole_lo": 0.03823869793258294,
+          "share_whole_hi": 0.04472282171719009,
+          "share_fractional": 0.027444009933193653,
+          "coverage_among_listing": 0.40166666666666667,
+          "coverage_among_listing_lo": 0.36318593682748684,
+          "coverage_among_listing_hi": 0.44139853103854104,
+          "proxy_given_listing": 0.7053941908713693,
+          "proxy_given_listing_lo": 0.64497997972346,
+          "proxy_given_listing_hi": 0.7593633062414437
+        },
+        "CA": {
+          "proxy": 115,
+          "proxy_share": 0.02421562434196673,
+          "proxy_share_lo": 0.020213139478813712,
+          "proxy_share_hi": 0.028987209585368285,
+          "covered_share_whole": 0.04000842282585808,
+          "share_whole": 0.04087681808781967,
+          "share_whole_lo": 0.037774426096686,
+          "share_whole_hi": 0.044222297676863746,
+          "share_fractional": 0.02535611827474985,
+          "coverage_among_listing": 0.32040472175379425,
+          "coverage_among_listing_lo": 0.2841064847561795,
+          "coverage_among_listing_hi": 0.3590148218285386,
+          "proxy_given_listing": 0.6052631578947368,
+          "proxy_given_listing_lo": 0.5343356235355735,
+          "proxy_given_listing_hi": 0.6720185807886961
+        },
+        "ES": {
+          "proxy": 155,
+          "proxy_share": 0.032638450200042114,
+          "proxy_share_lo": 0.02795047007622356,
+          "proxy_share_hi": 0.03808191529574012,
+          "covered_share_whole": 0.04274584122973257,
+          "share_whole": 0.03763700282622182,
+          "share_whole_lo": 0.03466043131439762,
+          "share_whole_hi": 0.040858377290224394,
+          "share_fractional": 0.026188038426957567,
+          "coverage_among_listing": 0.3717948717948718,
+          "coverage_among_listing_lo": 0.33228525759391564,
+          "coverage_among_listing_hi": 0.4130958922737689,
+          "proxy_given_listing": 0.7635467980295566,
+          "proxy_given_listing_lo": 0.7005402251378713,
+          "proxy_given_listing_hi": 0.8167641905728867
+        },
+        "KR": {
+          "proxy": 129,
+          "proxy_share": 0.027163613392293114,
+          "proxy_share_lo": 0.022908483716301505,
+          "proxy_share_hi": 0.03218307805560408,
+          "covered_share_whole": 0.029901031796167613,
+          "share_whole": 0.03288067829323775,
+          "share_whole_lo": 0.030100274135677837,
+          "share_whole_hi": 0.03590840368902899,
+          "share_fractional": 0.025566336670712248,
+          "coverage_among_listing": 0.2976939203354298,
+          "coverage_among_listing_lo": 0.25840908035436255,
+          "coverage_among_listing_hi": 0.3402112206626308,
+          "proxy_given_listing": 0.9084507042253521,
+          "proxy_given_listing_lo": 0.8496672408321313,
+          "proxy_given_listing_hi": 0.9457170136727353
+        },
+        "other countries": {
+          "proxy": 1354,
+          "proxy_share": 0.2851126552958518,
+          "proxy_share_lo": 0.27245008477283467,
+          "proxy_share_hi": 0.29812258892488513,
+          "covered_share_whole": 0.36197094125078966,
+          "share_whole": 0.38877783139174193,
+          "share_whole_lo": 0.38087577980239545,
+          "share_whole_hi": 0.3967387707281386,
+          "share_fractional": 0.30338232606645626,
+          "coverage_among_listing": 0.3047872340425532,
+          "coverage_among_listing_lo": 0.29291006292773325,
+          "coverage_among_listing_hi": 0.3169301467828851,
+          "proxy_given_listing": 0.7876672484002327,
+          "proxy_given_listing_lo": 0.767704155926568,
+          "proxy_given_listing_hi": 0.8063475044490667
+        }
+      },
+      "rank_by_proxy": [
+        "CN",
+        "US",
+        "IN",
+        "GB",
+        "IT",
+        "ES",
+        "KR",
+        "DE",
+        "CA",
+        "AU"
+      ],
+      "rank_by_whole": [
+        "US",
+        "CN",
+        "GB",
+        "IN",
+        "AU",
+        "DE",
+        "IT",
+        "CA",
+        "ES",
+        "KR"
+      ],
+      "years_cn_share_above_us": {
+        "proxy": [
+          2023,
+          2024,
+          2025
+        ],
+        "whole": [
+          2024,
+          2025
+        ],
+        "fractional": [
+          2024,
+          2025
+        ]
+      },
+      "us_first_last": {
+        "2016": {
+          "n_with_proxy": 191,
+          "us_proxy": 67,
+          "us_proxy_share": 0.3507853403141361,
+          "us_proxy_share_lo": 0.28665535510489043,
+          "us_proxy_share_hi": 0.42079910379209856,
+          "us_share_whole": 0.43529411764705883,
+          "us_share_fractional": 0.3666652301946419,
+          "us_coverage_among_listing": 0.42702702702702705
+        },
+        "2025": {
+          "n_with_proxy": 1209,
+          "us_proxy": 144,
+          "us_proxy_share": 0.11910669975186104,
+          "us_proxy_share_lo": 0.10204369064815759,
+          "us_proxy_share_hi": 0.13858253192875367,
+          "us_share_whole": 0.22241086587436332,
+          "us_share_fractional": 0.15967577166518543,
+          "us_coverage_among_listing": 0.272264631043257
+        }
+      },
+      "cn_first_last": {
+        "2016": {
+          "proxy_share": 0.02617801047120419,
+          "proxy_share_lo": 0.01123237628656731,
+          "proxy_share_hi": 0.05980722126352053,
+          "share_whole": 0.08705882352941176,
+          "share_fractional": 0.06795374560080443,
+          "coverage_among_listing": 0.1891891891891892
+        },
+        "2025": {
+          "proxy_share": 0.3730355665839537,
+          "proxy_share_lo": 0.34621758310533457,
+          "proxy_share_hi": 0.4006578244203025,
+          "share_whole": 0.35370684776457273,
+          "share_fractional": 0.3226262043206266,
+          "coverage_among_listing": 0.3752
+        }
+      }
+    }
+  },
+  "us_growth": {
+    "network": {
+      "series": "network",
+      "window": "2016-2025",
+      "proxy_share": {
+        "measure": "the US share of covered publications (proxy country)",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "network",
+        "n_years": 10,
+        "slope_log": -0.10136625596413416,
+        "slope_se": 0.017375011396264746,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": -0.09639797735767008,
+        "annual_growth_ci_low": -0.1318867531345893,
+        "annual_growth_ci_high": -0.059458407907584276,
+        "doubling_years": null
+      },
+      "share_whole": {
+        "measure": "the US whole-count share of all resolved publications",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "network",
+        "n_years": 10,
+        "slope_log": -0.0746981048504058,
+        "slope_se": 0.008309402223603782,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": -0.07197639013101542,
+        "annual_growth_ci_low": -0.08958944396828039,
+        "annual_growth_ci_high": -0.054022589294037804,
+        "doubling_years": null
+      },
+      "share_fractional": {
+        "measure": "the US fractional share of all resolved ones",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "network",
+        "n_years": 10,
+        "slope_log": -0.09472942374033862,
+        "slope_se": 0.007707839179136783,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": -0.09038097751323648,
+        "annual_growth_ci_low": -0.10640598847051141,
+        "annual_growth_ci_high": -0.07406858663525084,
+        "doubling_years": null
+      },
+      "covered_share_whole": {
+        "measure": "the US whole-count share, covered ones",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "network",
+        "n_years": 10,
+        "slope_log": -0.07806300467552237,
+        "slope_se": 0.012761545585554758,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": -0.075093848704199,
+        "annual_growth_ci_low": -0.10191555788700235,
+        "annual_growth_ci_high": -0.04747109671322236,
+        "doubling_years": null
+      },
+      "proxy_count": {
+        "measure": "covered publications with a US proxy country (count)",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "network",
+        "n_years": 10,
+        "slope_log": 0.10325623654547768,
+        "slope_se": 0.019970501777024037,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": 0.10877548147867189,
+        "annual_growth_ci_low": 0.05887198548879691,
+        "annual_growth_ci_high": 0.1610308754752372,
+        "doubling_years": 6.712884410179514
+      },
+      "whole_count": {
+        "measure": "publications listing a US affiliation (count; us_growth.json)",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "network",
+        "n_years": 10,
+        "slope_log": 0.15381657573944615,
+        "slope_se": 0.014177730347942499,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": 0.16627694367186718,
+        "annual_growth_ci_low": 0.12876337032636354,
+        "annual_growth_ci_high": 0.20503725147221208,
+        "doubling_years": 4.506323048915646
+      }
+    },
+    "publication": {
+      "series": "publication",
+      "window": "2016-2025",
+      "proxy_share": {
+        "measure": "the US share of covered publications (proxy country)",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "publication",
+        "n_years": 10,
+        "slope_log": -0.10136625596413416,
+        "slope_se": 0.017375011396264746,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": -0.09639797735767008,
+        "annual_growth_ci_low": -0.1318867531345893,
+        "annual_growth_ci_high": -0.059458407907584276,
+        "doubling_years": null
+      },
+      "share_whole": {
+        "measure": "the US whole-count share of all resolved publications",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "publication",
+        "n_years": 10,
+        "slope_log": -0.07275890138239771,
+        "slope_se": 0.007732140350576734,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": -0.0701750174788236,
+        "annual_growth_ci_low": -0.08660718913628507,
+        "annual_growth_ci_high": -0.053447226825713234,
+        "doubling_years": null
+      },
+      "share_fractional": {
+        "measure": "the US fractional share of all resolved ones",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "publication",
+        "n_years": 10,
+        "slope_log": -0.09191807370696528,
+        "slope_se": 0.007284679777453902,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": -0.0878201220000786,
+        "annual_growth_ci_low": -0.10301539101919832,
+        "annual_growth_ci_high": -0.07236743919899258,
+        "doubling_years": null
+      },
+      "covered_share_whole": {
+        "measure": "the US whole-count share, covered ones",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "publication",
+        "n_years": 10,
+        "slope_log": -0.07806300467552237,
+        "slope_se": 0.012761545585554758,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": -0.075093848704199,
+        "annual_growth_ci_low": -0.10191555788700235,
+        "annual_growth_ci_high": -0.04747109671322236,
+        "doubling_years": null
+      },
+      "proxy_count": {
+        "measure": "covered publications with a US proxy country (count)",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "publication",
+        "n_years": 10,
+        "slope_log": 0.10325623654547768,
+        "slope_se": 0.019970501777024037,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": 0.10877548147867189,
+        "annual_growth_ci_low": 0.05887198548879691,
+        "annual_growth_ci_high": 0.1610308754752372,
+        "doubling_years": 6.712884410179514
+      },
+      "whole_count": {
+        "measure": "publications listing a US affiliation (count; us_growth.json)",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "publication",
+        "n_years": 10,
+        "slope_log": 0.1560259534639694,
+        "slope_se": 0.013605291961399984,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": 0.16885653857227112,
+        "annual_growth_ci_low": 0.1327542924229026,
+        "annual_growth_ci_high": 0.20610940686957435,
+        "doubling_years": 4.442512063994607
+      }
+    }
+  },
+  "covered_vs_all": {
+    "network": {
+      "series": "network",
+      "window": "2016-2025",
+      "n": {
+        "covered": 4749,
+        "not_covered": 9707,
+        "all": 14456
+      },
+      "year": {
+        "covered": {
+          "mean": 2022.1562434196674,
+          "median": 2023.0,
+          "p25": 2020.0,
+          "p75": 2025.0
+        },
+        "not_covered": {
+          "mean": 2022.2379725970948,
+          "median": 2023.0,
+          "p25": 2021.0,
+          "p75": 2024.0
+        },
+        "all": {
+          "mean": 2022.211123408965,
+          "median": 2023.0,
+          "p25": 2021.0,
+          "p75": 2024.0
+        }
+      },
+      "period_composition": [
+        {
+          "period": "2016-2019",
+          "share_of_covered": 0.180669614655717,
+          "share_of_not_covered": 0.1540125682497167,
+          "share_of_all": 0.16276978417266186
+        },
+        {
+          "period": "2020-2021",
+          "share_of_covered": 0.18445988629185092,
+          "share_of_not_covered": 0.18666941382507468,
+          "share_of_all": 0.18594355285002767
+        },
+        {
+          "period": "2022-2023",
+          "share_of_covered": 0.21836176037060434,
+          "share_of_not_covered": 0.2687751107448233,
+          "share_of_all": 0.2522136137244051
+        },
+        {
+          "period": "2024-2024",
+          "share_of_covered": 0.16192882712149925,
+          "share_of_not_covered": 0.15421860513031832,
+          "share_of_all": 0.15675152185943553
+        },
+        {
+          "period": "2025-2025",
+          "share_of_covered": 0.2545799115603285,
+          "share_of_not_covered": 0.23632430205006696,
+          "share_of_all": 0.24232152739346985
+        }
+      ],
+      "size": {
+        "n_raw_strings": {
+          "covered": {
+            "mean": 5.411033901874079,
+            "median": 5.0,
+            "p25": 3.0,
+            "p75": 7.0
+          },
+          "not_covered": {
+            "mean": 4.331101267126816,
+            "median": 3.0,
+            "p25": 2.0,
+            "p75": 5.0
+          },
+          "all": {
+            "mean": 4.68587437742114,
+            "median": 4.0,
+            "p25": 2.0,
+            "p75": 6.0
+          }
+        },
+        "n_units": {
+          "covered": {
+            "mean": 4.447041482417351,
+            "median": 4.0,
+            "p25": 2.0,
+            "p75": 6.0
+          },
+          "not_covered": {
+            "mean": 4.304831564850108,
+            "median": 3.0,
+            "p25": 2.0,
+            "p75": 5.0
+          },
+          "all": {
+            "mean": 4.351549529607084,
+            "median": 4.0,
+            "p25": 2.0,
+            "p75": 5.0
+          }
+        },
+        "n_countries": {
+          "covered": {
+            "mean": 1.4175615919140871,
+            "median": 1.0,
+            "p25": 1.0,
+            "p75": 1.0
+          },
+          "not_covered": {
+            "mean": 1.505202431235191,
+            "median": 1.0,
+            "p25": 1.0,
+            "p75": 2.0
+          },
+          "all": {
+            "mean": 1.4764111787493082,
+            "median": 1.0,
+            "p25": 1.0,
+            "p75": 2.0
+          }
+        }
+      },
+      "multinational_share_of_resolved": {
+        "covered": {
+          "n_resolved": 4749,
+          "share": 0.2352074120867551,
+          "share_lo": 0.22336171101241803,
+          "share_hi": 0.2474811475616952
+        },
+        "not_covered": {
+          "n_resolved": 9704,
+          "share": 0.29338417147568013,
+          "share_lo": 0.2844083030244562,
+          "share_hi": 0.30252355850110957
+        },
+        "all": {
+          "n_resolved": 14453,
+          "share": 0.2742683179962638,
+          "share_lo": 0.2670554930092905,
+          "share_hi": 0.2816011054194874
+        }
+      },
+      "coverage_by_units_per_publication": [
+        {
+          "units_per_publication": "0",
+          "n": 2,
+          "n_with_proxy": 0,
+          "coverage": 0.0,
+          "coverage_lo": 0.0,
+          "coverage_hi": 0.6576197724933469
+        },
+        {
+          "units_per_publication": "1",
+          "n": 1908,
+          "n_with_proxy": 612,
+          "coverage": 0.32075471698113206,
+          "coverage_lo": 0.3001888690070444,
+          "coverage_hi": 0.3420408792577931
+        },
+        {
+          "units_per_publication": "2",
+          "n": 2581,
+          "n_with_proxy": 863,
+          "coverage": 0.3343665246028671,
+          "coverage_lo": 0.31642405494962517,
+          "coverage_hi": 0.35280130621040323
+        },
+        {
+          "units_per_publication": "3-4",
+          "n": 4826,
+          "n_with_proxy": 1514,
+          "coverage": 0.31371736427683383,
+          "coverage_lo": 0.30077882209070844,
+          "coverage_hi": 0.32695222967780685
+        },
+        {
+          "units_per_publication": "5-7",
+          "n": 3457,
+          "n_with_proxy": 1163,
+          "coverage": 0.3364188602834828,
+          "coverage_lo": 0.32085794592172895,
+          "coverage_hi": 0.35234291766668974
+        },
+        {
+          "units_per_publication": "8+",
+          "n": 1682,
+          "n_with_proxy": 597,
+          "coverage": 0.3549346016646849,
+          "coverage_lo": 0.33242173009283676,
+          "coverage_hi": 0.37810858256101537
+        }
+      ],
+      "coverage_by_country_count": {
+        "single_country": {
+          "n": 10489,
+          "coverage": 0.3462675183525598,
+          "coverage_lo": 0.337220146218965,
+          "coverage_hi": 0.3554274542754712
+        },
+        "multinational": {
+          "n": 3964,
+          "coverage": 0.2817860746720484,
+          "coverage_lo": 0.2679980140044577,
+          "coverage_hi": 0.29599666220566895
+        },
+        "multinational_several": 394
+      },
+      "region_mix": [
+        {
+          "who_region": "AFRO",
+          "share_whole_all": 0.01840448349823566,
+          "share_whole_all_lo": 0.016337733259906156,
+          "share_whole_all_hi": 0.02072717198561384,
+          "share_whole_covered": 0.013055380080016846,
+          "share_fractional_all": 0.009606421680904486,
+          "proxy_share": 0.007580543272267846,
+          "proxy_share_lo": 0.005480761942206104,
+          "proxy_share_hi": 0.01047631541410706,
+          "n_listing": 266,
+          "coverage_among_listing": 0.23308270676691728,
+          "coverage_among_listing_lo": 0.186294056555042,
+          "coverage_among_listing_hi": 0.2874710178683177
+        },
+        {
+          "who_region": "AMRO",
+          "share_whole_all": 0.3608939320556286,
+          "share_whole_all_lo": 0.3531021441417972,
+          "share_whole_all_hi": 0.36875964624626645,
+          "share_whole_covered": 0.33586018109075594,
+          "share_fractional_all": 0.28619458066942,
+          "proxy_share": 0.26468730259001894,
+          "proxy_share_lo": 0.2523338424486915,
+          "proxy_share_hi": 0.27742114320265765,
+          "n_listing": 5216,
+          "coverage_among_listing": 0.3057898773006135,
+          "coverage_among_listing_lo": 0.29343295173409,
+          "coverage_among_listing_hi": 0.3184326545332451
+        },
+        {
+          "who_region": "EMRO",
+          "share_whole_all": 0.08157475956548814,
+          "share_whole_all_lo": 0.07722274687812329,
+          "share_whole_all_hi": 0.08614913940479922,
+          "share_whole_covered": 0.07664771530848599,
+          "share_fractional_all": 0.05603916924576995,
+          "proxy_share": 0.056432933249105074,
+          "proxy_share_lo": 0.05022134879805605,
+          "proxy_share_hi": 0.06336153914339089,
+          "n_listing": 1179,
+          "coverage_among_listing": 0.3087362171331637,
+          "coverage_among_listing_lo": 0.283023100932935,
+          "coverage_among_listing_hi": 0.33569165019723607
+        },
+        {
+          "who_region": "EURO",
+          "share_whole_all": 0.32664498719988927,
+          "share_whole_all_lo": 0.3190460188405448,
+          "share_whole_all_hi": 0.3343360830332645,
+          "share_whole_covered": 0.33312276268688146,
+          "share_fractional_all": 0.2601608883691069,
+          "proxy_share": 0.26194988418614445,
+          "proxy_share_lo": 0.24964041929650183,
+          "proxy_share_hi": 0.2746441545548183,
+          "n_listing": 4721,
+          "coverage_among_listing": 0.3350984960813387,
+          "coverage_among_listing_lo": 0.3217726951893117,
+          "coverage_among_listing_hi": 0.3486924381765341
+        },
+        {
+          "who_region": "SEARO",
+          "share_whole_all": 0.08759427108558776,
+          "share_whole_all_lo": 0.08309422598028858,
+          "share_whole_all_hi": 0.09231348434453314,
+          "share_whole_covered": 0.08507054116656138,
+          "share_fractional_all": 0.0619189539588724,
+          "proxy_share": 0.06548747104653611,
+          "proxy_share_lo": 0.05879686038833891,
+          "proxy_share_hi": 0.07288046658397333,
+          "n_listing": 1266,
+          "coverage_among_listing": 0.31911532385466035,
+          "coverage_among_listing_lo": 0.2940186993265447,
+          "coverage_among_listing_hi": 0.34530635434956847
+        },
+        {
+          "who_region": "WPRO",
+          "share_whole_all": 0.3804054521552619,
+          "share_whole_all_lo": 0.37252330364633446,
+          "share_whole_all_hi": 0.38835115777409235,
+          "share_whole_covered": 0.37776373973468097,
+          "share_fractional_all": 0.3260799860759263,
+          "proxy_share": 0.3438618656559276,
+          "proxy_share_lo": 0.3304835159375249,
+          "proxy_share_hi": 0.35749261100697216,
+          "n_listing": 5498,
+          "coverage_among_listing": 0.3263004728992361,
+          "coverage_among_listing_lo": 0.3140321650278519,
+          "coverage_among_listing_hi": 0.3388113394068608
+        }
+      ]
+    },
+    "publication": {
+      "series": "publication",
+      "window": "2016-2025",
+      "n": {
+        "covered": 4749,
+        "not_covered": 9786,
+        "all": 14535
+      },
+      "year": {
+        "covered": {
+          "mean": 2022.1562434196674,
+          "median": 2023.0,
+          "p25": 2020.0,
+          "p75": 2025.0
+        },
+        "not_covered": {
+          "mean": 2022.2459636215,
+          "median": 2023.0,
+          "p25": 2021.0,
+          "p75": 2024.0
+        },
+        "all": {
+          "mean": 2022.2166494668043,
+          "median": 2023.0,
+          "p25": 2021.0,
+          "p75": 2024.0
+        }
+      },
+      "period_composition": [
+        {
+          "period": "2016-2019",
+          "share_of_covered": 0.180669614655717,
+          "share_of_not_covered": 0.15368894338851422,
+          "share_of_all": 0.16250429996560029
+        },
+        {
+          "period": "2020-2021",
+          "share_of_covered": 0.18445988629185092,
+          "share_of_not_covered": 0.1856734109952994,
+          "share_of_all": 0.1852769177846577
+        },
+        {
+          "period": "2022-2023",
+          "share_of_covered": 0.21836176037060434,
+          "share_of_not_covered": 0.26824034334763946,
+          "share_of_all": 0.25194358445132436
+        },
+        {
+          "period": "2024-2024",
+          "share_of_covered": 0.16192882712149925,
+          "share_of_not_covered": 0.1539955037809115,
+          "share_of_all": 0.1565875472996216
+        },
+        {
+          "period": "2025-2025",
+          "share_of_covered": 0.2545799115603285,
+          "share_of_not_covered": 0.2384017984876354,
+          "share_of_all": 0.243687650498796
+        }
+      ],
+      "size": {
+        "n_raw_strings": {
+          "covered": {
+            "mean": 5.411033901874079,
+            "median": 5.0,
+            "p25": 3.0,
+            "p75": 7.0
+          },
+          "not_covered": {
+            "mean": 4.515430206417331,
+            "median": 4.0,
+            "p25": 2.0,
+            "p75": 5.0
+          },
+          "all": {
+            "mean": 4.808049535603715,
+            "median": 4.0,
+            "p25": 2.0,
+            "p75": 6.0
+          }
+        },
+        "n_units": {
+          "covered": {
+            "mean": 4.447041482417351,
+            "median": 4.0,
+            "p25": 2.0,
+            "p75": 6.0
+          },
+          "not_covered": {
+            "mean": 4.475066421418353,
+            "median": 3.0,
+            "p25": 2.0,
+            "p75": 5.0
+          },
+          "all": {
+            "mean": 4.465909872721018,
+            "median": 4.0,
+            "p25": 2.0,
+            "p75": 5.0
+          }
+        },
+        "n_countries": {
+          "covered": {
+            "mean": 1.4175615919140871,
+            "median": 1.0,
+            "p25": 1.0,
+            "p75": 1.0
+          },
+          "not_covered": {
+            "mean": 1.5143061516452074,
+            "median": 1.0,
+            "p25": 1.0,
+            "p75": 2.0
+          },
+          "all": {
+            "mean": 1.4826969384244926,
+            "median": 1.0,
+            "p25": 1.0,
+            "p75": 2.0
+          }
+        }
+      },
+      "multinational_share_of_resolved": {
+        "covered": {
+          "n_resolved": 4749,
+          "share": 0.2352074120867551,
+          "share_lo": 0.22336171101241803,
+          "share_hi": 0.2474811475616952
+        },
+        "not_covered": {
+          "n_resolved": 9758,
+          "share": 0.2943226070916171,
+          "share_lo": 0.28536258512385315,
+          "share_hi": 0.3034445045085037
+        },
+        "all": {
+          "n_resolved": 14507,
+          "share": 0.2749707037981664,
+          "share_lo": 0.2677652463358598,
+          "share_hi": 0.2822953053882979
+        }
+      },
+      "coverage_by_units_per_publication": [
+        {
+          "units_per_publication": "0",
+          "n": 27,
+          "n_with_proxy": 0,
+          "coverage": 0.0,
+          "coverage_lo": 0.0,
+          "coverage_hi": 0.12455502974186705
+        },
+        {
+          "units_per_publication": "1",
+          "n": 1911,
+          "n_with_proxy": 612,
+          "coverage": 0.3202511773940345,
+          "coverage_lo": 0.29971083527639014,
+          "coverage_hi": 0.34151272564279583
+        },
+        {
+          "units_per_publication": "2",
+          "n": 2585,
+          "n_with_proxy": 863,
+          "coverage": 0.33384912959381047,
+          "coverage_lo": 0.3159281055423499,
+          "coverage_hi": 0.35226324040770157
+        },
+        {
+          "units_per_publication": "3-4",
+          "n": 4838,
+          "n_with_proxy": 1514,
+          "coverage": 0.3129392310872261,
+          "coverage_lo": 0.3000259813070781,
+          "coverage_hi": 0.32614930439902307
+        },
+        {
+          "units_per_publication": "5-7",
+          "n": 3471,
+          "n_with_proxy": 1163,
+          "coverage": 0.33506194180351484,
+          "coverage_lo": 0.31954921932857194,
+          "coverage_hi": 0.35093934437453445
+        },
+        {
+          "units_per_publication": "8+",
+          "n": 1703,
+          "n_with_proxy": 597,
+          "coverage": 0.3505578391074574,
+          "coverage_lo": 0.32825557988067045,
+          "coverage_hi": 0.3735327746442525
+        }
+      ],
+      "coverage_by_country_count": {
+        "single_country": {
+          "n": 10518,
+          "coverage": 0.3453127971097167,
+          "coverage_lo": 0.33628408550716177,
+          "coverage_hi": 0.3544544593820413
+        },
+        "multinational": {
+          "n": 3989,
+          "coverage": 0.28002005515166706,
+          "coverage_lo": 0.266302950615806,
+          "coverage_hi": 0.29416043915315615
+        },
+        "multinational_several": 394
+      },
+      "region_mix": [
+        {
+          "who_region": "AFRO",
+          "share_whole_all": 0.018749569173502446,
+          "share_whole_all_lo": 0.016666372500842103,
+          "share_whole_all_hi": 0.02108756894875441,
+          "share_whole_covered": 0.013055380080016846,
+          "share_fractional_all": 0.009703329459309332,
+          "proxy_share": 0.007580543272267846,
+          "proxy_share_lo": 0.005480761942206104,
+          "proxy_share_hi": 0.01047631541410706,
+          "n_listing": 272,
+          "coverage_among_listing": 0.22794117647058823,
+          "coverage_among_listing_lo": 0.18207952063913838,
+          "coverage_among_listing_hi": 0.28138039349869687
+        },
+        {
+          "who_region": "AMRO",
+          "share_whole_all": 0.3630661060177845,
+          "share_whole_all_lo": 0.35527803866408453,
+          "share_whole_all_hi": 0.3709266744619804,
+          "share_whole_covered": 0.33586018109075594,
+          "share_fractional_all": 0.28785781469364247,
+          "proxy_share": 0.26468730259001894,
+          "proxy_share_lo": 0.2523338424486915,
+          "proxy_share_hi": 0.27742114320265765,
+          "n_listing": 5267,
+          "coverage_among_listing": 0.30282893487753937,
+          "coverage_among_listing_lo": 0.2905673830344042,
+          "coverage_among_listing_hi": 0.31537788846979475
+        },
+        {
+          "who_region": "EMRO",
+          "share_whole_all": 0.08147790721720549,
+          "share_whole_all_lo": 0.07713623238018834,
+          "share_whole_all_hi": 0.08604117297843449,
+          "share_whole_covered": 0.07664771530848599,
+          "share_fractional_all": 0.055856237827872204,
+          "proxy_share": 0.056432933249105074,
+          "proxy_share_lo": 0.05022134879805605,
+          "proxy_share_hi": 0.06336153914339089,
+          "n_listing": 1182,
+          "coverage_among_listing": 0.3079526226734349,
+          "coverage_among_listing_lo": 0.2822922678911183,
+          "coverage_among_listing_hi": 0.334857228255274
+        },
+        {
+          "who_region": "EURO",
+          "share_whole_all": 0.32666988350451504,
+          "share_whole_all_lo": 0.31908482617330297,
+          "share_whole_all_hi": 0.33434671228906315,
+          "share_whole_covered": 0.33312276268688146,
+          "share_fractional_all": 0.259851955748308,
+          "proxy_share": 0.26194988418614445,
+          "proxy_share_lo": 0.24964041929650183,
+          "proxy_share_hi": 0.2746441545548183,
+          "n_listing": 4739,
+          "coverage_among_listing": 0.33382570162481534,
+          "coverage_among_listing_lo": 0.3205386894976839,
+          "coverage_among_listing_hi": 0.3473818991041491
+        },
+        {
+          "who_region": "SEARO",
+          "share_whole_all": 0.08747501206314193,
+          "share_whole_all_lo": 0.08298601097674183,
+          "share_whole_all_hi": 0.09218242884351316,
+          "share_whole_covered": 0.08507054116656138,
+          "share_fractional_all": 0.06170479877331336,
+          "proxy_share": 0.06548747104653611,
+          "proxy_share_lo": 0.05879686038833891,
+          "proxy_share_hi": 0.07288046658397333,
+          "n_listing": 1269,
+          "coverage_among_listing": 0.31836091410559497,
+          "coverage_among_listing_lo": 0.2933115976285483,
+          "coverage_among_listing_hi": 0.3445066107545106
+        },
+        {
+          "who_region": "WPRO",
+          "share_whole_all": 0.37954091128420764,
+          "share_whole_all_lo": 0.37167709010380867,
+          "share_whole_all_hi": 0.3874685107961655,
+          "share_whole_covered": 0.37776373973468097,
+          "share_fractional_all": 0.3250258634975547,
+          "proxy_share": 0.3438618656559276,
+          "proxy_share_lo": 0.3304835159375249,
+          "proxy_share_hi": 0.35749261100697216,
+          "n_listing": 5506,
+          "coverage_among_listing": 0.32582637123138397,
+          "coverage_among_listing_lo": 0.31357185793770276,
+          "coverage_among_listing_hi": 0.33832375206583426
+        }
+      ]
+    }
+  },
+  "intervals": "Wilson 95% for every share; the growth rates' 95% CI is t-based (log-linear OLS, analysis_v2_1.growth_fit, as us_growth.json); no resampling, so no seed",
+  "checks": {
+    "run_manifest": "the one runs.log records for the validated label",
+    "label_tables": "SHA-256 equal to the validated run's inputs_sha256",
+    "coverage": "equal to the run's corresponding_author_coverage.json",
+    "leading_countries": "recomputed, equal to leading_countries.json (reported)",
+    "publication_series_counts": {
+      "country_by_year": 380,
+      "country_by_window": 66,
+      "us_series": 38
+    },
+    "us_count_growth": "equal to us_growth.json (whole)",
+    "email_links": "every e-mail string's (string, unit) pair on a publication is in string_units"
+  },
+  "limits": [
+    "PubMed has no corresponding-author field; the proxy assumes the e-mail-bearing affiliation is the corresponding author's",
+    "a string split into several units passes the e-mail to every unit of the string",
+    "an e-mail printed as its own affiliation entry links to no unit and gives no proxy",
+    "for a single-country publication the proxy country equals that country by construction; the proxy differs from whole counting only on multinational ones"
+  ]
+}

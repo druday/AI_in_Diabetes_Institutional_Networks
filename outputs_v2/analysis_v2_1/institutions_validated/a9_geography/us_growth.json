@@ -1,0 +1,30 @@
+{
+  "country": "US",
+  "series": "publication",
+  "whole": {
+    "window": "2016-2025",
+    "series": "publication",
+    "n_years": 10,
+    "slope_log": 0.1560259534639694,
+    "slope_se": 0.013605291961399984,
+    "t_critical": 2.306004135204166,
+    "df": 8,
+    "annual_growth": 0.16885653857227112,
+    "annual_growth_ci_low": 0.1327542924229026,
+    "annual_growth_ci_high": 0.20610940686957435,
+    "doubling_years": 4.442512063994607
+  },
+  "fractional": {
+    "window": "2016-2025",
+    "series": "publication",
+    "n_years": 10,
+    "slope_log": 0.13686678113940226,
+    "slope_se": 0.01289736741441723,
+    "t_critical": 2.306004135204166,
+    "df": 8,
+    "annual_growth": 0.14667537955723042,
+    "annual_growth_ci_low": 0.11307382357012075,
+    "annual_growth_ci_high": 0.18129130183419995,
+    "doubling_years": 5.06439308932061
+  }
+}

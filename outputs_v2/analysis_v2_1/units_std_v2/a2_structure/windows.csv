@@ -1,0 +1,68 @@
+level,family,window,start_year,end_year,variant,n_rows,m,m_rule_on_these_rows,m_source,sampling_fraction,n_repeats,seed_key,stratum
+standardized_units,period,2016-2019,2016,2019,main,2293,2000,2000.0,"institution run (a2_structure/windows.csv), one size for every level",0.8722197993894462,1000,"[20261301, 2016, 2019]",
+standardized_units,period,2020-2021,2020,2021,main,2636,2000,2000.0,"institution run (a2_structure/windows.csv), one size for every level",0.7587253414264037,1000,"[20261301, 2020, 2021]",
+standardized_units,period,2022-2023,2022,2023,main,3602,2000,2000.0,"institution run (a2_structure/windows.csv), one size for every level",0.555247084952804,1000,"[20261301, 2022, 2023]",
+standardized_units,period,2024-2024,2024,2024,main,2234,2000,2000.0,"institution run (a2_structure/windows.csv), one size for every level",0.8952551477170994,1000,"[20261301, 2024, 2024]",
+standardized_units,period,2025-2025,2025,2025,main,3451,2000,2000.0,"institution run (a2_structure/windows.csv), one size for every level",0.5795421616922631,1000,"[20261301, 2025, 2025]",
+standardized_units,year,2016,2016,2016,main,404,370,360.0,"institution run (a2_structure/windows.csv), one size for every level",0.9158415841584159,1000,"[20261301, 2016, 2016]",
+standardized_units,year,2017,2017,2017,main,491,370,360.0,"institution run (a2_structure/windows.csv), one size for every level",0.7535641547861507,1000,"[20261301, 2017, 2017]",
+standardized_units,year,2018,2018,2018,main,605,370,360.0,"institution run (a2_structure/windows.csv), one size for every level",0.6115702479338843,1000,"[20261301, 2018, 2018]",
+standardized_units,year,2019,2019,2019,main,793,370,360.0,"institution run (a2_structure/windows.csv), one size for every level",0.4665825977301387,1000,"[20261301, 2019, 2019]",
+standardized_units,year,2020,2020,2020,main,1143,370,360.0,"institution run (a2_structure/windows.csv), one size for every level",0.3237095363079615,1000,"[20261301, 2020, 2020]",
+standardized_units,year,2021,2021,2021,main,1493,370,360.0,"institution run (a2_structure/windows.csv), one size for every level",0.2478231748158071,1000,"[20261301, 2021, 2021]",
+standardized_units,year,2022,2022,2022,main,1789,370,360.0,"institution run (a2_structure/windows.csv), one size for every level",0.2068194522079374,1000,"[20261301, 2022, 2022]",
+standardized_units,year,2023,2023,2023,main,1813,370,360.0,"institution run (a2_structure/windows.csv), one size for every level",0.20408163265306123,1000,"[20261301, 2023, 2023]",
+standardized_units,year,2024,2024,2024,main,2234,370,360.0,"institution run (a2_structure/windows.csv), one size for every level",0.1656222023276634,1000,"[20261301, 2024, 2024]",
+standardized_units,year,2025,2025,2025,main,3451,370,360.0,"institution run (a2_structure/windows.csv), one size for every level",0.10721529991306868,1000,"[20261301, 2025, 2025]",
+standardized_units,rolling,2016-2017,2016,2017,main,895,820,800.0,"institution run (a2_structure/windows.csv), one size for every level",0.9162011173184358,1000,"[20261301, 2016, 2017]",
+standardized_units,rolling,2017-2018,2017,2018,main,1096,820,800.0,"institution run (a2_structure/windows.csv), one size for every level",0.7481751824817519,1000,"[20261301, 2017, 2018]",
+standardized_units,rolling,2018-2019,2018,2019,main,1398,820,800.0,"institution run (a2_structure/windows.csv), one size for every level",0.586552217453505,1000,"[20261301, 2018, 2019]",
+standardized_units,rolling,2019-2020,2019,2020,main,1936,820,800.0,"institution run (a2_structure/windows.csv), one size for every level",0.42355371900826444,1000,"[20261301, 2019, 2020]",
+standardized_units,rolling,2020-2021,2020,2021,main,2636,820,800.0,"institution run (a2_structure/windows.csv), one size for every level",0.3110773899848255,1000,"[20261301, 2020, 2021]",
+standardized_units,rolling,2021-2022,2021,2022,main,3282,820,800.0,"institution run (a2_structure/windows.csv), one size for every level",0.2498476538695917,1000,"[20261301, 2021, 2022]",
+standardized_units,rolling,2022-2023,2022,2023,main,3602,820,800.0,"institution run (a2_structure/windows.csv), one size for every level",0.22765130483064963,1000,"[20261301, 2022, 2023]",
+standardized_units,rolling,2023-2024,2023,2024,main,4047,820,800.0,"institution run (a2_structure/windows.csv), one size for every level",0.2026192241166296,1000,"[20261301, 2023, 2024]",
+standardized_units,rolling,2024-2025,2024,2025,main,5685,820,800.0,"institution run (a2_structure/windows.csv), one size for every level",0.1442392260334213,1000,"[20261301, 2024, 2025]",
+standardized_units,s01,2019,2019,2019,s01,793,720,710.0,"institution run (a2_structure/windows.csv), one size for every level",0.9079445145018915,1000,"[20261301, 2019, 2019]",
+standardized_units,s01,2020-2021,2020,2021,s01,2636,720,710.0,"institution run (a2_structure/windows.csv), one size for every level",0.2731411229135053,1000,"[20261301, 2020, 2021]",
+standardized_units,s01,2022-2023,2022,2023,s01,3602,720,710.0,"institution run (a2_structure/windows.csv), one size for every level",0.19988895058300943,1000,"[20261301, 2022, 2023]",
+standardized_units,s01,2024,2024,2024,s01,2234,720,710.0,"institution run (a2_structure/windows.csv), one size for every level",0.3222918531781558,1000,"[20261301, 2024, 2024]",
+standardized_units,s01,2025,2025,2025,s01,3451,720,710.0,"institution run (a2_structure/windows.csv), one size for every level",0.20863517820921473,1000,"[20261301, 2025, 2025]",
+institution_domain,period,2016-2019,2016,2019,main,2293,2000,2000.0,"institution run (a2_structure/windows.csv), one size for every level",0.8722197993894462,1000,"[20261301, 2016, 2019]",
+institution_domain,period,2020-2021,2020,2021,main,2636,2000,2000.0,"institution run (a2_structure/windows.csv), one size for every level",0.7587253414264037,1000,"[20261301, 2020, 2021]",
+institution_domain,period,2022-2023,2022,2023,main,3602,2000,2000.0,"institution run (a2_structure/windows.csv), one size for every level",0.555247084952804,1000,"[20261301, 2022, 2023]",
+institution_domain,period,2024-2024,2024,2024,main,2234,2000,2000.0,"institution run (a2_structure/windows.csv), one size for every level",0.8952551477170994,1000,"[20261301, 2024, 2024]",
+institution_domain,period,2025-2025,2025,2025,main,3451,2000,2000.0,"institution run (a2_structure/windows.csv), one size for every level",0.5795421616922631,1000,"[20261301, 2025, 2025]",
+institution_domain,s01,2019,2019,2019,s01,793,720,710.0,"institution run (a2_structure/windows.csv), one size for every level",0.9079445145018915,1000,"[20261301, 2019, 2019]",
+institution_domain,s01,2020-2021,2020,2021,s01,2636,720,710.0,"institution run (a2_structure/windows.csv), one size for every level",0.2731411229135053,1000,"[20261301, 2020, 2021]",
+institution_domain,s01,2022-2023,2022,2023,s01,3602,720,710.0,"institution run (a2_structure/windows.csv), one size for every level",0.19988895058300943,1000,"[20261301, 2022, 2023]",
+institution_domain,s01,2024,2024,2024,s01,2234,720,710.0,"institution run (a2_structure/windows.csv), one size for every level",0.3222918531781558,1000,"[20261301, 2024, 2024]",
+institution_domain,s01,2025,2025,2025,s01,3451,720,710.0,"institution run (a2_structure/windows.csv), one size for every level",0.20863517820921473,1000,"[20261301, 2025, 2025]",
+affiliation_text,period,2016-2019,2016,2019,main,2351,2000,2000.0,"institution run (a2_structure/windows.csv), one size for every level",0.8507018290089323,1000,"[20261301, 2016, 2019]",
+affiliation_text,period,2020-2021,2020,2021,main,2688,2000,2000.0,"institution run (a2_structure/windows.csv), one size for every level",0.7440476190476191,1000,"[20261301, 2020, 2021]",
+affiliation_text,period,2022-2023,2022,2023,main,3646,2000,2000.0,"institution run (a2_structure/windows.csv), one size for every level",0.5485463521667581,1000,"[20261301, 2022, 2023]",
+affiliation_text,period,2024-2024,2024,2024,main,2266,2000,2000.0,"institution run (a2_structure/windows.csv), one size for every level",0.8826125330979699,1000,"[20261301, 2024, 2024]",
+affiliation_text,period,2025-2025,2025,2025,main,3503,2000,2000.0,"institution run (a2_structure/windows.csv), one size for every level",0.5709391949757351,1000,"[20261301, 2025, 2025]",
+affiliation_text,s01,2019,2019,2019,s01,805,720,720.0,"institution run (a2_structure/windows.csv), one size for every level",0.8944099378881988,1000,"[20261301, 2019, 2019]",
+affiliation_text,s01,2020-2021,2020,2021,s01,2688,720,720.0,"institution run (a2_structure/windows.csv), one size for every level",0.26785714285714285,1000,"[20261301, 2020, 2021]",
+affiliation_text,s01,2022-2023,2022,2023,s01,3646,720,720.0,"institution run (a2_structure/windows.csv), one size for every level",0.1974766867800329,1000,"[20261301, 2022, 2023]",
+affiliation_text,s01,2024,2024,2024,s01,2266,720,720.0,"institution run (a2_structure/windows.csv), one size for every level",0.3177405119152692,1000,"[20261301, 2024, 2024]",
+affiliation_text,s01,2025,2025,2025,s01,3503,720,720.0,"institution run (a2_structure/windows.csv), one size for every level",0.20553811019126464,1000,"[20261301, 2025, 2025]",
+standardized_units,period,2016-2019,2016,2019,main,395,120,,"institution run (a2_structure/windows.csv), one size for every level",0.3037974683544304,1000,"[20261301, 2016, 2019, 0]",US federal
+standardized_units,period,2016-2019,2016,2019,main,138,120,,"institution run (a2_structure/windows.csv), one size for every level",0.8695652173913043,1000,"[20261301, 2016, 2019, 1]",non-US or international
+standardized_units,period,2016-2019,2016,2019,main,1760,120,,"institution run (a2_structure/windows.csv), one size for every level",0.06818181818181818,1000,"[20261301, 2016, 2019, 2]",no grant recorded in PubMed
+standardized_units,period,2020-2021,2020,2021,main,415,270,,"institution run (a2_structure/windows.csv), one size for every level",0.6506024096385542,1000,"[20261301, 2020, 2021, 0]",US federal
+standardized_units,period,2020-2021,2020,2021,main,305,270,,"institution run (a2_structure/windows.csv), one size for every level",0.8852459016393442,1000,"[20261301, 2020, 2021, 1]",non-US or international
+standardized_units,period,2020-2021,2020,2021,main,1916,270,,"institution run (a2_structure/windows.csv), one size for every level",0.1409185803757829,1000,"[20261301, 2020, 2021, 2]",no grant recorded in PubMed
+standardized_units,period,2022-2023,2022,2023,main,462,410,,"institution run (a2_structure/windows.csv), one size for every level",0.8874458874458875,1000,"[20261301, 2022, 2023, 0]",US federal
+standardized_units,period,2022-2023,2022,2023,main,461,410,,"institution run (a2_structure/windows.csv), one size for every level",0.8893709327548807,1000,"[20261301, 2022, 2023, 1]",non-US or international
+standardized_units,period,2022-2023,2022,2023,main,2679,410,,"institution run (a2_structure/windows.csv), one size for every level",0.1530421799178798,1000,"[20261301, 2022, 2023, 2]",no grant recorded in PubMed
+standardized_units,period,2024-2024,2024,2024,main,221,200,,"institution run (a2_structure/windows.csv), one size for every level",0.9049773755656109,1000,"[20261301, 2024, 2024, 0]",US federal
+standardized_units,period,2024-2024,2024,2024,main,363,200,,"institution run (a2_structure/windows.csv), one size for every level",0.5509641873278237,1000,"[20261301, 2024, 2024, 1]",non-US or international
+standardized_units,period,2024-2024,2024,2024,main,1650,200,,"institution run (a2_structure/windows.csv), one size for every level",0.12121212121212122,1000,"[20261301, 2024, 2024, 2]",no grant recorded in PubMed
+standardized_units,period,2025-2025,2025,2025,main,257,230,,"institution run (a2_structure/windows.csv), one size for every level",0.8949416342412452,1000,"[20261301, 2025, 2025, 0]",US federal
+standardized_units,period,2025-2025,2025,2025,main,598,230,,"institution run (a2_structure/windows.csv), one size for every level",0.38461538461538464,1000,"[20261301, 2025, 2025, 1]",non-US or international
+standardized_units,period,2025-2025,2025,2025,main,2596,230,,"institution run (a2_structure/windows.csv), one size for every level",0.08859784283513097,1000,"[20261301, 2025, 2025, 2]",no grant recorded in PubMed
+standardized_units,pooled,2016-2025,2016,2025,main,1750,1500,,"institution run (a2_structure/windows.csv), one size for every level",0.8571428571428571,1000,"[20261301, 2016, 2025, 0]",US federal
+standardized_units,pooled,2016-2025,2016,2025,main,1865,1500,,"institution run (a2_structure/windows.csv), one size for every level",0.8042895442359249,1000,"[20261301, 2016, 2025, 1]",non-US or international
+standardized_units,pooled,2016-2025,2016,2025,main,10601,1500,,"institution run (a2_structure/windows.csv), one size for every level",0.14149608527497406,1000,"[20261301, 2016, 2025, 2]",no grant recorded in PubMed

@@ -1,0 +1,1898 @@
+{
+  "analysis": "s12: country by the corresponding author's affiliation (OpenAlex's corresponding-author flag; our units and L8 country labels)",
+  "status": "sensitivity check on a source other than the plan's (deviation); coverage is below the 0.80 threshold (a9_geography.corresponding_author), so it is reported as a descriptive check on the covered subset; the whole and fractional counts of all publications stay the main geography results",
+  "deviation": {
+    "step": "A9 corresponding_author; A11 (s12)",
+    "plan": "REVISION_PLAN.md A9: the corresponding-author analysis 'runs only if PubMed identifies the corresponding author reliably and coverage is adequate' (threshold 0.80 of 2016-2025 network-series publications, a9_geography.corresponding_author); cut on the lean path (institution_level.acceptance.s12_corresponding_author) because the e-mail proxy covered 32.9%",
+    "done": "PubMed does not identify the corresponding author, so the flag is OpenAlex's (authorships[].is_corresponding) from the archive already retrieved for the L3 cross-check (no new retrieval); the flagged authors' raw affiliation strings are joined to our units as the L3 cross-check joins them, and the country is our L8 label of those units; the e-mail proxy is kept as a check; the result is reported whatever the coverage (the first author's reinstatement), with the threshold's verdict stated",
+    "reason": "reinstated by the first author, 28 Nov 2026 (\"lets add the corrosponding author related anakysis\"; \"go ahead with all the fixes\")",
+    "threshold_timing": "the 0.80 threshold was fixed in config/analysis_v2_1.yaml for the e-mail proxy, after an earlier diagnostic had seen about 35% e-mail coverage, and is applied here unchanged; the reviewer audit of 28 Nov 2026 previewed the OpenAlex flag in a scratch script (84.6% single-country coverage on OpenAlex's own country codes, not a saved output) before this script was written, so the source was chosen after that preview",
+    "protocol_edited": false
+  },
+  "rule": "the flagged authorships (is_corresponding true) of the work the L3 parse step chose; their raw affiliation strings joined to our units within the publication (openalex.join_key against our raw strings, else every L2 unit of the string among the publication's units; openalex.match_strings, as l3d_openalex.py compare); the ca country is the single resolved L8 country of the joined units; several countries, none resolved, no join, no string, no flag, no work, or not fetched: no ca country",
+  "reasons": {
+    "one_country": "the joined units resolve to exactly one country (covered)",
+    "several": "the joined units resolve to two or more countries",
+    "none_resolved": "strings joined, but none of their units has a resolved country",
+    "not_joined": "no string of the flagged authors joins our strings or units",
+    "no_string": "the flagged authors carry no raw affiliation string",
+    "no_flag": "no authorship of the work is flagged is_corresponding",
+    "not_found": "OpenAlex has no work for the PMID",
+    "not_fetched": "not a network-series PMID, so not asked of OpenAlex",
+    "partial_join": "covered, but some strings of the flagged authors did not join"
+  },
+  "column_names": "ca: the corresponding-author country; the tables are the e-mail step's (s12_corresponding_author.py) with proxy renamed ca",
+  "denominators": {
+    "coverage": "the series' publications in the window",
+    "ca_share": "the covered publications (one ca country each; shares sum to 1)",
+    "covered_share_whole": "the covered publications, every country they list",
+    "share_whole": "all resolved publications of the series (the run's A9 denominator)",
+    "coverage_among_listing": "the publications listing the country",
+    "ca_given_listing": "the covered publications listing the country (the share whose corresponding author is there)",
+    "agreement": "publications with both a ca country and an e-mail proxy country"
+  },
+  "threshold": {
+    "threshold": 0.8,
+    "population": "network-series publications, 2016-2025",
+    "pooled": {
+      "coverage": 0.7880464858882125,
+      "lo": 0.7813081681664082,
+      "hi": 0.7946317564667078,
+      "meets_threshold": false,
+      "lower_bound_meets_threshold": false
+    },
+    "years_meeting": [
+      2022,
+      2024
+    ],
+    "years_below": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2023,
+      2025
+    ],
+    "years_lower_bound_below": [
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "years_upper_bound_below": [
+      2016,
+      2017,
+      2018,
+      2019
+    ]
+  },
+  "flags": {
+    "works_found": 16830,
+    "works_with_a_flag": 15403,
+    "works_with_several_flags": 2273,
+    "authorships": 122936,
+    "authorships_without_the_field": 0,
+    "flagged_strings": 31826
+  },
+  "join": {
+    "window": "2016-2025",
+    "series": "network",
+    "n_flagged_strings": 28622,
+    "by_tier": {
+      "normalized": 22016,
+      "units": 1388,
+      "none": 5218
+    },
+    "n_with_email": 7271,
+    "not_joined_diagnostic": {
+      "n_not_joined": 5218,
+      "n_matching_once_accents_are_removed": 1578,
+      "use": "post hoc, written after the coverage was seen; explains part of the strings that do not join; not used for the ca country or the coverage"
+    }
+  },
+  "leading_countries": [
+    "US",
+    "CN",
+    "GB",
+    "IN",
+    "AU",
+    "DE",
+    "IT",
+    "CA",
+    "ES",
+    "KR"
+  ],
+  "headline": {
+    "network": {
+      "coverage_pooled": {
+        "n_publications": 14456,
+        "n_fetched": 14456,
+        "n_work_found": 14443,
+        "n_flagged": 13723,
+        "n_several_flagged": 2220,
+        "n_with_ca": 11392,
+        "coverage": 0.7880464858882125,
+        "coverage_lo": 0.7813081681664082,
+        "coverage_hi": 0.7946317564667078,
+        "n_several": 739,
+        "n_none_resolved": 13,
+        "n_not_joined": 1579,
+        "n_no_string": 0,
+        "n_no_flag": 720,
+        "n_not_found": 13,
+        "n_not_fetched": 0,
+        "n_partial_join": 1468,
+        "coverage_single_country": 0.8333492229955192,
+        "coverage_multinational": 0.6687689202825429
+      },
+      "coverage_by_year": {
+        "2016": {
+          "n": 423,
+          "k": 312,
+          "coverage": 0.7375886524822695,
+          "lo": 0.6936594514826598,
+          "hi": 0.777241384990292
+        },
+        "2017": {
+          "n": 504,
+          "k": 359,
+          "coverage": 0.7123015873015873,
+          "lo": 0.6712911907838846,
+          "hi": 0.7501001633149897
+        },
+        "2018": {
+          "n": 621,
+          "k": 459,
+          "coverage": 0.7391304347826086,
+          "lo": 0.7031990399798025,
+          "hi": 0.7721215326348065
+        },
+        "2019": {
+          "n": 805,
+          "k": 620,
+          "coverage": 0.7701863354037267,
+          "lo": 0.7398811427753113,
+          "hi": 0.7979251173467131
+        },
+        "2020": {
+          "n": 1171,
+          "k": 920,
+          "coverage": 0.7856532877882152,
+          "lo": 0.7612350499937631,
+          "hi": 0.8082034857143164
+        },
+        "2021": {
+          "n": 1517,
+          "k": 1204,
+          "coverage": 0.7936717205009888,
+          "lo": 0.7725785262685025,
+          "hi": 0.8132813573060207
+        },
+        "2022": {
+          "n": 1819,
+          "k": 1456,
+          "coverage": 0.80043980208906,
+          "lo": 0.7814483159925466,
+          "hi": 0.8181649936076901
+        },
+        "2023": {
+          "n": 1827,
+          "k": 1452,
+          "coverage": 0.7947454844006568,
+          "lo": 0.7756162327773198,
+          "hi": 0.8126378701714584
+        },
+        "2024": {
+          "n": 2266,
+          "k": 1813,
+          "coverage": 0.8000882612533098,
+          "lo": 0.7831198107760972,
+          "hi": 0.8160409785006103
+        },
+        "2025": {
+          "n": 3503,
+          "k": 2797,
+          "coverage": 0.7984584641735655,
+          "lo": 0.7848505479326904,
+          "hi": 0.8114125066004838
+        }
+      },
+      "coverage_by_year_min": {
+        "year": 2017,
+        "coverage": 0.7123015873015873
+      },
+      "coverage_by_year_max": {
+        "year": 2022,
+        "coverage": 0.80043980208906
+      },
+      "coverage_by_period": {
+        "2016-2019": {
+          "n": 2353,
+          "k": 1750,
+          "coverage": 0.7437314067148322,
+          "lo": 0.7257042811123849,
+          "hi": 0.7609640077991361
+        },
+        "2020-2021": {
+          "n": 2688,
+          "k": 2124,
+          "coverage": 0.7901785714285714,
+          "lo": 0.7743769594199694,
+          "hi": 0.8051519704462946
+        },
+        "2022-2023": {
+          "n": 3646,
+          "k": 2908,
+          "coverage": 0.7975863960504662,
+          "lo": 0.7842341606503763,
+          "hi": 0.8103122119751217
+        },
+        "2024-2024": {
+          "n": 2266,
+          "k": 1813,
+          "coverage": 0.8000882612533098,
+          "lo": 0.7831198107760972,
+          "hi": 0.8160409785006103
+        },
+        "2025-2025": {
+          "n": 3503,
+          "k": 2797,
+          "coverage": 0.7984584641735655,
+          "lo": 0.7848505479326904,
+          "hi": 0.8114125066004838
+        }
+      },
+      "pooled_shares": {
+        "US": {
+          "ca": 2911,
+          "ca_share": 0.2555301966292135,
+          "ca_share_lo": 0.2476042649225502,
+          "ca_share_hi": 0.2636209464734309,
+          "covered_share_whole": 0.31144662921348315,
+          "share_whole": 0.3014599045180931,
+          "share_whole_lo": 0.29403212590726074,
+          "share_whole_hi": 0.3089931949176828,
+          "share_fractional": 0.2314543274199523,
+          "coverage_among_listing": 0.8143217810420014,
+          "coverage_among_listing_lo": 0.8025006274128466,
+          "coverage_among_listing_hi": 0.8255891634828558,
+          "ca_given_listing": 0.8204622322435174,
+          "ca_given_listing_lo": 0.8074888719969289,
+          "ca_given_listing_hi": 0.8327424070070131
+        },
+        "CN": {
+          "ca": 2685,
+          "ca_share": 0.23569171348314608,
+          "ca_share_lo": 0.22798771950766572,
+          "ca_share_hi": 0.24357390042529625,
+          "covered_share_whole": 0.2515800561797753,
+          "share_whole": 0.23676745312391892,
+          "share_whole_lo": 0.22990756318436095,
+          "share_whole_hi": 0.24376723489143542,
+          "share_fractional": 0.2083445471620021,
+          "coverage_among_listing": 0.8375219170075979,
+          "coverage_among_listing_lo": 0.8247850064030917,
+          "coverage_among_listing_hi": 0.8495018885880123,
+          "ca_given_listing": 0.9368457780879275,
+          "ca_given_listing_lo": 0.9273425729461854,
+          "ca_given_listing_hi": 0.9451794934919274
+        },
+        "GB": {
+          "ca": 561,
+          "ca_share": 0.04924508426966292,
+          "ca_share_lo": 0.04542138151626369,
+          "ca_share_hi": 0.053372679711155536,
+          "covered_share_whole": 0.0879564606741573,
+          "share_whole": 0.09354459281810004,
+          "share_whole_lo": 0.08890464358467903,
+          "share_whole_hi": 0.09840054797696265,
+          "share_fractional": 0.05076871998557299,
+          "coverage_among_listing": 0.7411242603550295,
+          "coverage_among_listing_lo": 0.7171161162303301,
+          "coverage_among_listing_hi": 0.7637660663864392,
+          "ca_given_listing": 0.5598802395209581,
+          "ca_given_listing_lo": 0.5289734523772311,
+          "ca_given_listing_hi": 0.5903296435010148
+        },
+        "IN": {
+          "ca": 591,
+          "ca_share": 0.051878511235955056,
+          "ca_share_lo": 0.04795483573816337,
+          "ca_share_hi": 0.056104304002046,
+          "covered_share_whole": 0.06653792134831461,
+          "share_whole": 0.06752923268525565,
+          "share_whole_lo": 0.06355204863538462,
+          "share_whole_hi": 0.0717362482164396,
+          "share_fractional": 0.04846086616592231,
+          "coverage_among_listing": 0.7766393442622951,
+          "coverage_among_listing_lo": 0.7494537030295937,
+          "coverage_among_listing_hi": 0.8016558618278954,
+          "ca_given_listing": 0.7796833773087071,
+          "ca_given_listing_lo": 0.7488087890475659,
+          "ca_given_listing_hi": 0.8077374517626128
+        },
+        "AU": {
+          "ca": 306,
+          "ca_share": 0.026860955056179775,
+          "ca_share_lo": 0.024047760892132727,
+          "ca_share_hi": 0.029993132976570223,
+          "covered_share_whole": 0.045382724719101125,
+          "share_whole": 0.04898636961184529,
+          "share_whole_lo": 0.04558579503484655,
+          "share_whole_hi": 0.05262663005572483,
+          "share_fractional": 0.02763686172260008,
+          "coverage_among_listing": 0.730225988700565,
+          "coverage_among_listing_lo": 0.6963548385955778,
+          "coverage_among_listing_hi": 0.7616123055773443,
+          "ca_given_listing": 0.5918762088974855,
+          "ca_given_listing_lo": 0.5489839775780765,
+          "ca_given_listing_hi": 0.6334131768556395
+        },
+        "DE": {
+          "ca": 214,
+          "ca_share": 0.018785112359550563,
+          "ca_share_lo": 0.016449389299025067,
+          "ca_share_hi": 0.02144526379712142,
+          "covered_share_whole": 0.03607794943820225,
+          "share_whole": 0.04379713554279388,
+          "share_whole_lo": 0.0405802844890943,
+          "share_whole_hi": 0.047256430220529444,
+          "share_fractional": 0.025006230872354738,
+          "coverage_among_listing": 0.6492890995260664,
+          "coverage_among_listing_lo": 0.6113158752325004,
+          "coverage_among_listing_hi": 0.6854612855226915,
+          "ca_given_listing": 0.5206812652068127,
+          "ca_given_listing_lo": 0.472415934738471,
+          "ca_given_listing_hi": 0.5685635759602122
+        },
+        "IT": {
+          "ca": 306,
+          "ca_share": 0.026860955056179775,
+          "ca_share_lo": 0.024047760892132727,
+          "ca_share_hi": 0.029993132976570223,
+          "covered_share_whole": 0.03783356741573034,
+          "share_whole": 0.041237113402061855,
+          "share_whole_lo": 0.03811548446070379,
+          "share_whole_hi": 0.04460254646098579,
+          "share_fractional": 0.027515619148538836,
+          "coverage_among_listing": 0.7231543624161074,
+          "coverage_among_listing_lo": 0.6858900546886821,
+          "coverage_among_listing_hi": 0.7575604539223162,
+          "ca_given_listing": 0.7099767981438515,
+          "ca_given_listing_lo": 0.6654313102971428,
+          "ca_given_listing_hi": 0.750812348922653
+        },
+        "CA": {
+          "ca": 256,
+          "ca_share": 0.02247191011235955,
+          "ca_share_lo": 0.019906930530033454,
+          "ca_share_hi": 0.025358832484019243,
+          "covered_share_whole": 0.03783356741573034,
+          "share_whole": 0.04040683595101363,
+          "share_whole_lo": 0.03731680375424938,
+          "share_whole_hi": 0.043741113506488585,
+          "share_fractional": 0.02533422187702187,
+          "coverage_among_listing": 0.738013698630137,
+          "coverage_among_listing_lo": 0.7008784024571323,
+          "coverage_among_listing_hi": 0.7720382246853515,
+          "ca_given_listing": 0.5939675174013921,
+          "ca_given_listing_lo": 0.5469722084804054,
+          "ca_given_listing_hi": 0.6393025782422657
+        },
+        "ES": {
+          "ca": 186,
+          "ca_share": 0.016327247191011238,
+          "ca_share_lo": 0.01415779717260672,
+          "ca_share_hi": 0.01882278264493563,
+          "covered_share_whole": 0.025280898876404494,
+          "share_whole": 0.03743167508475749,
+          "share_whole_lo": 0.034457959283702766,
+          "share_whole_hi": 0.040651217358625216,
+          "share_fractional": 0.026170678015450727,
+          "coverage_among_listing": 0.532347504621072,
+          "coverage_among_listing_lo": 0.4902228438927276,
+          "coverage_among_listing_hi": 0.5740160267610535,
+          "ca_given_listing": 0.6458333333333334,
+          "ca_given_listing_lo": 0.5890097190681146,
+          "ca_given_listing_hi": 0.698817789536854
+        },
+        "KR": {
+          "ca": 357,
+          "ca_share": 0.031337780898876406,
+          "ca_share_lo": 0.02829300518451007,
+          "ca_share_hi": 0.034698522155936135,
+          "covered_share_whole": 0.03537570224719101,
+          "share_whole": 0.0327959593164049,
+          "share_whole_lo": 0.030014226893342964,
+          "share_whole_hi": 0.03582598180867181,
+          "share_fractional": 0.025624011453332457,
+          "coverage_among_listing": 0.8502109704641351,
+          "coverage_among_listing_lo": 0.8152749124626801,
+          "coverage_among_listing_hi": 0.8795162026058434,
+          "ca_given_listing": 0.8858560794044665,
+          "ca_given_listing_lo": 0.8510997846901731,
+          "ca_given_listing_hi": 0.9133257507542516
+        },
+        "other countries": {
+          "ca": 3019,
+          "ca_share": 0.26501053370786515,
+          "ca_share_lo": 0.2569863378538755,
+          "ca_share_hi": 0.27319315618815,
+          "covered_share_whole": 0.34278441011235955,
+          "share_whole": 0.38863903687815676,
+          "share_whole_lo": 0.3807228490760247,
+          "share_whole_hi": 0.3966144061488389,
+          "share_fractional": 0.30368391617725154,
+          "coverage_among_listing": 0.6952109667082073,
+          "coverage_among_listing_lo": 0.6830429416111766,
+          "coverage_among_listing_hi": 0.7071121652471678,
+          "ca_given_listing": 0.7731113956466069,
+          "ca_given_listing_lo": 0.7597106507424137,
+          "ca_given_listing_hi": 0.7859753338315246
+        }
+      },
+      "rank_by_ca": [
+        "US",
+        "CN",
+        "IN",
+        "GB",
+        "KR",
+        "AU",
+        "IT",
+        "CA",
+        "DE",
+        "ES"
+      ],
+      "rank_by_whole": [
+        "US",
+        "CN",
+        "GB",
+        "IN",
+        "AU",
+        "DE",
+        "IT",
+        "CA",
+        "ES",
+        "KR"
+      ],
+      "years_cn_share_above_us": {
+        "ca": [
+          2024,
+          2025
+        ],
+        "whole": [
+          2024,
+          2025
+        ],
+        "fractional": [
+          2024,
+          2025
+        ]
+      },
+      "us_first_last": {
+        "2016": {
+          "n_with_ca": 312,
+          "us_ca": 130,
+          "us_ca_share": 0.4166666666666667,
+          "us_ca_share_lo": 0.36329989985513195,
+          "us_ca_share_hi": 0.47206053637714623,
+          "us_share_whole": 0.4323040380047506,
+          "us_share_whole_lo": 0.3858049854202811,
+          "us_share_whole_hi": 0.4800273178623957,
+          "us_share_fractional": 0.3696979979640312,
+          "us_coverage_among_listing": 0.7802197802197802,
+          "us_ca_given_listing": 0.9154929577464789
+        },
+        "2025": {
+          "n_with_ca": 2797,
+          "us_ca": 462,
+          "us_ca_share": 0.1651769753307115,
+          "us_ca_share_lo": 0.15187621813327093,
+          "us_ca_share_hi": 0.1793961771316027,
+          "us_share_whole": 0.21581501570082787,
+          "us_share_whole_lo": 0.20250705450675627,
+          "us_share_whole_hi": 0.2297455798425742,
+          "us_share_fractional": 0.15456585128882824,
+          "us_coverage_among_listing": 0.791005291005291,
+          "us_ca_given_listing": 0.7725752508361204
+        }
+      },
+      "cn_first_last": {
+        "2016": {
+          "ca_share": 0.060897435897435896,
+          "ca_share_lo": 0.03932915987045156,
+          "ca_share_hi": 0.09314698489193658,
+          "share_whole": 0.0831353919239905,
+          "share_fractional": 0.06848772763262075,
+          "coverage_among_listing": 0.6571428571428571
+        },
+        "2025": {
+          "ca_share": 0.3661065427243475,
+          "ca_share_lo": 0.348448380701449,
+          "ca_share_hi": 0.3841319845165917,
+          "share_whole": 0.35655152726234657,
+          "share_fractional": 0.3254099360745345,
+          "coverage_among_listing": 0.855884707766213
+        }
+      },
+      "agreement_with_email_pooled": {
+        "n_with_ca": 11392,
+        "n_with_email": 4749,
+        "n_both": 4210,
+        "n_agree": 4207,
+        "agreement": 0.9992874109263657,
+        "agreement_lo": 0.9979068659034364,
+        "agreement_hi": 0.9997576264803257,
+        "n_ca_only": 7182,
+        "n_email_only": 539,
+        "n_neither": 2525,
+        "n_both_multinational": 972,
+        "n_agree_multinational": 969,
+        "agreement_multi": 0.9969135802469136,
+        "agreement_multi_lo": 0.9909651042754877,
+        "agreement_multi_hi": 0.9989497955970923,
+        "ca_coverage_among_email": 0.8865024215624342
+      }
+    },
+    "publication": {
+      "coverage_pooled": {
+        "n_publications": 14535,
+        "n_fetched": 14456,
+        "n_work_found": 14443,
+        "n_flagged": 13723,
+        "n_several_flagged": 2220,
+        "n_with_ca": 11392,
+        "coverage": 0.7837633298933608,
+        "coverage_lo": 0.7769961741755377,
+        "coverage_hi": 0.7903805334778319,
+        "n_several": 739,
+        "n_none_resolved": 13,
+        "n_not_joined": 1579,
+        "n_no_string": 0,
+        "n_no_flag": 720,
+        "n_not_found": 13,
+        "n_not_fetched": 79,
+        "n_partial_join": 1468,
+        "coverage_single_country": 0.8310515307092603,
+        "coverage_multinational": 0.6645775883680121
+      },
+      "coverage_by_year": {
+        "2016": {
+          "n": 427,
+          "k": 312,
+          "coverage": 0.7306791569086651,
+          "lo": 0.6866841018045513,
+          "hi": 0.7705606595033123
+        },
+        "2017": {
+          "n": 506,
+          "k": 359,
+          "coverage": 0.7094861660079052,
+          "lo": 0.6684680358725524,
+          "hi": 0.7473475011580645
+        },
+        "2018": {
+          "n": 621,
+          "k": 459,
+          "coverage": 0.7391304347826086,
+          "lo": 0.7031990399798025,
+          "hi": 0.7721215326348065
+        },
+        "2019": {
+          "n": 808,
+          "k": 620,
+          "coverage": 0.7673267326732673,
+          "lo": 0.7369689160527076,
+          "hi": 0.7951546843206171
+        },
+        "2020": {
+          "n": 1176,
+          "k": 920,
+          "coverage": 0.782312925170068,
+          "lo": 0.7578284123838622,
+          "hi": 0.8049590664217211
+        },
+        "2021": {
+          "n": 1517,
+          "k": 1204,
+          "coverage": 0.7936717205009888,
+          "lo": 0.7725785262685025,
+          "hi": 0.8132813573060207
+        },
+        "2022": {
+          "n": 1822,
+          "k": 1456,
+          "coverage": 0.7991218441273326,
+          "lo": 0.7801041112548183,
+          "hi": 0.8168809088487495
+        },
+        "2023": {
+          "n": 1840,
+          "k": 1452,
+          "coverage": 0.7891304347826087,
+          "lo": 0.7698988346840839,
+          "hi": 0.807157286334328
+        },
+        "2024": {
+          "n": 2276,
+          "k": 1813,
+          "coverage": 0.796572934973638,
+          "lo": 0.7795417514500456,
+          "hi": 0.8126046869686689
+        },
+        "2025": {
+          "n": 3542,
+          "k": 2797,
+          "coverage": 0.7896668548842461,
+          "lo": 0.7759351845691203,
+          "hi": 0.8027708923468146
+        }
+      },
+      "coverage_by_year_min": {
+        "year": 2017,
+        "coverage": 0.7094861660079052
+      },
+      "coverage_by_year_max": {
+        "year": 2022,
+        "coverage": 0.7991218441273326
+      },
+      "coverage_by_period": {
+        "2016-2019": {
+          "n": 2362,
+          "k": 1750,
+          "coverage": 0.7408975444538527,
+          "lo": 0.722846965141631,
+          "hi": 0.7581658245181043
+        },
+        "2020-2021": {
+          "n": 2693,
+          "k": 2124,
+          "coverage": 0.7887114741923505,
+          "lo": 0.7728877611445786,
+          "hi": 0.8037126893246116
+        },
+        "2022-2023": {
+          "n": 3662,
+          "k": 2908,
+          "coverage": 0.7941015838339706,
+          "lo": 0.7807001830257483,
+          "hi": 0.8068866027631125
+        },
+        "2024-2024": {
+          "n": 2276,
+          "k": 1813,
+          "coverage": 0.796572934973638,
+          "lo": 0.7795417514500456,
+          "hi": 0.8126046869686689
+        },
+        "2025-2025": {
+          "n": 3542,
+          "k": 2797,
+          "coverage": 0.7896668548842461,
+          "lo": 0.7759351845691203,
+          "hi": 0.8027708923468146
+        }
+      },
+      "pooled_shares": {
+        "US": {
+          "ca": 2911,
+          "ca_share": 0.2555301966292135,
+          "ca_share_lo": 0.2476042649225502,
+          "ca_share_hi": 0.2636209464734309,
+          "covered_share_whole": 0.31144662921348315,
+          "share_whole": 0.30378437995450475,
+          "share_whole_lo": 0.2963534772987096,
+          "share_whole_hi": 0.31131917103420975,
+          "share_fractional": 0.23295300612741685,
+          "coverage_among_listing": 0.8050828227819379,
+          "coverage_among_listing_lo": 0.7931236134767482,
+          "coverage_among_listing_hi": 0.8165106309422171,
+          "ca_given_listing": 0.8204622322435174,
+          "ca_given_listing_lo": 0.8074888719969289,
+          "ca_given_listing_hi": 0.8327424070070131
+        },
+        "CN": {
+          "ca": 2685,
+          "ca_share": 0.23569171348314608,
+          "ca_share_lo": 0.22798771950766572,
+          "ca_share_hi": 0.24357390042529625,
+          "covered_share_whole": 0.2515800561797753,
+          "share_whole": 0.2360929206589922,
+          "share_whole_lo": 0.22925266244730244,
+          "share_whole_hi": 0.24307290724972255,
+          "share_fractional": 0.20758949118904152,
+          "coverage_among_listing": 0.8367883211678833,
+          "coverage_among_listing_lo": 0.824035589943783,
+          "coverage_among_listing_hi": 0.8487864193868739,
+          "ca_given_listing": 0.9368457780879275,
+          "ca_given_listing_lo": 0.9273425729461854,
+          "ca_given_listing_hi": 0.9451794934919274
+        },
+        "GB": {
+          "ca": 561,
+          "ca_share": 0.04924508426966292,
+          "ca_share_lo": 0.04542138151626369,
+          "ca_share_hi": 0.053372679711155536,
+          "covered_share_whole": 0.0879564606741573,
+          "share_whole": 0.0938167781071207,
+          "share_whole_lo": 0.08917902988295152,
+          "share_whole_hi": 0.09866958431052374,
+          "share_fractional": 0.05070677271881356,
+          "coverage_among_listing": 0.7362233651726672,
+          "coverage_among_listing_lo": 0.7121698267534036,
+          "coverage_among_listing_hi": 0.7589471633148723,
+          "ca_given_listing": 0.5598802395209581,
+          "ca_given_listing_lo": 0.5289734523772311,
+          "ca_given_listing_hi": 0.5903296435010148
+        },
+        "IN": {
+          "ca": 591,
+          "ca_share": 0.051878511235955056,
+          "ca_share_lo": 0.04795483573816337,
+          "ca_share_hi": 0.056104304002046,
+          "covered_share_whole": 0.06653792134831461,
+          "share_whole": 0.06748466257668712,
+          "share_whole_lo": 0.06351593908134881,
+          "share_whole_hi": 0.0716823858667989,
+          "share_fractional": 0.04829356616708767,
+          "coverage_among_listing": 0.7742594484167518,
+          "coverage_among_listing_lo": 0.7470286065559555,
+          "coverage_among_listing_hi": 0.7993463913448688,
+          "ca_given_listing": 0.7796833773087071,
+          "ca_given_listing_lo": 0.7488087890475659,
+          "ca_given_listing_hi": 0.8077374517626128
+        },
+        "AU": {
+          "ca": 306,
+          "ca_share": 0.026860955056179775,
+          "ca_share_lo": 0.024047760892132727,
+          "ca_share_hi": 0.029993132976570223,
+          "covered_share_whole": 0.045382724719101125,
+          "share_whole": 0.04914868684083546,
+          "share_whole_lo": 0.04574867876588043,
+          "share_whole_hi": 0.05278740288578268,
+          "share_fractional": 0.02758585015279552,
+          "coverage_among_listing": 0.7251051893408135,
+          "coverage_among_listing_lo": 0.6911937464019559,
+          "coverage_among_listing_hi": 0.7566040142466687,
+          "ca_given_listing": 0.5918762088974855,
+          "ca_given_listing_lo": 0.5489839775780765,
+          "ca_given_listing_hi": 0.6334131768556395
+        },
+        "DE": {
+          "ca": 214,
+          "ca_share": 0.018785112359550563,
+          "ca_share_lo": 0.016449389299025067,
+          "ca_share_hi": 0.02144526379712142,
+          "covered_share_whole": 0.03607794943820225,
+          "share_whole": 0.04390983663059213,
+          "share_whole_lo": 0.04069464864277391,
+          "share_whole_hi": 0.04736650635275073,
+          "share_fractional": 0.02493448427277532,
+          "coverage_among_listing": 0.6452119309262166,
+          "coverage_among_listing_lo": 0.6072880476362778,
+          "coverage_among_listing_hi": 0.6813948979715884,
+          "ca_given_listing": 0.5206812652068127,
+          "ca_given_listing_lo": 0.472415934738471,
+          "ca_given_listing_hi": 0.5685635759602122
+        },
+        "IT": {
+          "ca": 306,
+          "ca_share": 0.026860955056179775,
+          "ca_share_lo": 0.024047760892132727,
+          "ca_share_hi": 0.029993132976570223,
+          "covered_share_whole": 0.03783356741573034,
+          "share_whole": 0.04135934376507893,
+          "share_whole_lo": 0.03823869793258294,
+          "share_whole_hi": 0.04472282171719009,
+          "share_fractional": 0.027444009933193653,
+          "coverage_among_listing": 0.7183333333333334,
+          "coverage_among_listing_lo": 0.6810403824737422,
+          "coverage_among_listing_hi": 0.7528483414169419,
+          "ca_given_listing": 0.7099767981438515,
+          "ca_given_listing_lo": 0.6654313102971428,
+          "ca_given_listing_hi": 0.750812348922653
+        },
+        "CA": {
+          "ca": 256,
+          "ca_share": 0.02247191011235955,
+          "ca_share_lo": 0.019906930530033454,
+          "ca_share_hi": 0.025358832484019243,
+          "covered_share_whole": 0.03783356741573034,
+          "share_whole": 0.04087681808781967,
+          "share_whole_lo": 0.037774426096686,
+          "share_whole_hi": 0.044222297676863746,
+          "share_fractional": 0.02535611827474985,
+          "coverage_among_listing": 0.7268128161888702,
+          "coverage_among_listing_lo": 0.6895744999642966,
+          "coverage_among_listing_hi": 0.7611314555695569,
+          "ca_given_listing": 0.5939675174013921,
+          "ca_given_listing_lo": 0.5469722084804054,
+          "ca_given_listing_hi": 0.6393025782422657
+        },
+        "ES": {
+          "ca": 186,
+          "ca_share": 0.016327247191011238,
+          "ca_share_lo": 0.01415779717260672,
+          "ca_share_hi": 0.01882278264493563,
+          "covered_share_whole": 0.025280898876404494,
+          "share_whole": 0.03763700282622182,
+          "share_whole_lo": 0.03466043131439762,
+          "share_whole_hi": 0.040858377290224394,
+          "share_fractional": 0.026188038426957567,
+          "coverage_among_listing": 0.5274725274725275,
+          "coverage_among_listing_lo": 0.48555068594664774,
+          "coverage_among_listing_hi": 0.5690104962245627,
+          "ca_given_listing": 0.6458333333333334,
+          "ca_given_listing_lo": 0.5890097190681146,
+          "ca_given_listing_hi": 0.698817789536854
+        },
+        "KR": {
+          "ca": 357,
+          "ca_share": 0.031337780898876406,
+          "ca_share_lo": 0.02829300518451007,
+          "ca_share_hi": 0.034698522155936135,
+          "covered_share_whole": 0.03537570224719101,
+          "share_whole": 0.03288067829323775,
+          "share_whole_lo": 0.030100274135677837,
+          "share_whole_hi": 0.03590840368902899,
+          "share_fractional": 0.025566336670712248,
+          "coverage_among_listing": 0.8448637316561844,
+          "coverage_among_listing_lo": 0.8096323738204747,
+          "coverage_among_listing_hi": 0.8745848332541841,
+          "ca_given_listing": 0.8858560794044665,
+          "ca_given_listing_lo": 0.8510997846901731,
+          "ca_given_listing_hi": 0.9133257507542516
+        },
+        "other countries": {
+          "ca": 3019,
+          "ca_share": 0.26501053370786515,
+          "ca_share_lo": 0.2569863378538755,
+          "ca_share_hi": 0.27319315618815,
+          "covered_share_whole": 0.34278441011235955,
+          "share_whole": 0.38877783139174193,
+          "share_whole_lo": 0.38087577980239545,
+          "share_whole_hi": 0.3967387707281386,
+          "share_fractional": 0.30338232606645626,
+          "coverage_among_listing": 0.6923758865248227,
+          "coverage_among_listing_lo": 0.6802038089319099,
+          "coverage_among_listing_hi": 0.704286084314211,
+          "ca_given_listing": 0.7731113956466069,
+          "ca_given_listing_lo": 0.7597106507424137,
+          "ca_given_listing_hi": 0.7859753338315246
+        }
+      },
+      "rank_by_ca": [
+        "US",
+        "CN",
+        "IN",
+        "GB",
+        "KR",
+        "AU",
+        "IT",
+        "CA",
+        "DE",
+        "ES"
+      ],
+      "rank_by_whole": [
+        "US",
+        "CN",
+        "GB",
+        "IN",
+        "AU",
+        "DE",
+        "IT",
+        "CA",
+        "ES",
+        "KR"
+      ],
+      "years_cn_share_above_us": {
+        "ca": [
+          2024,
+          2025
+        ],
+        "whole": [
+          2024,
+          2025
+        ],
+        "fractional": [
+          2024,
+          2025
+        ]
+      },
+      "us_first_last": {
+        "2016": {
+          "n_with_ca": 312,
+          "us_ca": 130,
+          "us_ca_share": 0.4166666666666667,
+          "us_ca_share_lo": 0.36329989985513195,
+          "us_ca_share_hi": 0.47206053637714623,
+          "us_share_whole": 0.43529411764705883,
+          "us_share_whole_lo": 0.388945375781097,
+          "us_share_whole_hi": 0.4828020990287104,
+          "us_share_fractional": 0.3666652301946419,
+          "us_coverage_among_listing": 0.7675675675675676,
+          "us_ca_given_listing": 0.9154929577464789
+        },
+        "2025": {
+          "n_with_ca": 2797,
+          "us_ca": 462,
+          "us_ca_share": 0.1651769753307115,
+          "us_ca_share_lo": 0.15187621813327093,
+          "us_ca_share_hi": 0.1793961771316027,
+          "us_share_whole": 0.22241086587436332,
+          "us_share_whole_lo": 0.20900544765150444,
+          "us_share_whole_hi": 0.23641910773430588,
+          "us_share_fractional": 0.15967577166518543,
+          "us_coverage_among_listing": 0.7608142493638677,
+          "us_ca_given_listing": 0.7725752508361204
+        }
+      },
+      "cn_first_last": {
+        "2016": {
+          "ca_share": 0.060897435897435896,
+          "ca_share_lo": 0.03932915987045156,
+          "ca_share_hi": 0.09314698489193658,
+          "share_whole": 0.08705882352941176,
+          "share_fractional": 0.06795374560080443,
+          "coverage_among_listing": 0.6216216216216216
+        },
+        "2025": {
+          "ca_share": 0.3661065427243475,
+          "ca_share_lo": 0.348448380701449,
+          "ca_share_hi": 0.3841319845165917,
+          "share_whole": 0.35370684776457273,
+          "share_fractional": 0.3226262043206266,
+          "coverage_among_listing": 0.8552
+        }
+      },
+      "agreement_with_email_pooled": {
+        "n_with_ca": 11392,
+        "n_with_email": 4749,
+        "n_both": 4210,
+        "n_agree": 4207,
+        "agreement": 0.9992874109263657,
+        "agreement_lo": 0.9979068659034364,
+        "agreement_hi": 0.9997576264803257,
+        "n_ca_only": 7182,
+        "n_email_only": 539,
+        "n_neither": 2604,
+        "n_both_multinational": 972,
+        "n_agree_multinational": 969,
+        "agreement_multi": 0.9969135802469136,
+        "agreement_multi_lo": 0.9909651042754877,
+        "agreement_multi_hi": 0.9989497955970923,
+        "ca_coverage_among_email": 0.8865024215624342
+      }
+    }
+  },
+  "us_growth": {
+    "network": {
+      "series": "network",
+      "window": "2016-2025",
+      "ca_share": {
+        "measure": "the US share of covered publications (ca country)",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "network",
+        "n_years": 10,
+        "slope_log": -0.09713208587348802,
+        "slope_se": 0.008700685327594403,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": -0.09256386127796667,
+        "annual_growth_ci_low": -0.11058906148006398,
+        "annual_growth_ci_high": -0.0741733543000539,
+        "doubling_years": null
+      },
+      "share_whole": {
+        "measure": "the US whole-count share of all resolved publications",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "network",
+        "n_years": 10,
+        "slope_log": -0.0746981048504058,
+        "slope_se": 0.008309402223603782,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": -0.07197639013101542,
+        "annual_growth_ci_low": -0.08958944396828039,
+        "annual_growth_ci_high": -0.054022589294037804,
+        "doubling_years": null
+      },
+      "share_fractional": {
+        "measure": "the US fractional share of all resolved ones",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "network",
+        "n_years": 10,
+        "slope_log": -0.09472942374033862,
+        "slope_se": 0.007707839179136783,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": -0.09038097751323648,
+        "annual_growth_ci_low": -0.10640598847051141,
+        "annual_growth_ci_high": -0.07406858663525084,
+        "doubling_years": null
+      },
+      "covered_share_whole": {
+        "measure": "the US whole-count share, covered ones",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "network",
+        "n_years": 10,
+        "slope_log": -0.07996467363966434,
+        "slope_se": 0.00928288792197468,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": -0.07685104269667087,
+        "annual_growth_ci_low": -0.09640231067039284,
+        "annual_growth_ci_high": -0.05687674123814246,
+        "doubling_years": null
+      },
+      "ca_count": {
+        "measure": "covered publications with a US ca country (count)",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "network",
+        "n_years": 10,
+        "slope_log": 0.14325614709013282,
+        "slope_se": 0.015516679050158702,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": 0.15402536404961298,
+        "annual_growth_ci_low": 0.11346260186047075,
+        "annual_growth_ci_high": 0.19606580287887176,
+        "doubling_years": 4.83851614495702
+      },
+      "whole_count": {
+        "measure": "publications listing a US affiliation (count; us_growth.json)",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "network",
+        "n_years": 10,
+        "slope_log": 0.15381657573944615,
+        "slope_se": 0.014177730347942499,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": 0.16627694367186718,
+        "annual_growth_ci_low": 0.12876337032636354,
+        "annual_growth_ci_high": 0.20503725147221208,
+        "doubling_years": 4.506323048915646
+      }
+    },
+    "publication": {
+      "series": "publication",
+      "window": "2016-2025",
+      "ca_share": {
+        "measure": "the US share of covered publications (ca country)",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "publication",
+        "n_years": 10,
+        "slope_log": -0.09713208587348802,
+        "slope_se": 0.008700685327594403,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": -0.09256386127796667,
+        "annual_growth_ci_low": -0.11058906148006398,
+        "annual_growth_ci_high": -0.0741733543000539,
+        "doubling_years": null
+      },
+      "share_whole": {
+        "measure": "the US whole-count share of all resolved publications",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "publication",
+        "n_years": 10,
+        "slope_log": -0.07275890138239771,
+        "slope_se": 0.007732140350576734,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": -0.0701750174788236,
+        "annual_growth_ci_low": -0.08660718913628507,
+        "annual_growth_ci_high": -0.053447226825713234,
+        "doubling_years": null
+      },
+      "share_fractional": {
+        "measure": "the US fractional share of all resolved ones",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "publication",
+        "n_years": 10,
+        "slope_log": -0.09191807370696528,
+        "slope_se": 0.007284679777453902,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": -0.0878201220000786,
+        "annual_growth_ci_low": -0.10301539101919832,
+        "annual_growth_ci_high": -0.07236743919899258,
+        "doubling_years": null
+      },
+      "covered_share_whole": {
+        "measure": "the US whole-count share, covered ones",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "publication",
+        "n_years": 10,
+        "slope_log": -0.07996467363966434,
+        "slope_se": 0.00928288792197468,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": -0.07685104269667087,
+        "annual_growth_ci_low": -0.09640231067039284,
+        "annual_growth_ci_high": -0.05687674123814246,
+        "doubling_years": null
+      },
+      "ca_count": {
+        "measure": "covered publications with a US ca country (count)",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "publication",
+        "n_years": 10,
+        "slope_log": 0.14325614709013282,
+        "slope_se": 0.015516679050158702,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": 0.15402536404961298,
+        "annual_growth_ci_low": 0.11346260186047075,
+        "annual_growth_ci_high": 0.19606580287887176,
+        "doubling_years": 4.83851614495702
+      },
+      "whole_count": {
+        "measure": "publications listing a US affiliation (count; us_growth.json)",
+        "estimable": true,
+        "window": "2016-2025",
+        "series": "publication",
+        "n_years": 10,
+        "slope_log": 0.1560259534639694,
+        "slope_se": 0.013605291961399984,
+        "t_critical": 2.306004135204166,
+        "df": 8,
+        "annual_growth": 0.16885653857227112,
+        "annual_growth_ci_low": 0.1327542924229026,
+        "annual_growth_ci_high": 0.20610940686957435,
+        "doubling_years": 4.442512063994607
+      }
+    }
+  },
+  "material_change": {
+    "network": {
+      "us_share": {
+        "main": "share_whole",
+        "sensitivity": "ca_share",
+        "direction_changed": false,
+        "ci_excludes_null_main": true,
+        "ci_excludes_null_sensitivity": true,
+        "null_exclusion_changed": false,
+        "material": false,
+        "reason": "no material change"
+      },
+      "us_count": {
+        "main": "whole_count",
+        "sensitivity": "ca_count",
+        "direction_changed": false,
+        "ci_excludes_null_main": true,
+        "ci_excludes_null_sensitivity": true,
+        "null_exclusion_changed": false,
+        "material": false,
+        "reason": "no material change"
+      }
+    },
+    "publication": {
+      "us_share": {
+        "main": "share_whole",
+        "sensitivity": "ca_share",
+        "direction_changed": false,
+        "ci_excludes_null_main": true,
+        "ci_excludes_null_sensitivity": true,
+        "null_exclusion_changed": false,
+        "material": false,
+        "reason": "no material change"
+      },
+      "us_count": {
+        "main": "whole_count",
+        "sensitivity": "ca_count",
+        "direction_changed": false,
+        "ci_excludes_null_main": true,
+        "ci_excludes_null_sensitivity": true,
+        "null_exclusion_changed": false,
+        "material": false,
+        "reason": "no material change"
+      }
+    }
+  },
+  "covered_vs_all": {
+    "network": {
+      "series": "network",
+      "window": "2016-2025",
+      "n": {
+        "covered": 11392,
+        "not_covered": 3064,
+        "all": 14456
+      },
+      "year": {
+        "covered": {
+          "mean": 2022.2687851123596,
+          "median": 2023.0,
+          "p25": 2021.0,
+          "p75": 2024.0
+        },
+        "not_covered": {
+          "mean": 2021.9967362924283,
+          "median": 2023.0,
+          "p25": 2020.0,
+          "p75": 2024.0
+        },
+        "all": {
+          "mean": 2022.211123408965,
+          "median": 2023.0,
+          "p25": 2021.0,
+          "p75": 2024.0
+        }
+      },
+      "period_composition": [
+        {
+          "period": "2016-2019",
+          "share_of_covered": 0.15361657303370788,
+          "share_of_not_covered": 0.19680156657963446,
+          "share_of_all": 0.16276978417266186
+        },
+        {
+          "period": "2020-2021",
+          "share_of_covered": 0.18644662921348315,
+          "share_of_not_covered": 0.18407310704960836,
+          "share_of_all": 0.18594355285002767
+        },
+        {
+          "period": "2022-2023",
+          "share_of_covered": 0.25526685393258425,
+          "share_of_not_covered": 0.24086161879895562,
+          "share_of_all": 0.2522136137244051
+        },
+        {
+          "period": "2024-2024",
+          "share_of_covered": 0.15914676966292135,
+          "share_of_not_covered": 0.14784595300261097,
+          "share_of_all": 0.15675152185943553
+        },
+        {
+          "period": "2025-2025",
+          "share_of_covered": 0.24552317415730338,
+          "share_of_not_covered": 0.2304177545691906,
+          "share_of_all": 0.24232152739346985
+        }
+      ],
+      "size": {
+        "n_raw_strings": {
+          "covered": {
+            "mean": 4.630179073033708,
+            "median": 4.0,
+            "p25": 2.0,
+            "p75": 6.0
+          },
+          "not_covered": {
+            "mean": 4.892950391644908,
+            "median": 4.0,
+            "p25": 2.0,
+            "p75": 6.0
+          },
+          "all": {
+            "mean": 4.68587437742114,
+            "median": 4.0,
+            "p25": 2.0,
+            "p75": 6.0
+          }
+        },
+        "n_units": {
+          "covered": {
+            "mean": 4.255179073033708,
+            "median": 3.0,
+            "p25": 2.0,
+            "p75": 5.0
+          },
+          "not_covered": {
+            "mean": 4.709856396866841,
+            "median": 4.0,
+            "p25": 2.0,
+            "p75": 6.0
+          },
+          "all": {
+            "mean": 4.351549529607084,
+            "median": 4.0,
+            "p25": 2.0,
+            "p75": 5.0
+          }
+        },
+        "n_countries": {
+          "covered": {
+            "mean": 1.3868504213483146,
+            "median": 1.0,
+            "p25": 1.0,
+            "p75": 1.0
+          },
+          "not_covered": {
+            "mean": 1.8093994778067886,
+            "median": 1.0,
+            "p25": 1.0,
+            "p75": 2.0
+          },
+          "all": {
+            "mean": 1.4764111787493082,
+            "median": 1.0,
+            "p25": 1.0,
+            "p75": 2.0
+          }
+        }
+      },
+      "multinational_share_of_resolved": {
+        "covered": {
+          "n_resolved": 11392,
+          "share": 0.23270716292134833,
+          "share_lo": 0.22503855355979718,
+          "share_hi": 0.24055597739200257
+        },
+        "not_covered": {
+          "n_resolved": 3061,
+          "share": 0.42894478928454755,
+          "share_lo": 0.4115116169563272,
+          "share_hi": 0.446556082190701
+        },
+        "all": {
+          "n_resolved": 14453,
+          "share": 0.2742683179962638,
+          "share_lo": 0.2670554930092905,
+          "share_hi": 0.2816011054194874
+        }
+      },
+      "coverage_by_units_per_publication": [
+        {
+          "units_per_publication": "0",
+          "n": 2,
+          "n_with_ca": 0,
+          "coverage": 0.0,
+          "coverage_lo": 0.0,
+          "coverage_hi": 0.6576197724933469
+        },
+        {
+          "units_per_publication": "1",
+          "n": 1908,
+          "n_with_ca": 1509,
+          "coverage": 0.7908805031446541,
+          "coverage_lo": 0.7720571666336595,
+          "coverage_hi": 0.8085349085505953
+        },
+        {
+          "units_per_publication": "2",
+          "n": 2581,
+          "n_with_ca": 2100,
+          "coverage": 0.8136381247578458,
+          "coverage_lo": 0.7981532347530939,
+          "coverage_hi": 0.8281907889684427
+        },
+        {
+          "units_per_publication": "3-4",
+          "n": 4826,
+          "n_with_ca": 3872,
+          "coverage": 0.8023207625362619,
+          "coverage_lo": 0.7908462757490041,
+          "coverage_hi": 0.8133143421261199
+        },
+        {
+          "units_per_publication": "5-7",
+          "n": 3457,
+          "n_with_ca": 2648,
+          "coverage": 0.7659820653746022,
+          "coverage_lo": 0.751578156467296,
+          "coverage_hi": 0.7797955056555138
+        },
+        {
+          "units_per_publication": "8+",
+          "n": 1682,
+          "n_with_ca": 1263,
+          "coverage": 0.7508917954815696,
+          "coverage_lo": 0.7296668263293922,
+          "coverage_hi": 0.7709733706381259
+        }
+      ],
+      "coverage_by_country_count": {
+        "single_country": {
+          "n": 10489,
+          "coverage": 0.8333492229955192,
+          "coverage_lo": 0.826095659292063,
+          "coverage_hi": 0.8403587065195361
+        },
+        "multinational": {
+          "n": 3964,
+          "coverage": 0.6687689202825429,
+          "coverage_lo": 0.6539601165273073,
+          "coverage_hi": 0.6832509373633576
+        },
+        "multinational_several": 739
+      },
+      "region_mix": [
+        {
+          "who_region": "AFRO",
+          "share_whole_all": 0.01840448349823566,
+          "share_whole_all_lo": 0.016337733259906156,
+          "share_whole_all_hi": 0.02072717198561384,
+          "share_whole_covered": 0.016063904494382022,
+          "share_fractional_all": 0.009606421680904486,
+          "ca_share": 0.009304775280898877,
+          "ca_share_lo": 0.00769966262028398,
+          "ca_share_hi": 0.011240707829817967,
+          "n_listing": 266,
+          "coverage_among_listing": 0.6879699248120301,
+          "coverage_among_listing_lo": 0.6299481561012408,
+          "coverage_among_listing_hi": 0.7406398196569566
+        },
+        {
+          "who_region": "AMRO",
+          "share_whole_all": 0.3608939320556286,
+          "share_whole_all_lo": 0.3531021441417972,
+          "share_whole_all_hi": 0.36875964624626645,
+          "share_whole_covered": 0.35235252808988765,
+          "share_fractional_all": 0.28619458066942,
+          "ca_share": 0.2894136235955056,
+          "ca_share_lo": 0.28115818532004117,
+          "ca_share_hi": 0.2978110362738397,
+          "n_listing": 5216,
+          "coverage_among_listing": 0.7695552147239264,
+          "coverage_among_listing_lo": 0.7579309973002918,
+          "coverage_among_listing_hi": 0.7807826824510676
+        },
+        {
+          "who_region": "EMRO",
+          "share_whole_all": 0.08157475956548814,
+          "share_whole_all_lo": 0.07722274687812329,
+          "share_whole_all_hi": 0.08614913940479922,
+          "share_whole_covered": 0.07830056179775281,
+          "share_fractional_all": 0.05603916924576995,
+          "ca_share": 0.05784761235955056,
+          "ca_share_lo": 0.053707811426170884,
+          "ca_share_hi": 0.06228550627636284,
+          "n_listing": 1179,
+          "coverage_among_listing": 0.7565733672603902,
+          "coverage_among_listing_lo": 0.7312694100444775,
+          "coverage_among_listing_hi": 0.7802108018540735
+        },
+        {
+          "who_region": "EURO",
+          "share_whole_all": 0.32664498719988927,
+          "share_whole_all_lo": 0.3190460188405448,
+          "share_whole_all_hi": 0.3343360830332645,
+          "share_whole_covered": 0.2811622191011236,
+          "share_fractional_all": 0.2601608883691069,
+          "ca_share": 0.21620435393258428,
+          "ca_share_lo": 0.20874138541943738,
+          "ca_share_hi": 0.22385865351887746,
+          "n_listing": 4721,
+          "coverage_among_listing": 0.6784579538233425,
+          "coverage_among_listing_lo": 0.6649941993625901,
+          "coverage_among_listing_hi": 0.6916315233596642
+        },
+        {
+          "who_region": "SEARO",
+          "share_whole_all": 0.08759427108558776,
+          "share_whole_all_lo": 0.08309422598028858,
+          "share_whole_all_hi": 0.09231348434453314,
+          "share_whole_covered": 0.08637640449438203,
+          "share_fractional_all": 0.0619189539588724,
+          "ca_share": 0.0644311797752809,
+          "ca_share_lo": 0.060067856205594954,
+          "ca_share_hi": 0.06908815777891414,
+          "n_listing": 1266,
+          "coverage_among_listing": 0.7772511848341233,
+          "coverage_among_listing_lo": 0.7535115247117921,
+          "coverage_among_listing_hi": 0.799313393016087
+        },
+        {
+          "who_region": "WPRO",
+          "share_whole_all": 0.3804054521552619,
+          "share_whole_all_lo": 0.37252330364633446,
+          "share_whole_all_hi": 0.38835115777409235,
+          "share_whole_covered": 0.39755969101123595,
+          "share_fractional_all": 0.3260799860759263,
+          "ca_share": 0.3627984550561798,
+          "ca_share_lo": 0.3540169150823526,
+          "ca_share_hi": 0.37167249440128064,
+          "n_listing": 5498,
+          "coverage_among_listing": 0.8237540923972354,
+          "coverage_among_listing_lo": 0.813457293307289,
+          "coverage_among_listing_hi": 0.8335987926678015
+        }
+      ]
+    },
+    "publication": {
+      "series": "publication",
+      "window": "2016-2025",
+      "n": {
+        "covered": 11392,
+        "not_covered": 3143,
+        "all": 14535
+      },
+      "year": {
+        "covered": {
+          "mean": 2022.2687851123596,
+          "median": 2023.0,
+          "p25": 2021.0,
+          "p75": 2024.0
+        },
+        "not_covered": {
+          "mean": 2022.0276805599744,
+          "median": 2023.0,
+          "p25": 2020.0,
+          "p75": 2024.0
+        },
+        "all": {
+          "mean": 2022.2166494668043,
+          "median": 2023.0,
+          "p25": 2021.0,
+          "p75": 2024.0
+        }
+      },
+      "period_composition": [
+        {
+          "period": "2016-2019",
+          "share_of_covered": 0.15361657303370788,
+          "share_of_not_covered": 0.1947184218899141,
+          "share_of_all": 0.16250429996560029
+        },
+        {
+          "period": "2020-2021",
+          "share_of_covered": 0.18644662921348315,
+          "share_of_not_covered": 0.18103722558065544,
+          "share_of_all": 0.1852769177846577
+        },
+        {
+          "period": "2022-2023",
+          "share_of_covered": 0.25526685393258425,
+          "share_of_not_covered": 0.23989818644607064,
+          "share_of_all": 0.25194358445132436
+        },
+        {
+          "period": "2024-2024",
+          "share_of_covered": 0.15914676966292135,
+          "share_of_not_covered": 0.14731148584155265,
+          "share_of_all": 0.1565875472996216
+        },
+        {
+          "period": "2025-2025",
+          "share_of_covered": 0.24552317415730338,
+          "share_of_not_covered": 0.23703468024180718,
+          "share_of_all": 0.243687650498796
+        }
+      ],
+      "size": {
+        "n_raw_strings": {
+          "covered": {
+            "mean": 4.630179073033708,
+            "median": 4.0,
+            "p25": 2.0,
+            "p75": 6.0
+          },
+          "not_covered": {
+            "mean": 5.452752147629653,
+            "median": 4.0,
+            "p25": 2.0,
+            "p75": 6.0
+          },
+          "all": {
+            "mean": 4.808049535603715,
+            "median": 4.0,
+            "p25": 2.0,
+            "p75": 6.0
+          }
+        },
+        "n_units": {
+          "covered": {
+            "mean": 4.255179073033708,
+            "median": 3.0,
+            "p25": 2.0,
+            "p75": 5.0
+          },
+          "not_covered": {
+            "mean": 5.229716831053134,
+            "median": 4.0,
+            "p25": 2.0,
+            "p75": 6.0
+          },
+          "all": {
+            "mean": 4.465909872721018,
+            "median": 4.0,
+            "p25": 2.0,
+            "p75": 5.0
+          }
+        },
+        "n_countries": {
+          "covered": {
+            "mean": 1.3868504213483146,
+            "median": 1.0,
+            "p25": 1.0,
+            "p75": 1.0
+          },
+          "not_covered": {
+            "mean": 1.8300986318803691,
+            "median": 1.0,
+            "p25": 1.0,
+            "p75": 2.0
+          },
+          "all": {
+            "mean": 1.4826969384244926,
+            "median": 1.0,
+            "p25": 1.0,
+            "p75": 2.0
+          }
+        }
+      },
+      "multinational_share_of_resolved": {
+        "covered": {
+          "n_resolved": 11392,
+          "share": 0.23270716292134833,
+          "share_lo": 0.22503855355979718,
+          "share_hi": 0.24055597739200257
+        },
+        "not_covered": {
+          "n_resolved": 3115,
+          "share": 0.42953451043338686,
+          "share_lo": 0.4122484719214826,
+          "share_hi": 0.4469941328096999
+        },
+        "all": {
+          "n_resolved": 14507,
+          "share": 0.2749707037981664,
+          "share_lo": 0.2677652463358598,
+          "share_hi": 0.2822953053882979
+        }
+      },
+      "coverage_by_units_per_publication": [
+        {
+          "units_per_publication": "0",
+          "n": 27,
+          "n_with_ca": 0,
+          "coverage": 0.0,
+          "coverage_lo": 0.0,
+          "coverage_hi": 0.12455502974186705
+        },
+        {
+          "units_per_publication": "1",
+          "n": 1911,
+          "n_with_ca": 1509,
+          "coverage": 0.7896389324960753,
+          "coverage_lo": 0.7707937625045054,
+          "coverage_hi": 0.8073219843113042
+        },
+        {
+          "units_per_publication": "2",
+          "n": 2585,
+          "n_with_ca": 2100,
+          "coverage": 0.8123791102514507,
+          "coverage_lo": 0.7968695696917181,
+          "coverage_hi": 0.8269616017758803
+        },
+        {
+          "units_per_publication": "3-4",
+          "n": 4838,
+          "n_with_ca": 3872,
+          "coverage": 0.8003307151715585,
+          "coverage_lo": 0.7888300505103324,
+          "coverage_hi": 0.8113548222731316
+        },
+        {
+          "units_per_publication": "5-7",
+          "n": 3471,
+          "n_with_ca": 2648,
+          "coverage": 0.762892538173437,
+          "coverage_lo": 0.7484577674642993,
+          "coverage_hi": 0.7767460502141555
+        },
+        {
+          "units_per_publication": "8+",
+          "n": 1703,
+          "n_with_ca": 1263,
+          "coverage": 0.7416324133881386,
+          "coverage_lo": 0.7203148956280669,
+          "coverage_hi": 0.7618622835978432
+        }
+      ],
+      "coverage_by_country_count": {
+        "single_country": {
+          "n": 10518,
+          "coverage": 0.8310515307092603,
+          "coverage_lo": 0.8237699705351179,
+          "coverage_hi": 0.8380913611771105
+        },
+        "multinational": {
+          "n": 3989,
+          "coverage": 0.6645775883680121,
+          "coverage_lo": 0.6497738475399901,
+          "coverage_hi": 0.6790646534476754
+        },
+        "multinational_several": 739
+      },
+      "region_mix": [
+        {
+          "who_region": "AFRO",
+          "share_whole_all": 0.018749569173502446,
+          "share_whole_all_lo": 0.016666372500842103,
+          "share_whole_all_hi": 0.02108756894875441,
+          "share_whole_covered": 0.016063904494382022,
+          "share_fractional_all": 0.009703329459309332,
+          "ca_share": 0.009304775280898877,
+          "ca_share_lo": 0.00769966262028398,
+          "ca_share_hi": 0.011240707829817967,
+          "n_listing": 272,
+          "coverage_among_listing": 0.6727941176470589,
+          "coverage_among_listing_lo": 0.6149660443433319,
+          "coverage_among_listing_hi": 0.7258094155961511
+        },
+        {
+          "who_region": "AMRO",
+          "share_whole_all": 0.3630661060177845,
+          "share_whole_all_lo": 0.35527803866408453,
+          "share_whole_all_hi": 0.3709266744619804,
+          "share_whole_covered": 0.35235252808988765,
+          "share_fractional_all": 0.28785781469364247,
+          "ca_share": 0.2894136235955056,
+          "ca_share_lo": 0.28115818532004117,
+          "ca_share_hi": 0.2978110362738397,
+          "n_listing": 5267,
+          "coverage_among_listing": 0.7621036643250427,
+          "coverage_among_listing_lo": 0.750416051537478,
+          "coverage_among_listing_hi": 0.7734092278929054
+        },
+        {
+          "who_region": "EMRO",
+          "share_whole_all": 0.08147790721720549,
+          "share_whole_all_lo": 0.07713623238018834,
+          "share_whole_all_hi": 0.08604117297843449,
+          "share_whole_covered": 0.07830056179775281,
+          "share_fractional_all": 0.055856237827872204,
+          "ca_share": 0.05784761235955056,
+          "ca_share_lo": 0.053707811426170884,
+          "ca_share_hi": 0.06228550627636284,
+          "n_listing": 1182,
+          "coverage_among_listing": 0.754653130287648,
+          "coverage_among_listing_lo": 0.7293237474739761,
+          "coverage_among_listing_hi": 0.7783326475037152
+        },
+        {
+          "who_region": "EURO",
+          "share_whole_all": 0.32666988350451504,
+          "share_whole_all_lo": 0.31908482617330297,
+          "share_whole_all_hi": 0.33434671228906315,
+          "share_whole_covered": 0.2811622191011236,
+          "share_fractional_all": 0.259851955748308,
+          "ca_share": 0.21620435393258428,
+          "ca_share_lo": 0.20874138541943738,
+          "ca_share_hi": 0.22385865351887746,
+          "n_listing": 4739,
+          "coverage_among_listing": 0.675880987550116,
+          "coverage_among_listing_lo": 0.662417405303411,
+          "coverage_among_listing_hi": 0.6890596606018237
+        },
+        {
+          "who_region": "SEARO",
+          "share_whole_all": 0.08747501206314193,
+          "share_whole_all_lo": 0.08298601097674183,
+          "share_whole_all_hi": 0.09218242884351316,
+          "share_whole_covered": 0.08637640449438203,
+          "share_fractional_all": 0.06170479877331336,
+          "ca_share": 0.0644311797752809,
+          "ca_share_lo": 0.060067856205594954,
+          "ca_share_hi": 0.06908815777891414,
+          "n_listing": 1269,
+          "coverage_among_listing": 0.7754137115839244,
+          "coverage_among_listing_lo": 0.7516419194633694,
+          "coverage_among_listing_hi": 0.797523096459064
+        },
+        {
+          "who_region": "WPRO",
+          "share_whole_all": 0.37954091128420764,
+          "share_whole_all_lo": 0.37167709010380867,
+          "share_whole_all_hi": 0.3874685107961655,
+          "share_whole_covered": 0.39755969101123595,
+          "share_fractional_all": 0.3250258634975547,
+          "ca_share": 0.3627984550561798,
+          "ca_share_lo": 0.3540169150823526,
+          "ca_share_hi": 0.37167249440128064,
+          "n_listing": 5506,
+          "coverage_among_listing": 0.8225572103160189,
+          "coverage_among_listing_lo": 0.8122421493001692,
+          "coverage_among_listing_hi": 0.8324224978674204
+        }
+      ]
+    }
+  },
+  "agreement_with_email": {
+    "disagreements_network_pooled": [
+      {
+        "email_country": "IN",
+        "ca_country": "US",
+        "n": 1
+      },
+      {
+        "email_country": "IT",
+        "ca_country": "HK",
+        "n": 1
+      },
+      {
+        "email_country": "SE",
+        "ca_country": "IS",
+        "n": 1
+      }
+    ],
+    "note": "OpenAlex may itself use the e-mail address to set the flag, so agreement is not an independent validation; on a single-country publication both give its one country by construction, so agreement_multi (multinational ones) is the informative figure"
+  },
+  "openalex_country_codes": {
+    "series": "network",
+    "window": "2016-2025",
+    "n_with_ca": 11392,
+    "n_openalex_single_code": 12236,
+    "n_both": 10757,
+    "n_agree": 10745,
+    "agreement": 0.998884447336618,
+    "agreement_lo": 0.9980509838239545,
+    "agreement_hi": 0.9993617223359458,
+    "n_openalex_single_code_no_ca": 1479,
+    "ca_coverage_among_openalex_single": 0.879127165740438,
+    "ca_coverage_among_openalex_single_lo": 0.8732319726106933,
+    "ca_coverage_among_openalex_single_hi": 0.8847843817035833
+  },
+  "email_proxy_run": {
+    "folder": "outputs_v2/analysis_v2_1/s12_corresponding_author",
+    "commit": "b989dccf02a4d3b1b4720d6a7ebbf1c3760b2c7b",
+    "created_at": "2026-11-28T20:51:11+00:00",
+    "script_sha256": "3b537fd5f74c637195d4b3a4fcbfcadca3543326138e0fa90891e6782658fd8f",
+    "manifest_sha256": "9bc7c8b728085b0d3719ca70bd3b566cb84ce5412609e7188eda9eec643b5b6c"
+  },
+  "openalex_record": {
+    "archive": "data/labels_v2/openalex/archive.jsonl",
+    "archive_sha256": "a68624d8d7a1331dbf9a9a8860857e820707842e7c549fd0f8f5f0ec4b255d2b",
+    "archive_lines": 183,
+    "filter_key": "pmid",
+    "pmids": 16847,
+    "found": 16830,
+    "parse_commit": "57a729dbb87e80040215cf80f7911e31e4333254",
+    "network_pmids_sha256": "90e2c1f65789777fbcb88ba00c8300861768e6840a9792a53771db5b458b690b"
+  },
+  "intervals": "Wilson 95% for every share; the growth rates' 95% CI is t-based (log-linear OLS, analysis_v2_1.growth_fit, as us_growth.json); no resampling, so no seed",
+  "checks": {
+    "run_manifest": "the one runs.log records for the validated label",
+    "label_tables": "SHA-256 equal to the validated run's inputs_sha256",
+    "openalex_archive_and_parse": "SHA-256 equal to the parse manifest's record",
+    "chosen_works_and_strings": {
+      "works_chosen": 16830,
+      "not_found": 17,
+      "flagged_strings_checked": 31826
+    },
+    "email_outputs": "SHA-256 equal to the e-mail step's manifest",
+    "email_tables_recomputed": {
+      "coverage_by_year.csv": 60,
+      "country_by_year.csv": 660,
+      "us_series.csv": 48
+    },
+    "email_coverage": "equal to the run's corresponding_author_coverage.json",
+    "leading_countries": "recomputed, equal to leading_countries.json (reported)",
+    "publication_series_counts": {
+      "country_by_year": 380,
+      "country_by_window": 66,
+      "us_series": 38
+    },
+    "us_count_growth": "equal to us_growth.json (whole)"
+  },
+  "limits": [
+    "OpenAlex sets the flag from publisher and Crossref metadata and its own reading of the article; how it does so is not documented per work, and it may rest on the e-mail address",
+    "the flagged author's strings are joined to our units; a string that joins neither by key nor by units gives no unit, so a covered publication may rest on some of the flagged author's strings only (partial_join)",
+    "for a single-country publication the ca country equals that country by construction; the ca share differs from whole counting only through multinational publications and through which publications are covered",
+    "publications outside the network series were not fetched from OpenAlex"
+  ]
+}

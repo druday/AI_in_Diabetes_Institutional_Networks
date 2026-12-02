@@ -1,0 +1,301 @@
+window,rank_by,rank,std_unit_id,display_name,institution_name,country_code,std_domain,n_publications,partners,strength
+2016-2019,partners,1,sued904338ebef,Sackler Faculty of Medicine,Tel Aviv University,IL,V08,6,57,6.0
+2016-2019,partners,2,su0f0211393ee9,Laboratory of Sports Medicine,Aristotle University of Thessaloniki,GR,V15,3,44,3.0
+2016-2019,partners,3,sua0b533d8125f,Nuffield Department of Primary Care Health Sciences,University of Oxford,GB,V08,11,42,10.999999999999998
+2016-2019,partners,4,su055878d0689a,Unit of Cardiorespiratory Rehabilitation,Istituti Clinici Scientifici Maugeri,IT,V06,2,41,2.0
+2016-2019,partners,5,su1fb619428727,Department of Cardiology and Pneumology,University of Göttingen,DE,V06,2,41,2.0
+2016-2019,partners,6,su28668b3db9e7,Department of Cardiology,Klinik am See,DE,V06,2,41,2.0
+2016-2019,partners,7,su3779ac6e097d,Division of Pediatrics,Wilhelmina Children's Hospital,NL,V07,2,41,2.0
+2016-2019,partners,8,su4f22ce22265e,Cardiovascular Research Laboratory,Academy of Athens,GR,V06,2,41,2.0
+2016-2019,partners,9,su722381f3b9fb,Center of Rehabilitation Research,University of Potsdam,DE,V15,2,41,2.0
+2016-2019,partners,10,su741a5b41a7de,Cardiological Outpatient Clinics at the Park Sanssouci,Cardiological Outpatient Clinics at the Park Sanssouci,DE,V06,2,41,2.0
+2016-2019,partners,11,su7b3b225eca17,Research Group of Cardiovascular Rehabilitation,KU Leuven,BE,V06,2,41,2.0
+2016-2019,partners,12,su870ce00c014e,Hypertension and Cardiovascular Rehabilitation Unit,KU Leuven,BE,V06,2,41,2.0
+2016-2019,partners,13,su870ee343f72e,Department of Medicine and Cardiorespiratory Rehabilitation,Istituti Clinici Scientifici Maugeri,IT,V08,2,41,2.0
+2016-2019,partners,14,su8d4d3ec044f1,Family Medicine Department,Bogomolets National Medical University,UA,V08,2,41,2.0
+2016-2019,partners,15,su8e1a6819872b,Heart Centre Hasselt,Jessa Hospital,BE,V06,2,41,2.0
+2016-2019,partners,16,su94704158f442,Cardiology Department,Azienda Socio Sanitaria Territoriale degli Spedali Civili di Brescia,IT,V06,2,41,2.0
+2016-2019,partners,17,su98b46fa9fa64,Department of Cardiology,Antwerp University Hospital,BE,V06,2,41,2.0
+2016-2019,partners,18,suab29adb13f6d,Cardiologic Rehabilitation Department,Istituti Clinici Scientifici Maugeri,IT,V06,2,41,1.9999999999999998
+2016-2019,partners,19,suadeac99ed176,Cardiovascular Rehabilitation Unit,Le Terrazze Clinic,IT,V06,2,41,2.0
+2016-2019,partners,20,sub4b82d8f285e,Department of Rehabilitation Science and Physiotherapy,Ghent University,BE,V15,2,41,2.0
+2016-2019,partners,21,sub60287809ae8,Sport and Exercise Medicine Division,University of Padua,IT,V15,2,41,2.0
+2016-2019,partners,22,sub88c8fdcf426,"Institute of Sports Medicine, Prevention and Rehabilitation",Paracelsus Medical University,AT,V15,2,41,2.0
+2016-2019,partners,23,sucbafdbb7db65,Cardiology Department,Hospital de Santa Marta,PT,V06,2,41,2.0
+2016-2019,partners,24,suce34da30e69a,Heart Failure Unit,Guglielmo da Saliceto Hospital,IT,V06,2,41,2.0
+2016-2019,partners,25,sucf004a712e30,Department of Internal Medicine with Cardiology,Charité – Universitätsmedizin Berlin,DE,V08,2,41,2.0
+2016-2019,strength,1,su656d13325c2b,Norwegian Centre for E-health Research,University Hospital of North Norway,NO,V02,11,26,11.0
+2016-2019,strength,2,sufd64fe334606,Sansum Diabetes Research Institute,Sansum Diabetes Research Institute,US,V04,11,36,11.0
+2016-2019,strength,3,sua0b533d8125f,Nuffield Department of Primary Care Health Sciences,University of Oxford,GB,V08,11,42,10.999999999999998
+2016-2019,strength,4,suecef86a988a3,Department of Biomedical Informatics,Columbia University,US,V02,10,24,10.0
+2016-2019,strength,5,su37d972203367,Mills-Peninsula Medical Center,Mills-Peninsula Medical Center,US,V08,9,27,9.000000000000002
+2016-2019,strength,6,suc7ec52163dd6,"Institute of Health Policy, Management and Evaluation",University of Toronto,CA,V18,8,29,8.000000000000002
+2016-2019,strength,7,su1b2e698eac29,Institute for Health Informatics,University of Minnesota,US,V02,8,23,8.0
+2016-2019,strength,8,su92dcaa21b3a7,Department of Biomedical Informatics,Vanderbilt University Medical Center,US,V02,8,24,8.0
+2016-2019,strength,9,su3f1d2c84d137,"CGParkin Communications, Inc.","CGParkin Communications, Inc.",US,V21,8,8,7.999999999999999
+2016-2019,strength,10,su94b9fca0e60a,Harvard Medical School,Harvard University,US,V08,9,29,7.999999999999999
+2016-2019,strength,11,su129f4905db94,State Key Laboratory of Ophthalmology,Sun Yat-sen University,CN,V05,7,23,7.000000000000002
+2016-2019,strength,12,su115afce9f319,Department of Clinical Medicine,UiT The Arctic University of Norway,NO,V08,7,19,7.0
+2016-2019,strength,13,su63e6ecc9cdd2,Department of Community Medicine,UiT The Arctic University of Norway,NO,V18,7,15,7.0
+2016-2019,strength,14,su950fee207e9b,Department of Information Engineering,University of Padua,IT,V01,10,33,7.0
+2016-2019,strength,15,suc6ff83a914ed,Singapore National Eye Centre,Singapore Eye Research Institute,SG,V05,8,35,7.0
+2016-2019,strength,16,su0b2fe64f6ecd,Department of Nursing and Health Promotion,OsloMet – Oslo Metropolitan University,NO,V13,8,14,6.999999999999999
+2016-2019,strength,17,su3115047b26eb,Centre for Online Health,The University of Queensland,AU,V02,8,12,6.999999999999999
+2016-2019,strength,18,su879ab8a228bf,Department of Population Health,New York University,US,V18,8,11,6.999999999999999
+2016-2019,strength,19,succd5da0751d4,Joslin Diabetes Center,Joslin Diabetes Center,US,V04,7,21,6.999999999999999
+2016-2019,strength,20,sufe82db32842c,"Department of Electrical, Computer and Biomedical Engineering",University of Pavia,IT,V02,9,31,6.999999999999999
+2016-2019,strength,21,su5107142648da,Department of Global Public Health and Primary Care,University of Bergen,NO,V18,6,13,6.0
+2016-2019,strength,22,su5c90ebc16f00,Australian e-Health Research Centre,Australian e-Health Research Centre,AU,V02,6,9,6.0
+2016-2019,strength,23,su71ed38220f69,Department of Epidemiology and Biostatistics,"University of California, San Francisco",US,V03,6,29,6.0
+2016-2019,strength,24,su94603e17410b,Center for Health Behavior and Health Education,Vanderbilt University Medical Center,US,V16,6,15,6.0
+2016-2019,strength,25,sua9f302a31f3e,"Division of Endocrinology, Diabetes and Metabolism",Duke University,US,V04,6,23,6.0
+2020-2021,partners,1,su7ca0a491079f,German Center for Diabetes Research,German Center for Diabetes Research,DE,V04,8,99,7.999999999999998
+2020-2021,partners,2,suc6ff83a914ed,Singapore National Eye Centre,Singapore Eye Research Institute,SG,V05,19,87,18.999999999999993
+2020-2021,partners,3,su495142b13caf,CRESS,Université Paris Cité,FR,V03,4,86,4.0
+2020-2021,partners,4,su81c4728e72d4,Department of Nutrition,Harvard T.H. Chan School of Public Health,US,V14,3,75,2.9999999999999996
+2020-2021,partners,5,sueaf5dd43bd8c,Department of Cardiovascular Medicine,Mayo Clinic,US,V06,2,75,2.0
+2020-2021,partners,6,suceabc51c5564,Steno Diabetes Center Copenhagen,Steno Diabetes Center Copenhagen,DK,V04,4,70,3.9999999999999996
+2020-2021,partners,7,su23f73dfa1133,Department of Clinical Therapeutics,National and Kapodistrian University of Athens,GR,V17,2,65,2.0
+2020-2021,partners,8,suc8a18af250aa,Institute of Biomedical and Clinical Science,University of Exeter,GB,V20,4,65,4.0
+2020-2021,partners,9,su06cbfb0e2794,Internal Medicine Department,Hospital Perea,PR,V08,1,64,1.0
+2020-2021,partners,10,su0a9d64d687ee,Department of Medicine,Donald & Barbara Zucker School of Medicine at Hofstra/Northwell,US,V08,1,64,1.0
+2020-2021,partners,11,su0b93dfefeeab,Department of Cardiovascular Surgery,Alanya Alaaddin Keykubat Üniversitesi,TR,V06,1,64,1.0
+2020-2021,partners,12,su0cee1b1728e2,Clinic for Hematology,University of Belgrade,RS,V10,1,64,1.0
+2020-2021,partners,13,su1167c8ba2d30,Private Angiology Facility,MATMED s.r.o.,CZ,V21,1,64,1.0
+2020-2021,partners,14,su16bd008bbc46,Section of Internal and Cardiovascular Medicine,University of Perugia,IT,V08,1,64,1.0
+2020-2021,partners,15,su189df79ae59d,Department for Vascular Diseases,University Medical Centre Ljubljana,SI,V06,1,64,1.0
+2020-2021,partners,16,su1b66a6fd352d,Department of Vascular Medicine,Concord Repatriation General Hospital,AU,V06,1,64,1.0
+2020-2021,partners,17,su2687bca4733e,Medical Association of Slovenia and SMA,Medical Association of Slovenia,SI,V19,1,64,1.0
+2020-2021,partners,18,su2c0ffc3d2b3b,Immunology Department,Mashhad University of Medical Sciences,IR,V20,1,64,1.0
+2020-2021,partners,19,su324829e646c0,Medicina Vascular,Universidad Católica de Córdoba,AR,V06,1,64,1.0
+2020-2021,partners,20,su398d87103ed3,University Medical School,Balassa Janos County Hospital,HU,V08,1,64,1.0
+2020-2021,partners,21,su3bbd5d49882d,Research Center on Vascular Disease & Angiology Unit,University of Milan,IT,V06,1,64,1.0
+2020-2021,partners,22,su40b790162972,"Department of Internal Medicine, Angiology and Physical Medicine",Medical University of Silesia,PL,V08,1,64,1.0
+2020-2021,partners,23,su444bd5f14856,Service Anesthesie,Hôpital Tenon,FR,V09,1,64,1.0
+2020-2021,partners,24,su4bc44001be89,Angiology and Blood Coagulation,University of Bologna,IT,V06,1,64,1.0
+2020-2021,partners,25,su4c19c547f09a,Human Molecular Genetics,UCLouvain,BE,V20,1,64,1.0
+2020-2021,strength,1,suc6ff83a914ed,Singapore National Eye Centre,Singapore Eye Research Institute,SG,V05,19,87,18.999999999999993
+2020-2021,strength,2,sua0b533d8125f,Nuffield Department of Primary Care Health Sciences,University of Oxford,GB,V08,12,28,12.0
+2020-2021,strength,3,su64f393a83f8f,Duke-NUS Medical School,Duke-NUS Medical School,SG,V08,10,39,10.000000000000002
+2020-2021,strength,4,sued904338ebef,Sackler Faculty of Medicine,Tel Aviv University,IL,V08,10,49,9.999999999999998
+2020-2021,strength,5,su54d710029546,Diabetes Research Centre,University of Leicester,GB,V04,9,42,9.0
+2020-2021,strength,6,su7d1c0d73385d,Institute of Ophthalmology,University College London,GB,V05,9,37,9.0
+2020-2021,strength,7,sudb088228238d,"Division of Endocrinology, Diabetes & Metabolism",Johns Hopkins University,US,V04,9,25,9.0
+2020-2021,strength,8,su022e825573bb,Graduate Institute of Biomedical Informatics,Taipei Medical University,TW,V02,9,27,8.999999999999998
+2020-2021,strength,9,su58582c439f3a,Department of Health Science and Technology,Aalborg University,DK,V02,8,25,8.0
+2020-2021,strength,10,su656d13325c2b,Norwegian Centre for E-health Research,University Hospital of North Norway,NO,V02,8,19,8.0
+2020-2021,strength,11,su026412654682,Ophthalmology and Visual Sciences Academic Clinical Program,Duke-NUS Medical School,SG,V05,8,27,7.999999999999999
+2020-2021,strength,12,su7ca0a491079f,German Center for Diabetes Research,German Center for Diabetes Research,DE,V04,8,99,7.999999999999998
+2020-2021,strength,13,su94b9fca0e60a,Harvard Medical School,Harvard University,US,V08,7,33,7.0
+2020-2021,strength,14,su97b375414066,School of Computing,National University of Singapore,SG,V01,7,46,7.0
+2020-2021,strength,15,suc4a83c5a650c,Beetham Eye Institute,Joslin Diabetes Center,US,V05,7,38,7.0
+2020-2021,strength,16,suc7ec52163dd6,"Institute of Health Policy, Management and Evaluation",University of Toronto,CA,V18,7,26,7.0
+2020-2021,strength,17,su0d1ecb9683e7,Department of Diabetes and Metabolic Diseases,The University of Tokyo,JP,V04,7,37,6.999999999999999
+2020-2021,strength,18,su491984feb50d,Department of Ophthalmology and Visual Sciences,Chinese University of Hong Kong,HK,V05,7,40,6.999999999999999
+2020-2021,strength,19,su4f307d2195c5,Department of Medical Research,China Medical University Hospital,TW,V19,7,39,6.999999999999999
+2020-2021,strength,20,su730bc5912245,Department of Computer Science,UiT The Arctic University of Norway,NO,V01,7,14,6.999999999999999
+2020-2021,strength,21,su42ab6c1bc973,The George Institute for Global Health,UNSW Sydney,AU,V18,6,29,6.000000000000001
+2020-2021,strength,22,su4ba62ebf37df,School of Data Science,City University of Hong Kong,HK,V01,6,29,6.000000000000001
+2020-2021,strength,23,su61d7fdd05acb,Department of Medicine,Harvard University,US,V08,6,34,6.000000000000001
+2020-2021,strength,24,su7dd6920ac6bc,International Center for Health Information Technology (ICHIT),Taipei Medical University,TW,V02,6,19,6.000000000000001
+2020-2021,strength,25,su83fff7793b12,Department of Ophthalmology,Shanghai Jiao Tong University,CN,V05,6,35,6.000000000000001
+2022-2023,partners,1,su0e563ae333c3,Department of Biomedical Sciences,Humanitas University,IT,V20,4,153,4.0
+2022-2023,partners,2,su5712433b6d64,National Heart and Lung Institute,Imperial College London,GB,V06,4,138,4.000000000000001
+2022-2023,partners,3,su12c749ff2145,Centro de Investigación Biomédica en Red de Epidemiología y Salud Pública,Centro de Investigación Biomédica en Red de Epidemiología y Salud Pública,ES,V18,4,133,3.9999999999999996
+2022-2023,partners,4,su1ab925e23e08,"Department of Health Research Methods, Evidence, and Impact",McMaster University,CA,V19,5,130,4.000000000000001
+2022-2023,partners,5,su076b140b03fd,Faculty of Medicine,University of Ljubljana,SI,V08,4,119,3.9999999999999987
+2022-2023,partners,6,sud343ce5ece7e,Department of Clinical Science and Education,Karolinska Institutet,SE,V08,2,118,2.0
+2022-2023,partners,7,su3248015b4fab,Faculty of Medicine,University of Coimbra,PT,V08,2,116,2.0
+2022-2023,partners,8,su7c284f16129e,Department of Medical Sciences,University of Turin,IT,V08,2,116,2.0
+2022-2023,partners,9,su005476ea096e,Department of Respiratory Medicine,Copenhagen University Hospital,DK,V10,1,113,1.0
+2022-2023,partners,10,su01f4ecc3757f,UCIBIO,Universidade do Porto,PT,V17,1,113,1.0
+2022-2023,partners,11,su09c985f044d5,Division of Allergy/Immunology,University of South Florida,US,V10,1,113,1.0
+2022-2023,partners,12,su0ae2b1000811,Department of Pathology,Vilnius University,LT,V11,1,113,1.0
+2022-2023,partners,13,su0d4ead98945f,Respiratory Medicine,University of Ferrara,IT,V10,1,113,1.0
+2022-2023,partners,14,su0f70d3e5acca,University Clinic of Respiratory and Allergic Diseases,University Clinic of Respiratory and Allergic Diseases,SI,V10,1,113,1.0
+2022-2023,partners,15,su1086af94031c,Department of Allergy and Immunology,Hospital Quironsalud Bizkaia,ES,V10,1,113,1.0
+2022-2023,partners,16,su160dc4cb9d91,"Allergy Unit ""D Kalogeromitros",National and Kapodistrian University of Athens,GR,V10,1,113,1.0
+2022-2023,partners,17,su16b3cbbec9d6,FIHLA,Finnish Lung Health Association,FI,V10,1,113,1.0
+2022-2023,partners,18,su1c20d52241fb,Department of Immunoallergology,Cova da Beira University Hospital Centre,PT,V10,1,113,1.0
+2022-2023,partners,19,su1cac1ddb211d,SOS Allergology and Clinical Immunology,Azienda Usl Toscana Centro,IT,V10,1,113,1.0
+2022-2023,partners,20,su1f9bd2593742,"Department of Otolaryngology, Head and Neck Surgery",University Medical Center of the Johannes Gutenberg University Mainz,DE,V09,1,113,1.0
+2022-2023,partners,21,su20682e21cd13,Institute of Clinical Medicine,University of Copenhagen,DK,V08,1,113,1.0
+2022-2023,partners,22,su26e348e5655c,Institute of Sciences of Food Production,Institute of Sciences of Food Production,IT,V14,1,113,1.0
+2022-2023,partners,23,su2715a2b0db73,Department of Public Health,University of Liège,BE,V18,1,113,1.0
+2022-2023,partners,24,su276386bffac5,Department of Pulmonary Medicine,University Medical Center of the Johannes Gutenberg University Mainz,DE,V10,1,113,1.0
+2022-2023,partners,25,su27ae2c9d0a7e,Pneumologie,Institut Cochin,FR,V10,1,113,1.0
+2022-2023,strength,1,suc7ec52163dd6,"Institute of Health Policy, Management and Evaluation",University of Toronto,CA,V18,15,79,15.0
+2022-2023,strength,2,su129f4905db94,State Key Laboratory of Ophthalmology,Sun Yat-sen University,CN,V05,14,62,14.000000000000002
+2022-2023,strength,3,su94b9fca0e60a,Harvard Medical School,Harvard University,US,V08,12,39,12.0
+2022-2023,strength,4,su3624533773c2,Centre for Public Health,Queen's University Belfast,GB,V18,11,58,11.0
+2022-2023,strength,5,sue07c9cc27e78,Diabetes Technology Society,Diabetes Technology Society,US,V04,11,46,10.999999999999998
+2022-2023,strength,6,su0b5ae22ad271,Lee Kong Chian School of Medicine,Nanyang Technological University,SG,V08,10,40,10.0
+2022-2023,strength,7,sue2227d330625,Keck School of Medicine,University of Southern California,US,V08,10,51,9.999999999999998
+2022-2023,strength,8,sued7c152a8560,Department of Medicine,"University of California, San Francisco",US,V08,10,45,9.999999999999998
+2022-2023,strength,9,su70f6a3f6f072,Department of Internal Medicine,University of Michigan,US,V08,9,34,9.000000000000002
+2022-2023,strength,10,su54d710029546,Diabetes Research Centre,University of Leicester,GB,V04,9,56,9.0
+2022-2023,strength,11,su7bde9b50578d,Department of Ophthalmology,Rangsit University,TH,V05,9,60,9.0
+2022-2023,strength,12,su89ce942b9c8d,Division of Research,Kaiser Permanente Northern California,US,V19,9,21,9.0
+2022-2023,strength,13,sucfabba19b81c,Steno Diabetes Center Odense,Odense University Hospital,DK,V04,9,33,9.0
+2022-2023,strength,14,su71ed38220f69,Department of Epidemiology and Biostatistics,"University of California, San Francisco",US,V03,9,32,8.999999999999998
+2022-2023,strength,15,sua180ac1bbbaf,Institute for Physical Activity and Nutrition,Deakin University,AU,V15,9,36,8.999999999999998
+2022-2023,strength,16,sufc1062250526,Department of Clinical Medicine,Aalborg University,DK,V08,9,31,8.999999999999998
+2022-2023,strength,17,su6774810f99b5,School of Medicine,National Yang Ming Chiao Tung University,TW,V08,8,45,8.000000000000002
+2022-2023,strength,18,su275e69b75ced,Department of Biomedical Data Science,Stanford University,US,V02,8,35,8.0
+2022-2023,strength,19,su3eeb04b349e1,Stanford Diabetes Research Center,Stanford University,US,V04,8,42,8.0
+2022-2023,strength,20,su58582c439f3a,Department of Health Science and Technology,Aalborg University,DK,V02,9,25,8.0
+2022-2023,strength,21,su64f393a83f8f,Duke-NUS Medical School,Duke-NUS Medical School,SG,V08,8,80,8.0
+2022-2023,strength,22,su8e00d5f60c42,Dalla Lana School of Public Health,University of Toronto,CA,V18,9,52,8.0
+2022-2023,strength,23,su3f323e0fcda8,Health Services and Systems Research,Duke-NUS Medical School,SG,V19,8,36,7.999999999999998
+2022-2023,strength,24,su9c977e17f043,Department of Preventive Medicine,Northwestern University,US,V18,8,27,7.999999999999998
+2022-2023,strength,25,su92dcaa21b3a7,Department of Biomedical Informatics,Vanderbilt University Medical Center,US,V02,7,31,7.000000000000002
+2024-2024,partners,1,su8a3cb7bb9757,Institute of Epidemiology,Helmholtz Munich,DE,V18,8,127,7.999999999999999
+2024-2024,partners,2,su3ba8264b3779,Department of Clinical Medicine,University of Copenhagen,DK,V08,8,124,7.999999999999999
+2024-2024,partners,3,su72be18d4564c,Victor Phillip Dahdaleh Heart and Lung Research Institute,University of Cambridge,GB,V06,5,123,5.0
+2024-2024,partners,4,su7bfd3db263ab,Department of Medicine,Duke University,US,V08,3,119,3.0000000000000004
+2024-2024,partners,5,su7d1c0d73385d,Institute of Ophthalmology,University College London,GB,V05,13,116,12.0
+2024-2024,partners,6,su76c558ed6e51,British Heart Foundation Cardiovascular Epidemiology Unit,University of Cambridge,GB,V18,4,104,3.999999999999999
+2024-2024,partners,7,su33c133e72629,Health Data Research UK Cambridge,University of Cambridge,GB,V02,3,102,3.0
+2024-2024,partners,8,suc6ff83a914ed,Singapore National Eye Centre,Singapore Eye Research Institute,SG,V05,10,100,10.0
+2024-2024,partners,9,suc92ff99f186b,Baker Heart and Diabetes Institute,Baker Heart and Diabetes Institute,AU,V04,7,96,6.999999999999998
+2024-2024,partners,10,su494fe638fa50,Research Program for Clinical and Molecular Metabolism,University of Helsinki,FI,V04,3,95,3.000000000000001
+2024-2024,partners,11,sub9bf65911a94,Biomedical Centre,Charles University,CZ,V19,2,94,2.0000000000000004
+2024-2024,partners,12,su8769a0fcbee4,Department of Medicine and Therapeutics,Chinese University of Hong Kong,HK,V08,6,89,6.0
+2024-2024,partners,13,su129f4905db94,State Key Laboratory of Ophthalmology,Sun Yat-sen University,CN,V05,11,88,10.0
+2024-2024,partners,14,su782afaaa595a,Department of Public Health and Welfare,Finnish Institute for Health and Welfare,FI,V18,2,88,2.0000000000000004
+2024-2024,partners,15,suf8ae14d90d7b,Estonian Genome Center,University of Tartu,EE,V20,2,87,2.0000000000000004
+2024-2024,partners,16,sud24e276e2ff1,Chair of Epidemiology,Ludwig-Maximilians-Universität München,DE,V18,2,85,2.0
+2024-2024,partners,17,su89aebc1927d1,Duke Clinical Research Institute,Duke University,US,V19,2,83,2.0
+2024-2024,partners,18,su30cfd06e7362,Institute of Neurogenomics,Helmholtz Munich,DE,V06,2,82,2.0
+2024-2024,partners,19,su36130d40d398,Research Unit of Molecular Epidemiology,Helmholtz Munich,DE,V18,2,82,2.0000000000000004
+2024-2024,partners,20,su4ea57ce69fb6,Institute of Human Genetics,Technical University of Munich,DE,V20,2,82,2.0000000000000004
+2024-2024,partners,21,su5fddd527e77d,Department of Neurology,Mayo Clinic,US,V06,3,78,3.0
+2024-2024,partners,22,su1b7e5b190e22,Department of Endocrinology,Singapore General Hospital,SG,V04,6,75,5.999999999999999
+2024-2024,partners,23,su332e588270e9,Yong Loo Lin School of Medicine,National University of Singapore,SG,V08,8,75,8.0
+2024-2024,partners,24,su83fff7793b12,Department of Ophthalmology,Shanghai Jiao Tong University,CN,V05,6,75,6.000000000000001
+2024-2024,partners,25,su0aa04f72f80c,Department of Clinical Medicine,Aarhus University,DK,V08,2,74,2.0
+2024-2024,strength,1,su58582c439f3a,Department of Health Science and Technology,Aalborg University,DK,V02,15,28,12.999999999999998
+2024-2024,strength,2,su7d1c0d73385d,Institute of Ophthalmology,University College London,GB,V05,13,116,12.0
+2024-2024,strength,3,su129f4905db94,State Key Laboratory of Ophthalmology,Sun Yat-sen University,CN,V05,11,88,10.0
+2024-2024,strength,4,suc6ff83a914ed,Singapore National Eye Centre,Singapore Eye Research Institute,SG,V05,10,100,10.0
+2024-2024,strength,5,suc7ec52163dd6,"Institute of Health Policy, Management and Evaluation",University of Toronto,CA,V18,9,53,8.999999999999998
+2024-2024,strength,6,su332e588270e9,Yong Loo Lin School of Medicine,National University of Singapore,SG,V08,8,75,8.0
+2024-2024,strength,7,su3ba8264b3779,Department of Clinical Medicine,University of Copenhagen,DK,V08,8,124,7.999999999999999
+2024-2024,strength,8,su8a3cb7bb9757,Institute of Epidemiology,Helmholtz Munich,DE,V18,8,127,7.999999999999999
+2024-2024,strength,9,su64f393a83f8f,Duke-NUS Medical School,Duke-NUS Medical School,SG,V08,7,36,7.0
+2024-2024,strength,10,sue306caa2b71d,Hubert Department of Global Health,Emory University,US,V18,7,44,7.0
+2024-2024,strength,11,suc92ff99f186b,Baker Heart and Diabetes Institute,Baker Heart and Diabetes Institute,AU,V04,7,96,6.999999999999998
+2024-2024,strength,12,su0b5ae22ad271,Lee Kong Chian School of Medicine,Nanyang Technological University,SG,V08,7,30,6.999999999999997
+2024-2024,strength,13,su0d1ecb9683e7,Department of Diabetes and Metabolic Diseases,The University of Tokyo,JP,V04,6,36,6.000000000000001
+2024-2024,strength,14,su83fff7793b12,Department of Ophthalmology,Shanghai Jiao Tong University,CN,V05,6,75,6.000000000000001
+2024-2024,strength,15,su9f70ca891a3a,Tsinghua Medicine,Tsinghua University,CN,V08,6,45,6.000000000000001
+2024-2024,strength,16,su42ab6c1bc973,The George Institute for Global Health,UNSW Sydney,AU,V18,6,36,6.0
+2024-2024,strength,17,su4ce80f556336,Department of Medicine,Stanford University,US,V08,6,35,6.0
+2024-2024,strength,18,su8769a0fcbee4,Department of Medicine and Therapeutics,Chinese University of Hong Kong,HK,V08,6,89,6.0
+2024-2024,strength,19,su879ab8a228bf,Department of Population Health,New York University,US,V18,6,19,6.0
+2024-2024,strength,20,sud57c3d295403,Department of Ophthalmology and Visual Sciences,University of Michigan,US,V05,6,26,6.0
+2024-2024,strength,21,sue391553956a2,Laboratory for Computational Physiology,Massachusetts Institute of Technology,US,V02,6,33,6.0
+2024-2024,strength,22,su1b7e5b190e22,Department of Endocrinology,Singapore General Hospital,SG,V04,6,75,5.999999999999999
+2024-2024,strength,23,su2d05b522894a,"Department of Biomedical, Surgical and Dental Sciences",University of Milan,IT,V20,6,34,5.999999999999999
+2024-2024,strength,24,su94b9fca0e60a,Harvard Medical School,Harvard University,US,V08,7,38,5.999999999999999
+2024-2024,strength,25,su9d26333c5193,Eye Clinic,MultiMedica,IT,V05,6,34,5.999999999999999
+2025-2025,partners,1,su8454fb00c440,Department of Ophthalmology,National University of Singapore,SG,V05,10,152,9.999999999999998
+2025-2025,partners,2,su491984feb50d,Department of Ophthalmology and Visual Sciences,Chinese University of Hong Kong,HK,V05,7,113,6.999999999999999
+2025-2025,partners,3,su5d76061100ea,College of Medicine,Chang Gung University,TW,V08,8,106,8.0
+2025-2025,partners,4,su41a10b1ec4af,Ophthalmology and Visual Science Academic Clinical Program,Duke-NUS Medical School,SG,V05,5,103,4.999999999999998
+2025-2025,partners,5,su129f4905db94,State Key Laboratory of Ophthalmology,Sun Yat-sen University,CN,V05,8,101,5.999999999999999
+2025-2025,partners,6,su682d42fb490a,Centre for Innovation and Precision Eye Health,National University of Singapore,SG,V05,9,99,9.000000000000002
+2025-2025,partners,7,su8dabf8e9af47,Singapore Eye Research Institute,Singapore National Eye Center,SG,V05,5,97,5.000000000000001
+2025-2025,partners,8,su8769a0fcbee4,Department of Medicine and Therapeutics,Chinese University of Hong Kong,HK,V08,9,93,9.000000000000004
+2025-2025,partners,9,su7d1c0d73385d,Institute of Ophthalmology,University College London,GB,V05,10,92,10.000000000000002
+2025-2025,partners,10,suc6ff83a914ed,Singapore National Eye Centre,Singapore Eye Research Institute,SG,V05,10,91,10.0
+2025-2025,partners,11,su52188c83c4eb,School of Clinical Medicine,Tsinghua University,CN,V08,4,85,3.999999999999999
+2025-2025,partners,12,su1dce438680b7,Diabetes Research Institute,Mills-Peninsula Medical Center,US,V04,8,81,8.0
+2025-2025,partners,13,suf5b10f203d86,Beijing Key Laboratory of Intelligent Diagnostic Technology and Devices for Major Blinding Eye Diseases,Tsinghua University,CN,V02,3,80,2.9999999999999982
+2025-2025,partners,14,su8a3cb7bb9757,Institute of Epidemiology,Helmholtz Munich,DE,V18,6,76,6.0
+2025-2025,partners,15,suf0fb6bec0284,Beijing Visual Science and Translational Eye Research Institute,Tsinghua University,CN,V05,5,76,5.0
+2025-2025,partners,16,su87d9b8bf95ec,Beijing Visual Science and Translational Eye Research Institute (BERI),Tsinghua University,CN,V05,2,74,1.9999999999999998
+2025-2025,partners,17,su51e050214295,Department of Pediatrics,Stanford University,US,V07,6,73,5.999999999999999
+2025-2025,partners,18,sueeb6dad108c5,Department of Genetics,Stanford University,US,V20,5,70,5.0
+2025-2025,partners,19,sufadf8957e04c,Beijing Tongren Eye Center,Beijing Tongren Hospital,CN,V05,5,70,4.999999999999999
+2025-2025,partners,20,su3d37780ce1c3,Rothschild Foundation Hospital,Fondation de Rothschild,FR,V05,3,69,2.9999999999999996
+2025-2025,partners,21,su4ce80f556336,Department of Medicine,Stanford University,US,V08,8,68,8.0
+2025-2025,partners,22,su3ba8264b3779,Department of Clinical Medicine,University of Copenhagen,DK,V08,11,65,11.0
+2025-2025,partners,23,su90b27b29dc39,Department of Medicine,Washington University in St. Louis,US,V08,3,64,2.9999999999999987
+2025-2025,partners,24,sue07c9cc27e78,Diabetes Technology Society,Diabetes Technology Society,US,V04,7,62,7.000000000000001
+2025-2025,partners,25,su64f393a83f8f,Duke-NUS Medical School,Duke-NUS Medical School,SG,V08,7,61,6.999999999999999
+2025-2025,strength,1,su58582c439f3a,Department of Health Science and Technology,Aalborg University,DK,V02,16,47,13.999999999999998
+2025-2025,strength,2,su3ba8264b3779,Department of Clinical Medicine,University of Copenhagen,DK,V08,11,65,11.0
+2025-2025,strength,3,su7d1c0d73385d,Institute of Ophthalmology,University College London,GB,V05,10,92,10.000000000000002
+2025-2025,strength,4,suc6ff83a914ed,Singapore National Eye Centre,Singapore Eye Research Institute,SG,V05,10,91,10.0
+2025-2025,strength,5,su8454fb00c440,Department of Ophthalmology,National University of Singapore,SG,V05,10,152,9.999999999999998
+2025-2025,strength,6,su0196749e6836,Jaeb Center for Health Research,Jaeb Center for Health Research,US,V19,10,38,9.999999999999996
+2025-2025,strength,7,su8769a0fcbee4,Department of Medicine and Therapeutics,Chinese University of Hong Kong,HK,V08,9,93,9.000000000000004
+2025-2025,strength,8,su682d42fb490a,Centre for Innovation and Precision Eye Health,National University of Singapore,SG,V05,9,99,9.000000000000002
+2025-2025,strength,9,su371cd5fad615,Key Laboratory of Birth Defects and Related Diseases of Women and Children (Sichuan University),Sichuan University,CN,V07,9,17,9.0
+2025-2025,strength,10,suc7ec52163dd6,"Institute of Health Policy, Management and Evaluation",University of Toronto,CA,V18,9,58,8.999999999999998
+2025-2025,strength,11,su1dce438680b7,Diabetes Research Institute,Mills-Peninsula Medical Center,US,V04,8,81,8.0
+2025-2025,strength,12,su4ce80f556336,Department of Medicine,Stanford University,US,V08,8,68,8.0
+2025-2025,strength,13,su5d76061100ea,College of Medicine,Chang Gung University,TW,V08,8,106,8.0
+2025-2025,strength,14,sue07c9cc27e78,Diabetes Technology Society,Diabetes Technology Society,US,V04,7,62,7.000000000000001
+2025-2025,strength,15,su4287a17b77e4,Department of Community Health Sciences,University of Calgary,CA,V18,7,36,7.0
+2025-2025,strength,16,su7ca0a491079f,German Center for Diabetes Research,German Center for Diabetes Research,DE,V04,7,48,7.0
+2025-2025,strength,17,suc87f7b9ed9c1,Data Science,Novo Nordisk (Denmark),DK,V21,7,10,7.0
+2025-2025,strength,18,sued3d355b2e66,Department of Endocrinology,Aalborg University Hospital,DK,V04,7,19,7.0
+2025-2025,strength,19,su1591676f88fc,Google (United States),Google (United States),US,V21,7,51,6.999999999999999
+2025-2025,strength,20,su491984feb50d,Department of Ophthalmology and Visual Sciences,Chinese University of Hong Kong,HK,V05,7,113,6.999999999999999
+2025-2025,strength,21,su64f393a83f8f,Duke-NUS Medical School,Duke-NUS Medical School,SG,V08,7,61,6.999999999999999
+2025-2025,strength,22,su94b9fca0e60a,Harvard Medical School,Harvard University,US,V08,7,43,6.999999999999999
+2025-2025,strength,23,su2d37ef3682f7,Center for Diabetes Technology,University of Virginia,US,V04,10,37,6.999999999999998
+2025-2025,strength,24,su89ce942b9c8d,Division of Research,Kaiser Permanente Northern California,US,V19,7,53,6.000000000000001
+2025-2025,strength,25,su8e00d5f60c42,Dalla Lana School of Public Health,University of Toronto,CA,V18,6,30,6.000000000000001
+2016-2025,partners,1,suc6ff83a914ed,Singapore National Eye Centre,Singapore Eye Research Institute,SG,V05,54,286,52.99999999999999
+2016-2025,partners,2,su7d1c0d73385d,Institute of Ophthalmology,University College London,GB,V05,40,272,39.0
+2016-2025,partners,3,su8a3cb7bb9757,Institute of Epidemiology,Helmholtz Munich,DE,V18,20,258,20.0
+2016-2025,partners,4,su129f4905db94,State Key Laboratory of Ophthalmology,Sun Yat-sen University,CN,V05,46,251,42.99999999999999
+2016-2025,partners,5,su491984feb50d,Department of Ophthalmology and Visual Sciences,Chinese University of Hong Kong,HK,V05,32,250,30.0
+2016-2025,partners,6,su3ba8264b3779,Department of Clinical Medicine,University of Copenhagen,DK,V08,33,240,33.0
+2016-2025,partners,7,su7ca0a491079f,German Center for Diabetes Research,German Center for Diabetes Research,DE,V04,24,226,24.0
+2016-2025,partners,8,su8769a0fcbee4,Department of Medicine and Therapeutics,Chinese University of Hong Kong,HK,V08,25,211,25.000000000000004
+2016-2025,partners,9,su076b140b03fd,Faculty of Medicine,University of Ljubljana,SI,V08,12,195,12.000000000000002
+2016-2025,partners,10,su8454fb00c440,Department of Ophthalmology,National University of Singapore,SG,V05,20,195,19.999999999999996
+2016-2025,partners,11,suc92ff99f186b,Baker Heart and Diabetes Institute,Baker Heart and Diabetes Institute,AU,V04,19,189,19.000000000000004
+2016-2025,partners,12,su64f393a83f8f,Duke-NUS Medical School,Duke-NUS Medical School,SG,V08,34,186,34.0
+2016-2025,partners,13,suc7ec52163dd6,"Institute of Health Policy, Management and Evaluation",University of Toronto,CA,V18,48,184,47.99999999999999
+2016-2025,partners,14,su7bfd3db263ab,Department of Medicine,Duke University,US,V08,11,181,10.999999999999996
+2016-2025,partners,15,su4ce80f556336,Department of Medicine,Stanford University,US,V08,29,177,29.0
+2016-2025,partners,16,su0e563ae333c3,Department of Biomedical Sciences,Humanitas University,IT,V20,8,174,8.0
+2016-2025,partners,17,su1ab925e23e08,"Department of Health Research Methods, Evidence, and Impact",McMaster University,CA,V19,12,174,11.000000000000002
+2016-2025,partners,18,su8dabf8e9af47,Singapore Eye Research Institute,Singapore National Eye Center,SG,V05,20,168,20.0
+2016-2025,partners,19,su1b7e5b190e22,Department of Endocrinology,Singapore General Hospital,SG,V04,19,167,19.000000000000004
+2016-2025,partners,20,su5712433b6d64,National Heart and Lung Institute,Imperial College London,GB,V06,10,166,9.000000000000002
+2016-2025,partners,21,su94b9fca0e60a,Harvard Medical School,Harvard University,US,V08,42,165,40.0
+2016-2025,partners,22,su3624533773c2,Centre for Public Health,Queen's University Belfast,GB,V18,30,163,29.999999999999996
+2016-2025,partners,23,suceabc51c5564,Steno Diabetes Center Copenhagen,Steno Diabetes Center Copenhagen,DK,V04,18,162,17.0
+2016-2025,partners,24,suec553ec98433,MRC Epidemiology Unit,University of Cambridge,GB,V18,15,162,15.0
+2016-2025,partners,25,su7bde9b50578d,Department of Ophthalmology,Rangsit University,TH,V05,19,158,18.0
+2016-2025,strength,1,suc6ff83a914ed,Singapore National Eye Centre,Singapore Eye Research Institute,SG,V05,54,286,52.99999999999999
+2016-2025,strength,2,suc7ec52163dd6,"Institute of Health Policy, Management and Evaluation",University of Toronto,CA,V18,48,184,47.99999999999999
+2016-2025,strength,3,su58582c439f3a,Department of Health Science and Technology,Aalborg University,DK,V02,49,102,43.0
+2016-2025,strength,4,su129f4905db94,State Key Laboratory of Ophthalmology,Sun Yat-sen University,CN,V05,46,251,42.99999999999999
+2016-2025,strength,5,sua0b533d8125f,Nuffield Department of Primary Care Health Sciences,University of Oxford,GB,V08,42,124,40.00000000000001
+2016-2025,strength,6,su94b9fca0e60a,Harvard Medical School,Harvard University,US,V08,42,165,40.0
+2016-2025,strength,7,su7d1c0d73385d,Institute of Ophthalmology,University College London,GB,V05,40,272,39.0
+2016-2025,strength,8,su64f393a83f8f,Duke-NUS Medical School,Duke-NUS Medical School,SG,V08,34,186,34.0
+2016-2025,strength,9,su3ba8264b3779,Department of Clinical Medicine,University of Copenhagen,DK,V08,33,240,33.0
+2016-2025,strength,10,su0b5ae22ad271,Lee Kong Chian School of Medicine,Nanyang Technological University,SG,V08,31,112,31.000000000000004
+2016-2025,strength,11,sudb088228238d,"Division of Endocrinology, Diabetes & Metabolism",Johns Hopkins University,US,V04,33,142,30.000000000000004
+2016-2025,strength,12,su491984feb50d,Department of Ophthalmology and Visual Sciences,Chinese University of Hong Kong,HK,V05,32,250,30.0
+2016-2025,strength,13,su3624533773c2,Centre for Public Health,Queen's University Belfast,GB,V18,30,163,29.999999999999996
+2016-2025,strength,14,su4ce80f556336,Department of Medicine,Stanford University,US,V08,29,177,29.0
+2016-2025,strength,15,suc4a83c5a650c,Beetham Eye Institute,Joslin Diabetes Center,US,V05,27,107,27.0
+2016-2025,strength,16,sue07c9cc27e78,Diabetes Technology Society,Diabetes Technology Society,US,V04,27,139,27.0
+2016-2025,strength,17,sud045f669aafa,Department of Medicine,Vanderbilt University Medical Center,US,V08,28,61,26.000000000000004
+2016-2025,strength,18,su656d13325c2b,Norwegian Centre for E-health Research,University Hospital of North Norway,NO,V02,26,49,26.0
+2016-2025,strength,19,su92dcaa21b3a7,Department of Biomedical Informatics,Vanderbilt University Medical Center,US,V02,26,62,25.999999999999996
+2016-2025,strength,20,sue2227d330625,Keck School of Medicine,University of Southern California,US,V08,26,141,25.999999999999996
+2016-2025,strength,21,su0d1ecb9683e7,Department of Diabetes and Metabolic Diseases,The University of Tokyo,JP,V04,25,75,25.000000000000004
+2016-2025,strength,22,su8769a0fcbee4,Department of Medicine and Therapeutics,Chinese University of Hong Kong,HK,V08,25,211,25.000000000000004
+2016-2025,strength,23,sued904338ebef,Sackler Faculty of Medicine,Tel Aviv University,IL,V08,25,137,25.000000000000004
+2016-2025,strength,24,su950fee207e9b,Department of Information Engineering,University of Padua,IT,V01,34,69,25.0
+2016-2025,strength,25,su022e825573bb,Graduate Institute of Biomedical Informatics,Taipei Medical University,TW,V02,25,85,24.999999999999996

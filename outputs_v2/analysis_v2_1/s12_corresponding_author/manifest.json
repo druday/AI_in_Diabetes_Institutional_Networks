@@ -1,0 +1,62 @@
+{
+  "step": "s12_corresponding_author (plan A9 and A11; Prof. Benis's suggestion)",
+  "created_at": "2026-11-28T20:51:11+00:00",
+  "script": "scripts/revision/s12_corresponding_author.py",
+  "script_sha256": "3b537fd5f74c637195d4b3a4fcbfcadca3543326138e0fa90891e6782658fd8f",
+  "commit": "b989dccf02a4d3b1b4720d6a7ebbf1c3760b2c7b",
+  "uncommitted_under_checked_paths": [
+    "?? scripts/revision/s12_corresponding_author.py",
+    "?? tests/test_s12_corresponding_author.py"
+  ],
+  "modules_sha256": {
+    "src/ai_diabetology/geofund_v2_1.py": "e9973b782a0b11813c07e4d57e7c8f1aeb867c36d96d9bde3a2bbbfe1af1aea8",
+    "src/ai_diabetology/analysis_v2_1.py": "2afa5331ad574703779e23b10cdf76a649887611aa1b01a4ef766333ff7d1a3e",
+    "src/ai_diabetology/labeling_v2.py": "a6ff88bcf2e3f156b3ba8feef2c21cae67ee77bb171a54169425179903349d39"
+  },
+  "deviation": {
+    "step": "A11 (s12); A9 corresponding_author",
+    "plan": "country by the corresponding author's affiliation, run only if coverage is adequate (threshold 0.80 of 2016-2025 network-series publications); cut on the lean path (institution_level.acceptance.s12_corresponding_author)",
+    "done": "run as a descriptive check on the covered subset (the publications with a proxy country), beside the whole and fractional counts of all publications, which stay the main geography results",
+    "reason": "reinstated by the first author, 28 Nov 2026, about 14:45 CST (\"lets add the corrosponding author related analysis as well please\"), as a descriptive check on the covered subset",
+    "protocol_edited": false
+  },
+  "run": {
+    "folder": "outputs_v2/analysis_v2_1/institutions_validated",
+    "label": "validated",
+    "commit": "4a8931af22c95e7e0904b23de2dd8fdda1a8679d",
+    "created_at": "2026-11-28T18:28:50+00:00",
+    "manifest_sha256": "2c31eca305341ef7733273d622e0aef38b265795e4d908427b0d9e698dd042cb"
+  },
+  "inputs_sha256": {
+    "data/labels_v2/cohort.parquet": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+    "data/labels_v2/unit_occurrences.parquet": "4cb2e26ad43e3110d867b88cff14c4815e8cffb9013efe6b03ac84b4afb24caa",
+    "data/labels_v2/string_units.parquet": "709b0ee76f0612a67a605ef2ef14c975fd3115eb38b16e7fa18161f8c247bf1b",
+    "data/labels_v2/string_removals.parquet": "29eb3132cef8d899d3df1cac24ed850d78bbfa9bbb6ff6699a3db7c9d85a3d4b",
+    "data/labels_v2/countries_v2_1/unit_country_final.parquet": "e835b6f880f987363dd4f7b71b1f3930bbc8a46ab08f30bb8938944b0f38f3a5",
+    "config/analysis_v2_1.yaml": "bd640cfb0f2296a927535517408d1de665c256a3ce489cfccef0099c44e94ed1",
+    "config/protocol_v2_1.yaml": "183e1931152fb3c2bbce684bfdc38ca81295768c3bc79b4bacb679c173e189e0",
+    "outputs_v2/analysis_v2_1/institutions_validated/MANIFEST.json": "2c31eca305341ef7733273d622e0aef38b265795e4d908427b0d9e698dd042cb",
+    "outputs_v2/analysis_v2_1/institutions_validated/a9_geography/corresponding_author_coverage.json": "bc23a4bde2e72ffa4b0001713e30852b9ad8530e3846275791a7fc2d892535e7",
+    "outputs_v2/analysis_v2_1/institutions_validated/a11_sensitivity/s12_corresponding_author/not_run.json": "d7f7d59f6b0fc248bf640272d40fc71fa3ae07e39ed2c4ad23d52513c20bb31d",
+    "outputs_v2/analysis_v2_1/institutions_validated/a9_geography/leading_countries.json": "2eda657f21680886cf6c0d34b0bf9689cf94f17e1c4bae1d9a112bf62d868338",
+    "outputs_v2/analysis_v2_1/institutions_validated/a9_geography/country_by_year.csv": "59b694c3a7a587af104a111e9e1fec71cc07f92b9cd63e10262f7aa7e75ab84a",
+    "outputs_v2/analysis_v2_1/institutions_validated/a9_geography/country_by_window.csv": "8d2e86b1bcc6a5524429427a4cce1ad86048ff39b8160ff7ea341ca267380cfc",
+    "outputs_v2/analysis_v2_1/institutions_validated/a9_geography/us_series.csv": "3dd6a324affa9388bc2150a647ab5b707206ddb657a959af6422b346b2bbfbc7",
+    "outputs_v2/analysis_v2_1/institutions_validated/a9_geography/us_growth.json": "59a360f15a21e15b903713ccbbe40804b6d42ef19f99101dd958e02b748352cf",
+    "outputs_v2/analysis_v2_1/institutions_validated/a1_a2_counts/periods.csv": "dd6d21ec2ef76f0b51dba99d547613b4889df140d2f0a5f2a2674768b6c84604"
+  },
+  "seeds": "none (no resampling)",
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.16.1"
+  },
+  "scratch": false,
+  "outputs_sha256": {
+    "summary.json": "b5133f94c66e59d9762f2fbdf65977bae0f892b766760a3af58cacd9b4fd7476",
+    "coverage_by_year.csv": "c6d334c5186dd34d0dfb5449d012ec89c6b77aa3a41a8534318f439950ac97f6",
+    "country_by_year.csv": "9398f779fba4d1d961f1a2206b9b04383640442cf37264b7ff597d958abe9c29",
+    "us_series.csv": "f90ac7466b6cf174b9f97168c2e6b6f26831b31d9efda828df7fa55c412502d4"
+  }
+}

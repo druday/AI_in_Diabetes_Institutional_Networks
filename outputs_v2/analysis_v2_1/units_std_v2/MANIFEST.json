@@ -1,0 +1,256 @@
+{
+  "stage": "units_std_v2",
+  "meaning": "the standardized-unit level (co-primary with institutions; Uday, 30 Nov 2026) and the four-level comparison, computed with the institution level's definitions, windows, seeds and methods; only the node map differs",
+  "scratch": false,
+  "n_samples_override": null,
+  "workers": 8,
+  "created_at": "2026-11-30T16:20:27+00:00",
+  "script": "scripts/revision/a_run_units_std_v2.py",
+  "commit": "495752d235287b6dfc6087f007f0ea4d7de81f33",
+  "uncommitted_code_or_config": false,
+  "analysis_protocol": {
+    "path": "config/analysis_v2_1.yaml",
+    "sha256": "bd640cfb0f2296a927535517408d1de665c256a3ce489cfccef0099c44e94ed1",
+    "block": "institution_level",
+    "accepted": true
+  },
+  "rules": {
+    "file": "config/units_std_v2.yaml",
+    "lock": "config/units_std_v2.lock.json",
+    "lock_sha256": "ca149522fd62024fe51df68eb7357b9c1b70e84d443cd3dfbd3a10716362ebcf",
+    "build_commit": "5752c3639c93206677bd7629f0dbd26f7777b3ff",
+    "build_inputs_current": true
+  },
+  "institution_run": {
+    "folder": "outputs_v2/analysis_v2_1/institutions_validated",
+    "label": "validated",
+    "commit": "4a8931af22c95e7e0904b23de2dd8fdda1a8679d",
+    "seeds": {
+      "a6_bootstrap": 20261210,
+      "paper_level": 20261212,
+      "unit_level": 20261211,
+      "block_reference": 20261305,
+      "subsampling": 20261301,
+      "institution_null": 20261302,
+      "k2_rows_check": 20261306,
+      "network_bootstrap": 20261303,
+      "geofund_bootstrap": 20261304
+    }
+  },
+  "inputs_sha256": {
+    "config/analysis_v2_1.yaml": "bd640cfb0f2296a927535517408d1de665c256a3ce489cfccef0099c44e94ed1",
+    "config/units_std_v2.yaml": "ca149522fd62024fe51df68eb7357b9c1b70e84d443cd3dfbd3a10716362ebcf",
+    "config/units_std_v2.lock.json": "cbf8c40640f6afce5ed5758fea058ccddd2e788e1e86c58521f2dd4ca1ec25d8",
+    "data/labels_v2/units_std/v2/std_units.parquet": "72e5fc8928223c2865af540abf9d3d7fc8faba6dce889a7cc8210a79f5595e2c",
+    "data/labels_v2/units_std/v2/std_unit_table.parquet": "b48bdf928ccc6dd1512fa419c7078a8782abe441f83ad777213f39b4ad071aa4",
+    "outputs_v2/unit_std/v2/manifest.json": "349e0d59da917196e8847c37aa8e758f4e8a6ab82c2d682f76c4b95ac2c17ef5",
+    "outputs_v2/unit_std/v2/summary.json": "8c4bdbaf26c9cc8444a1094ae5cf45bdf612ef78c8d11595fe503ea14669fc05",
+    "data/labels_v2/cohort.parquet": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+    "data/labels_v2/unit_occurrences.parquet": "4cb2e26ad43e3110d867b88cff14c4815e8cffb9013efe6b03ac84b4afb24caa",
+    "data/labels_v2/ror/unit_institution_all.parquet": "421d451ea6c837376d99f40256997d12d2a5b45a36473b91f122f1cbc9b6380c",
+    "data/labels_v2/funders_v2_1/publication_funding.parquet": "448e274361c3afa71223d13c80a2fdb0a9bb414a715f9290652ab70df95e350d",
+    "outputs_v2/analysis_v2_1/institutions_validated/MANIFEST.json": "2c31eca305341ef7733273d622e0aef38b265795e4d908427b0d9e698dd042cb",
+    "outputs_v2/analysis_v2_1/institutions_validated/a1_a2_counts/periods.csv": "dd6d21ec2ef76f0b51dba99d547613b4889df140d2f0a5f2a2674768b6c84604",
+    "outputs_v2/analysis_v2_1/institutions_validated/a2_structure/windows.csv": "2513c69384cf183be2d6340f5ff10fa667d41c2cec89a5d8404a82e5b0b6ba7a",
+    "outputs_v2/analysis_v2_1/institutions_validated/a2_structure/subsample_summary.csv": "70127a50291031f3a08998eaf1db2a0c9ec2a4e8cbf9afb85b849c4fe2580a29",
+    "outputs_v2/analysis_v2_1/institutions_validated/a3_network/network_by_window.csv": "2a8f1185431e82e577f505fd7864b1324bece73f69b8596b711bd03d2cef243b",
+    "outputs_v2/analysis_v2_1/institutions_validated/a4_null/null_by_window.csv": "db47b26c99cddabbd248c23eff54a8babae55357b7e5097327579199cff49874",
+    "outputs_v2/analysis_v2_1/institutions_validated/a13_within_between/institution_domain_network.csv": "73dd30a3310bf68264347718bcf8b65def7d49a629891db9cb7ae521ad2212f8"
+  },
+  "modules_sha256": {
+    "config/analysis_v2_1.yaml": "bd640cfb0f2296a927535517408d1de665c256a3ce489cfccef0099c44e94ed1",
+    "config/units_std_v2.lock.json": "cbf8c40640f6afce5ed5758fea058ccddd2e788e1e86c58521f2dd4ca1ec25d8",
+    "config/units_std_v2.yaml": "ca149522fd62024fe51df68eb7357b9c1b70e84d443cd3dfbd3a10716362ebcf",
+    "scripts/revision/a_run_units_std_v2.py": "6d376a60d319f90c557689d5de65e23ca3a130c2eb2f10cfa273e91aae8e2c56",
+    "scripts/revision/a_run_v2_1.py": "85ef766a62009320511fdfbb47965e72ff547ee6a52b774bb00e4b88c6e4256a",
+    "src/ai_diabetology/__init__.py": "8a2943268314fc1f984241dbdab2b0777aa4f9605a1db352b9fe6e9c85dac663",
+    "src/ai_diabetology/affiliations.py": "42ab12f24d1efc24a485e2cf7676de482e72862212fadd4d790aeec6f630a7ac",
+    "src/ai_diabetology/analysis_v2_1.py": "2afa5331ad574703779e23b10cdf76a649887611aa1b01a4ef766333ff7d1a3e",
+    "src/ai_diabetology/classification.py": "780782ddced278c1c73fd9a1451934669f4656fe8bbd9773c847a8fecc29a452",
+    "src/ai_diabetology/cohort_v2.py": "721b0fe059b4164619441aecc4bff437c5adffba1b81829d2021cedcd29f2b8c",
+    "src/ai_diabetology/config.py": "4a1effb08f72f783dd26d4750d244629899b8c9965325610dc2ed3588b7db418",
+    "src/ai_diabetology/funding.py": "1ae6f4f93b71334d888cb773b0ca3d024e1f736b45bc6fb15c133a38a1232f36",
+    "src/ai_diabetology/geofund_v2_1.py": "e9973b782a0b11813c07e4d57e7c8f1aeb867c36d96d9bde3a2bbbfe1af1aea8",
+    "src/ai_diabetology/geography.py": "e6d678cf81e99e964fea8f07ff37d4d917a1323a8f7372a8124796b6fbb2fd9a",
+    "src/ai_diabetology/geography_v2.py": "88452ccf57988edfc97ac56d8d264e7b51a52a4505f6ea155c5cf6976b642264",
+    "src/ai_diabetology/labeling_v2.py": "a6ff88bcf2e3f156b3ba8feef2c21cae67ee77bb171a54169425179903349d39",
+    "src/ai_diabetology/mixing_v2_1.py": "c8c3c2d84bdd8512f107fd211f6f543a381176237cb2d86e4648518122e88fd4",
+    "src/ai_diabetology/network_metrics.py": "20ee8acb004d245426d7174d9564f9bbee5b55be014f48163dfa3abb6e9f9cb1",
+    "src/ai_diabetology/network_v2_1.py": "cd9e33aff5c6eb5ba3de163ccdb858a8ec779cb3064acc39c5a541edd63bf338",
+    "src/ai_diabetology/unit_level_v2.py": "9cbd6f5f5bf85453b6fd00ca5d121c0ec3742e5e769c971ca05ce85546971d82"
+  },
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.16.1",
+    "networkx": "3.5"
+  },
+  "seeds": {
+    "subsampling": 20261301,
+    "null": 20261302,
+    "k2_rows_check": 20261306,
+    "network_bootstrap": 20261303,
+    "stream_keys": "default_rng([seed, first year, last year]) per window, a fourth element for a funding category (0 US federal, 1 non-US or international, 2 no grant recorded in PubMed); A13 bootstrap [seed, first, last, 130(, category)]: the institution run's keys"
+  },
+  "samples": {
+    "null": 1000,
+    "subsample_repeats": 1000,
+    "bootstrap": 1000
+  },
+  "settings": {
+    "burn_in_trades_per_row": 20,
+    "thin_trades_per_row": 5,
+    "m_by_family": {
+      "period": 2000,
+      "year": 370,
+      "rolling": 820,
+      "s01": 720
+    },
+    "m_by_funding_window": {
+      "period:2016-2019": 120,
+      "period:2020-2021": 270,
+      "period:2022-2023": 410,
+      "period:2024-2024": 200,
+      "period:2025-2025": 230,
+      "pooled:2016-2025": 1500
+    },
+    "a3_families": {
+      "standardized_units": [
+        "period",
+        "year",
+        "rolling",
+        "pooled",
+        "s01"
+      ],
+      "institution_domain": [
+        "period",
+        "pooled",
+        "s01"
+      ],
+      "institutions": [
+        "period",
+        "pooled",
+        "s01"
+      ],
+      "affiliation_text": [
+        "period",
+        "pooled",
+        "s01"
+      ]
+    },
+    "subsample_families": {
+      "standardized_units": [
+        "period",
+        "year",
+        "rolling",
+        "s01"
+      ],
+      "institution_domain": [
+        "period",
+        "s01"
+      ],
+      "affiliation_text": [
+        "period",
+        "s01"
+      ]
+    },
+    "null_families": {
+      "standardized_units": [
+        "period",
+        "s01"
+      ],
+      "institution_domain": [
+        "period",
+        "s01"
+      ]
+    },
+    "k2_rows_check_levels": [
+      "standardized_units"
+    ],
+    "nodes": {
+      "standardized_units": "std_unit_id of units marked is_node (not V23, with an institution)",
+      "institution_domain": "institution_id|std_domain of the same node units",
+      "institutions": "institution_id (network_v2_1.node_map, main)",
+      "affiliation_text": "string_id (network_v2_1.string_nodes, as variant s07_strings)"
+    },
+    "weighting": "1/(k-1) for each pair of a publication's k >= 2 distinct nodes",
+    "not_computed": [
+      "no null for the pooled window, single years or rolling windows (as for institutions, acceptance.a4_null_windows)",
+      "no null at the affiliation-text level (none in the institution run)"
+    ]
+  },
+  "written_before_draws": {
+    "a2_structure/windows.csv": "2026-11-30T16:17:30+00:00"
+  },
+  "run_times_seconds": {
+    "input checks": 0.094,
+    "read inputs": 0.156,
+    "node maps and windows": 1.645,
+    "A3": 1.478,
+    "A4 null chains, A2 samples and A10 draws (pool)": 152.345,
+    "A4 and A2 tables": 0.401,
+    "A7": 21.462,
+    "A13": 2.189,
+    "A10": 0.134,
+    "levels": 0.054,
+    "pool_wall": 152.233
+  },
+  "outputs_sha256": {
+    "a10_funding/network_by_stratum.csv": "243fc200ec294558217e4afd6dd458b6c4d5cb6c5c0d14aa94b3ea824f97ea62",
+    "a10_funding/network_by_stratum_size_matched.csv": "529fdc9158eeefc9838698bb5e8811e9541c71e1ba5ca14e02ebfbaada9b8cba",
+    "a13_within_between/pairs_by_window.csv": "d212f3f1916551a2b39879fe6b31ab71048f953e0a59062b14f318e7e8f757a9",
+    "a13_within_between/tie_kinds_by_window.csv": "eb988df4c47b0f39380b788e70a2880e387d2d070623dedfb50ff65f4afa458b",
+    "a2_structure/subsample_differences.csv": "f7f9f5cc3c044882a9a50cb71e9aae675aa98f8ecd67565c7e950955c209dfb0",
+    "a2_structure/subsample_summary.csv": "1b64174af67f2053b8d364c42f9dc7541456027a12b9cf1690dccab2373b310c",
+    "a2_structure/windows.csv": "f8970a9200dd396175afadd741c3d3d03057c683f38fee5464e008a6b075382b",
+    "a3_network/network_by_window.csv": "49f1fbd9b41c15ca08fa29290cff718dffaf9a24702f9d1566ea1b5931f79941",
+    "a3_network/partners_distribution.csv": "cfbd8e5d9018550d72338697f7b006633a40b4f234666f4021e3b5c690d15afc",
+    "a3_network/top_units.csv": "495b81ec61af90e1a86ea944f03546fbcad09f56178a0fae1fb024353cd2357f",
+    "a3_network/units_by_period.csv": "16713e7a5996151b686ad6adc8cedc227e5b68bfa91b66091992fc4ab43d2de5",
+    "a4_null/chains_by_window.csv": "fb194da73224c8119622a6964f998cba64b8845feba5797d97e15358c6af0488",
+    "a4_null/null_by_window.csv": "29dfeac858a3a6ed27d49f0ad7c8e3461c3cedc80dc90df7d3095db54605c14e",
+    "a7_participation/retention.csv": "7f4a3db4c67db040965a106cc52f0c9e1d743ceddd15a5696c4a333db3f6697e",
+    "a7_participation/tier_transitions.csv": "e3098c318fc4c8db51eaa9eed06543f197dfe959e19b0fe3ae46c3c2049ca65e",
+    "a7_participation/tiers_by_window.csv": "b1730ed16eef87c34fd3fa931a9e61ef15d9f2c42049157cbd834a8df720c46a",
+    "levels/institution_domain_definitions.csv": "c42681c60827be6a18e1a82bd921f34897ea6a5a6886aa72e8dfdbb3ff8291fe",
+    "levels/levels_by_period.csv": "d9bf9b09641975ff39113382451811b7308b421cfea5da4c991aa63fefd3585d",
+    "levels/recomputed_check.csv": "dba8e08ea05a4d303789cc72585f3148addc841ccc13d9b8ef80811b9a085ec7"
+  },
+  "not_reproducible": [
+    "a4_null/chains_by_window.csv (column seconds)",
+    "MANIFEST.json run_times_seconds"
+  ],
+  "summary": {
+    "network_series": 16847,
+    "publications_with_a_standardized_unit": 16432,
+    "publications_with_two_or_more_standardized_units": 12359,
+    "standardized_units_in_network_series": 39944,
+    "levels": {
+      "affiliation_text": {
+        "window": "2016-2025",
+        "n_nodes": 62409,
+        "lcc_share": 0.1742697367366886,
+        "transitivity": 0.8812934774879807
+      },
+      "standardized_units": {
+        "window": "2016-2025",
+        "n_nodes": 38006,
+        "lcc_share": 0.6121138767563017,
+        "transitivity": 0.5954415304329113
+      },
+      "institution_domain": {
+        "window": "2016-2025",
+        "n_nodes": 23187,
+        "lcc_share": 0.8506921982145168,
+        "transitivity": 0.41090343813717517
+      },
+      "institutions": {
+        "window": "2016-2025",
+        "n_nodes": 12956,
+        "lcc_share": 0.93223217042297,
+        "transitivity": 0.2460653185773223
+      }
+    }
+  }
+}

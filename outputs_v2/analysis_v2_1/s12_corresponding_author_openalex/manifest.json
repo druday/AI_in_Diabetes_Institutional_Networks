@@ -1,0 +1,79 @@
+{
+  "step": "s12_corresponding_author_openalex (plan A9 and A11; Prof. Benis's suggestion)",
+  "created_at": "2026-11-28T21:18:51+00:00",
+  "script": "scripts/revision/s12_corresponding_author_openalex.py",
+  "script_sha256": "d07b5832a061550fdb91b2f82d5ad9b0b2bdd5cea52591702363718e8e52e7c8",
+  "commit": "ff792153b82b42672d5e02f70b28b2a5d07e9021",
+  "uncommitted_under_checked_paths": [
+    "?? scripts/revision/s12_corresponding_author_openalex.py",
+    "?? tests/test_s12_corresponding_author_openalex.py"
+  ],
+  "modules_sha256": {
+    "scripts/revision/s12_corresponding_author.py": "3b537fd5f74c637195d4b3a4fcbfcadca3543326138e0fa90891e6782658fd8f",
+    "src/ai_diabetology/geofund_v2_1.py": "e9973b782a0b11813c07e4d57e7c8f1aeb867c36d96d9bde3a2bbbfe1af1aea8",
+    "src/ai_diabetology/analysis_v2_1.py": "2afa5331ad574703779e23b10cdf76a649887611aa1b01a4ef766333ff7d1a3e",
+    "src/ai_diabetology/labeling_v2.py": "a6ff88bcf2e3f156b3ba8feef2c21cae67ee77bb171a54169425179903349d39",
+    "src/ai_diabetology/openalex.py": "74ce2d420020c918818964dfa5e50e25393b26dd96ac017846e67a3fe4c05a50",
+    "src/ai_diabetology/ror.py": "0d5377d47799c540f98be17fcb8eec8632d167365b09f34e48a3579bb3d4a901",
+    "src/ai_diabetology/units_v2.py": "1d773381756f7a1a4838271885cb952644388547432e21dcc39da47856648627"
+  },
+  "deviation": {
+    "step": "A9 corresponding_author; A11 (s12)",
+    "plan": "REVISION_PLAN.md A9: the corresponding-author analysis 'runs only if PubMed identifies the corresponding author reliably and coverage is adequate' (threshold 0.80 of 2016-2025 network-series publications, a9_geography.corresponding_author); cut on the lean path (institution_level.acceptance.s12_corresponding_author) because the e-mail proxy covered 32.9%",
+    "done": "PubMed does not identify the corresponding author, so the flag is OpenAlex's (authorships[].is_corresponding) from the archive already retrieved for the L3 cross-check (no new retrieval); the flagged authors' raw affiliation strings are joined to our units as the L3 cross-check joins them, and the country is our L8 label of those units; the e-mail proxy is kept as a check; the result is reported whatever the coverage (the first author's reinstatement), with the threshold's verdict stated",
+    "reason": "reinstated by the first author, 28 Nov 2026 (\"lets add the corrosponding author related anakysis\"; \"go ahead with all the fixes\")",
+    "threshold_timing": "the 0.80 threshold was fixed in config/analysis_v2_1.yaml for the e-mail proxy, after an earlier diagnostic had seen about 35% e-mail coverage, and is applied here unchanged; the reviewer audit of 28 Nov 2026 previewed the OpenAlex flag in a scratch script (84.6% single-country coverage on OpenAlex's own country codes, not a saved output) before this script was written, so the source was chosen after that preview",
+    "protocol_edited": false
+  },
+  "run": {
+    "folder": "outputs_v2/analysis_v2_1/institutions_validated",
+    "label": "validated",
+    "commit": "4a8931af22c95e7e0904b23de2dd8fdda1a8679d",
+    "created_at": "2026-11-28T18:28:50+00:00",
+    "manifest_sha256": "2c31eca305341ef7733273d622e0aef38b265795e4d908427b0d9e698dd042cb"
+  },
+  "inputs_sha256": {
+    "data/labels_v2/cohort.parquet": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+    "data/labels_v2/unit_occurrences.parquet": "4cb2e26ad43e3110d867b88cff14c4815e8cffb9013efe6b03ac84b4afb24caa",
+    "data/labels_v2/string_units.parquet": "709b0ee76f0612a67a605ef2ef14c975fd3115eb38b16e7fa18161f8c247bf1b",
+    "data/labels_v2/string_removals.parquet": "29eb3132cef8d899d3df1cac24ed850d78bbfa9bbb6ff6699a3db7c9d85a3d4b",
+    "data/labels_v2/countries_v2_1/unit_country_final.parquet": "e835b6f880f987363dd4f7b71b1f3930bbc8a46ab08f30bb8938944b0f38f3a5",
+    "config/analysis_v2_1.yaml": "bd640cfb0f2296a927535517408d1de665c256a3ce489cfccef0099c44e94ed1",
+    "config/protocol_v2_1.yaml": "183e1931152fb3c2bbce684bfdc38ca81295768c3bc79b4bacb679c173e189e0",
+    "outputs_v2/analysis_v2_1/institutions_validated/MANIFEST.json": "2c31eca305341ef7733273d622e0aef38b265795e4d908427b0d9e698dd042cb",
+    "outputs_v2/analysis_v2_1/institutions_validated/a9_geography/corresponding_author_coverage.json": "bc23a4bde2e72ffa4b0001713e30852b9ad8530e3846275791a7fc2d892535e7",
+    "outputs_v2/analysis_v2_1/institutions_validated/a11_sensitivity/s12_corresponding_author/not_run.json": "d7f7d59f6b0fc248bf640272d40fc71fa3ae07e39ed2c4ad23d52513c20bb31d",
+    "outputs_v2/analysis_v2_1/institutions_validated/a9_geography/leading_countries.json": "2eda657f21680886cf6c0d34b0bf9689cf94f17e1c4bae1d9a112bf62d868338",
+    "outputs_v2/analysis_v2_1/institutions_validated/a9_geography/country_by_year.csv": "59b694c3a7a587af104a111e9e1fec71cc07f92b9cd63e10262f7aa7e75ab84a",
+    "outputs_v2/analysis_v2_1/institutions_validated/a9_geography/country_by_window.csv": "8d2e86b1bcc6a5524429427a4cce1ad86048ff39b8160ff7ea341ca267380cfc",
+    "outputs_v2/analysis_v2_1/institutions_validated/a9_geography/us_series.csv": "3dd6a324affa9388bc2150a647ab5b707206ddb657a959af6422b346b2bbfbc7",
+    "outputs_v2/analysis_v2_1/institutions_validated/a9_geography/us_growth.json": "59a360f15a21e15b903713ccbbe40804b6d42ef19f99101dd958e02b748352cf",
+    "outputs_v2/analysis_v2_1/institutions_validated/a1_a2_counts/periods.csv": "dd6d21ec2ef76f0b51dba99d547613b4889df140d2f0a5f2a2674768b6c84604",
+    "data/labels_v2/openalex/archive.jsonl": "a68624d8d7a1331dbf9a9a8860857e820707842e7c549fd0f8f5f0ec4b255d2b",
+    "outputs_v2/l3_openalex/parse/manifest.json": "36e8797fd0708ed891e629039a352867478990ba1041dc0491b654d2b5460942",
+    "outputs_v2/l3_openalex/parse/works.parquet": "5e61421ea7e8f6ed376e3d4232a4b9e7c1fd384689c1a7cfb5acc031cc4ac4f1",
+    "outputs_v2/l3_openalex/parse/affiliations.parquet": "0f808e0e5e3d24760bac3179198b2ade368fc6257fb4803d5f879230053cda05",
+    "outputs_v2/l3_openalex/fetch/manifest.json": "145ecc6c0e3a9515e7724ce692894c2052c0729c0d50362ad70c36fa06e659a5",
+    "outputs_v2/analysis_v2_1/s12_corresponding_author/summary.json": "b5133f94c66e59d9762f2fbdf65977bae0f892b766760a3af58cacd9b4fd7476",
+    "outputs_v2/analysis_v2_1/s12_corresponding_author/coverage_by_year.csv": "c6d334c5186dd34d0dfb5449d012ec89c6b77aa3a41a8534318f439950ac97f6",
+    "outputs_v2/analysis_v2_1/s12_corresponding_author/country_by_year.csv": "9398f779fba4d1d961f1a2206b9b04383640442cf37264b7ff597d958abe9c29",
+    "outputs_v2/analysis_v2_1/s12_corresponding_author/us_series.csv": "f90ac7466b6cf174b9f97168c2e6b6f26831b31d9efda828df7fa55c412502d4",
+    "outputs_v2/analysis_v2_1/s12_corresponding_author/manifest.json": "9bc7c8b728085b0d3719ca70bd3b566cb84ce5412609e7188eda9eec643b5b6c"
+  },
+  "retrieval": "none (the archive retrieved for L3 on 27 Nov 2026 is read; nothing is sent)",
+  "seeds": "none (no resampling)",
+  "versions": {
+    "python": "3.12.3",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.16.1"
+  },
+  "scratch": false,
+  "outputs_sha256": {
+    "summary.json": "1beaa775bea30d531080d7584d053d945290ed257ffb5abbd707beaacff6b1d1",
+    "coverage_by_year.csv": "4030808c97d7499ee60f07afdfa742774f994a6a7eeed8f5907b19ede218a50d",
+    "country_by_year.csv": "17e02e4ef6757d7847fa1dd9b4f5a476a46d5ddab48bf29a75098231c21d54ea",
+    "us_series.csv": "0b42a906f289070209ba3bc30d34e65d65b98e456f68603862caefdc9af32319",
+    "agreement_with_email_proxy.csv": "ac993cd022a2412d8d703c50d693ebd71290c0e863e408ad01a9ff5c55d7f7eb"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "measure": "multinational",
+  "network": {
+    "window": "2016-2025",
+    "model": "logit(indicator) ~ linear year; sklearn LogisticRegression, no penalty, cells",
+    "n_publications": 14453,
+    "n_with_indicator": 3964,
+    "ci_method": "percentile bootstrap over publications, 1000 resamples",
+    "n_boot": 1000,
+    "seed_key": [
+      20261304,
+      2016,
+      2025,
+      5
+    ],
+    "estimable": true,
+    "log_odds_slope": 0.0012052529530105973,
+    "odds_ratio_per_year": 1.0012059795622377,
+    "ci_low": 0.987175843656052,
+    "ci_high": 1.015090343940643,
+    "converged": false,
+    "n_boot_not_estimable": 0
+  },
+  "publication": {
+    "window": "2016-2025",
+    "model": "logit(indicator) ~ linear year; sklearn LogisticRegression, no penalty, cells",
+    "n_publications": 14507,
+    "n_with_indicator": 3989,
+    "ci_method": "percentile bootstrap over publications, 1000 resamples",
+    "n_boot": 1000,
+    "seed_key": [
+      20261304,
+      2016,
+      2025,
+      5
+    ],
+    "estimable": true,
+    "log_odds_slope": 0.0007578406872331802,
+    "odds_ratio_per_year": 1.0007581279210414,
+    "ci_low": 0.9871314501607211,
+    "ci_high": 1.0146288575113571,
+    "converged": false,
+    "n_boot_not_estimable": 0
+  }
+}
