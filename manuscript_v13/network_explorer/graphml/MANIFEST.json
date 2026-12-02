@@ -1,0 +1,164 @@
+{
+  "script": "scripts/revision/export_network_graphml.py",
+  "explorer_built_at": "2026-11-30T17:18:49+00:00",
+  "inputs_checked": [
+    "manuscript_v11/network_explorer/data/edges.parquet",
+    "manuscript_v11/network_explorer/data/institutions.parquet",
+    "manuscript_v11/network_explorer/data/nodes.parquet",
+    "manuscript_v11/network_explorer/data/unit_nodes.parquet",
+    "manuscript_v11/network_explorer/data/unit_ties.parquet",
+    "manuscript_v11/network_explorer/data/units.parquet"
+  ],
+  "files": {
+    "institutions_2016_2019_all_publications.graphml": {
+      "nodes": 3213,
+      "ties": 11638,
+      "sha256": "4c9d899e2547965a05b47fb57605916a98f12cb2d8ae6e894528d1d255c8fce6"
+    },
+    "institutions_2016_2019_us_federal.graphml": {
+      "nodes": 545,
+      "ties": 1932,
+      "sha256": "74827c76588d69b4af16daa8413d429c7069810b4d81f367a9a7eeb8ffce0e64"
+    },
+    "institutions_2016_2019_non_us_or_international.graphml": {
+      "nodes": 366,
+      "ties": 1206,
+      "sha256": "0dbbbcbe01556f9d2683868c19f053b42d958e05fa5c8ce73ada7fd4830b2b7b"
+    },
+    "institutions_2016_2019_no_grant_recorded.graphml": {
+      "nodes": 2804,
+      "ties": 9163,
+      "sha256": "c388b34d1bc64bc053a5217ae62c13cc799f09fce1046ad8163119387b7bd75f"
+    },
+    "institutions_2020_2021_all_publications.graphml": {
+      "nodes": 4230,
+      "ties": 22914,
+      "sha256": "7a75d199e7e2d48d194e301dd5e39512d02dbe9758a7e0e5497039ef8faa02c3"
+    },
+    "institutions_2020_2021_us_federal.graphml": {
+      "nodes": 729,
+      "ties": 4747,
+      "sha256": "0dad72254794c8c950d2804cbde95865f82567519400250d237efa1f853ea675"
+    },
+    "institutions_2020_2021_non_us_or_international.graphml": {
+      "nodes": 861,
+      "ties": 3377,
+      "sha256": "5fcba1fbc8c20f33c88f1d1b918d9803424211036897f5942cce4fb288a3c173"
+    },
+    "institutions_2020_2021_no_grant_recorded.graphml": {
+      "nodes": 3525,
+      "ties": 15287,
+      "sha256": "eb623b8dcacddc3c54c7f003ed66d6b66e5da169498293b9e9dda0f2cb967d2c"
+    },
+    "institutions_2022_2023_all_publications.graphml": {
+      "nodes": 5445,
+      "ties": 32934,
+      "sha256": "cf8ed9ac157b05643f7b096945815c3e868ae9e6469f48ab75370acecf5b4c38"
+    },
+    "institutions_2022_2023_us_federal.graphml": {
+      "nodes": 778,
+      "ties": 4537,
+      "sha256": "a0ca27942b1e0b4c556b7ee7859d66462569d0cf5a85c045f5bb3135bbecd0d6"
+    },
+    "institutions_2022_2023_non_us_or_international.graphml": {
+      "nodes": 1257,
+      "ties": 5640,
+      "sha256": "cb02a6891e1346fae4c6111163003a4086dc4d02c29da99ae8c941558bd898b4"
+    },
+    "institutions_2022_2023_no_grant_recorded.graphml": {
+      "nodes": 4546,
+      "ties": 23616,
+      "sha256": "054e3812945dd7885e8efb6db7cc3960f70e59cb1c8e0a498f6ee237fbacdcc2"
+    },
+    "institutions_2024_2024_all_publications.graphml": {
+      "nodes": 3827,
+      "ties": 17105,
+      "sha256": "f20b450c26f4e7456958a60d6961bfd6954e0be9ee90c3e745e668bc5b7b651d"
+    },
+    "institutions_2024_2024_us_federal.graphml": {
+      "nodes": 562,
+      "ties": 3957,
+      "sha256": "0cf59fb62b39737229dda464ad1e51bebb7b7889b14e8594eb48129773e62530"
+    },
+    "institutions_2024_2024_non_us_or_international.graphml": {
+      "nodes": 952,
+      "ties": 3246,
+      "sha256": "002823c86f8dfe07e05cfbefe5462c34b09cd91dadb7dfc2740a6432d3268966"
+    },
+    "institutions_2024_2024_no_grant_recorded.graphml": {
+      "nodes": 3090,
+      "ties": 10490,
+      "sha256": "b2f51a5f29027c437aaffcc66af18499f5310e0c46435c056a38c6a564091b18"
+    },
+    "institutions_2025_2025_all_publications.graphml": {
+      "nodes": 5279,
+      "ties": 25828,
+      "sha256": "861d81e91fcdec264c272ebe010ecb2a49906a08aabbc8b5e9015c96cd371d83"
+    },
+    "institutions_2025_2025_us_federal.graphml": {
+      "nodes": 494,
+      "ties": 2828,
+      "sha256": "fdef33976af9ee8e5f35d71bb6f218533a1636fb8431cb6c3da0436868aee13c"
+    },
+    "institutions_2025_2025_non_us_or_international.graphml": {
+      "nodes": 1317,
+      "ties": 5143,
+      "sha256": "73a59a816114cd7ee194b372215030d317c15c9d34e296205748aca0dd64212d"
+    },
+    "institutions_2025_2025_no_grant_recorded.graphml": {
+      "nodes": 4507,
+      "ties": 18472,
+      "sha256": "93b982a3f2e8d949e866977fd935a175df03ee1b622ca74277b7cc40cda01850"
+    },
+    "institutions_2016_2025_all_publications.graphml": {
+      "nodes": 12956,
+      "ties": 98472,
+      "sha256": "be7acbca86b87ec0f13b092655e022811276e623c5f257bb6f8568d5bba913d8"
+    },
+    "institutions_2016_2025_us_federal.graphml": {
+      "nodes": 1859,
+      "ties": 16228,
+      "sha256": "9dcb134b322fa967761b4f4b5af62c5b7e1e0149de83bfd4a2635ef1851b35dd"
+    },
+    "institutions_2016_2025_non_us_or_international.graphml": {
+      "nodes": 3228,
+      "ties": 17529,
+      "sha256": "e188e6f04600ade812c0a508dc77521d2d855621ec56604ca677a53d43780fc9"
+    },
+    "institutions_2016_2025_no_grant_recorded.graphml": {
+      "nodes": 11250,
+      "ties": 70893,
+      "sha256": "3e8179b85acf939b5a74ea1d4a6921b50d5522ff88e65f1b89006e33cd999210"
+    },
+    "units_2016_2019.graphml": {
+      "nodes": 6331,
+      "ties": 16167,
+      "sha256": "4ae47907502d75fbee8d393302b2a9529267ceced9b5a064e1ec6f6e75dc5bf7"
+    },
+    "units_2020_2021.graphml": {
+      "nodes": 8651,
+      "ties": 29945,
+      "sha256": "8bad9d1e449aaea3acddce631f0c1803a5f91bf7963ad4ec8d33da54dafa5df4"
+    },
+    "units_2022_2023.graphml": {
+      "nodes": 12183,
+      "ties": 46181,
+      "sha256": "de09d7996b28f6175ca38c81f0c4f679bd43c1d5745b89cae15cf963e8d59418"
+    },
+    "units_2024_2024.graphml": {
+      "nodes": 7978,
+      "ties": 27551,
+      "sha256": "8acb04141e2ff9ca19f51b097b3f38e405fb0556196230c652ba7d6e6351635b"
+    },
+    "units_2025_2025.graphml": {
+      "nodes": 11725,
+      "ties": 37629,
+      "sha256": "ffdf4c87586f47a7e5dc4328175bff6267a8ee174d690d4bc1d5d054179bae93"
+    },
+    "units_2016_2025.graphml": {
+      "nodes": 38006,
+      "ties": 151565,
+      "sha256": "ab45d61be6f9ec63e6d5d962e2ba0419d9c887d6bf9167c6f56a8f5874c035d1"
+    }
+  }
+}
