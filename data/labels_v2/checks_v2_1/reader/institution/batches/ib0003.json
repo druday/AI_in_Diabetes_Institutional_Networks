@@ -1,0 +1,760 @@
+{
+ "batch_id": "ib0003",
+ "set": "institution",
+ "seed": 20261246,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "v125",
+   "text": "Centre for Evidence-based Healthcare, University Hospital Carl Gustav Carus, Technical University Dresden, Dresden, Germany",
+   "institution_name": "University Hospital Carl Gustav Carus",
+   "country_code": "DE",
+   "city": "Dresden",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "National Center for Tumor Diseases, University Hospital \"Carl Gustav Carus,\" Technische Universitat (TU) Dresden, Dresden, Germany",
+    "Department of Medicine III, Carl Gustav Carus University Hospital, Dresden, Germany",
+    "Department of Paediatrics, University Hospital Carl Gustav Carus, Dresden, Germany"
+   ],
+   "similar": [
+    {
+     "name": "Children's Hospital Carl Gustav Carus",
+     "city": "Dresden"
+    },
+    {
+     "name": "Klinik und Poliklinik für Augenheilkunde",
+     "city": "Dresden"
+    },
+    {
+     "name": "Carl von Ossietzky Universität Oldenburg",
+     "city": "Oldenburg"
+    },
+    {
+     "name": "Herzzentrum Dresden Universitätsklinik",
+     "city": "Dresden"
+    },
+    {
+     "name": "Technische Universität Dresden",
+     "city": "Dresden"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "unit_id": "v169",
+   "text": "Department of Neurology, West China Hospital, Sichuan University, Chengdu, 610000, China",
+   "institution_name": "West China Hospital of Sichuan University",
+   "country_code": "CN",
+   "city": "Chengdu",
+   "types": "funder|healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of Nephrology, Institute of Nephrology, West China Hospital of Sichuan University, Chengdu, China",
+    "Department of Respiratory and Critical Care Medicine, West China Hospital of Sichuan University, Chengdu, China",
+    "Department of Endocrinology and Metabolism, Adrenal Center, West China Hospital of Sichuan University, Number 37 Guoxue Alley, Wuhou District, Chengdu, 610041, China, 86 18227387870",
+    "Nephrology Department of West China Hospital, School of Nursing, Sichuan University, Chengdu, China",
+    "Department of Nuclear Medicine, West China Hospital, Sichuan University, No 37. Guoxue Alley, 610041, Chengdu, China"
+   ],
+   "similar": [
+    {
+     "name": "West China Second University Hospital of Sichuan University",
+     "city": "Chengdu"
+    },
+    {
+     "name": "Xizang Hospital of West China Hospital, Sichuan University",
+     "city": "LaSa"
+    },
+    {
+     "name": "The First People's Hospital of Shuangliu District",
+     "city": "Chengdu"
+    },
+    {
+     "name": "West China Hospital Sichuan University Jintang Hospital",
+     "city": "Chengdu"
+    },
+    {
+     "name": "West China Second Hospital, Sichuan University",
+     "city": "Chengdu"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "unit_id": "v116",
+   "text": "Society for Health Allied Research & Education, India (SHARE INDIA), Hyderabad, Telangana, India",
+   "institution_name": "Society for Health Allied Research & Education, India (SHARE INDIA)",
+   "country_code": "IN",
+   "city": "Hyderabad",
+   "types": "nonprofit",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "India Health Action Trust",
+     "city": "Bengaluru"
+    },
+    {
+     "name": "World Health Organization - India",
+     "city": "New Delhi"
+    },
+    {
+     "name": "Dr. B. C. Roy College of Pharmacy & Allied Health Sciences",
+     "city": "Durgapur"
+    },
+    {
+     "name": "Indian Council of Medical Research",
+     "city": "New Delhi"
+    },
+    {
+     "name": "Public Health Foundation of India",
+     "city": "New Delhi"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "unit_id": "v279",
+   "text": "Department of Cell Biology, Physiology and Immunology, University of Cordoba, Cordoba, Cordoba, 14071, Spain",
+   "institution_name": "University of Córdoba",
+   "country_code": "ES",
+   "city": "Córdoba",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Medicine, University of Cordoba, Cordoba, 14004, Spain",
+    "Dep. Bioquimica y Biologia Molecular, Campus de Rabanales C6-1-E17, Campus de Excelencia Internacional Agroalimentario (ceiA3), Universidad de Cordoba, Cordoba, Spain",
+    "Department of Cell Biology, Physiology and Immunology, University of Cordoba / Maimonides Biomedical Research Institute of Cordoba (IMIBIC), Cordoba, Spain",
+    "Department of Psychology, University of Cordoba, Cordoba, Spain",
+    "Dep. Genetica, Universidad de Cordoba, Cordoba, Spain"
+   ],
+   "similar": [
+    {
+     "name": "Instituto Maimónides de Investigación Biomédica de Córdoba",
+     "city": "Córdoba"
+    },
+    {
+     "name": "Maimonides Biomedical Research Institute of Cordoba",
+     "city": "Cordoba"
+    },
+    {
+     "name": "Sur de Cordoba Health Management Area",
+     "city": "Cordoba"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "unit_id": "v021",
+   "text": "Hellenic Society of Hematology, Athens, Greece",
+   "institution_name": "Hellenic Society of Hematology",
+   "country_code": "GR",
+   "city": "Athens",
+   "types": "nonprofit",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Hellenic Mediterranean University",
+     "city": "Heraklion"
+    },
+    {
+     "name": "Hellenic Naval Academy",
+     "city": "Piraeus"
+    },
+    {
+     "name": "Hellenic Open University",
+     "city": "Pátrai"
+    },
+    {
+     "name": "Hellenic Red Cross",
+     "city": "Athens"
+    },
+    {
+     "name": "International Hellenic University",
+     "city": "Thessaloniki"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "unit_id": "v297",
+   "text": "Far EasTone Telecommunications Co., Ltd., Taipei City, Taiwan",
+   "institution_name": "Far EasTone Telecommunications Co., Ltd.",
+   "country_code": "TW",
+   "city": "Taipei City",
+   "types": "company",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "iXensor Co. Ltd.",
+     "city": "Taipei"
+    },
+    {
+     "name": "ACT Genomics Co., Ltd.",
+     "city": "Taipei"
+    },
+    {
+     "name": "Xantho Biotechnology Co., Ltd.",
+     "city": "Taipei"
+    },
+    {
+     "name": "Far Eastern Memorial Hospital",
+     "city": "Taipei"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "unit_id": "v080",
+   "text": "Clin Medical Instrument Co, Ltd, Shanghai, China",
+   "institution_name": "Clin Medical Instrument Co, Ltd",
+   "country_code": "CN",
+   "city": "Shanghai",
+   "types": "company",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Huiying Medical Technology (Beijing) Co. Ltd",
+     "city": "Beijing"
+    },
+    {
+     "name": "Shanghai Phoebus Medical Co. Ltd.",
+     "city": "Shanghai"
+    },
+    {
+     "name": "YIWEI Medical Technology Co., Ltd",
+     "city": "ShenZhen"
+    },
+    {
+     "name": "Beijing Shanggong Medical Technology Co., Ltd.",
+     "city": "Beijing"
+    },
+    {
+     "name": "Beijing Wuji Medical Technology Co., Ltd",
+     "city": "Beijing"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "unit_id": "v037",
+   "text": "Department of Biomedical Engineering, National Defense Medical Center, Taipei, 114, Taiwan, ROC",
+   "institution_name": "National Defense Medical Center",
+   "country_code": "TW",
+   "city": "Taipei",
+   "types": "funder|healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of Ophthalmology, Tri-Service General Hospital, National Defense Medical Center, Taipei, Taiwan",
+    "Division of Endocrinology and Metabolism, Department of Internal Medicine, Tri-Service General Hospital, National Defense Medical Center, Taipei, Taiwan",
+    "School of Medicine, National Defense Medical Center, Taipei 11490, Taiwan",
+    "School of Public Health, National Defense Medical Center, Taipei, Taiwan",
+    "Department and Graduate Institute of Biochemistry, National Defense Medical Center, Taipei, Taiwan, ROC"
+   ],
+   "similar": [
+    {
+     "name": "National Defense Medical University",
+     "city": "Taipei"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "unit_id": "v218",
+   "text": "Jothydev's Diabetes Research Centre, Trivandrum, Kerala India",
+   "institution_name": "Jothydev's Diabetes and Research Center",
+   "country_code": "IN",
+   "city": "Thiruvananthapuram",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Jothydev's Diabetes Research Centre, Konkalam Road, Mudavanmugal, Trivandrum, Kerala 695032, India",
+    "Department of Diabetology, Jothydev's Diabetes and Research Centre, Mudavanmugal, Thiruvananthapuram, Kerala, India",
+    "Jothydev's Diabetes and Research Center, Kerala, India",
+    "Jothydev's Diabetes Research Center, Kochi, Kerala, India",
+    "Department of Diabetes, Jothydev's Diabetes Research Centre, Trivandrum, Kerala, India"
+   ],
+   "similar": [
+    {
+     "name": "Jothydev's Diabetes Research Centers",
+     "city": ""
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "unit_id": "v081",
+   "text": "Department of Internal Medicine (I), Osaka Medical College, Takatsuki, Japan",
+   "institution_name": "Osaka Medical College",
+   "country_code": "JP",
+   "city": "Takatsuki",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Department of Cardiology, Osaka Medical College, Takatsuki, Japan",
+    "Department of Microbiology and Infection Control, Osaka Medical College, Takatsuki, Japan",
+    "Department of Dentistry and Oral Surgery, Osaka Medical College, 2-7 Daigaku-machi. Takatsuki City, Osaka, 569-8686, Japan",
+    "Department of Hygiene and Public Health, Osaka Medical College, Takatsuki, Japan"
+   ],
+   "similar": [
+    {
+     "name": "Osaka National Hospital",
+     "city": "Osaka"
+    },
+    {
+     "name": "The University of Osaka",
+     "city": "Osaka"
+    },
+    {
+     "name": "Osaka Metropolitan University",
+     "city": "Osaka"
+    },
+    {
+     "name": "Osaka Police Hospital",
+     "city": "Osaka"
+    },
+    {
+     "name": "Osaka University Hospital",
+     "city": "Suita"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "unit_id": "v075",
+   "text": "Antaros Medical AB, Molndal, Sweden [initials]",
+   "institution_name": "Antaros Medical (Sweden)",
+   "country_code": "SE",
+   "city": "Mölndal",
+   "types": "company",
+   "parent_names": "",
+   "others": [
+    "Antaros Medical, BioVenture Hub, Molndal, Sweden",
+    "Antaros Medical, Molndal, Sweden",
+    "Antaros Medical AB, BioVenture Hub, Sweden"
+   ],
+   "similar": []
+  },
+  {
+   "id": "12",
+   "unit_id": "v146",
+   "text": "CH Cotentin, Cherbourg, France",
+   "institution_name": "Centre Hospitalier Public du Cotentin",
+   "country_code": "FR",
+   "city": "Cherbourg-en-Cotentin",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "13",
+   "unit_id": "v052",
+   "text": "Department of Pathology, Wroclaw Medical University, 50-368 Wroclaw, Poland",
+   "institution_name": "Wroclaw Medical University",
+   "country_code": "PL",
+   "city": "Wroclaw",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Neonatology, Wroclaw Medical University, Wroclaw, Poland",
+    "Second Department and Clinic of General and Oncological Surgery, Wroclaw Medical University, 50-556 Wroclaw, Poland",
+    "Department of Family Medicine, Wroclaw Medical University, Poland",
+    "Department of Clinical Immunology, Wroclaw Medical University, Wroclaw, Poland",
+    "Department of Angiology, Hypertension and Diabetology, Wroclaw Medical University, Wroclaw, Poland"
+   ],
+   "similar": [
+    {
+     "name": "Gdańsk Medical University",
+     "city": "Gdansk"
+    },
+    {
+     "name": "Medical University of Silesia",
+     "city": "Katowice"
+    },
+    {
+     "name": "Medical University of Warsaw",
+     "city": "Warsaw"
+    },
+    {
+     "name": "Pomeranian Medical University",
+     "city": "Szczecin"
+    },
+    {
+     "name": "Medical University of Białystok",
+     "city": "Bialystok"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "unit_id": "v217",
+   "text": "College of Health and Human Services, School of Nursing, George Mason University, Fairfax, Virginia",
+   "institution_name": "George Mason University",
+   "country_code": "US",
+   "city": "Fairfax",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Microbiome Analysis Center, George Mason University, Manassas, Virginia",
+    "Department of Nutrition and Food Studies, George Mason University, Fairfax, VA, United States",
+    "Health Informatics Program, George Mason University, Fairfax, VA, USA",
+    "School of Nursing, George Mason University, Fairfax, Virginia",
+    "School of Systems Biology, George Mason University (GMU), Fairfax, VA 22030, USA"
+   ],
+   "similar": [
+    {
+     "name": "George Washington University",
+     "city": "Washington"
+    },
+    {
+     "name": "Virginia Mason Medical Center",
+     "city": "Seattle"
+    },
+    {
+     "name": "Benaroya Research Institute",
+     "city": "Seattle"
+    },
+    {
+     "name": "Community Ministry of Prince George’s County",
+     "city": "Upper Marlboro"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "unit_id": "v229",
+   "text": "Department of Ophthalmology, Faculty of Medicine, Graduate School of Medicine, Hokkaido University, N-15, W-7, Kita-ku, Sapporo, 060-8638, Japan",
+   "institution_name": "Hokkaido University",
+   "country_code": "JP",
+   "city": "Sapporo",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Division of Preventive Dentistry, Department of Oral Health Science, Graduate School of Dental Medicine, Hokkaido University, Sapporo, Japan",
+    "Department of Obstetrics and Gynecology, Hokkaido University Graduate School of Medicine, Hokkaido, Japan",
+    "Department of Ophthalmology, Faculty of Medicine and Graduate School of Medicine, Hokkaido University, N-15, W-7, Kita-ku, Sapporo 060-8638, Japan",
+    "Faculty of Health Sciences, Hokkaido University, Sapporo, Japan",
+    "Department of Biostatistics, Graduate School of Medicine, Hokkaido University, Kita 8, Nishi 5, Kita-ku, Sapporo, Hokkaido 060-0808, Japan"
+   ],
+   "similar": [
+    {
+     "name": "Hokkaido University Hospital",
+     "city": "Sapporo"
+    },
+    {
+     "name": "Hokkaido University of Education",
+     "city": "Sapporo"
+    },
+    {
+     "name": "Akita University",
+     "city": "Akita"
+    },
+    {
+     "name": "Chiba University",
+     "city": "Chiba"
+    },
+    {
+     "name": "Chuo University",
+     "city": "Hachiōji"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "unit_id": "v083",
+   "text": "Department of Clinical Biochemistry, School of Medicine, Ilam University of Medical Sciences, Ilam, Iran",
+   "institution_name": "Medical University of Ilam",
+   "country_code": "IR",
+   "city": "Īlām",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Psychosocial Injuries Researches Centre, Ilam University of Medical Sciences, Ilam, Iran",
+    "Department of Anatomy, Faculty of Medicine, Ilam University of Medical Sciences, Ilam, Iran",
+    "Department of Microbiology, Faculty of Medicine, Ilam University of Medical Sciences, Ilam, Iran",
+    "Department of Gastroenterology, Faculty of Medicine, Ilam University of Medical Sciences, Ilam, Iran",
+    "Department of Social Medicine, Faculty of Medicine, Ilam University of Medical Sciences, Ilam, Iran"
+   ],
+   "similar": []
+  },
+  {
+   "id": "17",
+   "unit_id": "v172",
+   "text": "Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, David Geffen School of Medicine at UCLA, 900 Veteran Avenue, 24-130 Warren Hall, Los Angeles, CA, 90095, USA",
+   "institution_name": "University of California, Los Angeles",
+   "country_code": "US",
+   "city": "Los Angeles",
+   "types": "education|funder",
+   "parent_names": "University of California System",
+   "others": [
+    "Div. of Interventional Neuroradiology, Dept. of Radiological Sciences, David Geffen School of Medicine at UCLA, Los Angeles, CA 90095, USA",
+    "Department of Orthopaedic Surgery, David Geffen School of Medicine at UCLA, Los Angeles, California, USA",
+    "Department of Ophthalmology and Jules Stein Eye Institute, David Geffen School of Medicine at UCLA, University of California, Los Angeles, CA, USA",
+    "Anderson School of Management, University of California Los Angeles, Los Angeles, CA, USA",
+    "David Geffen School of Medicine, University of California Los Angeles, Los Angeles, CA, USA"
+   ],
+   "similar": [
+    {
+     "name": "University of Southern California",
+     "city": "Los Angeles"
+    },
+    {
+     "name": "California State University Los Angeles",
+     "city": "Los Angeles"
+    },
+    {
+     "name": "University of California Los Angeles Health Systems",
+     "city": "Los Angeles"
+    },
+    {
+     "name": "University of California System",
+     "city": "Oakland"
+    },
+    {
+     "name": "University of California, Berkeley",
+     "city": "Berkeley"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "unit_id": "v019",
+   "text": "CHU Nantes, Nantes Universite, Service de Nephrologique, Institut de Transplantation Uro-Nephrologique, Nantes, France",
+   "institution_name": "Nantes Université",
+   "country_code": "FR",
+   "city": "Nantes",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "L'institut du thorax, CNRS, INSERM, Nantes Universite, Nantes, France"
+   ],
+   "similar": [
+    {
+     "name": "Centre Hospitalier Universitaire de Nantes",
+     "city": "Nantes"
+    },
+    {
+     "name": "CHU Laennec de Nantes",
+     "city": "Nantes"
+    },
+    {
+     "name": "CHU Hotel Dieu de Nantes",
+     "city": "Nantes"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "unit_id": "v251",
+   "text": "Cliniques St Luc, Universite catholique de Louvain, Brussels, Belgium",
+   "institution_name": "UCLouvain",
+   "country_code": "BE",
+   "city": "Louvain-la-Neuve",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Clinical Pharmacy and Pharmacoepidemiology Research Group, Louvain Drug Research Institute (LDRI), Universite Catholique de Louvain, 1200, Brussels, Belgium",
+    "Faculty of Economics School of Management, University of Louvain, Louvain, Belgium",
+    "Universite Catholique de Louvain, Louvain, Belgium",
+    "Research Institute for Health and Society (IRSS), UCL, Belgium",
+    "Louvain School of Statistics, Biostatistics and Actuarial Sciences, UCLouvain, Louvain-la-Neuve, Belgium"
+   ],
+   "similar": [
+    {
+     "name": "KU Leuven",
+     "city": "Leuven"
+    },
+    {
+     "name": "UCLouvain Saint-Louis Brussels",
+     "city": "Brussels"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "unit_id": "v186",
+   "text": "Swiss TPH, University of Basel, Basel, Switzerland",
+   "institution_name": "University of Basel",
+   "country_code": "CH",
+   "city": "Basel",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "University of Basel, Basel, Switzerland",
+    "Department of Clinical Research, University of Basel, Basel, Switzerland",
+    "Department of Ophthalmology, University of Basel, 4031, Basel, Switzerland",
+    "Department of Sport, Exercise and Health, University of Basel, Basel, Switzerland",
+    "University of Basle, Basle, Switzerland"
+   ],
+   "similar": [
+    {
+     "name": "University Hospital of Basel",
+     "city": "Basel"
+    },
+    {
+     "name": "University Children’s Hospital Basel",
+     "city": "Basel"
+    },
+    {
+     "name": "Institute of Molecular and Clinical Ophthalmology Basel",
+     "city": "Basel"
+    },
+    {
+     "name": "University Digestive Health Care Centre Basel-Clarunis",
+     "city": "Basel"
+    },
+    {
+     "name": "Roche Innovation Center Basel",
+     "city": "Basel"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "unit_id": "v093",
+   "text": "Department of Clinical Medical Research, Binhai County People's Hospital, Binhai Clinical College, Yangzhou University Medical College, Yancheng, Jiangsu, China",
+   "institution_name": "Binhai County People's Hospital",
+   "country_code": "CN",
+   "city": "Yancheng",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of Gastroenterology and Hepatology, Binhai County People's Hospital, Yancheng, China"
+   ],
+   "similar": []
+  },
+  {
+   "id": "22",
+   "unit_id": "v194",
+   "text": "Immunidex Ltd., London, United Kingdom",
+   "institution_name": "Immunidex Ltd.",
+   "country_code": "GB",
+   "city": "London",
+   "types": "company",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "23",
+   "unit_id": "v160",
+   "text": "South Texas Diabetes and Obesity Institute, School of Medicine, University of Texas Rio-Grande Valley, Brownsville, TX USA",
+   "institution_name": "The University of Texas Rio Grande Valley",
+   "country_code": "US",
+   "city": "Edinburg",
+   "types": "education|funder",
+   "parent_names": "The University of Texas System",
+   "others": [
+    "Department of Human Genetics, School of Medicine, South Texas Diabetes and Obesity Institute, The University of Texas Rio Grande Valley, Brownsville, TX, United States",
+    "Department of Family and Community Medicine, Department of Human Genetics, School of Medicine, University of Texas Rio Grande Valley, Harlingen, TX, United States",
+    "School of Podiatric Medicine, The University of Texas Rio Grande Valley, Harlingen, TX 78550, USA",
+    "Department of Human Genetics, School of Medicine, South Texas Diabetes and Obesity Institute, University of Texas Rio Grande Valley, Brownsville, TX, United States",
+    "Department of Human Genetics, Genomics Computing Center, School of Medicine, South Texas Diabetes and Obesity Institute, University of Texas Rio Grande Valley, Brownsville, TX, United States"
+   ],
+   "similar": [
+    {
+     "name": "University of Texas",
+     "city": "Dallas"
+    },
+    {
+     "name": "University of Texas",
+     "city": "Houston"
+    },
+    {
+     "name": "University of Texas",
+     "city": ""
+    },
+    {
+     "name": "The University of Texas System",
+     "city": "Austin"
+    },
+    {
+     "name": "Texas Christian University",
+     "city": "Fort Worth"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "unit_id": "v202",
+   "text": "Duke Global Health Institute, Duke Clinical Research Institute, and Duke University School of Medicine, Durham, NC, USA",
+   "institution_name": "Duke University",
+   "country_code": "US",
+   "city": "Durham",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Division of Endocrinology, Diabetes and Metabolism, Duke University School of Medicine, Durham, NC, USA",
+    "Department of Medicine, Duke University, Durham, NC, USA",
+    "Duke Clinical Research Institute, Duke University, Durham, NC [initials]",
+    "Department of Biology & L. E. Anderson Bryophyte Herbarium, Duke University, Durham, NC, USA",
+    "Duke School of Nursing, Duke University, Durham, NC"
+   ],
+   "similar": [
+    {
+     "name": "Duke University Hospital",
+     "city": "Durham"
+    },
+    {
+     "name": "Duke",
+     "city": "Durham"
+    },
+    {
+     "name": "Duke Medical Center",
+     "city": "Durham"
+    },
+    {
+     "name": "Duke University Health System",
+     "city": "Durham"
+    },
+    {
+     "name": "Duke Health",
+     "city": "Durham"
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "unit_id": "v115",
+   "text": "Atlanta VA Medical Center, Atlanta, Georgia, USA",
+   "institution_name": "Atlanta VA Medical Center",
+   "country_code": "US",
+   "city": "Decatur",
+   "types": "healthcare",
+   "parent_names": "Atlanta VA Health Care System",
+   "others": [
+    "US Department of Veterans Affairs, Atlanta VA Medical Center, Rehabilitation Research & Development Center of Excellence, Atlanta, Georgia",
+    "Ophthalmology Division, Atlanta VA Medical Center, Decatur, Georgia",
+    "Atlanta VA Medical Center, Decatur, GA, USA Nutrition and Health Sciences, Graduate Division of Biological and Biomedical Sciences, Emory University, Atlanta, GA, USA",
+    "Division of Mental Health, Atlanta VA Medical Center, GA, USA",
+    "Atlanta VA Medical Center, 1670 Clairmont Rd, 151CSC, Decatur, GA, 30033, USA"
+   ],
+   "similar": [
+    {
+     "name": "Atlanta Veterans Administration Medical Center",
+     "city": "Atlanta"
+    },
+    {
+     "name": "Atlanta Veterans Affairs Medical Center",
+     "city": "Atlanta"
+    },
+    {
+     "name": "Durham VAMC",
+     "city": "Durham"
+    },
+    {
+     "name": "Edith Nourse Rogers Memorial Veterans Hospital",
+     "city": "Bedford"
+    },
+    {
+     "name": "Hunter Holmes McGuire VA Medical Center",
+     "city": "Richmond"
+    }
+   ]
+  }
+ ]
+}

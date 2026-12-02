@@ -1,0 +1,299 @@
+Check these 25 institution assignments. Each block: [item id] the unit text, the assigned institution, other units under the same institution ID, and similar names in the same country.
+
+[1] Laboratory of Data Discovery for Health (D24H), Hong Kong Science Park, Hong Kong SAR, China
+assigned institution: Laboratory of Data Discovery for Health | country: HK | city: Hong Kong | types: company | parents: (none)
+other units under the same institution ID:
+  (1) Laboratory of Data Discovery for Health (D24H), Hong Kong Science Park, Sha Tin, Hong Kong
+  (2) Laboratory of Data Discovery for Health (D24H), Hong Kong Science and Technology Park, Sha Tin, Hong Kong
+similar names in the same country (other institution IDs):
+  (a) Laboratory for Artificial Intelligence in Design | city: New Territories
+  (b) Advanced Data Analytics for Medical Science (ADAMS) Limited | city: (none)
+
+[2] Noida Institute of Engineering and Technology (Pharmacy Institute), 19, Knowledge Park-II, Greater Noida, India
+assigned institution: Noida Institute of Engineering and Technology | country: IN | city: Greater Noida | types: education | parents: (none)
+other units under the same institution ID:
+  (1) Department of Biotechnology, Noida Institute of Engineering and Technology, 19, Knowledge Park-II, Greater Noida, 201306, U.P, India
+  (2) Department of Biotechnology, Noida Institute of Engineering and Technology, Greater Noida, India
+  (3) Noida Institute of Engineering and Technology (Pharmacy Institute) [initials], Greater Noida, Uttar Pradesh, India
+similar names in the same country (other institution IDs):
+  (a) G.L. Bajaj Institute of Technology and Management Greater Noida | city: Greater Noida
+  (b) Amity University | city: Noida
+  (c) Noida International University | city: Greater Noida
+
+[3] Research Institute Diabetes Academy Mergentheim (FIDAM), Bad Mergentheim, Germany
+assigned institution: Research Institute Diabetes Academy Mergentheim | country: DE | city: Bad Mergentheim | types: education | parents: (none)
+other units under the same institution ID:
+  (1) Research Institute of the Diabetes Academy Mergentheim, Diabetes Center Mergentheim (DZM), Bad Mergentheim, Germany
+  (2) Research Institute Diabetes Academy Mergentheim, Bad Mergentheim, Germany
+  (3) Research Institute of the Diabetes Academy Mergentheim (FIDAM), Johann-Hammer-Str. 24, Bad Mergentheim 97980, Germany
+  (4) Research Institute Diabetes-Academy Mergentheim (FIDAM), Johann-Hammer-Str. 24, 97980, Bad Mergentheim, Germany
+similar names in the same country (other institution IDs):
+  (a) Diabetes Center Mergentheim | city: Bad Mergentheim
+  (b) Diabetes Clinic Mergentheim | city: Bad Mergentheim
+  (c) German Diabetes Center Mergentheim | city: Bad Mergentheim
+  (d) Forschungsinstitut der Diabetes Akademie Mergentheim | city: Bad Mergentheim
+
+[4] Department of HealthIT, Tufts Medicine, Boston, Massachusetts, USA
+assigned institution: Tufts Medicine | country: US | city: Boston | types: (none) | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Tufts Clinical and Translational Science Institute | city: Boston
+  (b) Tufts University | city: Medford
+  (c) Tufts Medical Center | city: Boston
+
+[5] KFH Nephrology Center, Aachen, Germany
+assigned institution: KFH Nephrology Center | country: DE | city: Aachen | types: facility | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Center of Nephrology Goettingen | city: Goettingen
+  (b) Nephrology, Endocrinology, Diabetology and Dialysis (NEDD*Grunstadt) | city: Grunstadt
+  (c) University Clinic for Nephrology and Hypertension, Diabetology and Endocrinology | city: Magdeburg
+
+[6] Department for Scientific Work, West Kazakhstan Marat Ospanov Medical University, Aktobe 030019, Kazakhstan
+assigned institution: West Kazakhstan Marat Ospanov Medical University | country: KZ | city: Aktobe | types: education | parents: (none)
+other units under the same institution ID:
+  (1) Department of Oncology, West Kazakhstan Marat Ospanov Medical University, Aktobe 030019, Kazakhstan
+  (2) Clinical Laboratory at University Medical Center, West Kazakhstan Marat Ospanov Medical University, Aktobe 030017, Kazakhstan
+  (3) Department of Internal Diseases-2, West Kazakhstan Marat Ospanov Medical University, Aktobe 030019, Kazakhstan
+  (4) Chemotherapy Division at University Medical Center, West Kazakhstan Marat Ospanov Medical University, Aktobe 030019, Kazakhstan
+similar names in the same country (other institution IDs):
+  (a) Kazakhstan-Russian Medical University | city: Almaty
+  (b) Kazakhstan Medical University "Higher School of Public Health" | city: Almaty
+  (c) South Kazakhstan Medical Academy | city: Shymkent
+  (d) National Academy of Sciences Under the President of the Republic of Kazakhstan | city: Almaty
+
+[7] Think-i, Noida, Uttar Pradesh, India
+assigned institution: Think-i | country: IN | city: Noida | types: (none) | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) C.S.I. Institute of Technology | city: Thovalai
+  (b) Punjab Technical University | city: Kapurthala Town
+  (c) Abhishek I Mishra Memorial Medical College and Research | city: Bhilai
+
+[8] Department of Othopaedics, Huashan Hospital, Fudan University, Shanghai, China
+assigned institution: Fudan University | country: CN | city: Shanghai | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Shanghai Public Health Clinical Center, Fudan University, Shanghai 201508, PR China
+  (2) Department of Geriatrics, Minhang Hospital, Fudan University, 170 Xin-Song Road, Shanghai 201199, China
+  (3) Wound Diagnosis and Treatment Center, Jin Shan Hospital Affiliated to Fudan University, Shanghai, China
+  (4) Department of Liver Disease, Shanghai Public Health Clinical Center, Fudan University, Shanghai, China
+  (5) Huadong Hospital Affiliated to Fudan University, Shanghai, Shanghai, China
+similar names in the same country (other institution IDs):
+  (a) Zhongshan Hospital, Fudan University | city: Shanghai
+  (b) Fudan University Shanghai Cancer Center | city: Shanghai
+  (c) Jinshan Hospital of Fudan University | city: Shanghai
+  (d) Shanghai Medical College of Fudan University | city: Shanghai
+  (e) Children's Hospital of Fudan University | city: Shanghai
+
+[9] Department of Ophthalmology, Taipei City Hospital, Zhongxiao Branch, No. 87, Tonde Road, Nankang District, Taipei, Taiwan
+assigned institution: Taipei City Hospital, ZhongXiao Branch | country: TW | city: Taipei | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Division of Endocrinology and Metabolism, Department of Internal Medicine, ZhongXiao Branch, Taipei City Hospital, Taipei, Taiwan
+similar names in the same country (other institution IDs):
+  (a) Taipei City Hospital | city: Taipei
+  (b) Taipei City Hospital Ren-Ai Branch | city: Taipei
+  (c) Taipei City Hospital, Heping Fuyou Branch | city: Taipei
+  (d) Taipei City Government | city: Taipei
+  (e) Taipei Medical University Hospital | city: Taipei
+
+[10] Department of Medicine, The University of Toledo College of Medicine and Life Sciences, Toledo, OH, 43614, USA
+assigned institution: University of Toledo | country: US | city: Toledo | types: education, funder | parents: University System of Ohio
+other units under the same institution ID:
+  (1) Division of Endocrinology, Diabetes, and Metabolism, Department of Medicine, University of Toledo, College of Medicine and Life Sciences, Toledo, Ohio
+  (2) Department of Surgery, College of Medicine and Life Sciences, 89021University of Toledo, Toledo, OH, USA
+  (3) Department of Surgery, The University of Toledo College of Medicine and Life Sciences, Toledo, OH, USA
+  (4) Department of Anesthesiology, The University of Toledo College of Medicine and Life Sciences, 3000 Arlington Avenue, Toledo, OH, 43614, USA
+  (5) Department of Electrical Engineering and Computer Science, University of Toledo, College of Engineering, Toledo, Ohio
+similar names in the same country (other institution IDs):
+  (a) University of Toledo Medical Center | city: Toledo
+
+[11] Medical Laboratory CSD, Kyiv 02000, Ukraine
+assigned institution: Medical Laboratory CSD | country: UA | city: Kyiv | types: facility | parents: (none)
+other units under the same institution ID:
+  (1) Scientific Department, Medical Laboratory CSD, Kyiv, Ukraine
+  (2) Medical Laboratory CSD, Kyiv, Ukraine
+similar names in the same country (other institution IDs): (none)
+
+[12] "Odesa Polytechnic" National University, Odesa, Ukraine
+assigned institution: "Odesa Polytechnic" National University | country: UA | city: Odesa | types: education | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs): (none)
+
+[13] Department of Pharmacy, Beijing Ditan Hospital, Capital Medical University, Beijing, China
+assigned institution: Capital Medical University | country: CN | city: Beijing | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Beijing Tongren Hospital, Capital Medical University, Beijing, China
+  (2) Beijing Chao-Yang Hospital, Capital Medical University, No.8 Gongti South Road, Chaoyang District, Beijing 100020, PR China
+  (3) Department of Obstetrics, Beijing Obstetrics and Gynecology Hospital Capital Medical University, Beijing, China
+  (4) Department of Ophthalmology, Xuanwu Hospital, Capital Medical University, Beijing, China
+  (5) Department of Ophthalmology, Beijing Chao-Yang Hospital, Capital Medical University, Beijing 100020, China
+similar names in the same country (other institution IDs):
+  (a) Xuanwu Hospital Capital Medical University | city: Beijing
+  (b) Capital Normal University | city: Beijing
+  (c) Beijing Chao-Yang Hospital, Capital Medical University | city: Beijing
+  (d) Beijing Institute for Brain Disorders | city: Beijing
+  (e) Capital University of Physical Education and Sports | city: Beijing
+
+[14] Cardiovascular Research Center Kermanshah University of Medical Sciences Kermanshah Iran
+assigned institution: Kermanshah University of Medical Sciences | country: IR | city: Kermanshah | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Students Research Committee, Kermanshah University of Medical Sciences, Kermanshah, Iran
+  (2) Sleep Disorders Research Center, Kermanshah University of Medical Sciences, Kermanshah, Iran
+  (3) Social Development and Health Promotion Research Center Kermanshah University of Medical Sciences Kermanshah Iran
+  (4) Student Research Committee, Kermanshah University of Medical Sciences, Kermanshah, Iran
+  (5) Taleghani Hospital Kermanshah University of Medical Sciences Kermanshah Iran
+similar names in the same country (other institution IDs):
+  (a) Kermanshah University of Technology | city: Kermanshah
+
+[15] Faculty of Biology, Ludwig-Maximilians University Munich, 82152, Martinsried, Germany
+assigned institution: Ludwig-Maximilians-Universität München | country: DE | city: Munich | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Chair of Genetic Epidemiology, Institute of Medical Informatics, Biometry and Epidemiology, Ludwig-Maximilians-Universitat, Munich, Germany
+  (2) Chair of Epidemiology, Faculty of Medicine, Ludwig-Maximilians-University Munchen, 81377, Munich, Germany
+  (3) Center for International Health (CIH), Ludwig-Maximilians-Universitat (LMU), Leopoldstrasse 7, 80802, Munich, Germany
+  (4) Neurologische Klinik und Poliklinik, Ludwig-Maximilians-University, Munich, Germany
+  (5) Diabetes Center, Diabetes Research Group, Medizinische Klinik und Poliklinik IV, Ludwig-Maximilians-Universitat, Ziemssenstr. 1, 80336, Munich, Germany
+similar names in the same country (other institution IDs):
+  (a) Technical University of Munich | city: Munich
+  (b) Universität der Bundeswehr München | city: Munich
+  (c) University of Freiburg | city: Freiburg im Breisgau
+  (d) University of Würzburg | city: Würzburg
+  (e) TUM Klinikum | city: Munich
+
+[16] Department of Preventive Medicine, Gachon University College of Medicine, Incheon, Republic of Korea
+assigned institution: Gachon University | country: KR | city: Seongnam-si | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Internal Medicine, Gachon University College of Medicine, Incheon, Republic of Korea
+  (2) Department of Computer Engineering, Gachon University, 1342 Sengnamdaero, Sujeong-gu, Seongnam-si, Gyeonggi-do, South Korea
+  (3) Department of Computer Engineering, Gachon University, Sujeong-Gu, Seongnam-Si 461-701, Republic of Korea
+  (4) Department of BioNano Technology, Gachon University, 1342 Seongnam-Daero, Sujeong-Gu, Seongnam-Si, Gyeonggi-do 13120, Korea
+  (5) Author Affiliation: College of Nursing, Gachon University, Incheon, Korea
+similar names in the same country (other institution IDs):
+  (a) Gachon University Gil Medical Center | city: Incheon
+  (b) Gachon Advanced Institute for Health Sciences & Technology | city: Incheon
+
+[17] Faculty of Health and Social Development/Nursing, University of British Columbia Okanagan, Kelowna, BC, Canada
+assigned institution: University of British Columbia, Okanagan Campus | country: CA | city: Kelowna | types: education | parents: University of British Columbia
+other units under the same institution ID:
+  (1) Faculty of Medicine, Southern Medical Program, University of British Columbia Okanagan Campus, Kelowna, BC, Canada
+  (2) Faculty of Health and Social Development/Nursing, University of British Columbia Okanagan, Okanagan, British Columbia, Canada
+similar names in the same country (other institution IDs):
+  (a) University of British Columbia | city: Vancouver
+  (b) University of Northern British Columbia | city: Prince George
+  (c) British Columbia Institute of Technology | city: Burnaby
+  (d) University of Toronto Mississauga | city: Mississauga
+  (e) University of Regina | city: Regina
+
+[18] Department of Public Health, Division of Health Sciences, Universidad del Norte, Km 5 via Puerto Colombia, Barranquilla, Colombia
+assigned institution: Universidad del Norte | country: CO | city: Barranquilla | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Grupo de Investigaciones en Quimica y Biologia, Departamento de Quimica y Biologia, Facultad de Ciencias Basicas, Universidad del Norte, Carrera 51B, Km 5, via Puerto Colombia, Barranquilla 081007, Colombia
+  (2) Grupo de Investigaciones en Quimica y Biologia, Departamento de Quimica y Biologia, Facultad de Ciencias Exactas, Universidad del Norte, Carrera 51B, Km 5, via Puerto Colombia, Barranquilla 081007, Colombia
+  (3) Public Health, Universidad del Norte, Barranquilla 080001, Colombia
+  (4) Systems Engineering Department, Universidad del Norte, Barranquilla 080001, Colombia
+  (5) Division of Health Sciences, Department of Medicine, Universidad del Norte, Barranquilla, Colombia
+similar names in the same country (other institution IDs): (none)
+
+[19] Jiangsu Key Laboratory of Brain Disease and Bioinformation, Research Center for Biochemistry and Molecular Biology, Xuzhou Medical University, Xuzhou, China
+assigned institution: Xuzhou Medical University | country: CN | city: Xuzhou | types: education | parents: (none)
+other units under the same institution ID:
+  (1) Graduate School, Xuzhou Medical University, Xuzhou 221006, Jiangsu Province, China
+  (2) The Yangzhou Clinical Medical College of Xuzhou Medical University, Yangzhou, 225001, People's Republic of China
+  (3) Jiangsu Key Laboratory of New Drug Research and Clinical Pharmacy, College of Pharmacy, Xuzhou Medical University, Xuzhou, China
+  (4) School of Medical Information and Engineering, Xuzhou Medical University, Xuzhou, Jiangsu, People's Republic of China
+  (5) Department of Clinical Medicine, School of The First Clinical Medicine, Xuzhou Medical University, Xuzhou, Jiangsu Province, China
+similar names in the same country (other institution IDs):
+  (a) Hospital of Xuzhou Medical University | city: Xuzhou
+  (b) The Affiliated Hospital of Xuzhou Medical University | city: Xuzhou
+  (c) Xuzhou Medical College | city: Tongshan
+  (d) Affiliated Lianyungang Hospital of Xuzhou Medical University | city: Lianyungang
+  (e) Huaian Hospital Affiliated to Xuzhou Medical University | city: Huaian
+
+[20] Department of Pharmacy Practice and Translational Research, University of Houston College of Pharmacy, Houston, TX, USA
+assigned institution: University of Houston | country: US | city: Houston | types: education, funder | parents: University of Houston System
+other units under the same institution ID:
+  (1) University of Houston College of Optometry, Houston, TX, USA
+  (2) Biology and Biochemistry, University of Houston, Houston, USA
+  (3) Department of Health and Human Performance, University of Houston, Houston, Texas, United States
+  (4) Department of Health Systems and Population Health Sciences, Tilman J Fertitta Family College of Medicine, University of Houston, Houston, TX, United States
+  (5) Department of Mathematics, University of Houston, Houston, TX 77204, USA
+similar names in the same country (other institution IDs):
+  (a) University of Houston - Downtown | city: Houston
+  (b) Retina Consultants of Texas | city: Houston
+  (c) Sam Houston State University | city: Huntsville
+  (d) The University of Texas Health Science Center at Houston | city: Houston
+  (e) The University of Texas School of Biomedical Informatics at Houston | city: Houston
+
+[21] Department of Health Promotion Sciences, Maternal and Infant Care, Internal Medicine and Medical Specialties [PROMISE], University of Palermo, Palermo, Italy
+assigned institution: University of Palermo | country: IT | city: Palermo | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Health Promotion Sciences Maternal and Infantile Care, Internal Medicine and Medical Specialties (PROMISE), School of Medicine, University of Palermo, 90100 Palermo, Italy
+  (2) School of Medicine, PROMISE Department of Health Promotion Sciences Maternal and Infantile Care, Internal Medicine and Medicinal Specialties, University of Palermo, Palermo, Italy
+  (3) School of Medicine, Promise Department of Health Promotion Sciences Maternal and Infantile Care, Internal Medicine and Medical Specialties, University of Palermo, Palermo, Italy
+  (4) Department of Health Promotion, Mother and Child Care, Internal Medicine and Medical Specialties (Promise), School of Medicine, University of Palermo, Palermo, Italy
+  (5) Department of Health Promotion, Mother and Child Care, Internal Medicine and Medical Specialties, Division of Cardiology, University of Palermo, 90133 Palermo, Italy
+similar names in the same country (other institution IDs):
+  (a) University Hospital of Palermo | city: Palermo
+  (b) University of Bergamo | city: Bergamo
+  (c) University of Brescia | city: Brescia
+  (d) University of Cagliari | city: Cagliari
+  (e) University of Catania | city: Catania
+
+[22] Pediatric Department, University Hospital Sant Joan, Institute of Health Research Pere Virgili (IISPV), Universitat Rovira & Virgili, Tarragona, Spain
+assigned institution: Hospital Universitari Sant Joan de Reus | country: ES | city: Reus | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Hospital Universtario Sant Joan, Avenida. Doctor. Josep Laporte 2, 43204, Reus, Spain
+  (2) Ophthalmology Service, Universitari Hospital Sant Joan, Institut de Investigacio Sanitaria Pere Virgili [IISPV], Reus, Spain
+  (3) Ophthalmology Service, University Hospital Sant Joan, Reus, Spain
+  (4) Servei de Cirurgia, Departament de Medicina i Cirurgia, Hospital Sant Joan de Reus, URV, IISPV, Reus, Spain
+  (5) Ophthalmology Service, Hospital Universitario Sant Joan, Universitat Rovira & Virgili, Institut de Investigacio Sanitaria Pere Virgili (IISPV), 43204 Reus, Spain
+similar names in the same country (other institution IDs):
+  (a) University Hospital Sant Joan | city: Tarragona
+  (b) Hospital Sant Joan de Déu Barcelona | city: Barcelona
+  (c) Hospital Universitari de Tarragona Joan XXIII | city: Tarragona
+  (d) Hospital Universitari Joan XXIII de Tarragona | city: Tarragona
+  (e) Hospital Universitari Sant Joan D'Alacant | city: Alicante
+
+[23] Department of Nephrology-Dialysis-Transplantation, University Hospital Centre of Saint Louis, Paris, France
+assigned institution: Hôpital Saint-Louis | country: FR | city: Paris | types: healthcare | parents: Assistance Publique – Hôpitaux de Paris
+other units under the same institution ID:
+  (1) APHP, Service de Maladies Infectieuses et Tropicales, Hopital Saint Louis, Paris, France
+  (2) AP-HP Hopitaux Saint Louis and Lariboisiere, Paris, France
+  (3) Department of Immunology and Inserm U396, Hospital Saint-Louis, Paris, France
+  (4) Hopital Saint-Louis, Paris, France
+  (5) Polyclinique de medecine interne, hopital Saint-Louis, groupe hospitalier, Lariboisiere Saint-Louis, AP-HP, Paris
+similar names in the same country (other institution IDs):
+  (a) Hopital Louis Pasteur | city: Chartres
+  (b) Hôpital Louis-Mourier | city: Colombes
+  (c) Hôpital Saint Joseph | city: Marseille
+  (d) Hôpital Saint-Antoine | city: Paris
+  (e) Hopital Saint Vincent de Paul | city: Lille
+
+[24] Yale Aortic Institute Yale School of Medicine New Haven CT
+assigned institution: Yale University | country: US | city: New Haven | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Ophthalmology and Visual Science, Yale School of Medicine, New Haven, CT, United States
+  (2) Department of Political Science, Yale University, New Haven, Connecticut CT 06520-8301
+  (3) [name] is an internal medicine house officer, Yale School of Medicine, New Haven, Connecticut
+  (4) Medical Informatics Program, Yale University School of Medicine, New Haven, Connecticut 06510
+  (5) Department of Psychiatry, Yale School of Medicine, New Haven, Connecticut, United States of America
+similar names in the same country (other institution IDs):
+  (a) Yale Cancer Center | city: New Haven
+  (b) Yale New Haven Hospital | city: New Haven
+  (c) Yale School of Nursing | city: West Haven
+  (d) Yale New Haven Health System | city: New Haven
+  (e) Yale School of Public Health | city: New Haven
+
+[25] School of Pharmacy, Southwest Medical University, Luzhou, China
+assigned institution: Southwest Medical University | country: CN | city: Luzhou | types: funder, healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Southwest Medical University Affiliated Hospital, Luzhou, Sichuan, China
+  (2) School of Basic Medical Sciences, Southwest Medical University, Luzhou, 646000, China
+  (3) Department of Oncology, The Affiliated Hospital, Southwest Medical University, Luzhou, Sichuan, China
+  (4) Department of Anesthesiology, Hospital (T.C.M) Affiliated to Southwest Medical University, Luzhou, 646000, Sichuan, China
+  (5) School of Medical Informatics and Engineering, Southwest Medical University, Luzhou, Sichuan Province, China
+similar names in the same country (other institution IDs):
+  (a) Southwest University | city: Chongqing
+  (b) Affiliated Hospital of Southwest Medical University | city: Luzhou
+  (c) Southwest Jiaotong University | city: Chengdu
+  (d) Southwest Hospital | city: Chongqing

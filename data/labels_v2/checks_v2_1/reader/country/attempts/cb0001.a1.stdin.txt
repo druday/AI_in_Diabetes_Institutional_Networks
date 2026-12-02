@@ -1,0 +1,76 @@
+Check these 25 country labels. Each block: [item id] the unit text, then the assigned country.
+
+[1] Nanjing University of Aeronautics and Astronautics, Nanjing, China
+assigned country: China (CN)
+
+[2] Mercer University School of Medicine, Savannah, GA, USA
+assigned country: United States (US)
+
+[3] Department of Health Policy and Management, Tulane University School of Public Health and Tropical Medicine, New Orleans, LA, United States
+assigned country: United States (US)
+
+[4] Institute of Diabetes and Regeneration Research, Institute of Stem Cell Research, Helmholtz Zentrum Munchen, Business Campus Garching, Parkring 11, 85748 Garching, Germany
+assigned country: Germany (DE)
+
+[5] Department of Information Technology, School of Computing and Information Technology, Manipal University Jaipur, Jaipur, Rajasthan 303007, India
+assigned country: India (IN)
+
+[6] Helen Schneider Hospital for Women, Rabin Medical Center, 39 Zabotinski St., 4941492, Petach Tikva, Israel
+assigned country: Israel (IL)
+
+[7] Shanghai Belt and Road International Joint Laboratory of Intelligent Prevention and Treatment for Metabolic Diseases, Department of Computer Science and Engineering, School of Electronic, Information, and Electrical Engineering, Institute for Proactive Healthcare, Shanghai Jiao Tong University, Department of Endocrinology and Metabolism, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai Diabetes Institute, Shanghai Clinical Centre for Diabetes, Shanghai Key Laboratory of Diabetes Mellitus, Shanghai, China
+assigned country: China (CN)
+
+[8] Heyuan People's Hospital, Heyuan 517000, China
+assigned country: China (CN)
+
+[9] Vanderbilt University Medical Center, Nashville, USA
+assigned country: United States (US)
+
+[10] Metabolic, Cardiovascular, and Aging Cluster, The Indonesian Medical Education and Research Institute, Faculty of Medicine, Universitas Indonesia, Jakarta, Indonesia
+assigned country: Indonesia (ID)
+
+[11] Centre for Measurement & Information in Medicine, Department of Systems Science, City University, London, U.K
+assigned country: United Kingdom (GB)
+
+[12] BRAC James P. Grant School of Public Health, BRAC University, Mohakhali, Dhaka, 1212, Bangladesh
+assigned country: Bangladesh (BD)
+
+[13] Center for Biomedicine and Community Health, International School, Vietnam National University, Hanoi, Vietnam
+assigned country: Viet Nam (VN)
+
+[14] Norwich Medical School, University of East Anglia and Norfolk and Norwich University Hospital, Norwich, NR4 7TJ, UK
+assigned country: United Kingdom (GB)
+
+[15] School of Mathematics, Computer Science and Engineering, City, University of London, London, United Kingdom
+assigned country: United Kingdom (GB)
+
+[16] Department of Cardiology, Rijnstate Hospital, 6815 AD Arnhem, The Netherlands
+assigned country: Netherlands (NL)
+
+[17] LAUM, UMR CNRS 6613, Le Mans, France
+assigned country: France (FR)
+
+[18] Antenatal Care Clinic, Shuangliu Maternal and Child Health Hospital, Chengdu, China
+assigned country: China (CN)
+
+[19] School of Data Science, City University of Hong Kong, Kowloon, Hong Kong SAR, China
+assigned country: Hong Kong (HK)
+
+[20] El Campello Primary Health Care Center, Alicante, Spain
+assigned country: Spain (ES)
+
+[21] Ipsos Healthcare, New York, NY, United States
+assigned country: United States (US)
+
+[22] Department of Physiology, University of Porto, Porto, Portugal
+assigned country: Portugal (PT)
+
+[23] Direttore Generale, Azienda Ospedaliero-Universitaria Sant'Andrea, Roma
+assigned country: Italy (IT)
+
+[24] Department of Computer Science, Faculty of Science and Technology, UiT The Arctic University of Norway, 9037, Tromso, Norway
+assigned country: Norway (NO)
+
+[25] Hepatitis Research CenterCollege of MedicineKaohsiung Medical UniversityKaohsiungTaiwan
+assigned country: Taiwan (TW)

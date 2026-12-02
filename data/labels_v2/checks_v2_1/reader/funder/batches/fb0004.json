@@ -1,0 +1,251 @@
+{
+ "batch_id": "fb0004",
+ "set": "funder",
+ "seed": 20261248,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "f125",
+   "text": "AGAUR 2017 SGR 00030-2021/Agencia de Gestio d'Ajuts Universitaris de Recerca/",
+   "grants": [
+    "AGAUR 2017 SGR 00030-2021/Agencia de Gestio d'Ajuts Universitaris de Recerca/",
+    "2016 PFR-URV-B2-72/Grup de Recerca en Medicina Aplicada URV/",
+    "2021-10-837-AUGUET/URV/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "2",
+   "unit_id": "f095",
+   "text": "118S300/Turkiye Bilimsel ve Teknolojik Arastirma Kurumu/",
+   "grants": [
+    "118S300/Turkiye Bilimsel ve Teknolojik Arastirma Kurumu/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "3",
+   "unit_id": "f003",
+   "text": "DP3 DK106907/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "DP3 DK106907/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "4",
+   "unit_id": "f059",
+   "text": "NIHR 132075/National Institute for Health and Care Research/",
+   "grants": [
+    "NIHR 132075/National Institute for Health and Care Research/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "5",
+   "unit_id": "f175",
+   "text": "R21 HS19792-01A1/HS/AHRQ HHS/United States",
+   "grants": [
+    "R21 HS19792-01A1/HS/AHRQ HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "6",
+   "unit_id": "f002",
+   "text": "I01 HX003577/HX/HSRD VA/United States",
+   "grants": [
+    "I01 HX003577/HX/HSRD VA/United States",
+    "Grants HX002299-01A2 and HX003577-01A2/SDR 21-226-3/VHA Health Services Research and Development program. K.J.H. and B.N./"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "7",
+   "unit_id": "f193",
+   "text": "CSTB2022TIAD-KPX0166/Jia Cao/",
+   "grants": [
+    "CSTB2022TIAD-KPX0166/Jia Cao/",
+    "82130097/Jia Cao/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "8",
+   "unit_id": "f153",
+   "text": "RC1 LM010460/LM/NLM NIH HHS/United States",
+   "grants": [
+    "RC1 LM010460/LM/NLM NIH HHS/United States",
+    "5RC1LM010460/LM/NLM NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "9",
+   "unit_id": "f111",
+   "text": "U01 HL125215/HL/NHLBI NIH HHS/United States",
+   "grants": [
+    "U01 HL125215/HL/NHLBI NIH HHS/United States",
+    "AIM 19AIML34980000/American Heart Association/"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "10",
+   "unit_id": "f048",
+   "text": "694968/European Union's Horizon 2020/",
+   "grants": [
+    "694968/European Union's Horizon 2020/",
+    "687866/European Union's Horizon 2020/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "11",
+   "unit_id": "f169",
+   "text": "82071342/National Natural Science Foundation of China/",
+   "grants": [
+    "82071342/National Natural Science Foundation of China/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "12",
+   "unit_id": "f160",
+   "text": "KAFGH_E_111043/Kaohsiung Armed Forces General Hospital/",
+   "grants": [
+    "KAFGH_E_111043/Kaohsiung Armed Forces General Hospital/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "13",
+   "unit_id": "f072",
+   "text": "81772170/National Natural Science Foundation of China/",
+   "grants": [
+    "81772170/National Natural Science Foundation of China/",
+    "2019FY101103/Special project on national science and technology basic resources investigation/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "14",
+   "unit_id": "f093",
+   "text": "R18 HS026609/HS/AHRQ HHS/United States",
+   "grants": [
+    "R18 HS026609/HS/AHRQ HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "15",
+   "unit_id": "f113",
+   "text": "T32 NR014205/NR/NINR NIH HHS/United States",
+   "grants": [
+    "T32 NR014205/NR/NINR NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "16",
+   "unit_id": "f165",
+   "text": "Project Code: ECS00000041; Project CUP: C43C22000380007/European Union - Next Generation EU. Project Title: Innovation, digitalization, and sustainability for the diffused economy in Central Italy - VITALITY/",
+   "grants": [
+    "Project Code: ECS00000041; Project CUP: C43C22000380007/European Union - Next Generation EU. Project Title: Innovation, digitalization, and sustainability for the diffused economy in Central Italy - VITALITY/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "17",
+   "unit_id": "f146",
+   "text": "R01 DK068314/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "R01 DK068314/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "18",
+   "unit_id": "f014",
+   "text": "K12 HS026407/HS/AHRQ HHS/United States",
+   "grants": [
+    "K12 HS026407/HS/AHRQ HHS/United States",
+    "K23 MD016943/MD/NIMHD NIH HHS/United States",
+    "T35 AG026736/AG/NIA NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "19",
+   "unit_id": "f123",
+   "text": "61671242/National Natural Science Foundation of China/",
+   "grants": [
+    "61671242/National Natural Science Foundation of China/",
+    "61701192/National Natural Science Foundation of China/",
+    "61701222/National Natural Science Foundation of China/",
+    "61473310/National Natural Science Foundation of China/",
+    "BE2018131/Key R&D Program of Jiangsu Science and Technology Department/",
+    "SS201759/Suzhou Industrial Innovation/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "20",
+   "unit_id": "f017",
+   "text": "K23 DK111986/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "K23 DK111986/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "21",
+   "unit_id": "f137",
+   "text": "IITM/iHub and HCIF-IIT Mandi/VD/412/IIT Mandi iHub/ HCIF/",
+   "grants": [
+    "IITM/iHub and HCIF-IIT Mandi/VD/412/IIT Mandi iHub/ HCIF/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "22",
+   "unit_id": "f060",
+   "text": "DH_/Department of Health/United Kingdom",
+   "grants": [
+    "DH_/Department of Health/United Kingdom"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "23",
+   "unit_id": "f080",
+   "text": "2022SK2114/Hunan Provincial Science and Technology Plan Project/",
+   "grants": [
+    "2022SK2114/Hunan Provincial Science and Technology Plan Project/",
+    "82200933/National Natural Science Foundation of China/",
+    "2024RC3054/Science and Technology Innovation Program of Hunan Province/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "24",
+   "unit_id": "f174",
+   "text": "R01 HL139793/HL/NHLBI NIH HHS/United States",
+   "grants": [
+    "R01 HL139793/HL/NHLBI NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "25",
+   "unit_id": "f167",
+   "text": "81670888/the Natural Science Foundation of China/",
+   "grants": [
+    "81670888/the Natural Science Foundation of China/",
+    "81870635/the Natural Science Foundation of China/",
+    "2019C03020/Zhejiang Provincial Key Research and Development Plan/"
+   ],
+   "category": "non-US or international"
+  }
+ ]
+}

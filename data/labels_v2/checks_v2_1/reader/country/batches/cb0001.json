@@ -1,0 +1,182 @@
+{
+ "batch_id": "cb0001",
+ "set": "country",
+ "seed": 20261247,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "c098",
+   "text": "Nanjing University of Aeronautics and Astronautics, Nanjing, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "2",
+   "unit_id": "c121",
+   "text": "Mercer University School of Medicine, Savannah, GA, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "3",
+   "unit_id": "c133",
+   "text": "Department of Health Policy and Management, Tulane University School of Public Health and Tropical Medicine, New Orleans, LA, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "4",
+   "unit_id": "c003",
+   "text": "Institute of Diabetes and Regeneration Research, Institute of Stem Cell Research, Helmholtz Zentrum Munchen, Business Campus Garching, Parkring 11, 85748 Garching, Germany",
+   "label": "DE",
+   "label_shown": "Germany (DE)"
+  },
+  {
+   "id": "5",
+   "unit_id": "c126",
+   "text": "Department of Information Technology, School of Computing and Information Technology, Manipal University Jaipur, Jaipur, Rajasthan 303007, India",
+   "label": "IN",
+   "label_shown": "India (IN)"
+  },
+  {
+   "id": "6",
+   "unit_id": "c091",
+   "text": "Helen Schneider Hospital for Women, Rabin Medical Center, 39 Zabotinski St., 4941492, Petach Tikva, Israel",
+   "label": "IL",
+   "label_shown": "Israel (IL)"
+  },
+  {
+   "id": "7",
+   "unit_id": "c188",
+   "text": "Shanghai Belt and Road International Joint Laboratory of Intelligent Prevention and Treatment for Metabolic Diseases, Department of Computer Science and Engineering, School of Electronic, Information, and Electrical Engineering, Institute for Proactive Healthcare, Shanghai Jiao Tong University, Department of Endocrinology and Metabolism, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai Diabetes Institute, Shanghai Clinical Centre for Diabetes, Shanghai Key Laboratory of Diabetes Mellitus, Shanghai, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "8",
+   "unit_id": "c196",
+   "text": "Heyuan People's Hospital, Heyuan 517000, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "9",
+   "unit_id": "c118",
+   "text": "Vanderbilt University Medical Center, Nashville, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "10",
+   "unit_id": "c112",
+   "text": "Metabolic, Cardiovascular, and Aging Cluster, The Indonesian Medical Education and Research Institute, Faculty of Medicine, Universitas Indonesia, Jakarta, Indonesia",
+   "label": "ID",
+   "label_shown": "Indonesia (ID)"
+  },
+  {
+   "id": "11",
+   "unit_id": "c113",
+   "text": "Centre for Measurement & Information in Medicine, Department of Systems Science, City University, London, U.K",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "id": "12",
+   "unit_id": "c020",
+   "text": "BRAC James P. Grant School of Public Health, BRAC University, Mohakhali, Dhaka, 1212, Bangladesh",
+   "label": "BD",
+   "label_shown": "Bangladesh (BD)"
+  },
+  {
+   "id": "13",
+   "unit_id": "c054",
+   "text": "Center for Biomedicine and Community Health, International School, Vietnam National University, Hanoi, Vietnam",
+   "label": "VN",
+   "label_shown": "Viet Nam (VN)"
+  },
+  {
+   "id": "14",
+   "unit_id": "c077",
+   "text": "Norwich Medical School, University of East Anglia and Norfolk and Norwich University Hospital, Norwich, NR4 7TJ, UK",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "id": "15",
+   "unit_id": "c074",
+   "text": "School of Mathematics, Computer Science and Engineering, City, University of London, London, United Kingdom",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "id": "16",
+   "unit_id": "c036",
+   "text": "Department of Cardiology, Rijnstate Hospital, 6815 AD Arnhem, The Netherlands",
+   "label": "NL",
+   "label_shown": "Netherlands (NL)"
+  },
+  {
+   "id": "17",
+   "unit_id": "c066",
+   "text": "LAUM, UMR CNRS 6613, Le Mans, France",
+   "label": "FR",
+   "label_shown": "France (FR)"
+  },
+  {
+   "id": "18",
+   "unit_id": "c108",
+   "text": "Antenatal Care Clinic, Shuangliu Maternal and Child Health Hospital, Chengdu, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "19",
+   "unit_id": "c114",
+   "text": "School of Data Science, City University of Hong Kong, Kowloon, Hong Kong SAR, China",
+   "label": "HK",
+   "label_shown": "Hong Kong (HK)"
+  },
+  {
+   "id": "20",
+   "unit_id": "c190",
+   "text": "El Campello Primary Health Care Center, Alicante, Spain",
+   "label": "ES",
+   "label_shown": "Spain (ES)"
+  },
+  {
+   "id": "21",
+   "unit_id": "c004",
+   "text": "Ipsos Healthcare, New York, NY, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "22",
+   "unit_id": "c010",
+   "text": "Department of Physiology, University of Porto, Porto, Portugal",
+   "label": "PT",
+   "label_shown": "Portugal (PT)"
+  },
+  {
+   "id": "23",
+   "unit_id": "c007",
+   "text": "Direttore Generale, Azienda Ospedaliero-Universitaria Sant'Andrea, Roma",
+   "label": "IT",
+   "label_shown": "Italy (IT)"
+  },
+  {
+   "id": "24",
+   "unit_id": "c184",
+   "text": "Department of Computer Science, Faculty of Science and Technology, UiT The Arctic University of Norway, 9037, Tromso, Norway",
+   "label": "NO",
+   "label_shown": "Norway (NO)"
+  },
+  {
+   "id": "25",
+   "unit_id": "c082",
+   "text": "Hepatitis Research CenterCollege of MedicineKaohsiung Medical UniversityKaohsiungTaiwan",
+   "label": "TW",
+   "label_shown": "Taiwan (TW)"
+  }
+ ]
+}

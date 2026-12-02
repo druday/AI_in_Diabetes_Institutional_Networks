@@ -1,0 +1,325 @@
+Check these 25 institution assignments. Each block: [item id] the unit text, the assigned institution, other units under the same institution ID, and similar names in the same country.
+
+[1] Department of International Health, Johns Hopkins Bloomberg School of Public Health, Baltimore, MD, United States
+assigned institution: Johns Hopkins University | country: US | city: Baltimore | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Division of Vascular Surgery and Endovascular Therapy, Johns Hopkins University, Baltimore, MD
+  (2) Division of Endocrinology, Diabetes, & Metabolism, Johns Hopkins University School of Medicine, Baltimore, MD 21211, USA
+  (3) Center for Data Science in Emergency Medicine, Johns Hopkins School of Medicine, Baltimore, MD, United States
+  (4) Johns Hopkins University School of Nursing Baltimore MD USA
+  (5) From the aDepartment of Radiation Oncology & Molecular Radiation Sciences, Sidney Kimmel Comprehensive Cancer Center, Johns Hopkins University School of Medicine, Baltimore, Maryland
+similar names in the same country (other institution IDs):
+  (a) Johns Hopkins | city: Baltimore
+  (b) Johns Hopkins Hospital | city: Baltimore
+  (c) Johns Hopkins Medicine | city: Baltimore
+  (d) Johns Hopkins University Applied Physics Laboratory | city: North Laurel
+  (e) Johns Hopkins Community Physicians | city: Odenton
+
+[2] Department of Cardiology, The Affiliated Hospital of Xuzhou Medical University, Xuzhou, China
+assigned institution: The Affiliated Hospital of Xuzhou Medical University | country: CN | city: Xuzhou | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Department of Infectious Diseases, The Affiliated Hospital of Xuzhou Medical University, Xuzhou 221132, Jiangsu Province, China
+  (2) Department of Gynecology, The Affiliated Hospital of Xuzhou Medical University, Xuzhou, 221000 Jiangsu, China
+  (3) Hospital Affiliated to Xuzhou Medical University, Xuzhou, 221006, China
+  (4) Department of Cardiology, Affiliated Hospital of Xuzhou Medical University, Xuzhou, Jiangsu, People's Republic of China
+  (5) Department of Pediatrics, The Affiliated Hospital of Xuzhou Medical University, Xuzhou 221006, Jiangsu Province, China
+similar names in the same country (other institution IDs):
+  (a) Affiliated Lianyungang Hospital of Xuzhou Medical University | city: Lianyungang
+  (b) The Affiliated Suqian Hospital of Xuzhou Medical University | city: Xuzhou
+  (c) The Affiliated Xuzhou Municipal Hospital of Xuzhou Medical University | city: Xuzhou
+  (d) The Second Affiliated Hospital of Xuzhou Medical University | city: Xuzhou
+  (e) Hospital of Xuzhou Medical University | city: Xuzhou
+
+[3] National Institute of Statistical Sciences, Research Triangle Park, NC 27709, USA
+assigned institution: National Institute of Statistical Sciences | country: US | city: Washington | types: facility | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs): (none)
+
+[4] Comvee Research Institute, Fuzhou Comvee Network & Technology Co., Ltd, Fuzhou, China
+assigned institution: Fuzhou Comvee Network & Technology Co., Ltd | country: CN | city: Fuzhou | types: company | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) ArteryFlow Technology Co., Ltd. | city: Hangzhou
+  (b) Bioyong (Beijing) Technology Co., Ltd. | city: Beijing
+  (c) EVision Technology (Beijing) Co. LTD | city: Beijing
+  (d) PingAn Technology (Shenzhen) Co., Ltd. | city: Shenzhen
+  (e) IFlyTek (China) | city: Hefei
+
+[5] Royal United Hospital, Bath, UK
+assigned institution: Royal United Hospital | country: GB | city: Bath | types: healthcare | parents: Royal United Hospitals Bath NHS Foundation Trust
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Royal Berkshire Hospital | city: Reading
+  (b) Royal Blackburn Hospital | city: Blackburn
+  (c) Royal Brompton Hospital | city: London
+  (d) Royal Derby Hospital | city: Derby
+  (e) Royal Exeter Hospital | city: Exeter
+
+[6] Operating Room, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100730, China
+assigned institution: Chinese Academy of Medical Sciences & Peking Union Medical College | country: CN | city: Beijing | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Cardiology, Fuwai Hospital Chinese Academy of Medical Sciences Shenzhen, Shenzhen, China
+  (2) Research Units of Diagnosis and Treatment of Immune-Mediated Kidney Diseases, Chinese Academy of Medical Sciences, Beijing, China
+  (3) Research Units of Embryo Original Diseases, Chinese Academy of Medical Sciences, Shanghai, China
+  (4) National Clinical Research Center for Obstetric & Gynecologic Diseases, Department of Obstetrics and Gynecology, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, China
+  (5) Department of Pathophysiology, Peking Union Medical College, China Academy of Medical Sciences, Beijing, China
+similar names in the same country (other institution IDs):
+  (a) Peking Union Medical College Hospital | city: Beijing
+  (b) Union Hospital | city: Fuzhou
+  (c) Peking University School and Hospital of Stomatology | city: Beijing
+  (d) Peking University | city: Beijing
+  (e) Peking Haidian Hospital | city: Beijing
+
+[7] 'Sir John Charnley' Hip Surgery Unit, Institute of Orthopaedics 'Carlos E. Ottolenghi', Italian Hospital of Buenos Aires, Buenos Aires, Argentina
+assigned institution: Hospital Italiano de Buenos Aires | country: AR | city: Buenos Aires | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Hospital Italiano de Buenos Aires
+  (2) Area de Investigacion en Medicina Interna.Hospital Italiano de Buenos Aires
+  (3) Servicio de Clinica Medica, Hospital Italiano de Buenos Aires, Buenos Aires, Argentina
+  (4) Hospital Italiano de Buenos Aires, Servicio de Oftalmologia, Buenos Aires, Argentina
+  (5) Family and Community Division, Hospital Italiano de Buenos Aires, Buenos Aires, Argentina
+similar names in the same country (other institution IDs):
+  (a) Universidad de Buenos Aires | city: Buenos Aires
+  (b) Instituto Tecnológico de Buenos Aires (ITBA) | city: Buenos Aires
+  (c) Universidad Hospital Italiano | city: Buenos Aires
+  (d) Universidad Nacional del Centro de la Provincia de Buenos Aires | city: Tandil
+
+[8] Cardiovascular Rehabilitation Unit, Le Terrazze Clinic, Italy
+assigned institution: Le Terrazze Clinic | country: IT | city: Cunardo | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Cardiovascular Rehabilitation Unit, Le Terrazze Clinic, Cunardo, Italy
+similar names in the same country (other institution IDs): (none)
+
+[9] Department of Endocrinology, Fu Jen Catholic University Hospital, New Taipei City 243, Taiwan
+assigned institution: Fu Jen Catholic University | country: TW | city: Taipei | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Division of Endocrinology and Metabolism, Department of Internal Medicine, Department of Medical Education, Fu Jen Catholic University Hospital, School of Medicine, College of Medicine, Fu Jen Catholic University, New Taipei City, Taiwan, R.O.C
+  (2) Department and Institute of Life-Science, Fu Jen Catholic University, New Taipei, Taiwan, ROC
+  (3) Artificial Intelligence Development Center, Fu Jen Catholic University, No.510, Zhongzheng Rd., Xinzhuang Dist., New Taipei City 242062, Taiwan
+  (4) Division of Endocrinology and Metabolism, Department of Internal Medicine, Fu Jen Catholic University Hospital, School of Medicine, College of Medicine, Fu Jen Catholic University, New Taipei, Taiwan, ROC
+  (5) School of Medicine, Fu Jen Catholic University, New Taipei City, Taiwan
+similar names in the same country (other institution IDs):
+  (a) Fu Jen Catholic University Hospital | city: New Taipei City
+  (b) Asia University | city: Taichung
+  (c) Chang Jung Christian University | city: Tainan
+  (d) Feng Chia University | city: Taichung
+  (e) Providence University | city: Taichung
+
+[10] Department of Computer Science & Engineering, University of Engineering & Technology, Lahore, Pakistan
+assigned institution: University of Engineering and Technology Lahore | country: PK | city: Lahore | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Institute of Data Sciences, University of Engineering and Technology, Lahore, Pakistan
+  (2) Department of Computer Science, University of Engineering and Technology Lahore, (Faisalabad Campus) Pakistan
+  (3) Department of Computer Science, University of Engineering and Technology, KSK, Lahore, Punjab, Pakistan
+  (4) Department of Computer Science (RCET), University of Engineering and Technology, Lahore, Pakistan
+  (5) Department of Computer Science, University of Engineering and Technology Lahore, 54890, Pakistan
+similar names in the same country (other institution IDs):
+  (a) University of Engineering and Technology, Lahore, Faisalabad Campus | city: Faisalabad
+  (b) University of Lahore | city: Lahore
+  (c) University of Okara | city: Okara
+  (d) Lahore University of Management Sciences | city: Lahore
+  (e) COMSATS University Islamabad, Lahore Campus | city: Lahore
+
+[11] Department of Cardiology, Dr.Siyami Ersek Thoracic and Cardiovascular Surgery Training and Research Hospital, Istanbul, Turkey
+assigned institution: Dr. Siyami Ersek Thoracic and Cardiovascular Surgery Training and Research Hospital | country: TR | city: Istanbul | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Department of Cardiology, Dr. Siyami Ersek Thoracic and Cardiovascular Surgery Training and Research Hospital, Istanbul 34668, Turkey
+  (2) Department of Internal Medicine, Dr. Siyami Ersek Thoracic and Cardiovascular Surgery Training and Research Hospital, Istanbul 34668, Turkey
+  (3) Department of Cardiology, 111319Dr Siyami Ersek Thoracic and Cardiovascular Surgery Training and Research Hospital, Istanbul, Turkey
+  (4) Department of Anesthesiology, Dr. Siyami Ersek Thoracic and Cardiovascular Surgery Training and Research Hospital, Istanbul 34668, Turkey
+similar names in the same country (other institution IDs):
+  (a) Sureyyapasa Chest Diseases and Thoracic Surgery Training and Research Hospital | city: Istanbul
+  (b) Bakirkoy Dr.Sadi Konuk Training and Research Hospital | city: Istanbul
+  (c) Ankara Eğitim ve Araştırma Hastanesi | city: Ankara
+  (d) Ankara Research and Training Hospital | city: Ankara
+  (e) Antalya Training and Research Hospital | city: Antalya
+
+[12] Department of Emergency, Hebei Traditional Chinese Medicine Hospital, Hebei University of Chinese Medicine, Shijiazhuang 050011, Hebei, China. Corresponding author: [name]
+assigned institution: Hebei University of Chinese Medicine | country: CN | city: Shijiazhuang | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Hebei University of Chinese Medicine
+  (2) Graduate School, Hebei University of Chinese Medicine, 050091, China
+  (3) Hebei University of Chinese Medicine, Shijiazhuang, China
+  (4) College of Integrated Chinese and Western Medicine, Hebei University of Chinese Medicine Shijiazhuang, Hebei, China
+  (5) College of Pharmacy, Hebei University of Chinese Medicine Shijiazhuang, Hebei, China
+similar names in the same country (other institution IDs):
+  (a) The First Affiliated Hospital of Hebei University of Chinese Medicine | city: (none)
+  (b) Hebei Provincial Hospital of Chinese Medicine | city: Shijiazhuang
+  (c) Hebei University of Engineering | city: Handan
+  (d) Hebei University of Technology | city: Tianjin
+  (e) Affiliated Hospital of Hebei University | city: Baoding
+
+[13] Nuffield Department of Women's and Reproductive Health, University of Oxford, Oxford, United Kingdom
+assigned institution: University of Oxford | country: GB | city: Oxford | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Engineering Science, Institute of Biomedical Engineering, University of Oxford, Oxford OX3 7DQ, UK
+  (2) Department of Chemistry, Chemistry Research Laboratory, University of Oxford, Mansfield Road, Oxford, OX1 3TA, UK
+  (3) Wellcome Centre for Human Genetics, University of Oxford, Oxford, United Kingdom
+  (4) Nuffield Department of Women's Reproductive Health, University of Oxford, Oxford, United Kingdom
+  (5) Jenner Institute, University of Oxford, Oxford, United Kingdom
+similar names in the same country (other institution IDs):
+  (a) Oxford Brookes University | city: Oxford
+  (b) Oxford University Hospitals NHS Trust | city: Oxford
+  (c) Aberystwyth University | city: Aberystwyth
+  (d) Aston University | city: Birmingham
+  (e) Bangor University | city: Bangor
+
+[14] DTU Healthtech, Center for Intestinal Absorption and Transport of Biopharmaceuticals, Technical University of Denmark, 2800, Kongens Lyngby, Denmark
+assigned institution: Technical University of Denmark | country: DK | city: Kongens Lyngby | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Center for Biological Sequence Analysis, BioCentrum-DTU, Technical University of Denmark, Building 208, DK-2800 Lyngby, Denmark
+  (2) Novo Nordisk Foundation Center for Biosustainability, Technical University of Denmark, Vej Building 220, Lyngby DK-2800, Denmark
+  (3) c c Department of Chemistry, Technical University of Denmark, Denmark
+  (4) Department of Health Technology, Technical University of Denmark, Kgs. Lyngby, Denmark
+  (5) Novo Nordisk Center for Biosustainability, Technical University of Denmark, Copenhagen, Denmark
+similar names in the same country (other institution IDs):
+  (a) University of Southern Denmark | city: Odense
+  (b) University College of Northern Denmark | city: Aalborg
+  (c) University Hospital of Southern Denmark | city: Aabenraa
+  (d) Sygehus Sønderjylland | city: Soenderborg
+  (e) Capital Region of Denmark | city: Hillerød
+
+[15] West China School of Medicine, Sichuan University, Chengdu, China
+assigned institution: Sichuan University | country: CN | city: Chengdu | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) West China School of Public Health and West China Fourth Hospital, Sichuan University, Chengdu, Sichuan, China
+  (2) Department of Biomedical Polymer and Artificial Organs, College of Polymer Science and Engineering, Sichuan University, Chengdu, China
+  (3) College of Computer Science, Sichuan University, Chengdu 610065, People's Republic of China
+  (4) Institute of Disaster Medicine, Sichuan University, Chengdu, China
+  (5) Department of Obstetrics and Gynaecology, West China Second University Hospital, Sichuan University, Chengdu, China
+similar names in the same country (other institution IDs):
+  (a) Sichuan Agricultural University | city: Ya'an
+  (b) North Sichuan Medical University | city: Nanchong
+  (c) Anhui University | city: Hefei
+  (d) Beihua University | city: Jilin
+  (e) Chongqing University | city: Chongqing
+
+[16] University of California San Diego Altman Clinical and Translational Research Institute Dissemination and Implementation Science Center, La Jolla
+assigned institution: University of California San Diego | country: US | city: San Diego | types: education, funder | parents: University of California System
+other units under the same institution ID:
+  (1) Herbert Wertheim School of Public Health & Human Longevity Science, UC San Diego, La Jolla, CA, USA
+  (2) Halicioglu Data Science Institute, University of California, San Diego, La Jolla, CA 92093, USA
+  (3) Department of Medicine, Division of Biomedical Informatics, University of California, San Diego, La Jolla, CA, United States
+  (4) University of California San Diego Veterans Affairs Medical Center, San Diego, California
+  (5) Department of Medicine, Division of Biomedical Informatics, University of California San Diego, La Jolla, CA
+similar names in the same country (other institution IDs):
+  (a) University of San Diego | city: San Diego
+  (b) UC San Diego Health System | city: San Diego
+  (c) University of California San Diego Medical Center | city: San Diego
+  (d) University of California, San Francisco | city: San Francisco
+  (e) University of California System | city: Oakland
+
+[17] Department of Nephrology, Tai'an Maternal and Child Health Hospital, Tai'an, China
+assigned institution: Tai'an Maternal and Child Health Hospital | country: CN | city: Tai'an | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Department of Neonatology, Tai'an Maternal and Child Health Hospital, Tai'an, China
+  (2) Department of Obstetrics, Tai'an Maternal and Child Health Hospital, Tai'an, China
+  (3) Department of Color Ultrasound, Tai'an Maternal and Child Health Hospital, Tai'an, China
+  (4) Reproductive Medicine Department, Tai'an Maternal and Child Health Hospital, 271000 Tai'an, Shandong, China
+similar names in the same country (other institution IDs):
+  (a) Huai'an Hospital of Huai'an City | city: Huai'an
+  (b) Xi'an Central Hospital | city: Xi'an
+  (c) Xi'an Daxing Hospital | city: Xian
+  (d) Xi'an NO.3 Hospital | city: Xi'an
+  (e) Xi'an No.9 Hospital | city: Xi'an
+
+[18] Ministry of Health, Santiago, Chile
+assigned institution: Ministry of Health | country: CL | city: Santiago | types: government | parents: Gobierno de Chile
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Ministerio de Salud | city: Santiago
+  (b) Instituto de Salud Pública de Chile | city: Santiago
+  (c) Universidad de Chile | city: Santiago
+  (d) Universidad Autónoma de Chile | city: Temuco
+  (e) Universidad de Santiago de Chile | city: Santiago
+
+[19] Department of Ophthalmology, Semmelweis University, Maria 39, Budapest, 1085, Hungary
+assigned institution: Semmelweis University | country: HU | city: Budapest | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Alkalmazott Egeszsegtudomanyi Intezet, Dietetikai es Taplalkozastudomanyi Tanszek, Semmelweis Egyetem, Egeszsegtudomanyi Kar Budapest
+  (2) Department of Otorhinolaryngology, Head and Neck Surgery, Semmelweis University, Budapest, Hungary
+  (3) School of PhD Studies, Semmelweis University, Budapest, Hungary
+  (4) Centre of Information Technology, Semmelweis University of Medicine, Budapest, Hungary
+  (5) HCEMM-SU Cardiometabolic Immunology Research Group, Department of Pharmacology and Pharmacotherapy, Semmelweis University, H-1089 Budapest, Hungary
+similar names in the same country (other institution IDs):
+  (a) Obuda University | city: Budapest
+  (b) University of Debrecen | city: Debrecen
+  (c) University of Pannonia | city: Veszprém
+  (d) Corvinus University of Budapest | city: Budapest
+  (e) Széchenyi István University | city: Győr
+
+[20] Department of Electrical EngineeringPontificia Universidad Catolica de Chile Santiago 7820436 Chile
+assigned institution: Pontificia Universidad Católica de Chile | country: CL | city: Santiago | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Escuela de Gobierno, Pontificia Universidad Catolica de Chile, Santiago, Chile
+  (2) Institute for Biological and Medical Engineering, Schools of Engineering, Medicine and Biological SciencesPontificia Universidad Catolica de Chile Santiago 7820436 Chile
+  (3) Departamento de Obstetricia, Division de Obstetricia y Ginecologia, Escuela de Medicina, Facultad de Medicina, Pontificia Universidad Catolica de Chile, Santiago, 8330024, Chile
+  (4) Department of Family Medicine, School of Medicine, Pontificia Universidad Catolica de Chile, Santiago, Chile
+  (5) Departamento de Obstetricia, Facultad de Medicina, Pontificia Universidad Catolica de Chile, Chile
+similar names in the same country (other institution IDs):
+  (a) Pontificia Universidad Católica de Valparaíso | city: Valparaíso
+  (b) Universidad de Chile | city: Santiago
+  (c) Universidad Autónoma de Chile | city: Temuco
+  (d) Universidad Católica de Temuco | city: Temuco
+  (e) Universidad Católica del Maule | city: Talca
+
+[21] Alexandra Instituttet A/S, Abogade 34, 8200 Arhus N
+assigned institution: Alexandra Instituttet A/S | country: DK | city: Arhus | types: facility | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs): (none)
+
+[22] Nephrological Center, Medical Clinic and Policlinic IV, University Hospital of Munich, Munich, Germany
+assigned institution: LMU Klinikum | country: DE | city: Munich | types: healthcare | parents: Ludwig-Maximilians-Universität München
+other units under the same institution ID:
+  (1) Medizinische Klinik und Poliklinik II, Klinikum der LMU, Munich, Germany
+  (2) Department of Radiology, Clinical Data Science, LMU University Hospital, LMU Munich, Munich, Germany
+  (3) Department of Neurology, LMU University Hospital, Ludwig-Maximilians-Universitat (LMU) Munchen, Munich, Germany
+  (4) Department of Radiology, LMU University Hospital, LMU Munich, Munich, Germany
+  (5) Department of Medicine IV, LMU University Hospital, LMU Munich, Munich, Germany
+similar names in the same country (other institution IDs):
+  (a) Ludwig-Maximilians-Universität München | city: Munich
+  (b) Institut für Laboratoriumsmedizin | city: Munich
+
+[23] Division of Endocrinology and Diabetes, Department of Pediatrics, Children's Mercy Kansas City, Kansas City, Missouri
+assigned institution: Children's Mercy Kansas City | country: US | city: Kansas City | types: (none) | parents: (none)
+other units under the same institution ID:
+  (1) Children's Mercy Kansas City, Missouri, MO
+  (2) Center for Children's Healthy Lifestyles and Nutrition, Children's Mercy Kansas City, Kansas City, MO, USA
+  (3) Division of Pediatric Endocrinology and Diabetes, Children's Mercy Kansas City, Kansas City, MO, USA
+  (4) Children's Mercy-Kansas City, 2401 Gillham Road, Kansas City, MO 64108, United States of America
+  (5) Center for Children's Healthy Lifestyles and Nutrition, Children's Mercy Kansas City, Kansas City, Missouri
+similar names in the same country (other institution IDs):
+  (a) Children's Mercy Hospital | city: Kansas City
+  (b) University of Missouri–Kansas City | city: Kansas City
+  (c) Kansas City Veterans Affairs Medical Center | city: Kansas City
+  (d) Mercy Clinic | city: St. Louis
+  (e) Mercy Health | city: Cincinnati
+
+[24] School of Medicine, Lille University, F-59000 Lille, France
+assigned institution: Université de Lille | country: FR | city: Lille | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) CNRS UMR8576 - UGSF - Unite de Glycobiologie Structurale et Fonctionnelle, Universite de Lille, Lille, France
+  (2) Department of Public Health, CHU Lille; EA 2694, University of Lille; Lille, France
+  (3) Laboratoire de sciences cognitives et sciences affectives (SCALab-PsyCHIC), universite de Lille, CNRS UMR 9193, CHU de Lille, Lille, France
+  (4) Universite de Lille, CHU de Lille, UMR-S1172, Center for Pharmacovigilance, Lille, France CHU Lille, Institut de Pharmacie, F-59000 Lille, France
+  (5) Lille University, France
+similar names in the same country (other institution IDs):
+  (a) Centre Hospitalier Universitaire de Lille | city: Lille
+  (b) Institut Pasteur de Lille | city: Lille
+  (c) Lille Catholic Hospitals | city: Lille
+  (d) Lille’s Cardiology Hospital | city: Lille
+
+[25] Departments of Psychology, Family Medicine, & Paediatrics, The University of Western Ontario, Westminster Hall, Room 319E, London, Ontario N6A 3K7 Canada
+assigned institution: Western University | country: CA | city: London | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Medicine, University of Western Ontario, London, ON, Canada
+  (2) Department of Medicine, Schulich School of Medicine & Dentistry, Western University, London, ON, Canada
+  (3) Clinical Neurological Sciences, Western University, London, ON, Canada, N6A 3K7
+  (4) Don Rix Protein Identification Facility, Department of Biochemistry, Schulich School of Medicine and Dentistry, Western University, London, ON, Canada
+  (5) Pediatrics, Western University, London, ON, Canada, N6A 3K7
+similar names in the same country (other institution IDs):
+  (a) Ontario Tech University | city: Oshawa
+  (b) NOSM University | city: Greater Sudbury
+  (c) Children's Hospital of Eastern Ontario | city: Ottawa
+  (d) Toronto Western Hospital | city: Toronto
+  (e) Cancer Care Ontario | city: Toronto

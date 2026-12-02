@@ -1,0 +1,298 @@
+{
+ "batch_id": "fb0001",
+ "reading": "check_funder",
+ "attempt": 1,
+ "model_requested": "claude-opus-5-5",
+ "models_used": [
+  "claude-haiku-5-5",
+  "claude-opus-5-5"
+ ],
+ "answered_at": "2026-11-28T16:00:32+00:00",
+ "elapsed_s": 19.9,
+ "duration_ms": 19289,
+ "cost_usd": 0.09571769999999999,
+ "usage": {
+  "duration_api_ms": 20621,
+  "num_turns": 2,
+  "input_tokens": 2,
+  "output_tokens": 2414,
+  "cache_creation_input_tokens": 5873,
+  "cache_read_input_tokens": 0,
+  "web_search_requests": 0,
+  "web_fetch_requests": 0,
+  "web_search_requests_by_model": 0,
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 4317,
+    "outputTokens": 28,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "webSearchRequests": 0,
+    "costUSD": 0.0004457
+   },
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 2414,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 5873,
+    "webSearchRequests": 0,
+    "costUSD": 0.095272
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "subtype": "success"
+ },
+ "records": [
+  {
+   "id": "1",
+   "text_start": "1173790/National Health and Medical Rese",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Australian NHMRC and ARC grants only, none US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f092",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "2",
+   "text_start": "17181641/The Health and Medical Research",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Hong Kong government fund only, not US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f158",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "3",
+   "text_start": "20-1-20/Yiwu Research Institute of Fudan",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Chinese university institute grant only.",
+   "email_scrubbed": 0,
+   "unit_id": "f143",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "4",
+   "text_start": "_2021_2/5x1000/",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Italian 5x1000 tax-donation funding, not US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f173",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "5",
+   "text_start": "n/a/Norwegian Association from the Blind",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Norwegian association and EEA/Baltic research programme only.",
+   "email_scrubbed": 0,
+   "unit_id": "f114",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "6",
+   "text_start": "T15 LM007079/LM/NLM NIH HHS/United State",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NLM NIH grants are US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f086",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "7",
+   "text_start": "R25 AI179582/AI/NIAID NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIAID NIH grant is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f041",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "8",
+   "text_start": "R01 DK127308/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIDDK NIH and VA grants are US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f104",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "9",
+   "text_start": "UL1 TR001427/TR/NCATS NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NCATS NIH grant is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f045",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "10",
+   "text_start": "2037383/National Science Foundation (NSF)/",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The National Science Foundation (NSF) is a US federal agency.",
+   "email_scrubbed": 0,
+   "unit_id": "f181",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "11",
+   "text_start": "G12-RR03026-18/RR/NCRR NIH HHS/United St",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NCRR NIH grants are US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f196",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "12",
+   "text_start": "R01 HL167199/HL/NHLBI NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NHLBI, NCATS, NIGMS and NIEHS grants are US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f150",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "13",
+   "text_start": "JCYJ20190809120205578/Shenzhen Basic Res",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Chinese national and Shenzhen grants only.",
+   "email_scrubbed": 0,
+   "unit_id": "f070",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "14",
+   "text_start": "P20 GM121341/GM/NIGMS NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIGMS NIH grant is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f085",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "15",
+   "text_start": "0147/2019/A3/Macao Science and Technolog",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Macao and Guangxi funders only.",
+   "email_scrubbed": 0,
+   "unit_id": "f136",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "16",
+   "text_start": "62172223/National Natural Science Founda",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NSFC is Chinese, not US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f191",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "17",
+   "text_start": "62263008/National Natural Science Founda",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Chinese national and Guangxi foundation grants only.",
+   "email_scrubbed": 0,
+   "unit_id": "f091",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "18",
+   "text_start": "R01 DK077903/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIDDK NIH grant is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f030",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "19",
+   "text_start": "BK20200001/Natural Science Foundation of",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Chinese provincial and national grants only.",
+   "email_scrubbed": 0,
+   "unit_id": "f155",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "20",
+   "text_start": "R01 DK085070/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIDDK NIH grant is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f106",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "21",
+   "text_start": "CIN 13-410/HX/HSRD VA/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "VA HSR&D and NIH grants are US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f156",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "22",
+   "text_start": "5H2 ATH 01061-02-00/PHS HHS/United State",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "PHS HHS with country United States is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f166",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "23",
+   "text_start": "N01-HC-95162/HC/NHLBI NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NHLBI and NIA NIH grants are US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f154",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "24",
+   "text_start": "P30 DK072488/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIDDK NIH grant is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f117",
+   "batch_id": "fb0001"
+  },
+  {
+   "id": "25",
+   "text_start": "TB0486/Changhua Christian Hospital and K",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Taiwanese hospital and university funding only.",
+   "email_scrubbed": 0,
+   "unit_id": "f040",
+   "batch_id": "fb0001"
+  }
+ ]
+}

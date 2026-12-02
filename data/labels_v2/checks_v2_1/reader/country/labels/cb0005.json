@@ -1,0 +1,298 @@
+{
+ "batch_id": "cb0005",
+ "reading": "check_country",
+ "attempt": 1,
+ "model_requested": "claude-opus-5-5",
+ "models_used": [
+  "claude-haiku-5-5",
+  "claude-opus-5-5"
+ ],
+ "answered_at": "2026-11-28T15:59:58+00:00",
+ "elapsed_s": 12.3,
+ "duration_ms": 11610,
+ "cost_usd": 0.0461164,
+ "usage": {
+  "duration_api_ms": 13091,
+  "num_turns": 2,
+  "input_tokens": 2,
+  "output_tokens": 1475,
+  "cache_creation_input_tokens": 1991,
+  "cache_read_input_tokens": 2093,
+  "web_search_requests": 0,
+  "web_fetch_requests": 0,
+  "web_search_requests_by_model": 0,
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2523,
+    "outputTokens": 19,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "webSearchRequests": 0,
+    "costUSD": 0.0002618
+   },
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 1475,
+    "cacheReadInputTokens": 2093,
+    "cacheCreationInputTokens": 1991,
+    "webSearchRequests": 0,
+    "costUSD": 0.0458546
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "subtype": "success"
+ },
+ "records": [
+  {
+   "id": "1",
+   "text_start": "Aga-Khan University Dar es Salaam, Tanza",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Tanzania.",
+   "email_scrubbed": 0,
+   "unit_id": "c016",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "2",
+   "text_start": "Department of General Medicine, SRM Medi",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is India.",
+   "email_scrubbed": 0,
+   "unit_id": "c076",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "3",
+   "text_start": "Department of Applied Biosciences, Gradu",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Japan.",
+   "email_scrubbed": 0,
+   "unit_id": "c072",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "4",
+   "text_start": "Internal Medicine, University of Uyo, Uyo",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Nigeria.",
+   "email_scrubbed": 0,
+   "unit_id": "c199",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "5",
+   "text_start": "Statistics, Wake Forest University, Wins",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is USA.",
+   "email_scrubbed": 0,
+   "unit_id": "c158",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "6",
+   "text_start": "College of Information Science and Engin",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is China.",
+   "email_scrubbed": 0,
+   "unit_id": "c106",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "7",
+   "text_start": "Institute of Gerontology, College of Med",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Taiwan.",
+   "email_scrubbed": 0,
+   "unit_id": "c183",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "8",
+   "text_start": "Kronikgune, Institute for Health Service",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Spain.",
+   "email_scrubbed": 0,
+   "unit_id": "c011",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "9",
+   "text_start": "University of Electronic Science and Tec",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is China.",
+   "email_scrubbed": 0,
+   "unit_id": "c039",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "10",
+   "text_start": "Department of Biomedical Engineering, Ce",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is USA.",
+   "email_scrubbed": 0,
+   "unit_id": "c053",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "11",
+   "text_start": "Grupo de Ciencias de la Vision, Universi",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Espana is Spain.",
+   "email_scrubbed": 0,
+   "unit_id": "c175",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "12",
+   "text_start": "Beijing Research Institute of Chinese Me",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is China.",
+   "email_scrubbed": 0,
+   "unit_id": "c138",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "13",
+   "text_start": "Barts and The London School of Medicine",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is UK.",
+   "email_scrubbed": 0,
+   "unit_id": "c142",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "14",
+   "text_start": "Nuertingen-Geislingen University, German",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Germany.",
+   "email_scrubbed": 0,
+   "unit_id": "c111",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "15",
+   "text_start": "Department of Control and Automation Eng",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Brazil.",
+   "email_scrubbed": 0,
+   "unit_id": "c110",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "16",
+   "text_start": "University of Southern California, Los A",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is USA.",
+   "email_scrubbed": 0,
+   "unit_id": "c169",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "17",
+   "text_start": "School of Medicine, Zhejiang University,",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is China.",
+   "email_scrubbed": 0,
+   "unit_id": "c115",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "18",
+   "text_start": "Department of Medicine, Putrajaya Hospit",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Malaysia.",
+   "email_scrubbed": 0,
+   "unit_id": "c168",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "19",
+   "text_start": "Department of Pharmacy Practice, Institu",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is India.",
+   "email_scrubbed": 0,
+   "unit_id": "c088",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "20",
+   "text_start": "Department of Pain Medicine, Third Hospi",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is China.",
+   "email_scrubbed": 0,
+   "unit_id": "c019",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "21",
+   "text_start": "Advanced Center for Computing and Commun",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Japan.",
+   "email_scrubbed": 0,
+   "unit_id": "c038",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "22",
+   "text_start": "Center of Excellence for Innovation in C",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Thailand.",
+   "email_scrubbed": 0,
+   "unit_id": "c070",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "23",
+   "text_start": "Electronic and Telecommunications Progra",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Colombia.",
+   "email_scrubbed": 0,
+   "unit_id": "c089",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "24",
+   "text_start": "Department of Computer Science, Universi",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is United States.",
+   "email_scrubbed": 0,
+   "unit_id": "c071",
+   "batch_id": "cb0005"
+  },
+  {
+   "id": "25",
+   "text_start": "Department of Biochemistry, Faculty of M",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Turkey (TR).",
+   "email_scrubbed": 0,
+   "unit_id": "c018",
+   "batch_id": "cb0005"
+  }
+ ]
+}

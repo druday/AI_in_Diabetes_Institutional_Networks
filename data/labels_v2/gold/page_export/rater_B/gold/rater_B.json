@@ -1,0 +1,1023 @@
+{
+  "items": [
+    {
+      "item": 1,
+      "text": "Ophthalmology Department, Faculty of Medicine, Al-Azhar University, Cairo, Egypt"
+    },
+    {
+      "item": 2,
+      "text": "IT Management, Helsinki University Hospital, Helsinki, Finland"
+    },
+    {
+      "item": 3,
+      "text": "Quantitative Clinical Pharmacology, Early Clinical Development, Innovative Medicines, AstraZeneca, Gaithersburg, Maryland"
+    },
+    {
+      "item": 4,
+      "text": "Amsterdam Institute of Global Health and Development, Paasheuvelweg 25, 1100 DE Amsterdam, The Netherlands"
+    },
+    {
+      "item": 5,
+      "text": "Clinical Research Centre, Women and Children's Hospital of Chongqing Medical University, Chongqing 401147, China"
+    },
+    {
+      "item": 6,
+      "text": "Department of Radiology & Radiological Science, Johns Hopkins University School of Medicine, Baltimore, MD, 21218, USA"
+    },
+    {
+      "item": 7,
+      "text": "Key Laboratory of Acupuncture and Neurology of Zhejiang Province, The Third School of Clinical Medicine, Zhejiang Chinese Medical University, Hangzhou, 310053, China"
+    },
+    {
+      "item": 8,
+      "text": "Department of Biochemistry, Yong Loo Lin School of Medicine, National University of Singapore, Singapore 117600, Singapore"
+    },
+    {
+      "item": 9,
+      "text": "Department of Surgery, Keck School of Medicine at the University of Southern California, Los Angeles, California, USA"
+    },
+    {
+      "item": 10,
+      "text": "Department of Genetics and Animal Breeding, Faculty of Veterinary Medicine, Chattogram Veterinary and Animal Sciences University (CVASU), Khulshi, Chattogram, 4225, Bangladesh"
+    },
+    {
+      "item": 11,
+      "text": "Federal University of Piaui (UFPI), Teresina, PI, Brazil"
+    },
+    {
+      "item": 12,
+      "text": "Graduate School of Education, Graduate Faculty, State University of Milagro, Milagro EC091050, Ecuador"
+    },
+    {
+      "item": 13,
+      "text": "Department of Medical Imaging, Changhua Christian Hospital, Changhua, Taiwan"
+    },
+    {
+      "item": 14,
+      "text": "Group Health Research Institute, Group Health, Seattle, WA 98101 USA"
+    },
+    {
+      "item": 15,
+      "text": "I.R.C.C.S. Policlinico San Matteo, Pavia, Italy"
+    },
+    {
+      "item": 16,
+      "text": "Dept. of Medical Informatics and Image Analysis, Aalborg University, Denmark"
+    },
+    {
+      "item": 17,
+      "text": "University of Sao Paulo, School of Medicine, Physical Therapy, Speech and Occupational Therapy Dept., Sao Paulo, SP, Brazil"
+    },
+    {
+      "item": 18,
+      "text": "Department of Medicine, Division of Cardiology, University of Pittsburgh, Pittsburgh, Pennsylvania, USA"
+    },
+    {
+      "item": 19,
+      "text": "Centre for Host Microbiome Interactions, Faculty of Dentistry, Oral & Craniofacial Sciences, King's College, London, UK"
+    },
+    {
+      "item": 20,
+      "text": "Cardiovascular Research Center (CSIC-ICCC), Biomedical Research Institute Sant Pau (IIB-Sant Pau), Barcelona, Spain Cardiovascular Research Chair, Universitat Autonoma de Barcelona, Barcelona, Spain"
+    },
+    {
+      "item": 21,
+      "text": "Karolinska Institutet, 14183 Stockholm, Sweden"
+    },
+    {
+      "item": 22,
+      "text": "College of Food Engineering and Nutrition Sciences, Shanxi Normal University, Xi'an 710119, China"
+    },
+    {
+      "item": 23,
+      "text": "Department of Electronics and Communication Engineering, C.S.I. Institute of Technology, Thovalai, India"
+    },
+    {
+      "item": 24,
+      "text": "Department of Family Medicine, Faculty of Medicine, Dalhousie University, Halifax, Nova Scotia, Canada"
+    },
+    {
+      "item": 25,
+      "text": "Faculty of Health, Medicine and Behavioural Sciences, The University of Queensland, Herston, Qld, Australia"
+    },
+    {
+      "item": 26,
+      "text": "Department of Internal Medicine, MetroWest Medical Center, Framingham, MA 01702, USA"
+    },
+    {
+      "item": 27,
+      "text": "Master's Degree in Health Technology Assessment, National Institute of Cardiology, Rio de Janeiro, Brazil and Ministry of Health, Brasilia, Federal District, Brazil"
+    },
+    {
+      "item": 28,
+      "text": "School of Computational Sciences, Korea Institute for Advanced Study, Seoul, Republic of Korea"
+    },
+    {
+      "item": 29,
+      "text": "Division of Bio-Medical Informatics, Center for Genome Science, National Institute of Health, Korea Center for Disease Control and Prevention, 194, Tongil-Lo, Eunpyung-Gu, Seoul 122-701, Republic of Korea"
+    },
+    {
+      "item": 30,
+      "text": "Department of Ophthalmology, The First Affiliated Hospital of Nanjing Medical University, 300 Guangzhou Road, Nanjing, Jiangsu 210029, China"
+    },
+    {
+      "item": 31,
+      "text": "Department of Telemedicine and Integrated Care, University Hospital North Norway, Tromso, Norway"
+    },
+    {
+      "item": 32,
+      "text": "Department of Post-Baccalaureate Medicine, College of Medicine, National Chung Hsing University, Taichung, Taiwan"
+    },
+    {
+      "item": 33,
+      "text": "WeChat, Tencent Inc., Guangzhou, Guangdong Province, China"
+    },
+    {
+      "item": 34,
+      "text": "Department of Bioenvironmental Medicine, Graduate School of Medicine, Chiba University, Chiba, Japan"
+    },
+    {
+      "item": 35,
+      "text": "Department of Biostatistics, Singapore Clinical Research Institute, 31 Biopolis Way, Singapore, 138669, Singapore"
+    },
+    {
+      "item": 36,
+      "text": "National Institute for Health Research Applied Research Collaboration East Midlands, Leicester Diabetes Centre, UK"
+    },
+    {
+      "item": 37,
+      "text": "Health Services Research and Development Center, University of Tsukuba, Tsukuba, Ibaraki, Japan"
+    },
+    {
+      "item": 38,
+      "text": "Key Laboratory of Carcinogenesis and Translational Research (Ministry of Education/Beijing), Peking University Cancer Hospital and Institute, Beijing, China"
+    },
+    {
+      "item": 39,
+      "text": "Department of Economics, Unit of Statistical and Mathematical Sciences, University of Messina, Messina, Italy"
+    },
+    {
+      "item": 40,
+      "text": "Faculty of Health, Medical and Applied Sciences, Central Queensland University, Mackay, Australia"
+    },
+    {
+      "item": 41,
+      "text": "Division of Ophthalmology, Department of Surgery, Alpert Medical School of Brown University, Providence, RI 02903, USA"
+    },
+    {
+      "item": 42,
+      "text": "Department of Integrated Traditional Chinese and Western Medicine, The Second Xiangya Hospital of Central South University, Changsha, China"
+    },
+    {
+      "item": 43,
+      "text": "Endocrinology, Nightingale Hospital, Kolkata, IND"
+    },
+    {
+      "item": 44,
+      "text": "Department of Endocrinology and Metabolism, Hebi Coal (group) Ltd. General Hospital, Hebi, China"
+    },
+    {
+      "item": 45,
+      "text": "Guangdong Provincial Key Laboratory of Physical Activity and Health Promotion, Guangzhou Sport University, Guangzhou, China"
+    },
+    {
+      "item": 46,
+      "text": "Nursing Administration, Turku University Hospital, Turku, Finland"
+    },
+    {
+      "item": 47,
+      "text": "Department of Biomedical Informatics, Columbia University Irving Medical Center, New York, NY, 10032, United States"
+    },
+    {
+      "item": 48,
+      "text": "University of Georgia, College of Education, Athens, GA, USA"
+    },
+    {
+      "item": 49,
+      "text": "HelpMeSee, Inc., 20 West 36th Street, Floor 4, New York, NY, 10018-8005, USA"
+    },
+    {
+      "item": 50,
+      "text": "Department of Cardiovascular Medicine, Faculty of Medical Sciences, Kyushu University, Fukuoka, Japan"
+    },
+    {
+      "item": 51,
+      "text": "Postgraduate Program in Cardiovascular Sciences, Fluminense Federal University (UFF), Niteroi, RJ, Brazil"
+    },
+    {
+      "item": 52,
+      "text": "Department of Cardiology (CVK); and Berlin Institute of Health Center for Regenerative Therapies (BCRT); German Centre for Cardiovascular Research (DZHK) partner site Berlin; Charite Universitatsmedizin Berlin, Germany"
+    },
+    {
+      "item": 53,
+      "text": "Department of Paediatrics, Institute for Clinical Sciences, Sahlgrenska Academy, University of Gothenburg, Gothenburg, Sweden"
+    },
+    {
+      "item": 54,
+      "text": "Lyle S Hallman Faculty of Social Work, Wilfrid Laurier University, Brantford, ON, Canada"
+    },
+    {
+      "item": 55,
+      "text": "Department of Anthropology, Southern Methodist University, Dallas, TX, USA"
+    },
+    {
+      "item": 56,
+      "text": "Medical School of Anhui University of Science and Technology, Huainan, Anhui 232001, China"
+    },
+    {
+      "item": 57,
+      "text": "The First Clinical Medical College, Lanzhou University, Lanzhou, China"
+    },
+    {
+      "item": 58,
+      "text": "Center for Biostatistics, Informatics, and Data Science School of Medicine, Georgetown University, Washington, DC, USA"
+    },
+    {
+      "item": 59,
+      "text": "Austin Health Clinical School, Department of Medicine, University of Melbourne, Heidelberg, Victoria, Australia"
+    },
+    {
+      "item": 60,
+      "text": "Faculty of Arts and Social Science, Universiti Tunku Abdul Rahman, Kampar, Perak, Malaysia"
+    },
+    {
+      "item": 61,
+      "text": "Department of Pediatrics, Lanzhou Second People's Hospital, Lanzhou, China"
+    },
+    {
+      "item": 62,
+      "text": "Ping An Technology (Shenzhen) Co., Ltd., Shanghai, China"
+    },
+    {
+      "item": 63,
+      "text": "Section of Internal Medicine, Endocrinology, Andrology and Metabolic Diseases, Department of Emergency and Organ Transplantation, University of Bari Aldo Moro, Bari, Italy"
+    },
+    {
+      "item": 64,
+      "text": "School of International Studies, Sun Yat-sen University, Guangzhou, China"
+    },
+    {
+      "item": 65,
+      "text": "Nutrition and Diabetes, University of Buenos Aires, Buenos Aires, Argentina"
+    },
+    {
+      "item": 66,
+      "text": "Department of Biostatistics, Epidemiology, and Informatics, University of Pennsylvania Perelman School of Medicine, Philadelphia, Pennsylvania, USA"
+    },
+    {
+      "item": 67,
+      "text": "Hospital for Special Surgery, New York, NY 10021, USA"
+    },
+    {
+      "item": 68,
+      "text": "Department of Mathematical Engineering, Istanbul Technical University, Istanbul, Turkey"
+    },
+    {
+      "item": 69,
+      "text": "Egan School of Nursing and Health Studies, Public Health, Fairfield University, Fairfield, CT, USA"
+    },
+    {
+      "item": 70,
+      "text": "Department of Nursing, Umea University, Umea, Sweden"
+    },
+    {
+      "item": 71,
+      "text": "Department of Ophthalmology, SRM Medical College Hospital and Research Centre, Kattankulathur, Chengalpattu-603203, Tamil Nadu, India"
+    },
+    {
+      "item": 72,
+      "text": "Department of Physical Medicine & Rehabilitation, National Yang Ming Chiao Tung University Hospital, Yilan 260, Taiwan"
+    },
+    {
+      "item": 73,
+      "text": "Department of Electrical and Computer Engineering, Sungkyunkwan University, Gyeonggi, Suwon 16419, Republic of Korea"
+    },
+    {
+      "item": 74,
+      "text": "Department of Internal Medicine, Hanyang University College of Medicine, Seoul, Korea"
+    },
+    {
+      "item": 75,
+      "text": "Surgery of TCM, Second Affiliated Hospital of Tianjin University of TCM, Tianjin, 301617, China"
+    },
+    {
+      "item": 76,
+      "text": "Department of Statistics, University of Rajasthan, Jaipur, India"
+    },
+    {
+      "item": 77,
+      "text": "DZD (German Centre for Diabetes Research), Neuherberg"
+    },
+    {
+      "item": 78,
+      "text": "Department of Telehealth MacKay Memorial Hospital Taipei Taiwan"
+    },
+    {
+      "item": 79,
+      "text": "Department of Radiology, State Key Laboratory of Complex Severe and Rare Diseases Peking Union Medical College Hospital, Chinese Academy of Medical Sciences and Peking Union Medical College Beijing China"
+    },
+    {
+      "item": 80,
+      "text": "Department of Nutrition and Food Engineering Daffodil International University Dhaka Bangladesh"
+    },
+    {
+      "item": 81,
+      "text": "Dr MORGANT Romain, Cabinet de traumatologie du TER, Clinique du TER, 56270, Ploemeur, France"
+    },
+    {
+      "item": 82,
+      "text": "Department of Molecular Biology and Genetics, Aarhus University, Denmark"
+    },
+    {
+      "item": 83,
+      "text": "Unit of Pharmacology, Faculty of Medicine and Defence Health, Universiti Pertahanan Nasional Malaysia (National Defence University of Malaysia), Kem Perdana Sungai Besi, Kuala Lumpur 57000, Malaysia"
+    },
+    {
+      "item": 84,
+      "text": "General and Emergency Surgery, Royal Cornwall Hospitals Trust, Cornwall, GBR"
+    },
+    {
+      "item": 85,
+      "text": "Department of Nursing and Physiotherapy, University of the Balearic Islands (UIB), 07120 Palma, Spain"
+    },
+    {
+      "item": 86,
+      "text": "Global Health Research Center, Duke Kunshan University, No. 8 Duke Avenue, Kunshan, Jiangsu Province, 215316, China"
+    },
+    {
+      "item": 87,
+      "text": "Department of Health Behavior, Gillings School of Global Public Health, University of North Carolina at Chapel Hill, Chapel Hill, NC, United States"
+    },
+    {
+      "item": 88,
+      "text": "Respiratory Motion Inc., Waltham, USA"
+    },
+    {
+      "item": 89,
+      "text": "SingHealth Regional Health System, Singapore Health Services, Singapore"
+    },
+    {
+      "item": 90,
+      "text": "Biostatistics and Bioinformatics, Chanabasava Nilaya, Bharthinagar, Dharwad, Karnataka, 580001, India"
+    },
+    {
+      "item": 91,
+      "text": "Department of Surgery, Division of Ophthalmology, Children's Hospital Los Angeles, Keck School of Medicine, University of Southern California, Los Angeles, California"
+    },
+    {
+      "item": 92,
+      "text": "Medicine, Sardar Patel Medical College Bikaner India, Bikaner, IND"
+    },
+    {
+      "item": 93,
+      "text": "Institute of Biomedical Engineering, Department of Engineering Science, University of Oxford, Oxford, UK"
+    },
+    {
+      "item": 94,
+      "text": "Pharmacy Service, Hospital Clinic, Barcelona, Catalonia, Spain"
+    },
+    {
+      "item": 95,
+      "text": "Institute of Nursing Research, Ulster University, Londonderry, UK"
+    },
+    {
+      "item": 96,
+      "text": "Internal Medicine, RAK Medical and Health Sciences University, Ras Al Khaimah, ARE"
+    },
+    {
+      "item": 97,
+      "text": "Department of Cataract, Pediatric Ophthalmology, Strabismus and Neuro-Ophthalmology, Gomabai Netralaya, Neemuch, India"
+    },
+    {
+      "item": 98,
+      "text": "Shaanxi University of Chinese Medicine, Xi'an, 712046, China"
+    },
+    {
+      "item": 99,
+      "text": "Research Group on Nutrition, Metabolism and Food Safety, Basic Health Sciences Department, University of Caldas, Manizales 170004, Colombia"
+    },
+    {
+      "item": 100,
+      "text": "Department of Orthopaedics and Traumatology, The University of Hong Kong, Hong Kong"
+    },
+    {
+      "item": 101,
+      "text": "Ophthalmology Department, Quzhou Hospital of Zhejiang Medical and Health Group, Quzhou, China"
+    },
+    {
+      "item": 102,
+      "text": "Hebei Key Laboratory of Integrative Medicine on Liver-Kidney Patterns, Hebei University of Chinese Medicine Shijiazhuang, Hebei, China"
+    },
+    {
+      "item": 103,
+      "text": "Sreehareeyam Ayurveda, No 2 Rajaji Nagar Main Road, Thiruvanmiyur, Chennai, 600041, Tamilnadu, India"
+    },
+    {
+      "item": 104,
+      "text": "Department of Obstetrics & Gynaecology, The First Affiliated Hospital, Sun Yat-sen University, Guangzhou, China"
+    },
+    {
+      "item": 105,
+      "text": "Department of Nursing, Faculty of Health Sciences, Campus of Melilla, University of Granada, 52004 Melilla, Spain"
+    },
+    {
+      "item": 106,
+      "text": "Department of Obstetrics and Gynecology, Friendship Hospital, Capital Medical University, Beijing, China"
+    },
+    {
+      "item": 107,
+      "text": "Centre for Exercise and Rehabilitation Science, National Institute for Health Research Leicester Biomedical Research Centre-Respiratory, Leicester, United Kingdom"
+    },
+    {
+      "item": 108,
+      "text": "Department of Ophthalmology and Visual Sciences, Universidade Federal de Sao Paulo, Sao Paulo, Brazil"
+    },
+    {
+      "item": 109,
+      "text": "Department of General Practice, School of Primary and Allied Health Care, Faculty of Medicine, Nursing, and Health Sciences, Monash University, Notting Hill, Australia"
+    },
+    {
+      "item": 110,
+      "text": "Department of Gastroenterology, Mayo Clinic, 200 First Street SW, Rochester, MN, 55905, USA"
+    },
+    {
+      "item": 111,
+      "text": "Centro de Investigacao em Saude e Ambiente, Instituto Politecnico do Porto, Vila Nova de Gaia, 4400-330 Vila Nova de Gaia, Portugal"
+    },
+    {
+      "item": 112,
+      "text": "Asken Medical Division, WIT Co., Ltd., Tokyo, Japan"
+    },
+    {
+      "item": 113,
+      "text": "Hebei University of Chinese Medicine"
+    },
+    {
+      "item": 114,
+      "text": "State Key Laboratory of Cardiovascular Disease, Fuwai Hospital, Beijing, China"
+    },
+    {
+      "item": 115,
+      "text": "Genies Beijing Co., Ltd., Beijing 100102, China"
+    },
+    {
+      "item": 116,
+      "text": "Department of Pediatrics, Division of Pediatric Endocrinology, University of Virginia, Charlottesville, Virginia"
+    },
+    {
+      "item": 117,
+      "text": "Clinical Research Centre, School of Medicinal and Health Products Sciences, University of Camerino, 62032 Camerino, Italy"
+    },
+    {
+      "item": 118,
+      "text": "Department of Statistics and Applied Probability, National University of Singapore, Singapore"
+    },
+    {
+      "item": 119,
+      "text": "Department of Pediatrics, McMaster University, Hamilton, Ontario, Canada"
+    },
+    {
+      "item": 120,
+      "text": "Duke Clinical Research Institute, Duke University School of Medicine, Durham, NC, United States"
+    },
+    {
+      "item": 121,
+      "text": "Clinical Research Center, Shanghai General Hospital, Shanghai Jiaotong University School of Medicine, Shanghai, China"
+    },
+    {
+      "item": 122,
+      "text": "University of Science and Technology of China, No.96, JinZhai Road Baohe District, Hefei, 230026, Anhui, People's Republic of China"
+    },
+    {
+      "item": 123,
+      "text": "Division of Cardiology, University of California San Francisco, San Francisco"
+    },
+    {
+      "item": 124,
+      "text": "Department of Nutrition and Dietetics, School of Health Science and Education, Harokopio University,17676 Athens, Greece"
+    },
+    {
+      "item": 125,
+      "text": "Department of Neurology, University Hospital and Faculty of Medicine Carl Gustav Carus, TUD Dresden University of Technology, Dresden, Germany"
+    },
+    {
+      "item": 126,
+      "text": "Department of Gynecology and Obstetrics, University of Helsinki, Helsinki, Finland"
+    },
+    {
+      "item": 127,
+      "text": "Departamento de Genetica, Ecologia e Evolucao, Instituto de Ciencias Biologicas, Universidade Federal de Minas Gerais, Belo Horizonte, MG, Brazil"
+    },
+    {
+      "item": 128,
+      "text": "Department of Psychology, Tripler Army Medical Center, Honolulu, HI 96859, USA"
+    },
+    {
+      "item": 129,
+      "text": "Institute of Basic Theory for Chinese Medicine, China Academy of Chinese Medical Sciences, Beijing, 100700, China"
+    },
+    {
+      "item": 130,
+      "text": "Division of Respiratory Medicine, Department of Internal Medicine, Nihon University School of Medicine, Itabashi-ku, Tokyo 173-8610, Japan"
+    },
+    {
+      "item": 131,
+      "text": "Consultant Clinical Psychologist, Department of Medical Research, Jaslok Hospital & Research Centre, Mumbai, Maharashtra, India"
+    },
+    {
+      "item": 132,
+      "text": "Institute of Medical Statistics and Computational Biology, Faculty of Medicine, University of Cologne, Cologne, Germany"
+    },
+    {
+      "item": 133,
+      "text": "Center for Clinical and Translational Research, Abigail Wexner Research Institute, Nationwide Children's Hospital, Columbus, Ohio, USA"
+    },
+    {
+      "item": 134,
+      "text": "Cardiac Research Laboratory, Felsenstein Medical Research Institute, Tel Aviv University, Israel"
+    },
+    {
+      "item": 135,
+      "text": "Institute of Tuberculosis, Senior Department of Tuberculosis, The Eighth Medical Center of PLA General Hospital, Beijing 100091, China"
+    },
+    {
+      "item": 136,
+      "text": "Institute of Bioinformatics, Zhejiang University, Hangzhou, China"
+    },
+    {
+      "item": 137,
+      "text": "Department of Biostatistics, Epidemiology and Informatics, University of Pennsylvania, Philadelphia, PA, USA"
+    },
+    {
+      "item": 138,
+      "text": "Department of Rehabilitation Medicine, Amsterdam UMC location University of Amsterdam, Amsterdam, the Netherlands"
+    },
+    {
+      "item": 139,
+      "text": "School of Food Safety, Taipei Medical University, 250 Wu Xin Street, Taipei, 11031, Taiwan"
+    },
+    {
+      "item": 140,
+      "text": "Research Institute for Sport and Exercise Science, Liverpool John Moores University, Liverpool, UK"
+    },
+    {
+      "item": 141,
+      "text": "University of Wisconsin-Madison School of Medicine and Public Health, Madison, WI, USA"
+    },
+    {
+      "item": 142,
+      "text": "Department of Nursing. Faculty of Nursing, Physiotherapy and Podiatry, University of Seville, Spain"
+    },
+    {
+      "item": 143,
+      "text": "Department of Health Research Methods, Evidence, and Impact, McMaster University, Hamilton, Canada"
+    },
+    {
+      "item": 144,
+      "text": "Faculty of Medicine, Department of Pediatrics, 68791 Ain Shams University, Cairo, Egypt"
+    },
+    {
+      "item": 145,
+      "text": "Department of Infectious Disease and Public Health, Sapienza University of Rome, P. le A Moro, 5, 00185 Roma, Italy"
+    },
+    {
+      "item": 146,
+      "text": "Augenarztpraxis Dres. Kortum, MVZ GmbH, Solitudestr. 24, 71638, Ludwigsburg, Deutschland"
+    },
+    {
+      "item": 147,
+      "text": "Department of Laboratory Medicine, Medical School of Southeast University, Nanjing, China"
+    },
+    {
+      "item": 148,
+      "text": "Life Supporting Technologies (LifeSTech) Group, Universidad Politecnica de Madrid (UPM), 28040, Madrid, Spain"
+    },
+    {
+      "item": 149,
+      "text": "School of Health and Exercise Sciences, Faculty of Health and Social Development, University of British Columbia, Kelowna, BC, Canada"
+    },
+    {
+      "item": 150,
+      "text": "Department of Social and Behavioral Sciences, Harvard T. H. Chan School of Public Health, Boston, MA, USA"
+    },
+    {
+      "item": 151,
+      "text": "Second Affiliated Hospital, Zhejiang University School of Medicine, Hangzhou, Zhejiang, China"
+    },
+    {
+      "item": 152,
+      "text": "Tan Tock Seng Hospital, National Healthcare Group Eye Institute, Singapore, Singapore"
+    },
+    {
+      "item": 153,
+      "text": "Biomedical Beamline ID17, European Synchrotron Radiation Facility, Grenoble Cedex, France"
+    },
+    {
+      "item": 154,
+      "text": "IBM Watson Health, Cambridge, Massachusetts"
+    },
+    {
+      "item": 155,
+      "text": "Department of Molecular Genetics, Madras Diabetes Research Foundation (MDRF), Affiliated to University of Madras, Chennai, India"
+    },
+    {
+      "item": 156,
+      "text": "Internal Medicine Unit, Outpatient Unit for the Treatment of Obesity, University Hospital \"Renato Dulbecco\", Catanzaro, Italy"
+    },
+    {
+      "item": 157,
+      "text": "Department of Nursing, Kaohsiung Chang Gung Memorial Hospital, Chang Gung University College of Medicine, Kaohsiung, Taiwan"
+    },
+    {
+      "item": 158,
+      "text": "Jiangsu Province Hospital of Chinese Medicine Affiliated Hospital of Nanjing University of Chinese Medicine Nanjing China"
+    },
+    {
+      "item": 159,
+      "text": "Department of Surgery, Medical University of South Carolina, Charleston, South Carolina"
+    },
+    {
+      "item": 160,
+      "text": "Department of Pharmacology, Yonsei University College of Medicine, Seoul, Korea"
+    },
+    {
+      "item": 161,
+      "text": "Australian Centre for Behavioural Research in Diabetes, Melbourne, Australia"
+    },
+    {
+      "item": 162,
+      "text": "Heart Failure Clinics, Instituto do Coracao Hospital das Clinicas da Faculdade de Medicina, Universidade de Sao Paulo, Sao Paulo, Brazil"
+    },
+    {
+      "item": 163,
+      "text": "Amazing Food Solution, Inc., Seoul, South Korea"
+    },
+    {
+      "item": 164,
+      "text": "Key Laboratory of Precision and Intelligent Chemistry, School of Chemistry and Materials Science, University of Science and Technology of China, Hefei, Anhui 230026, China"
+    },
+    {
+      "item": 165,
+      "text": "Department of Statistics, Universidade Federal de Minas Gerais, Belo Horizonte, Brazil"
+    },
+    {
+      "item": 166,
+      "text": "Competence Center for Complementary Medicine and Naturopathy (CoCoNat), Klinikum rechts der Isar, Technische Universitat Munchen, D-80801, Munich, Germany"
+    },
+    {
+      "item": 167,
+      "text": "Department of Management, Technology and Economics, ETH Zurich, Zurich, Switzerland"
+    },
+    {
+      "item": 168,
+      "text": "The Research Unit PROgrez, Department of Physiotherapy and Occupational Therapy, Naestved-Slagelse-Ringsted Hospital, Slagelse, Denmark"
+    },
+    {
+      "item": 169,
+      "text": "Alexion Pharmaceuticals Inc., New Haven, CT 06510, USA"
+    },
+    {
+      "item": 170,
+      "text": "Respiratory Medicine, Department of Translational Medicine, University of Ferrara, Ferrara, Italy"
+    },
+    {
+      "item": 171,
+      "text": "Department of Clinical Pharmacology, Bispebjerg and Frederiksberg Hospital, Copenhagen, Denmark"
+    },
+    {
+      "item": 172,
+      "text": "Joint Department of Medical Imaging, University Health Network, Toronto, Ontario, Canada"
+    },
+    {
+      "item": 173,
+      "text": "Nutrition, Faculty of Science and Engineering, Universidad Peruana Cayetano Heredia, Lima, Peru"
+    },
+    {
+      "item": 174,
+      "text": "Tongji University School of Medicine, Tongji University, Shanghai, People's Republic of China"
+    },
+    {
+      "item": 175,
+      "text": "Translational and Clinical Research Institute, Faculty of Medical Sciences, Newcastle University, 4th Floor William Leech Building, Newcastle-upon-Tyne NE2 4HH, United Kingdom"
+    },
+    {
+      "item": 176,
+      "text": "Department of Pharmaceutical Technology, Bharat Technology, Uluberia, 711316, India"
+    },
+    {
+      "item": 177,
+      "text": "Faculdade de Medicina, Universidade Federal de Minas Gerais, Belo Horizonte, Brazil"
+    },
+    {
+      "item": 178,
+      "text": "Division of Diabetes, Endocrinology and Gastroenterology, The University of Manchester, Manchester, UK"
+    },
+    {
+      "item": 179,
+      "text": "Aboriginal Medical Services Alliance Northern Territory, Darwin, NT, Australia"
+    },
+    {
+      "item": 180,
+      "text": "Department of Pharmacology, New York Medical College, Valhalla, NY 10595, USA"
+    },
+    {
+      "item": 181,
+      "text": "Department of Nutrition Sciences, School of Health Professions, University of Alabama at Birmingham, Birmingham, Alabama, USA"
+    },
+    {
+      "item": 182,
+      "text": "Department of Epidemiology and Biostatistics, School of Public Health, Tehran University of Medical Sciences, P.O. Box 14155-6446, Tehran, Iran"
+    },
+    {
+      "item": 183,
+      "text": "Department of Health Informatics, Institute of Public Health, College of Medicine and Health Science, University of Gondar, Gondar, Ethiopia"
+    },
+    {
+      "item": 184,
+      "text": "From Center for Clinical Management Research, VA Ann Arbor Healthcare System, Ann Arbor, MI (J.D.P., D.S., M.H.)"
+    },
+    {
+      "item": 185,
+      "text": "Depatment of Health Information Technology, School of Allied Medical Science, Ahvaz Jundishapur University of Medical Sciences, Ahvaz, Iran"
+    },
+    {
+      "item": 186,
+      "text": "Clinical Research Unit, Academic Medical Center, University of Amsterdam, Amsterdam, The Netherlands"
+    },
+    {
+      "item": 187,
+      "text": "Section of Internal Medicine, Endocrinology, Andrology and Metabolic Diseases, Department of Precision and Regenerative Medicine and Ionian Area, University of Bari Aldo Moro, Bari, Italy"
+    },
+    {
+      "item": 188,
+      "text": "Centro de Investigacion Biomedica en Red de Diabetes y Enfermedades Metabolicas Asociadas (CIBERDEM), Instituto de Salud Carlos III, 28029 Madrid, Spain"
+    },
+    {
+      "item": 189,
+      "text": "College of Medicine, King Saud bin Abdulaziz University for Health Sciences, P.O. Box 9515, Jeddah, 21423, Saudi Arabia"
+    },
+    {
+      "item": 190,
+      "text": "Artificial Intelligence and Digital Health Data Science, School of Health and Rehabilitation Sciences, Faculty of Health and Behavioural Sciences, The University of Queensland, St Lucia, QLD, 4072, Australia"
+    },
+    {
+      "item": 191,
+      "text": "Digital Health Lab, Centre for Digital Health and Wellbeing, Fondazione Bruno Kessler, Trento, Via Sommarive 18, 38123 Povo, Italy"
+    },
+    {
+      "item": 192,
+      "text": "Department of Chronic Diseases, Metabolism and Ageing, Translational Research Center for Gastrointestinal Disorders (TARGID), KU Leuven, Leuven, Belgium"
+    },
+    {
+      "item": 193,
+      "text": "Department of Mathematics, Gulf University for Science and Technology, Mubarak Al Abdullah 7207, Kuwait"
+    },
+    {
+      "item": 194,
+      "text": "Phystech School of Biological and Medical Physics, Moscow Institute of Physics and Technology, Moscow, Russia"
+    },
+    {
+      "item": 195,
+      "text": "Division of Ophthalmology, Tel-Aviv Medical Center, Tel-Aviv University Sackler Faculty of Medicine, Tel-Aviv, Israel"
+    },
+    {
+      "item": 196,
+      "text": "Phase 1 Clinical Trial Centre, The Chinese University of Hong Kong, Prince of Wales Hospital, Hong Kong Special Administrative Region of China"
+    },
+    {
+      "item": 197,
+      "text": "Department of Health Information Management and Technology, College of Public Health, Imam AbdulRahman Bin Faisal University, Dammam, Kingdom of Saudi Arabia"
+    },
+    {
+      "item": 198,
+      "text": "Division of Biology and Medicine, Brown University, Providence, RI, United States"
+    },
+    {
+      "item": 199,
+      "text": "Endocrinology and Nutrition Department, Consorci Hospital General Universitari, Av. de les Tres Creus, 2, Valencia, 46014, Spain"
+    },
+    {
+      "item": 200,
+      "text": "Nuffield Department of Women's and Reproductive Health, University of Oxford, Oxford, UK"
+    },
+    {
+      "item": 201,
+      "text": "Cardiac Rehabilitation Research Center, Cardiovascular Research Institute, Isfahan University of Medical Sciences, Isfahan, Iran"
+    },
+    {
+      "item": 202,
+      "text": "School of Psychology, University of Almeria, 04120 Almeria, Spain"
+    },
+    {
+      "item": 203,
+      "text": "Food Science and Nutrition Program, Department of Chemistry, Carleton University, Ottawa, ON, Canada"
+    },
+    {
+      "item": 204,
+      "text": "Hong Kong Eye Hospital, Hong Kong Special Administrative Region, Hong Kong, China"
+    },
+    {
+      "item": 205,
+      "text": "Universite de Paris, GHU Psychiatrie et neurosciences, President de la sous-section 49-03 du Conseil National des Universites (CNU), Paris, France"
+    },
+    {
+      "item": 206,
+      "text": "School of Health and Exercise Sciences, The University of British Columbia, Kelowna, British Columbia, Canada"
+    },
+    {
+      "item": 207,
+      "text": "Department of Diabetes and Metabolic Diseases Research, Beckman Research Institute of City of Hope, Duarte, California 91010, USA"
+    },
+    {
+      "item": 208,
+      "text": "Department of Nursing, Beijing Hepingli Hospital, Beijing, People's Republic of China"
+    },
+    {
+      "item": 209,
+      "text": "StaGen Co., Ltd., 4-11-6 Kuramae, KUGA Bldg. 8F, Taito-ku, Tokyo, 111-0051, Japan"
+    },
+    {
+      "item": 210,
+      "text": "Faculty of Psychology, eCampus University, Novedrate, Italy"
+    },
+    {
+      "item": 211,
+      "text": "Department of Gastrointestinal Surgery, Third Xiangya Hospital, Central South University, Changsha, China"
+    },
+    {
+      "item": 212,
+      "text": "College of Nursing, Research Institute of Nursing Science, Jeonbuk National University, Jeonju, South Korea"
+    },
+    {
+      "item": 213,
+      "text": "Department of Business Management, National Sun Yat-Sen University, Kaohsiung 80424, Taiwan"
+    },
+    {
+      "item": 214,
+      "text": "Department of Pathology and Immunology, Washington University School of Medicine, St. Louis, MO, 63110, United States"
+    },
+    {
+      "item": 215,
+      "text": "Google, Mountain View, California"
+    },
+    {
+      "item": 216,
+      "text": "Department of Mathematics and Statistics, University of Turku, Turku, Finland"
+    },
+    {
+      "item": 217,
+      "text": "Department of Computer and Software Engineering, National University of Science and Technology, Islamabad, Pakistan"
+    },
+    {
+      "item": 218,
+      "text": "Department of Ophthalmology, Federal University of Rio Grande do Sul, Porto Alegre, Brazil"
+    },
+    {
+      "item": 219,
+      "text": "Yale Center for Clinical Investigation, 2 Church Street South, New Haven, 06519 CT, USA"
+    },
+    {
+      "item": 220,
+      "text": "Christian Hospital Melle, Niels-Stensen-Kliniken GmbH, Osnabruck, Germany"
+    },
+    {
+      "item": 221,
+      "text": "Graduate Center for Nutritional Sciences, University of Kentucky, USA"
+    },
+    {
+      "item": 222,
+      "text": "Department of Medical Technology, Karolinska University Hospital, 17176 Stockholm, Sweden"
+    },
+    {
+      "item": 223,
+      "text": "Robarts Research Institute, Western University, London, ON, Canada"
+    },
+    {
+      "item": 224,
+      "text": "Austrian National Public Health Institute, Vienna, Austria"
+    },
+    {
+      "item": 225,
+      "text": "Department of Pediatrics, Division of Pediatric Endocrinology, University of Virginia, Charlottesville, Virginia, USA"
+    },
+    {
+      "item": 226,
+      "text": "National Institute of Technology, Kisarazu College, Japan"
+    },
+    {
+      "item": 227,
+      "text": "Taipei Veterans General Hospital, Integrated Brain Research Unit, Department of Medical Research, Taipei, Taiwan"
+    },
+    {
+      "item": 228,
+      "text": "Radiation Epidemiology Branch, Division of Cancer Epidemiology and Genetics, Department of Health and Human Services, National Cancer Institute, National Institutes of Health, 9609 Medical Center Drive, Bethesda, MD, 20892-9778, USA"
+    },
+    {
+      "item": 229,
+      "text": "Aravind Eye Hospital, Madurai, Tamil Nadu, 625 020, India"
+    },
+    {
+      "item": 230,
+      "text": "Department of Radiology, Seoul National University College of Medicine, Seoul, Republic of Korea"
+    },
+    {
+      "item": 231,
+      "text": "Department of Endocrinology, Grenoble University Hospital, INSERM U1055, Grenoble Alpes University, Grenoble, France"
+    },
+    {
+      "item": 232,
+      "text": "National Clinical Research Center of Cardiovascular Diseases, State Key Laboratory of Cardiovascular Disease, Fuwai Hospital, National Center for Cardiovascular Diseases, Chinese Academy of Medical Sciences and Peking Union Medical College, Beijing (X.H., X.B., H.Z., X.Y., Y.S., J. Liu, X.W., W.G., X.W., J.Li, X.L., X.Z.)"
+    },
+    {
+      "item": 233,
+      "text": "Shandong Mental Health Center, Shandong University, Jinan 250012, Shandong Province, China"
+    },
+    {
+      "item": 234,
+      "text": "Department of Pathology, Feinberg School of Medicine, Northwestern University, 300 E. Superior Avenue, Chicago, Illinois, 60611, USA"
+    },
+    {
+      "item": 235,
+      "text": "Institute of Materia Medica, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, China"
+    },
+    {
+      "item": 236,
+      "text": "Canon Inc. 30-2, Shimomaruko 3-chome, Ohta-ku, Tokyo 146-8501, Japan"
+    },
+    {
+      "item": 237,
+      "text": "Beijing Research Institute of Chinese Medicine, Beijing University of Chinese Medicine, Beijing, China"
+    },
+    {
+      "item": 238,
+      "text": "Department of Internal Medicine, School of Medicine, Vali Asr Hospital, Tehran University of Medical Sciences, Tehran, Iran"
+    },
+    {
+      "item": 239,
+      "text": "Booth School of Business, University of Chicago, Chicago, IL, USA"
+    },
+    {
+      "item": 240,
+      "text": "Department of Medical Rehabilitation Sciences, College of Applied Medical Sciences, King Khalid University, Abha 61421, Saudi Arabia"
+    },
+    {
+      "item": 241,
+      "text": "Department of Pharmacy, School of Medical & Allied Sciences, Galgotias University, Greater Noida 203201, India"
+    },
+    {
+      "item": 242,
+      "text": "Department of Pediatrics, Division of Pediatric Endocrinology, Johns Hopkins School of Medicine, Baltimore, Maryland"
+    },
+    {
+      "item": 243,
+      "text": "Biomedical Informatics and Medical Education, University of Washington, Seattle, WA, United States"
+    },
+    {
+      "item": 244,
+      "text": "School of Chemistry and Physics, University of KwaZulu-Natal, Durban, South Africa"
+    },
+    {
+      "item": 245,
+      "text": "Division of Nephrology, Hypertension, and Renal Transplantation, Department of Medicine, University of Florida, Gainesville, Florida"
+    },
+    {
+      "item": 246,
+      "text": "Department of Ophthalmology, The Central Hospital of Wuhan, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, Hubei, China"
+    },
+    {
+      "item": 247,
+      "text": "Psychology, Eastern Michigan University, Ypsilanti, MI 48197 USA"
+    },
+    {
+      "item": 248,
+      "text": "Shanghai National Clinical Research Center for metabolic Diseases, Key Laboratory for Endocrine and Metabolic Diseases of the National Health Commission of the PR China, Shanghai National Center for Translational Medicine, Ruijin Hospital, Shanghai Jiao Tong University School of Medicine, Shanghai, China"
+    },
+    {
+      "item": 249,
+      "text": "Department of Family Medicine, Chest Medicine, and Medical Research, Ditmanson Medical Foundation Chia-Yi Christian Hospital, Chiayi 600566, Taiwan"
+    },
+    {
+      "item": 250,
+      "text": "Centro Ricerche Oncologiche Mercogliano, 'Fiorentino Lo Vuolo', via Ammiraglio Bianco, 83013 Mercogliano, Avellino, Italy"
+    },
+    {
+      "item": 251,
+      "text": "James J. Peters Veterans Administration Medical Center, 130 West Kingsbridge Road, Bronx, NY 10468, USA"
+    },
+    {
+      "item": 252,
+      "text": "Doheny Image Analysis Laboratory, Doheny Eye Institute, 150 N. Orange Grove Blvd., Pasadena, CA 91103, USA"
+    },
+    {
+      "item": 253,
+      "text": "Department of Medicine, University of Ottawa Heart Institute, Ottawa, ON, Canada"
+    },
+    {
+      "item": 254,
+      "text": "Department of Drug Discovery, H. Lee Moffitt Cancer Center, 12902 Magnolia Drive, Tampa, FL 33612, USA"
+    }
+  ],
+  "items_sha256": "998bec8868b29a86320fa97d589ab640d20137453bb85482a0575e45e2af4478",
+  "n": 254,
+  "rater": "B"
+}

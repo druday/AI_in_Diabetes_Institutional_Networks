@@ -1,0 +1,117 @@
+Check these 25 funding categories. Each block: [item id] the grants PubMed records for one publication, one per line, then the assigned category.
+
+[1] MR/R02040X/2/MRC_/Medical Research Council/United Kingdom
+assigned category: non-US or international
+
+[2] P30 DK020572/DK/NIDDK NIH HHS/United States
+    P30 DK092926/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[3] 82471095/National Natural Science Foundation of China/
+    82371076/National Natural Science Foundation of China/
+    BE2021744/the Social Development Program of Jiangsu Province/
+    QG202405/Scientific Research Project Support Program of the First Affiliated Hospital of Nanjing Medical University - Medicine-Engineering Integration Translational Fund/
+assigned category: non-US or international
+
+[4] R01 LM013362/LM/NLM NIH HHS/United States
+assigned category: US federal
+
+[5] Vice Chancellors Research Scholarship/Ulster University Magee Campus/
+assigned category: non-US or international
+
+[6] R01 DK096028/DK/NIDDK NIH HHS/United States
+    UL1 TR000005/TR/NCATS NIH HHS/United States
+assigned category: US federal
+
+[7] 2017YFC0113400/national key research and development program of china/
+    2020M673677/general project of chinese postdoctoral science foundation/
+assigned category: non-US or international
+
+[8] WT_/Wellcome Trust/United Kingdom
+    CS-2014-14-023/DH_/Department of Health/United Kingdom
+    MR/T019050/1/MRC_/Medical Research Council/United Kingdom
+    213632/Z/18/Z/WT_/Wellcome Trust/United Kingdom
+assigned category: non-US or international
+
+[9] R01 DK091331/DK/NIDDK NIH HHS/United States
+    U01 DK133709/DK/NIDDK NIH HHS/United States
+    UC4 DK098086/DK/NIDDK NIH HHS/United States
+    UC4 DK114839/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[10] I01 BX004730/BX/BLRD VA/United States
+    R01 AG063913/AG/NIA NIH HHS/United States
+    R01 AG072654/AG/NIA NIH HHS/United States
+    RF1 AG063913/AG/NIA NIH HHS/United States
+assigned category: US federal
+
+[11] P20RR016456/RR/NCRR NIH HHS/United States
+assigned category: US federal
+
+[12] RG-1435-066/Deanship of Scientific Research at King Saud University/
+assigned category: non-US or international
+
+[13] P30 DK092924/DK/NIDDK NIH HHS/United States
+    R01 HS025429/HS/AHRQ HHS/United States
+assigned category: US federal
+
+[14] 2019/02522-0/Sao Paulo Research Foundation - FAPESP/
+    2021/00807-8/Sao Paulo Research Foundation - FAPESP/
+    2017/17848-3/Sao Paulo Research Foundation - FAPESP/
+    001/Agency Coordination of Improvement of Higher Education Personnel - CAPES/
+    302558/2022-5/National Council for Scientific and Technological Development -CNPq/
+    407252/2018-5/Conselho Nacional de Desenvolvimento Cientifico e Tecnologico/
+assigned category: non-US or international
+
+[15] P30 DK111022/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[16] K23 HL141640/HL/NHLBI NIH HHS/United States
+assigned category: US federal
+
+[17] R01 DK134326/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[18] the Commonwealth's Cooperative Research Centres (CRC) Programme/
+assigned category: non-US or international
+
+[19] U01 DK127505/DK/NIDDK NIH HHS/United States
+    U01 DK127786/DK/NIDDK NIH HHS/United States
+    U54 DK127823/DK/NIDDK NIH HHS/United States
+    R01 DK122160/DK/NIDDK NIH HHS/United States
+    U01 DK137113/DK/NIDDK NIH HHS/United States
+    R01 DK138335/DK/NIDDK NIH HHS/United States
+    R01 DK135081/DK/NIDDK NIH HHS/United States
+    U24 DK104162/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[20] FS/PHD/21/29110/BHF_/British Heart Foundation/United Kingdom
+    PG/18/65/33872/BHF_/British Heart Foundation/United Kingdom
+    FS/19/36/34346/BHF_/British Heart Foundation/United Kingdom
+    DH_/Department of Health/United Kingdom
+assigned category: non-US or international
+
+[21] T15 LM011271/LM/NLM NIH HHS/United States
+    T15LM011271/U.S. Department of Health & Human Services | NIH | U.S. National Library of Medicine (NLM)/
+assigned category: US federal
+
+[22] 202403021221210/Shanxi Province Basic Research Program under Grant/
+    JC202415/Changzhi City Basic Research Program under Grant/
+assigned category: non-US or international
+
+[23] T32 NR014205/NR/NINR NIH HHS/United States
+    Intramural Pilot Grant from Columbia University School of Nursing/
+    Eugenie and Joseph Doyle Research Partnership Fund from Visiting Nurses Service of New York/
+assigned category: US federal
+
+[24] HEALTH-2013-602904/HEALTH-2013-602904/
+assigned category: non-US or international
+
+[25] R01 AG082721/AG/NIA NIH HHS/United States
+    U01 AG079847/AG/NIA NIH HHS/United States
+    U01 CA274576/CA/NCI NIH HHS/United States
+    R35 GM134927/GM/NIGMS NIH HHS/United States
+    R01 AG066749/AG/NIA NIH HHS/United States
+    R01 LM013712/LM/NLM NIH HHS/United States
+    R01 LM014520/LM/NLM NIH HHS/United States
+assigned category: US federal

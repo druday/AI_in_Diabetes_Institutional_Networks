@@ -1,0 +1,1601 @@
+{
+ "rater": "A",
+ "n": 50,
+ "items_sha256": "4d69b2f95e29332a744c5bdaec52c85174c66020d30cfb4e64dac1e17b080820",
+ "sections": [
+  {
+   "set": "institution",
+   "n": 50,
+   "first": "I01",
+   "last": "I50"
+  }
+ ],
+ "items": [
+  {
+   "item": "I01",
+   "set": "institution",
+   "text": "Jacobi Medical Center, New York, NY, United States of America",
+   "institution_name": "Jacobi Medical Center",
+   "country_code": "US",
+   "city": "New York",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Bronx-Lebanon Hospital Center",
+     "city": "New York"
+    },
+    {
+     "name": "James J. Peters VA Medical Center",
+     "city": "New York"
+    },
+    {
+     "name": "Jefferson Einstein Philadelphia Hospital",
+     "city": "Philadelphia"
+    },
+    {
+     "name": "Albert Einstein College of Medicine",
+     "city": "Bronx"
+    },
+    {
+     "name": "Bronx Care Health System",
+     "city": "Bronx"
+    }
+   ]
+  },
+  {
+   "item": "I02",
+   "set": "institution",
+   "text": "Department of Health Informatics, School of Public Health, College of Medicine and Health Science, Wollo University, Dessie, Ethiopia",
+   "institution_name": "Wollo University",
+   "country_code": "ET",
+   "city": "Dessie",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Computer Science, College of Informatics, Wollo University, Dessie, Ethiopia",
+    "Department of Electrical and Computer Engineering, Wollo University, Ethiopia",
+    "Information System, College of Informatics, Wollo University, Dessie, Ethiopia"
+   ],
+   "similar": []
+  },
+  {
+   "item": "I03",
+   "set": "institution",
+   "text": "Department of Clinical Laboratory, Children's Hospital of Zhengzhou, Zhengzhou, Henan, China",
+   "institution_name": "Children's Hospital of Zhengzhou",
+   "country_code": "CN",
+   "city": "Zhengzhou",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "People's Hospital of Zhengzhou",
+     "city": "Zhengzhou"
+    },
+    {
+     "name": "The First People's Hospital of Zhengzhou",
+     "city": "Zhengzhou"
+    },
+    {
+     "name": "Fifth Affiliated Hospital of Zhengzhou University",
+     "city": "Zhengzhou"
+    },
+    {
+     "name": "First Affiliated Hospital of Zhengzhou University",
+     "city": "Zhengzhou"
+    },
+    {
+     "name": "Second Affiliated Hospital of Zhengzhou University",
+     "city": "Zhengzhou"
+    }
+   ]
+  },
+  {
+   "item": "I04",
+   "set": "institution",
+   "text": "Department of Emergency, Hebei Traditional Chinese Medicine Hospital, Hebei University of Chinese Medicine, Shijiazhuang 050011, Hebei, China. Corresponding author: [name]",
+   "institution_name": "Hebei University of Chinese Medicine",
+   "country_code": "CN",
+   "city": "Shijiazhuang",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Hebei University of Chinese Medicine",
+    "Graduate School, Hebei University of Chinese Medicine, 050091, China",
+    "Hebei University of Chinese Medicine, Shijiazhuang, China",
+    "College of Integrated Chinese and Western Medicine, Hebei University of Chinese Medicine Shijiazhuang, Hebei, China",
+    "College of Pharmacy, Hebei University of Chinese Medicine Shijiazhuang, Hebei, China"
+   ],
+   "similar": [
+    {
+     "name": "The First Affiliated Hospital of Hebei University of Chinese Medicine",
+     "city": ""
+    },
+    {
+     "name": "Hebei Provincial Hospital of Chinese Medicine",
+     "city": "Shijiazhuang"
+    },
+    {
+     "name": "Hebei University of Engineering",
+     "city": "Handan"
+    },
+    {
+     "name": "Hebei University of Technology",
+     "city": "Tianjin"
+    },
+    {
+     "name": "Affiliated Hospital of Hebei University",
+     "city": "Baoding"
+    }
+   ]
+  },
+  {
+   "item": "I05",
+   "set": "institution",
+   "text": "Biochemistry and Molecular Cellular and Developmental Biology Program, University of Colorado, Boulder, Colorado, USA",
+   "institution_name": "University of Colorado Boulder",
+   "country_code": "US",
+   "city": "Boulder",
+   "types": "education|funder",
+   "parent_names": "University of Colorado System",
+   "others": [
+    "IQ Biology, Biofrontiers Institute, University of Colorado Boulder, Boulder, Colorado, USA",
+    "Department of Computer Science, University of Colorado Boulder, Boulder, Colorado, USA",
+    "Department of Integrative Physiology, University of Colorado Boulder, Boulder, CO"
+   ],
+   "similar": [
+    {
+     "name": "University of Colorado",
+     "city": ""
+    },
+    {
+     "name": "University of Colorado System",
+     "city": "Boulder"
+    },
+    {
+     "name": "University of Colorado Colorado Springs",
+     "city": "Colorado Springs"
+    },
+    {
+     "name": "University of Colorado Denver",
+     "city": "Denver"
+    },
+    {
+     "name": "University of Colorado Anschutz",
+     "city": "Aurora"
+    }
+   ]
+  },
+  {
+   "item": "I06",
+   "set": "institution",
+   "text": "BGI-Research, Hangzhou 310030, China",
+   "institution_name": "BGI-Research",
+   "country_code": "CN",
+   "city": "Hangzhou",
+   "types": "",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "BGI Research",
+     "city": "Shenzhen"
+    },
+    {
+     "name": "BGI Research, Wuhan",
+     "city": "Wuhan"
+    },
+    {
+     "name": "BGI",
+     "city": "Shenzhen"
+    },
+    {
+     "name": "BGI Genomics",
+     "city": "Shenzhen"
+    },
+    {
+     "name": "BGI-Shenzhen",
+     "city": "Shenzhen"
+    }
+   ]
+  },
+  {
+   "item": "I07",
+   "set": "institution",
+   "text": "Far EasTone Telecommunications Co., Ltd., Taipei City, Taiwan",
+   "institution_name": "Far EasTone Telecommunications Co., Ltd.",
+   "country_code": "TW",
+   "city": "Taipei City",
+   "types": "company",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "iXensor Co. Ltd.",
+     "city": "Taipei"
+    },
+    {
+     "name": "ACT Genomics Co., Ltd.",
+     "city": "Taipei"
+    },
+    {
+     "name": "Xantho Biotechnology Co., Ltd.",
+     "city": "Taipei"
+    },
+    {
+     "name": "Far Eastern Memorial Hospital",
+     "city": "Taipei"
+    }
+   ]
+  },
+  {
+   "item": "I08",
+   "set": "institution",
+   "text": "National Chromatographic R. and A. Center, Dalian Institute of Chemical Physics, Chinese Academy of Science, 116011 Dalian, P.R. China",
+   "institution_name": "Dalian Institute of Chemical Physics",
+   "country_code": "CN",
+   "city": "Dalian",
+   "types": "facility|funder",
+   "parent_names": "Chinese Academy of Sciences",
+   "others": [],
+   "similar": [
+    {
+     "name": "Institute of Physics",
+     "city": "Beijing"
+    },
+    {
+     "name": "Jilin Institute of Chemical Technology",
+     "city": ""
+    },
+    {
+     "name": "Xinjiang Technical Institute of Physics & Chemistry",
+     "city": "Ürümqi"
+    },
+    {
+     "name": "Dalian University of Technology",
+     "city": "Dalian"
+    },
+    {
+     "name": "Beijing University of Chemical Technology",
+     "city": "Beijing"
+    }
+   ]
+  },
+  {
+   "item": "I09",
+   "set": "institution",
+   "text": "Division of Diabetes, Endocrinology and Metabolism, University of Minnesota, Minneapolis, MN, USA",
+   "institution_name": "University of Minnesota",
+   "country_code": "US",
+   "city": "Minneapolis",
+   "types": "education|funder",
+   "parent_names": "University of Minnesota System",
+   "others": [
+    "University of Minnesota, Minneapolis, Minnesota, USA",
+    "Institute for Health Informatics and College of Pharmacy, University of Minnesota, Minneapolis, Minnesota, United States of America",
+    "Department of Laboratory Medicine and Pathology, University of Minnesota, Minneapolis, MN, USA",
+    "Department of Genetics, Cell Biology and Development, University of Minnesota, Minneapolis, MN 55455, USA",
+    "Center for Aging Science and Care Innovation, School of Nursing, University of Minnesota, Minneapolis, Minnesota, USA"
+   ],
+   "similar": [
+    {
+     "name": "University of Minnesota, Duluth",
+     "city": "Duluth"
+    },
+    {
+     "name": "Minnesota Department of Health",
+     "city": "Saint Paul"
+    },
+    {
+     "name": "Retina Consultants of Minnesota",
+     "city": "Edina"
+    },
+    {
+     "name": "Twin Cities Spine Center",
+     "city": "Minneapolis"
+    },
+    {
+     "name": "Children's Minnesota",
+     "city": "Minneapolis"
+    }
+   ]
+  },
+  {
+   "item": "I10",
+   "set": "institution",
+   "text": "Institute of Computational Biology, Helmholtz Zentrum Munchen, Ingolstadter Landstrasse 1, 85764 Neuherberg, Germany",
+   "institution_name": "Institute of Computational Biology",
+   "country_code": "DE",
+   "city": "Munich",
+   "types": "education",
+   "parent_names": "Helmholtz Munich",
+   "others": [
+    "Helmholtz Zentrum Munchen-German Research Center for Environmental Health, Institute of Computational Biology, Neuherberg, Munich, Germany",
+    "Institute of Computational Biology, Helmholtz Munich, 85764, Neuherberg, Germany",
+    "Institute of Computational Biology, Helmholtz Center Munich, Munich, Germany",
+    "Institute of Computational Biology, Helmholtz Zentrum Munchen, Neuherberg, Germany"
+   ],
+   "similar": [
+    {
+     "name": "Institute of Molecular Biology",
+     "city": "Mainz"
+    },
+    {
+     "name": "Institute of Bioinformatics and Systems Biology",
+     "city": "Oberschleißheim"
+    },
+    {
+     "name": "Max Planck Institute for Biology of Ageing",
+     "city": "Cologne"
+    },
+    {
+     "name": "Max Planck Institute of Molecular Cell Biology and Genetics",
+     "city": "Dresden"
+    },
+    {
+     "name": "Max Planck Institute for Developmental Biology",
+     "city": "Tübingen"
+    }
+   ]
+  },
+  {
+   "item": "I11",
+   "set": "institution",
+   "text": "Department of Endocrinology and Metabolism, The First Affiliated Hospital of Kunming Medical University, Kunming, China",
+   "institution_name": "First Affiliated Hospital of Kunming Medical University",
+   "country_code": "CN",
+   "city": "Kunming",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Organ Transplantation Center, The First Affiliated Hospital of Kunming Medical University, Kunming, Yunnan 650032, China",
+    "Department of Nephrology, The First Affiliated Hospital of Kunming Medical University, Kunming, Yunnan 650032, China",
+    "Department of Gastrointestinal Surgery, The First Affiliated Hospital of Kunming Medical University, Yun nan, China",
+    "Department of Nephrology, The First Affiliated Hospital of Kunming Medical University, Kunming, 650000, China",
+    "Department of Oncology, The First Affiliated Hospital of Kunming Medical University, Kunming, China"
+   ],
+   "similar": [
+    {
+     "name": "Sixth Affiliated Hospital of Kunming Medical University",
+     "city": "Yuxi"
+    },
+    {
+     "name": "the Fifth Affiliated Hospital of Kunming Medical University",
+     "city": "Kunming"
+    },
+    {
+     "name": "The First Hospital of Kunming",
+     "city": "Kunming"
+    },
+    {
+     "name": "Yan'an Hospital Affiliated To Kunming Medical University",
+     "city": "Kunming"
+    },
+    {
+     "name": "Kunming Medical University",
+     "city": "Kunming"
+    }
+   ]
+  },
+  {
+   "item": "I12",
+   "set": "institution",
+   "text": "Departamento de Estadistica, Universidad Publica de Navarra, Pamplona, Spain",
+   "institution_name": "Universidad Pública de Navarra (UPNA)",
+   "country_code": "ES",
+   "city": "Pamplona",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Navarrabiomed, Complejo Hospitalario de Navarra (CHN), Universidad Publica de Navarra (UPNA), IdiSNA, Pamplona, Spain",
+    "Institute of Smart Cities (ISC), Public University of Navarre (UPNA), Pamplona, Spain",
+    "Navarrabiomed-Hospital Universitario de Navarra (HUN)-Universidad Publica de Navarra (UPNA), Pamplona, Spain",
+    "Navarrabiomed, Hospital Universitario de Navarra (UHN), Universidad Publica de Navarra (UPNA), IdiSNA, Pamplona, Navarra, Spain",
+    "Navarrabiomed, Hospital Universitario de Navarra (HUN), Universidad Publica de Navarra (UPNA), IdiSNA, Pamplona, Spain"
+   ],
+   "similar": [
+    {
+     "name": "Universidad de Navarra",
+     "city": "Pamplona"
+    },
+    {
+     "name": "Clinica Universidad de Navarra",
+     "city": "Pamplona"
+    },
+    {
+     "name": "University Hospital of Navarre",
+     "city": "Pamplona"
+    },
+    {
+     "name": "Instituto de Salud Pública y Laboral de Navarra",
+     "city": "Pamplona"
+    },
+    {
+     "name": "Complejo Hospitalario de Navarra",
+     "city": "Pamplona"
+    }
+   ]
+  },
+  {
+   "item": "I13",
+   "set": "institution",
+   "text": "Molecular Cancer Research Center (MKFZ), Medical Department of Hematology, Oncology, and Tumour Immunology, Charite-Universitatsmedizin Berlin, Corporate Member of Freie Universitat Berlin, Humboldt-Universitat zu Berlin and Berlin Institute of Health, Berlin, Germany",
+   "institution_name": "Humboldt-Universität zu Berlin",
+   "country_code": "DE",
+   "city": "Berlin",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Charite - Universitatsmedizin Berlin, corporate member of Freie Universitat Berlin and Humboldt Universitat zu Berlin, Berlin, Germany",
+    "Faculty of Life Science, Institute for Biology, Systems Medicine of the Liver, Humboldt-Universitat zu Berlin, Berlin, Germany",
+    "Charite - Universitatsmedizin Berlin, corporate member of Freie Universitat Berlin and Humboldt-Universitat zu Berlin, Germany",
+    "Department of Radiology, Charite - Universitatsmedizin Berlin, Corporate Member of Freie Universitat Berlin and Humboldt-Universitat zu Berlin, Chariteplatz 1, 10117, Berlin, Germany",
+    "Charite-Universitatsmedizin Berlin, Corporate Member of Freie Universitat Berlin, and Humboldt-Universitat zu Berlin, Department of Endocrinology and Metabolism, Berlin, Germany"
+   ],
+   "similar": [
+    {
+     "name": "Freie Universität Berlin",
+     "city": "Berlin"
+    },
+    {
+     "name": "Technische Universität Berlin",
+     "city": "Berlin"
+    },
+    {
+     "name": "University of Cologne",
+     "city": "Cologne"
+    },
+    {
+     "name": "University of Lübeck",
+     "city": "Lübeck"
+    },
+    {
+     "name": "Alice-Salomon-Hochschule Berlin",
+     "city": "Berlin"
+    }
+   ]
+  },
+  {
+   "item": "I14",
+   "set": "institution",
+   "text": "Perron Institute for Neurological and Translational Science, Nedlands, Western Australia 6009, Australia",
+   "institution_name": "Perron Institute for Neurological and Translational Science",
+   "country_code": "AU",
+   "city": "Nedlands",
+   "types": "facility|funder",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Harry Perkins Institute of Medical Research",
+     "city": "Nedlands"
+    },
+    {
+     "name": "Australian Research Council",
+     "city": "Canberra"
+    },
+    {
+     "name": "Government of Western Australia",
+     "city": "Perth"
+    },
+    {
+     "name": "South Australian Health and Medical Research Institute",
+     "city": "Adelaide"
+    },
+    {
+     "name": "Australian e-Health Research Centre",
+     "city": "Brisbane"
+    }
+   ]
+  },
+  {
+   "item": "I15",
+   "set": "institution",
+   "text": "ISEP, Polytechnic of Porto, Porto, Portugal",
+   "institution_name": "Universidade Técnica do Porto",
+   "country_code": "PT",
+   "city": "Porto",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Escola Superior de Tecnologia da Saude, Instituto Politecnico do Porto, 4400-330 Vila Nova de Gaia, Portugal",
+    "Centro de Investigacao em Saude e Ambiente, Instituto Politecnico do Porto, Vila Nova de Gaia, 4400-330 Vila Nova de Gaia, Portugal",
+    "Escola Superior de Tecnologia da Saude do Porto, Instituto Politecnico do Porto, Vila Nova de Gaia, 4400-330 Vila Nova de Gaia, Portugal",
+    "Escola Superior de Tecnologia da Saude, Instituto Politecnico do Porto, Vila Nova de Gaia, 4400-330 Vila Nova de Gaia Portugal",
+    "Escola Superior de Tecnologia da Saude do Porto, Instituto Politecnico do Porto, Vila Nova de Gaia, 4400-330 Vila Nova de Gaia Portugal"
+   ],
+   "similar": [
+    {
+     "name": "Universidade do Porto",
+     "city": "Porto"
+    },
+    {
+     "name": "Portuguese Institute of Oncology of Porto",
+     "city": "Oporto"
+    },
+    {
+     "name": "Institute of Public Health, University of Porto",
+     "city": "Porto"
+    },
+    {
+     "name": "Instituto Superior de Engenharia do Porto",
+     "city": "Paranhos"
+    },
+    {
+     "name": "IPO Porto",
+     "city": "Porto"
+    }
+   ]
+  },
+  {
+   "item": "I16",
+   "set": "institution",
+   "text": "Section for Nutrition Research, Department of Metabolism, Digestion and Reproduction, Imperial College London, London, United Kingdom",
+   "institution_name": "Imperial College London",
+   "country_code": "GB",
+   "city": "London",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Imperial College London, South Kensington, London SW7 2BX, UK",
+    "Department of Diabetes, Endocrinology, and Reproduction, Imperial College London, London, United Kingdom",
+    "Department of Electrical and Electronic Engineering, Centre for Bio-Inspired Technology, Institute of Biomedical Engineering, Imperial College London, London, United Kingdom",
+    "Health Data Research UK London at Imperial College London, Exhibition Road, London, SW7 2AZ, UK",
+    "Faculty of Medicine, 4615Imperial College London, London, UK"
+   ],
+   "similar": [
+    {
+     "name": "University College London",
+     "city": "London"
+    },
+    {
+     "name": "Imperial College Health Partners",
+     "city": "London"
+    },
+    {
+     "name": "King's College London",
+     "city": "London"
+    },
+    {
+     "name": "Queen Mary University of London",
+     "city": "London"
+    },
+    {
+     "name": "Imperial College Healthcare NHS Trust",
+     "city": "London"
+    }
+   ]
+  },
+  {
+   "item": "I17",
+   "set": "institution",
+   "text": "CIBER Fisiopatologia de la Obesidad y Nutricion (CIBEROBN), 28029 Madrid, Spain",
+   "institution_name": "Spanish Biomedical Research Centre in Physiopathology of Obesity and Nutrition",
+   "country_code": "ES",
+   "city": "Madrid",
+   "types": "facility|funder",
+   "parent_names": "",
+   "others": [
+    "CIBER-OBN, Barcelona, Spain",
+    "Instituto de Salud Carlos III, Centro de Investigacion Biomedica en Red de Fisiopatologia de la Obesidad y Nutricion (CIBEROBN), Madrid 28029, Spain"
+   ],
+   "similar": [
+    {
+     "name": "Centro de Investigación Biomédica en Red",
+     "city": "Madrid"
+    },
+    {
+     "name": "Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine",
+     "city": "Madrid"
+    },
+    {
+     "name": "Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas",
+     "city": "Madrid"
+    },
+    {
+     "name": "Centro de Investigación Biomédica en Red de Epidemiología y Salud Pública",
+     "city": "Madrid"
+    },
+    {
+     "name": "Centro de Investigación Biomédica en Red de Fragilidad y Envejecimiento Saludable",
+     "city": "Madrid"
+    }
+   ]
+  },
+  {
+   "item": "I18",
+   "set": "institution",
+   "text": "Global Health, York University, Toronto, Ontario, Canada",
+   "institution_name": "York University",
+   "country_code": "CA",
+   "city": "Toronto",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "School of Health Policy and Management, Faculty of Health, York University, Toronto, ON, Canada",
+    "Department of Mathematics & Statistics, York University, Toronto, Canada",
+    "York University, Toronto, Canada",
+    "Pain Mechanisms Lab, Department of Psychology, York University, Toronto, ON, Canada",
+    "Department of Mathematics and Statistics, York University, 4700 Keele Street, Toronto, Ontario, M3J 1P3, Canada"
+   ],
+   "similar": [
+    {
+     "name": "North York General Hospital",
+     "city": "Toronto"
+    }
+   ]
+  },
+  {
+   "item": "I19",
+   "set": "institution",
+   "text": "Clinic for Cardiology, 256420Clinical Center Nis, Nis, Serbia",
+   "institution_name": "Clinical Center Nis",
+   "country_code": "RS",
+   "city": "Nis",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Clinic for Endocrine Surgery, Clinical Center Nis, Nis, Serbia",
+    "Department for Pediatric Surgery, Clinic for Anaesthesiology and Intensive Therapy, Clinical Center Nis, Nis, Serbia",
+    "Clinic of Cardiovascular and Transplant Surgery, 256420Clinical Center Nis, Nis, Serbia",
+    "Department for Cardiac Surgery, Clinic for Anaesthesiology and Intensive Therapy, 256420Clinical Center Nis, Nis, Serbia"
+   ],
+   "similar": [
+    {
+     "name": "University of Nis",
+     "city": "Niš"
+    }
+   ]
+  },
+  {
+   "item": "I20",
+   "set": "institution",
+   "text": "Retina Foundation of the Southwest, 9600 N. Central Expressway, Suite 200, Dallas, TX, 75321, USA",
+   "institution_name": "Retina Foundation of the Southwest",
+   "country_code": "US",
+   "city": "Dallas",
+   "types": "nonprofit",
+   "parent_names": "",
+   "others": [
+    "Retina Foundation of the Southwest, 9600 North Central Expressway, Suite 200, Dallas, TX 75231, USA",
+    "Retina Foundation of the Southwest, Dallas, TX, USA"
+   ],
+   "similar": [
+    {
+     "name": "Retina Consultants of America",
+     "city": "Houston"
+    },
+    {
+     "name": "Retina Consultants of Minnesota",
+     "city": "Edina"
+    },
+    {
+     "name": "Retina Consultants of Texas",
+     "city": "Houston"
+    },
+    {
+     "name": "Retina Specialists of Michigan",
+     "city": "Grand Rapids"
+    },
+    {
+     "name": "University of the Pacific",
+     "city": "Stockton"
+    }
+   ]
+  },
+  {
+   "item": "I21",
+   "set": "institution",
+   "text": "PDPM Indian Institute of Information Technology, Design and Manufacturing, Jabalpur 482005, India",
+   "institution_name": "PDPM Indian Institute of Information Technology, Design & Manufacturing",
+   "country_code": "IN",
+   "city": "Jabalpur",
+   "types": "facility",
+   "parent_names": "",
+   "others": [
+    "PDPM Indian Institute of Information Technology, Design & Manufacturing (IIITDM), Jabalpur, India"
+   ],
+   "similar": [
+    {
+     "name": "Indian Institute of Information Technology Allahabad",
+     "city": "Prayagraj"
+    },
+    {
+     "name": "Indian Institute of Information Technology Bhagalpur",
+     "city": "Bhagalpur"
+    },
+    {
+     "name": "Indian Institute of Information Technology Ranchi",
+     "city": "Ranchi"
+    },
+    {
+     "name": "MIT Art, Design and Technology University",
+     "city": "Pune"
+    },
+    {
+     "name": "Indian Institute of Technology Bombay",
+     "city": "Mumbai"
+    }
+   ]
+  },
+  {
+   "item": "I22",
+   "set": "institution",
+   "text": "Division of Adolescent Medicine, Department of Pediatrics, The Hospital for Sick Children, Toronto, ON, Canada",
+   "institution_name": "The Hospital for Sick Children",
+   "country_code": "CA",
+   "city": "Toronto",
+   "types": "funder|healthcare",
+   "parent_names": "",
+   "others": [
+    "Peter Gilgan Centre for Research and Learning, The Hospital for Sick Children, Toronto, ON, Canada",
+    "Research Institute, The Hospital for Sick Children, Toronto, ON, Canada",
+    "Emergency Department, Hospital for Sick Children, Toronto, ON, M5G 1X8, Canada",
+    "Department of Bioethics, The Hospital for Sick Children, Toronto, ON, Canada",
+    "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada, M5G 1X8"
+   ],
+   "similar": [
+    {
+     "name": "Sickkids Research Institute",
+     "city": "Toronto"
+    }
+   ]
+  },
+  {
+   "item": "I23",
+   "set": "institution",
+   "text": "International Organization for Migration, Beirut, Lebanon",
+   "institution_name": "International Organization for Migration",
+   "country_code": "LB",
+   "city": "Beirut",
+   "types": "",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "item": "I24",
+   "set": "institution",
+   "text": "Department of Clinical Medical Research, Binhai County People's Hospital, Binhai Clinical College, Yangzhou University Medical College, Yancheng, Jiangsu, China",
+   "institution_name": "Binhai County People's Hospital",
+   "country_code": "CN",
+   "city": "Yancheng",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of Gastroenterology and Hepatology, Binhai County People's Hospital, Yancheng, China"
+   ],
+   "similar": []
+  },
+  {
+   "item": "I25",
+   "set": "institution",
+   "text": "Ann Arbor Department of Veterans Affairs Center for Clinical Management Research, Ann Arbor, Michigan",
+   "institution_name": "VA Ann Arbor Healthcare System",
+   "country_code": "US",
+   "city": "Ann Arbor",
+   "types": "healthcare",
+   "parent_names": "VA Healthcare System Serving Ohio, Indiana and Michigan",
+   "others": [
+    "Ann Arbor Veterans Affairs Healthcare System, Ann Arbor, MI, United States",
+    "VA Ann Arbor Healthcare System, Ann Arbor, MI, United States",
+    "Healthcare System Center for Clinical Management Research, VA Ann Arbor, Ann Arbor, MI, United States",
+    "Ann Arbor Veterans' Affairs Healthcare System, Ann Arbor, MI, USA",
+    "Veterans Affairs Ann Arbor Healthcare System Center for Clinical Management Research, Ann Arbor, MI, United States"
+   ],
+   "similar": [
+    {
+     "name": "Veterans Affairs Ann Arbor Healthcare System",
+     "city": "Ann Arbor"
+    },
+    {
+     "name": "John D. Dingell VA Medical Center",
+     "city": "Detroit"
+    },
+    {
+     "name": "Miami VA Healthcare System",
+     "city": "Miami"
+    },
+    {
+     "name": "VA Boston Healthcare System",
+     "city": "Boston"
+    },
+    {
+     "name": "VA Connecticut Healthcare System",
+     "city": "West Haven"
+    }
+   ]
+  },
+  {
+   "item": "I26",
+   "set": "institution",
+   "text": "Division of Internal Medicine, Asthma and Allergy, Barlicki University Hospital, Medical University of Lodz, Lodz, Poland",
+   "institution_name": "Medical University of Lodz",
+   "country_code": "PL",
+   "city": "Lodz",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Clinical Trials' Unit, Medical University of Lodz, Lodz, Poland",
+    "Department of Internal Medicine and Diabetology, Medical University of Lodz, Lodz, Poland",
+    "Department of Preventive Cardiology and Lipidology, Medical University of Lodz (MUL), Lodz, Poland",
+    "Department of Biostatistics and Translational Medicine, Diabetology, Endocrinology and Nephrology, Medical University of Lodz, Lodz, Poland",
+    "Department of Pediatrics, Oncology, Hematology and Diabetology, Medical University of Lodz, Lodz, Poland"
+   ],
+   "similar": [
+    {
+     "name": "Lodz University of Technology",
+     "city": "Lodz"
+    },
+    {
+     "name": "Medical University of Białystok",
+     "city": "Bialystok"
+    },
+    {
+     "name": "Medical University of Lublin",
+     "city": "Lublin"
+    },
+    {
+     "name": "Medical University of Silesia",
+     "city": "Katowice"
+    },
+    {
+     "name": "Pomeranian Medical University",
+     "city": "Szczecin"
+    }
+   ]
+  },
+  {
+   "item": "I27",
+   "set": "institution",
+   "text": "Division of Maternal-Fetal Medicine, Northwestern University Feinberg School of Medicine, Chicago, IL",
+   "institution_name": "Northwestern University",
+   "country_code": "US",
+   "city": "Evanston",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Center for Cardiovascular Innovation, Northwestern University Feinberg School of Medicine, Chicago, USA",
+    "Department of Pediatrics, Northwestern University Feinberg School of Medicine, Chicago, IL, United States",
+    "Division of General Internal Medicine, Department of Medicine, Feinberg School of Medicine, Northwestern University, Chicago, IL 60611, USA",
+    "Division of Endocrinology, Metabolism and Molecular Medicine, Northwestern University Feinberg School of Medicine, Chicago, IL 60611, USA",
+    "Department of Obstetrics and Gynecology, Division of Maternal-Fetal Medicine, Northwestern University Feinberg School of Medicine, Chicago, IL, USA"
+   ],
+   "similar": [
+    {
+     "name": "Northwestern University Medical Center",
+     "city": "Chicago"
+    },
+    {
+     "name": "Northwestern Medicine",
+     "city": "Chicago"
+    },
+    {
+     "name": "Abbott Northwestern Hospital",
+     "city": "Minneapolis"
+    }
+   ]
+  },
+  {
+   "item": "I28",
+   "set": "institution",
+   "text": "Department of Preventive Medicine, Gachon University College of Medicine, Incheon, Republic of Korea",
+   "institution_name": "Gachon University",
+   "country_code": "KR",
+   "city": "Seongnam-si",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Internal Medicine, Gachon University College of Medicine, Incheon, Republic of Korea",
+    "Department of Computer Engineering, Gachon University, 1342 Sengnamdaero, Sujeong-gu, Seongnam-si, Gyeonggi-do, South Korea",
+    "Department of Computer Engineering, Gachon University, Sujeong-Gu, Seongnam-Si 461-701, Republic of Korea",
+    "Department of BioNano Technology, Gachon University, 1342 Seongnam-Daero, Sujeong-Gu, Seongnam-Si, Gyeonggi-do 13120, Korea",
+    "Author Affiliation: College of Nursing, Gachon University, Incheon, Korea"
+   ],
+   "similar": [
+    {
+     "name": "Gachon University Gil Medical Center",
+     "city": "Incheon"
+    },
+    {
+     "name": "Gachon Advanced Institute for Health Sciences & Technology",
+     "city": "Incheon"
+    }
+   ]
+  },
+  {
+   "item": "I29",
+   "set": "institution",
+   "text": "Flow Cytometry Core Facility, Faculty of Medical Sciences, Newcastle University, Newcastle upon Tyne, UK",
+   "institution_name": "Newcastle University",
+   "country_code": "GB",
+   "city": "Newcastle upon Tyne",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Translational and Clinical Research Institute, Faculty of Medical Sciences, Newcastle University, 4th Floor William Leech Building, Newcastle-upon-Tyne NE2 4HH, United Kingdom",
+    "Population Health Sciences Institute, Newcastle University, Newcastle upon Tyne, United Kingdom",
+    "School of Mathematics, Statistics and Physics, Newcastle University, Newcastle upon Tyne, United Kingdom",
+    "Population Health Sciences Institute, University of Newcastle, Newcastle, United Kingdom [initials]",
+    "Institute of Cellular Medicine, Newcastle University, Newcastle, UK"
+   ],
+   "similar": [
+    {
+     "name": "Newcastle upon Tyne Hospital",
+     "city": "Newcastle upon Tyne"
+    },
+    {
+     "name": "Northumbria University",
+     "city": "Newcastle upon Tyne"
+    },
+    {
+     "name": "Newcastle upon Tyne Hospitals NHS Foundation Trust",
+     "city": "Newcastle upon Tyne"
+    },
+    {
+     "name": "Newcastle GP Services",
+     "city": "Newcastle-Upon-Tyne"
+    }
+   ]
+  },
+  {
+   "item": "I30",
+   "set": "institution",
+   "text": "Department of Clinical and Molecular MedicineNorwegian University of Science and Technology (NTNU)7491TrondheimNorway",
+   "institution_name": "Norwegian University of Science and Technology",
+   "country_code": "NO",
+   "city": "Trondheim",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of ICT and Natural Sciences, Norwegian University of Science and Technology, Alesund, Norway",
+    "ISB, Norwegian University of Science and Technology, Trondheim, Norway",
+    "K.G. Jebsen Center for Genetic Epidemiology, Department of Public Health and Nursing, Faculty of Medicine and Health, Norwegian University of Science and Technology, Trondheim, Norway",
+    "Jebsen Centre for Genetic Epidemiology, Department of Public Health and Nursing, Norwegian University of Science and Technology, Trondheim 7491, Norway",
+    "Department of Neuroscience, Norwegian Electronic Health Record Research Centre, Faculty of Medicine and Health Sciences, Norwegian University of Science and Technology, Trondheim, Norway"
+   ],
+   "similar": [
+    {
+     "name": "Norwegian University of Life Sciences",
+     "city": "Ås"
+    },
+    {
+     "name": "UiT The Arctic University of Norway",
+     "city": "Tromsø"
+    },
+    {
+     "name": "Norwegian School of Economics",
+     "city": "Bergen"
+    },
+    {
+     "name": "Norwegian Institute of Public Health",
+     "city": "Oslo"
+    },
+    {
+     "name": "Norges Blindeforbund",
+     "city": "Oslo"
+    }
+   ]
+  },
+  {
+   "item": "I31",
+   "set": "institution",
+   "text": "Beijing Tong Ren Tang Co., Ltd, Beijing, 100079, China",
+   "institution_name": "Beijing Tong Ren Tang Co., Ltd",
+   "country_code": "CN",
+   "city": "Beijing",
+   "types": "company",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Beijing Tong Ren Tang Technology Development Co., Ltd",
+     "city": "Beijing"
+    },
+    {
+     "name": "Genies Beijing Co., Ltd.",
+     "city": "Beijing"
+    },
+    {
+     "name": "Beijing AegleStem Therapeutics Co., Ltd",
+     "city": "Beijing"
+    },
+    {
+     "name": "Beijing Airdoc Technology Co, Ltd",
+     "city": "Beijing"
+    },
+    {
+     "name": "Beijing Certificate Authority Co., Ltd.",
+     "city": "Beijing"
+    }
+   ]
+  },
+  {
+   "item": "I32",
+   "set": "institution",
+   "text": "Bangalore Endocrinology & Diabetes Research Centre and St. John's Medical College and Hospital, Bangalore, India",
+   "institution_name": "Bangalore Endocrinology & Diabetes Research Centre",
+   "country_code": "IN",
+   "city": "Bangalore",
+   "types": "facility",
+   "parent_names": "",
+   "others": [
+    "Bangalore Endocrinology & Diabetes Research Centre, Bangalore, Karnataka, 560003, India",
+    "Bangalore Endocrinology & Diabetes Research Centre, Bangalore, India",
+    "Bangalore Endocrinology & Diabetes Research Centre, Bangalore, Karnataka, India",
+    "Bangalore Endocrinology and Diabetes Research Centre, Karnataka, India"
+   ],
+   "similar": [
+    {
+     "name": "Bangalore Diabetes Centre",
+     "city": "Bengaluru"
+    },
+    {
+     "name": "Institute for Treatment and Research in Diabetes and Endocrinology",
+     "city": "Pune"
+    },
+    {
+     "name": "Center for Endocrinology Diabetes Arthritis and Rheumatology Superspeciality Clinic",
+     "city": "New Delhi"
+    },
+    {
+     "name": "Bangalore Medical College and Research Institute",
+     "city": "Bengaluru"
+    },
+    {
+     "name": "Karnataka Institute of Endocrinology and Research",
+     "city": "Bengaluru"
+    }
+   ]
+  },
+  {
+   "item": "I33",
+   "set": "institution",
+   "text": "Faculty of Health and Social Development/Nursing, University of British Columbia Okanagan, Kelowna, BC, Canada",
+   "institution_name": "University of British Columbia, Okanagan Campus",
+   "country_code": "CA",
+   "city": "Kelowna",
+   "types": "education",
+   "parent_names": "University of British Columbia",
+   "others": [
+    "Faculty of Medicine, Southern Medical Program, University of British Columbia Okanagan Campus, Kelowna, BC, Canada",
+    "Faculty of Health and Social Development/Nursing, University of British Columbia Okanagan, Okanagan, British Columbia, Canada"
+   ],
+   "similar": [
+    {
+     "name": "University of British Columbia",
+     "city": "Vancouver"
+    },
+    {
+     "name": "University of Northern British Columbia",
+     "city": "Prince George"
+    },
+    {
+     "name": "British Columbia Institute of Technology",
+     "city": "Burnaby"
+    },
+    {
+     "name": "University of Toronto Mississauga",
+     "city": "Mississauga"
+    },
+    {
+     "name": "University of Regina",
+     "city": "Regina"
+    }
+   ]
+  },
+  {
+   "item": "I34",
+   "set": "institution",
+   "text": "Laboratory of Data Discovery for Health (D24H), Hong Kong Science Park, Hong Kong SAR, China",
+   "institution_name": "Laboratory of Data Discovery for Health",
+   "country_code": "HK",
+   "city": "Hong Kong",
+   "types": "company",
+   "parent_names": "",
+   "others": [
+    "Laboratory of Data Discovery for Health (D24H), Hong Kong Science Park, Sha Tin, Hong Kong",
+    "Laboratory of Data Discovery for Health (D24H), Hong Kong Science and Technology Park, Sha Tin, Hong Kong"
+   ],
+   "similar": [
+    {
+     "name": "Laboratory for Artificial Intelligence in Design",
+     "city": "New Territories"
+    },
+    {
+     "name": "Advanced Data Analytics for Medical Science (ADAMS) Limited",
+     "city": ""
+    }
+   ]
+  },
+  {
+   "item": "I35",
+   "set": "institution",
+   "text": "Doheny Eye Institute, University of California Los Angeles, Los Angeles, USA",
+   "institution_name": "Doheny Eye Institute",
+   "country_code": "US",
+   "city": "Los Angeles",
+   "types": "facility",
+   "parent_names": "",
+   "others": [
+    "Doheny Image Reading and Research Laboratory, Doheny Eye Institute, 150 North Orange Grove Blvd, Pasadena, CA 91103, USA",
+    "Doheny Image Reading Center, Doheny Eye Institute",
+    "Doheny Image Reading Center, Doheny Eye Institute, Los Angeles, California",
+    "Doheny Eye Institute, UCLA, Los Angeles, California",
+    "Doheny Image Analysis Laboratory, Doheny Eye Institute, 150 N. Orange Grove Blvd., Pasadena, CA 91103, USA"
+   ],
+   "similar": [
+    {
+     "name": "Doheny Eye Center",
+     "city": "Arcadia"
+    }
+   ]
+  },
+  {
+   "item": "I36",
+   "set": "institution",
+   "text": "Graduate Institute of Chinese Medicine, China Medical University, Taichung, Taiwan",
+   "institution_name": "China Medical University",
+   "country_code": "TW",
+   "city": "Taichung",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Health Services Administration, College of Public Health, China Medical University, Taichung, Taiwan",
+    "China Medical University and Beigang Hospital, Taichung, Taiwan",
+    "Graduate Institute of Biomedical Sciences, China Medical University, Taichung 40402, Taiwan",
+    "West China Medical College of Sichuan University, Chengdu, China",
+    "School of Post-Baccalaureate Chinese Medicine, China Medical University, Taichung, Taiwan"
+   ],
+   "similar": [
+    {
+     "name": "China Medical University Hospital",
+     "city": "Taichung"
+    },
+    {
+     "name": "China Medical University Beigang Hospital",
+     "city": "Chiayi City"
+    },
+    {
+     "name": "China Medical University Children's Hospital",
+     "city": "Taichung"
+    },
+    {
+     "name": "Chung Hwa University of Medical Technology",
+     "city": "Tainan City"
+    }
+   ]
+  },
+  {
+   "item": "I37",
+   "set": "institution",
+   "text": "Obstetrics and Gynecology, Attadawi Medical Clinic, Al-Qassim, SAU",
+   "institution_name": "Attadawi Medical Clinic",
+   "country_code": "SA",
+   "city": "Al-Qassim",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "item": "I38",
+   "set": "institution",
+   "text": "Savana Research S.L., Madrid, Spain",
+   "institution_name": "Savana Research S.L.",
+   "country_code": "ES",
+   "city": "Madrid",
+   "types": "",
+   "parent_names": "",
+   "others": [
+    "Savana Research, 28013 Madrid, Spain",
+    "Savana Research S.L., 28010 Madrid, Spain",
+    "Savana Research SL, 28013 Madrid, Spain",
+    "Savana Research S.L, Madrid, Spain"
+   ],
+   "similar": [
+    {
+     "name": "BloodGenetics S.L.",
+     "city": "Barcelona"
+    },
+    {
+     "name": "INSOFT S.L.",
+     "city": "Santa Cruz de Tenerife"
+    },
+    {
+     "name": "Mysphera S.L.",
+     "city": "Paterna"
+    },
+    {
+     "name": "Anaxomics Biotech S.L.",
+     "city": "Barcelona"
+    },
+    {
+     "name": "Bayer Hispania S.L.",
+     "city": "Sant Joan Despi"
+    }
+   ]
+  },
+  {
+   "item": "I39",
+   "set": "institution",
+   "text": "School of Software, Shandong University, Jinan, 250101, China",
+   "institution_name": "Shandong University",
+   "country_code": "CN",
+   "city": "Jinan",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "School of Software, Shandong University, Jinan 250101, China",
+    "Department of Rheumatology and Immunology, Qilu Hospital (Qingdao), Cheeloo College of Medicine, Shandong University, Qingdao 266035, Shandong, PR China",
+    "Healthcare Big Data Research Institute, Cheeloo College of Medicine, Shandong University, Jinan, Shandong, China",
+    "State Key Laboratory of Discovery and Utilization of Functional Components in Traditional Chinese Medicine, School of Pharmaceutical Sciences, Cheeloo College of Medicine, Shandong University, Jinan, Shandong, China",
+    "Center for Optics Research and Engineering, Shandong University, Qingdao, China"
+   ],
+   "similar": [
+    {
+     "name": "Shandong Jianzhu University",
+     "city": "Jinan"
+    },
+    {
+     "name": "Shandong Management University",
+     "city": "Jinan"
+    },
+    {
+     "name": "Shandong Normal University",
+     "city": "Jinan"
+    },
+    {
+     "name": "Shandong University of Science and Technology",
+     "city": "Qingdao"
+    },
+    {
+     "name": "Shandong First Medical University",
+     "city": "Jinan"
+    }
+   ]
+  },
+  {
+   "item": "I40",
+   "set": "institution",
+   "text": "IDx LLC, Coralville, IA 52241 USA",
+   "institution_name": "IDx LLC",
+   "country_code": "US",
+   "city": "Iowa City",
+   "types": "company",
+   "parent_names": "",
+   "others": [
+    "IDx LLC, Iowa City, IA, USA",
+    "IDx LLC, Iowa City, Iowa, United States"
+   ],
+   "similar": [
+    {
+     "name": "IDx",
+     "city": "Coralville"
+    },
+    {
+     "name": "IDx Technologies",
+     "city": "Coralville"
+    }
+   ]
+  },
+  {
+   "item": "I41",
+   "set": "institution",
+   "text": "Faculdade de Medicina, Univerdidade Federal da Bahia, Salvador, Brazil",
+   "institution_name": "Universidade Federal da Bahia",
+   "country_code": "BR",
+   "city": "Salvador",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Federal University of Bahia, Salvador, Brazil",
+    "Postgraduate Program in Genetics and Biodiversity, Federal University of Bahia (UFBA), Salvador, Bahia, Brazil",
+    "Instituto de Saude Coletiva, Federal University of Bahia, Rua Basilio da Gama, Campus Universitario Canela, Cep: 40.110-040 Salvador, BA, Brazil",
+    "Fundacao ProAR, Federal University of Bahia and GARD/WHO Planning Group, Salvador, Brazil",
+    "Universidade Federal da Bahia, Salvador da Bahia, 0170-115 Brazil"
+   ],
+   "similar": [
+    {
+     "name": "Instituto Federal da Bahia",
+     "city": "Salvador"
+    },
+    {
+     "name": "Southwest Bahia State University",
+     "city": "Vitória da Conquista"
+    },
+    {
+     "name": "Hospital Portugues da Bahia",
+     "city": "Salvador"
+    },
+    {
+     "name": "Secretaria da Saúde do Estado da Bahia",
+     "city": "Salvador"
+    },
+    {
+     "name": "Centro de Endocrinologia e Diabetes do Estado da Bahia",
+     "city": "Salvador"
+    }
+   ]
+  },
+  {
+   "item": "I42",
+   "set": "institution",
+   "text": "Institute for Family Medicine, University Medical Center Schleswig-Holstein, Lubeck Campus, Lubeck, Germany",
+   "institution_name": "University Medical Center Schleswig-Holstein, Campus Lubeck",
+   "country_code": "DE",
+   "city": "Lubeck",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Division of Paediatric Endocrinology and Diabetology, University Medical Center Schleswig-Holstein, Campus Lubeck, Lubeck, Germany"
+   ],
+   "similar": [
+    {
+     "name": "University Medical Centre of Schleswig-Holstein",
+     "city": "Luebeck"
+    },
+    {
+     "name": "University Hospital Schleswig-Holstein",
+     "city": "Kiel"
+    },
+    {
+     "name": "University of Lübeck",
+     "city": "Lübeck"
+    },
+    {
+     "name": "HELIOS Klinikum Schleswig",
+     "city": "Schleswig"
+    },
+    {
+     "name": "Rhon Klinikum - Campus Bad Neustadt",
+     "city": "Bad Neustadt an der Saale"
+    }
+   ]
+  },
+  {
+   "item": "I43",
+   "set": "institution",
+   "text": "Department of Biomedical Informatics, School of Medicine, University of Utah, SLC, UT, USA",
+   "institution_name": "University of Utah",
+   "country_code": "US",
+   "city": "Salt Lake City",
+   "types": "education|funder",
+   "parent_names": "Utah System of Higher Education",
+   "others": [
+    "Department of Population Health Sciences, Spencer Fox Eccles School of Medicine, University of Utah, Salt Lake City, Utah, USA",
+    "Division of Nephrology and Hypertension, University of Utah School of Medicine, Salt Lake City, UT 84112, USA",
+    "Department of Medicinal Chemistry, College of Pharmacy, University of Utah, Salt Lake City, UT, United States",
+    "Department of Obstetrics and Gynecology, Division of Maternal-Fetal Medicine, University of Utah Health, 30 N. Mario Capecchi Dr., Level 5 South, Salt Lake City, UT, 84132, USA",
+    "Department of Surgery, George E Whalen Salt Lake City VA Health Care System, University of Utah, Salt Lake City, UT 84132, USA"
+   ],
+   "similar": [
+    {
+     "name": "Utah State University",
+     "city": "Logan"
+    },
+    {
+     "name": "Huntsman Cancer Institute",
+     "city": "Salt Lake City"
+    },
+    {
+     "name": "LDS Hospital",
+     "city": "Salt Lake City"
+    },
+    {
+     "name": "Utah Diabetes and Endocrinology Center",
+     "city": "Salt Lake City"
+    }
+   ]
+  },
+  {
+   "item": "I44",
+   "set": "institution",
+   "text": "Faculty of Medicine, Tartu University, 50411, Tartu, Estonia",
+   "institution_name": "University of Tartu",
+   "country_code": "EE",
+   "city": "Tartu",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Institute of Computer Science, University of Tartu, 51009, Tartu, Estonia",
+    "Quretec, Software Technology and Applications Competence Center, University of Tartu, Tartu, Estonia",
+    "University of Tartu, Tartu, Estonia",
+    "Department of Biotechnology, Institute of Molecular and Cell Biology, University of Tartu, Tartu, Estonia",
+    "Estonian Genome Center, University of Tartu, Tartu, Estonia"
+   ],
+   "similar": [
+    {
+     "name": "Tartu University Hospital",
+     "city": "Tartu"
+    }
+   ]
+  },
+  {
+   "item": "I45",
+   "set": "institution",
+   "text": "Department of Rehabilitation, Municipality of Guldborgsund, Nykoebing F, Denmark",
+   "institution_name": "Municipality of Guldborgsund",
+   "country_code": "DK",
+   "city": "Nykoebing F",
+   "types": "",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Copenhagen Municipality",
+     "city": "Copenhagen"
+    }
+   ]
+  },
+  {
+   "item": "I46",
+   "set": "institution",
+   "text": "School of Traditional Chinese Medicine, Hunan University of Chinese Medicine, Changsha, Hunan, China",
+   "institution_name": "Hunan University of Chinese Medicine",
+   "country_code": "CN",
+   "city": "Changsha",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "College of Chinese Medicine, Hunan University of Chinese Medicine, Changsha, Hunan, China",
+    "School of Informatics, Hunan University of Chinese Medicine, Changsha, 410208, Hunan, China",
+    "Hunan University of Chinese Medicine, Hunan Key Laboratory of Chinese MateriaMedica Powder and Innovative Drugs Established by Provincial and Ministry, Changsha 410208",
+    "Hunan Provincial Engineering and Technological Research Center for Prevention and Treatment of Ophthalmology and Otolaryngology Diseases with Chinese Medicine and Protecting Visual Function, Hunan University of Chinese Medicine, Changsha 410208, Hunan Province, China",
+    "Graduate School, Hunan University of Chinese Medicine, Changsha, Hunan, China"
+   ],
+   "similar": [
+    {
+     "name": "Hunan University of Traditional Chinese Medicine",
+     "city": "Changsha"
+    },
+    {
+     "name": "The First Hospital of Hunan University of Chinese Medicine",
+     "city": "Changsha"
+    },
+    {
+     "name": "Hunan Academy of Chinese Medicine",
+     "city": "Changsha"
+    },
+    {
+     "name": "The Second Affiliated Hospital of Hunan University of Chinese Medicine",
+     "city": "Changsha"
+    },
+    {
+     "name": "First Affiliated Hospital of Hunan University of Traditional Chinese Medicine",
+     "city": "Changsha"
+    }
+   ]
+  },
+  {
+   "item": "I47",
+   "set": "institution",
+   "text": "Sichuan Clinical Medical Research Center for Mental Disorders, Chengdu, Sichuan, China",
+   "institution_name": "Sichuan Clinical Medical Research Center for Mental Disorders",
+   "country_code": "CN",
+   "city": "Chengdu",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Hubei Provincial Clinical Research Center for Diabetes and Metabolic Disorders",
+     "city": "Wuhan"
+    },
+    {
+     "name": "National Center for Neurological Disorders",
+     "city": "Shanghai"
+    },
+    {
+     "name": "Beijing Institute for Brain Disorders",
+     "city": "Beijing"
+    },
+    {
+     "name": "North Sichuan Medical University",
+     "city": "Nanchong"
+    },
+    {
+     "name": "Wuhan Mental Health Center",
+     "city": "Wuhan"
+    }
+   ]
+  },
+  {
+   "item": "I48",
+   "set": "institution",
+   "text": "Antaros Medical AB, Molndal, Sweden [initials]",
+   "institution_name": "Antaros Medical (Sweden)",
+   "country_code": "SE",
+   "city": "Mölndal",
+   "types": "company",
+   "parent_names": "",
+   "others": [
+    "Antaros Medical, BioVenture Hub, Molndal, Sweden",
+    "Antaros Medical, Molndal, Sweden",
+    "Antaros Medical AB, BioVenture Hub, Sweden"
+   ],
+   "similar": []
+  },
+  {
+   "item": "I49",
+   "set": "institution",
+   "text": "Center for International Health (CIH), Ludwig-Maximilians-Universitat (LMU), Leopoldstrasse 7, 80802, Munich, Germany",
+   "institution_name": "Ludwig-Maximilians-Universität München",
+   "country_code": "DE",
+   "city": "Munich",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Institute of Ethics, History and Theory of Medicine, Ludwig-Maximilians-University, Munich, Germany",
+    "Institute for Medical Information Processing, Ludwig-Maximilians-University, Biometry, and Epidemiology, Munich, Germany",
+    "Pathologisches Institut, Medizinische Fakultat, LMU Munchen, Munich, Germany",
+    "Department of Psychological Methods and Assessment, Ludwigs-Maximilian University Munich, Munich, Germany",
+    "Chair of Epidemiology, Ludwig-Maximilians-University Munchen, Munich, Germany"
+   ],
+   "similar": [
+    {
+     "name": "Technical University of Munich",
+     "city": "Munich"
+    },
+    {
+     "name": "Universität der Bundeswehr München",
+     "city": "Munich"
+    },
+    {
+     "name": "University of Freiburg",
+     "city": "Freiburg im Breisgau"
+    },
+    {
+     "name": "University of Würzburg",
+     "city": "Würzburg"
+    },
+    {
+     "name": "TUM Klinikum",
+     "city": "Munich"
+    }
+   ]
+  },
+  {
+   "item": "I50",
+   "set": "institution",
+   "text": "Division of Rheumatology, Hospital Doctor Negrin, Las Palmas de Gran Canaria, Spain",
+   "institution_name": "Hospital Universitario de Gran Canaria Doctor Negrín",
+   "country_code": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Research Unit, Hospital Universitario de Gran Canaria Dr. Negrin, Las Palmas de Gran Canaria, Spain",
+    "Hospital Dr Negrin, Las Palmas de GC, Spain",
+    "Neurology, Hospital Universitario de Gran Canaria Doctor Negrin, Fernando Pessoa University, Las Palmas de Gran Canaria, Spain",
+    "Department of Endocrinology and Nutrition, Doctor Negrin University Hospital, Las Palmas de Gran Canaria, Spain",
+    "Research Unit, Hospital Universitario de Gran Canaria Doctor Negrin, 35019 Las Palmas, Spain"
+   ],
+   "similar": [
+    {
+     "name": "Hospital Universitario de Gran Canaria Dr. Negrin",
+     "city": "Las Palmas"
+    },
+    {
+     "name": "Hospital Universitario Insular de Gran Canaria",
+     "city": "Las Palmas de Gran Canaria"
+    },
+    {
+     "name": "Hospital Insular de Gran Canaria",
+     "city": "Las Palmas"
+    },
+    {
+     "name": "Hospital General Universitario de Alicante Doctor Balmis",
+     "city": "Alicante"
+    },
+    {
+     "name": "Universidad de Las Palmas de Gran Canaria",
+     "city": "Las Palmas de Gran Canaria"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,810 @@
+{
+ "batch_id": "ib0005",
+ "set": "institution",
+ "seed": 20261246,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "v100",
+   "text": "Faculty of Medicine, Tel Aviv University, Ramat Aviv, Tel Aviv 6997801, Israel",
+   "institution_name": "Tel Aviv University",
+   "country_code": "IL",
+   "city": "Tel Aviv",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Clinical Microbiology and Immunology, Sackler Faculty of Medicine, Tel Aviv University, Tel Aviv, Israel",
+    "Nursing Department, School of Health Professions, Faculty of Medicine, Tel Aviv University, Tel Aviv, Israel",
+    "Gray Faculty of Medicine, Tel Aviv University, Tel Aviv, Israel",
+    "The Faculty of Health Science and Medicine, Tel-Aviv University, Tel-Aviv, Israel",
+    "Department of Biomedical Engineering, Faculty of Engineering, Tel-Aviv University, Tel-Aviv, Israel"
+   ],
+   "similar": [
+    {
+     "name": "Tel Aviv Sourasky Medical Center",
+     "city": "Tel Aviv"
+    },
+    {
+     "name": "Tel Hai Academic College",
+     "city": "Kiryat Shmona"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "unit_id": "v189",
+   "text": "Clinical Medical Department, Faculty of Medicine and Pharmacy, \"Dunarea de Jos\" University, 800008 Galati, Romania",
+   "institution_name": "\"Dunarea de Jos\" University of Galati",
+   "country_code": "RO",
+   "city": "Galati",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Research Centre in the Medical-Pharmaceutical Field, Faculty of Medicine and Pharmacy, \"Dunarea de Jos\" University, 800008 Galati, Romania",
+    "Department of Computer Science and Information Technology, Faculty of Automation, Computers, Electrical Engineering and Electronics, \"Dunarea de Jos\" University of Galati, 800146 Galati, Romania",
+    "Department of Pharmaceutical Sciences, Faculty of Medicine and Pharmacy, \"Dunarea de Jos\" University, 800008 Galati, Romania",
+    "Clinical and Surgical Department, Faculty of Medicine and Pharmacy, 'Dunarea de Jos' University, 800216 Galati, Romania",
+    "Department of Morphological and Functional Sciences, Faculty of Medicine, and Pharmacy, \"Dunarea de Jos\" University, 800008 Galati, Romania"
+   ],
+   "similar": [
+    {
+     "name": "University of Medicine and Pharmacy of Craiova",
+     "city": "Craiova"
+    },
+    {
+     "name": "Vasile Goldis Western University of Arad",
+     "city": "Arad"
+    },
+    {
+     "name": "University of Bucharest",
+     "city": "Bucharest"
+    },
+    {
+     "name": "University of Craiova",
+     "city": "Craiova"
+    },
+    {
+     "name": "University of Oradea",
+     "city": "Oradea"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "unit_id": "v066",
+   "text": "Department of Health Management, The Third Xiangya Hospital, Central South University, Changsha, Hunan, China (mainland)",
+   "institution_name": "Third Xiangya Hospital",
+   "country_code": "CN",
+   "city": "Changsha",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of Pediatrics, The Third Xiangya Hospital, Central South University, Changsha, China",
+    "Center of Clinical Pharmacology, The Third Xiangya Hospital, Central South University, Changsha, Hunan, China (mainland)",
+    "Health Management Center, Third Xiangya Hospital, Changsha, China",
+    "Department of Gastrointestinal Surgery, Third Xiangya Hospital, Central South University, Changsha, China",
+    "Department of Cardiology, The Third Xiangya Hospital, Central South University, No. 138, Tongzi, Changsha, 410013, Hunan, People's Republic of China"
+   ],
+   "similar": [
+    {
+     "name": "Second Xiangya Hospital of Central South University",
+     "city": "Changsha"
+    },
+    {
+     "name": "Xiangya Hospital Central South University",
+     "city": "Changsha"
+    },
+    {
+     "name": "Central South University",
+     "city": "Changsha"
+    },
+    {
+     "name": "Central South University of Forestry and Technology",
+     "city": "Changsha"
+    },
+    {
+     "name": "First Affiliated Hospital of University of South China",
+     "city": "Hengyang"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "unit_id": "v091",
+   "text": "School of Traditional Chinese Medicine, Hunan University of Chinese Medicine, Changsha, Hunan, China",
+   "institution_name": "Hunan University of Chinese Medicine",
+   "country_code": "CN",
+   "city": "Changsha",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "College of Chinese Medicine, Hunan University of Chinese Medicine, Changsha, Hunan, China",
+    "School of Informatics, Hunan University of Chinese Medicine, Changsha, 410208, Hunan, China",
+    "Hunan University of Chinese Medicine, Hunan Key Laboratory of Chinese MateriaMedica Powder and Innovative Drugs Established by Provincial and Ministry, Changsha 410208",
+    "Hunan Provincial Engineering and Technological Research Center for Prevention and Treatment of Ophthalmology and Otolaryngology Diseases with Chinese Medicine and Protecting Visual Function, Hunan University of Chinese Medicine, Changsha 410208, Hunan Province, China",
+    "Graduate School, Hunan University of Chinese Medicine, Changsha, Hunan, China"
+   ],
+   "similar": [
+    {
+     "name": "Hunan University of Traditional Chinese Medicine",
+     "city": "Changsha"
+    },
+    {
+     "name": "The First Hospital of Hunan University of Chinese Medicine",
+     "city": "Changsha"
+    },
+    {
+     "name": "Hunan Academy of Chinese Medicine",
+     "city": "Changsha"
+    },
+    {
+     "name": "The Second Affiliated Hospital of Hunan University of Chinese Medicine",
+     "city": "Changsha"
+    },
+    {
+     "name": "First Affiliated Hospital of Hunan University of Traditional Chinese Medicine",
+     "city": "Changsha"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "unit_id": "v064",
+   "text": "Oxford NIHR Biomedical Research Centre, Churchill Hospital, Oxford OX3 7LE, UK",
+   "institution_name": "Churchill Hospital",
+   "country_code": "GB",
+   "city": "Oxford",
+   "types": "healthcare",
+   "parent_names": "Oxford University Hospitals NHS Trust",
+   "others": [
+    "Department of Haematology and BRC Haematology Theme, Churchill Hospital, Headington, Oxford, UK",
+    "Department of Oncology, Churchill Hospital, Oxford University Hospital Foundation Trust, Oxford OX3 7LE, UK",
+    "Oxford Centre for Diabetes, Endocrinology and Metabolism (OCDEM), Churchill Hospital, Oxford OX3 7LJ, UK",
+    "Oxford Regional Genetics Laboratory, Oxford University Hospitals NHS Foundation Trust, The Churchill Hospital, Oxford OX3 7LE, UK",
+    "Oxford NIHR Biomedical Centre, Churchill Hospital, Oxford, United Kingdom"
+   ],
+   "similar": []
+  },
+  {
+   "id": "6",
+   "unit_id": "v074",
+   "text": "Department of Surgery, George Washington University, Washington, DC, USA",
+   "institution_name": "George Washington University",
+   "country_code": "US",
+   "city": "Washington",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Biomedical Informatics Center, Department of Clinical Research & Leadership, George Washington University, Washington, DC",
+    "Department of Emergency Medicine George Washington University Washington District of Columbia USA",
+    "Milken Institute School of Public Health, George Washington University, 950 New Hampshire Ave NW, Washington, D.C. 20052, USA",
+    "Biomedical Informatics Center, George Washington University School of Medicine and Health Sciences, 800 22nd St NW, Washington, DC, 20052, USA",
+    "Division of Kidney Disease & Hypertension, Department of Medicine, George Washington University, DC, USA"
+   ],
+   "similar": [
+    {
+     "name": "Washington University in St. Louis",
+     "city": "St Louis"
+    },
+    {
+     "name": "Central Washington University",
+     "city": "Ellensburg"
+    },
+    {
+     "name": "George Mason University",
+     "city": "Fairfax"
+    },
+    {
+     "name": "University of Washington",
+     "city": "Seattle"
+    },
+    {
+     "name": "Washington State University",
+     "city": "Pullman"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "unit_id": "v300",
+   "text": "Department of Computer Science, Faculty of Computers and Information, South Valley University, Qena, Egypt",
+   "institution_name": "South Valley University",
+   "country_code": "EG",
+   "city": "Qina",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Faculty of Computers and Artificial Intelligence, South Valley University, Hurghada 84511, Egypt",
+    "Department of Computer Science, Faculty of Computers and Information, South Valley University, Qena 83523, Egypt",
+    "Department of Computer Science, Faculty of Computer Science and Information, South Valley University, Qena 83523, Egypt",
+    "Faculty of Computers and Informations, South Valley University, Qena 83523, Egypt"
+   ],
+   "similar": [
+    {
+     "name": "New Valley University",
+     "city": "Al Khārjah"
+    },
+    {
+     "name": "South Egypt Cancer Institute",
+     "city": "Assiut"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "unit_id": "v095",
+   "text": "Manaaki Manawa-The Centre for Heart Research, Department of Physiology, Faculty of Medical & Health Sciences, University of Auckland, Auckland, New Zealand",
+   "institution_name": "University of Auckland",
+   "country_code": "NZ",
+   "city": "Auckland",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "School of Biological Sciences, University of Auckland, Aukland, New Zealand",
+    "Department of Medicine, University of Auckland, Auckland, New Zealand",
+    "The Maurice Wilkins Centre, The University of Auckland, Auckland, New Zealand",
+    "School of Medicine, University of Auckland, Auckland, New Zealand",
+    "Associate Professor, Te Kupenga Hauora Maori, University of Auckland and Clinical Lead National Hauora Coalition PHO"
+   ],
+   "similar": [
+    {
+     "name": "Auckland University of Technology",
+     "city": "Auckland"
+    },
+    {
+     "name": "Auckland City Hospital",
+     "city": "Auckland"
+    },
+    {
+     "name": "Auckland Heart Group",
+     "city": "Auckland"
+    },
+    {
+     "name": "Auckland District Health Board",
+     "city": "Auckland"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "unit_id": "v249",
+   "text": "School of Psychology, Cognition Institute, Plymouth University, UK",
+   "institution_name": "University of Plymouth",
+   "country_code": "GB",
+   "city": "Plymouth",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "The University of Plymouth Centre for Innovations in Health and Social Care: A JBI Centre of Excellence, Plymouth, Devon, UK",
+    "School of Nursing & Midwifery, Plymouth University, UK",
+    "School of Psychology, Faculty of Health, University of Plymouth, Plymouth, UK",
+    "Centre for Mathematical Sciences, School of Engineering, Computing and Mathematics, University of Plymouth, Kirkby Place, Drake Circus, Plymouth, PL4 8AA, United Kingdom",
+    "Institute of Translational and Stratified Medicine, University of Plymouth, Plymouth, UK"
+   ],
+   "similar": [
+    {
+     "name": "Plymouth Marjon University",
+     "city": "Plymouth"
+    },
+    {
+     "name": "Aberystwyth University",
+     "city": "Aberystwyth"
+    },
+    {
+     "name": "Aston University",
+     "city": "Birmingham"
+    },
+    {
+     "name": "Bangor University",
+     "city": "Bangor"
+    },
+    {
+     "name": "Cardiff University",
+     "city": "Cardiff"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "unit_id": "v190",
+   "text": "Department of General Practice, School of Primary and Allied Health Care, Faculty of Medicine, Nursing, and Health Sciences, Monash University, Notting Hill, Australia",
+   "institution_name": "Monash University",
+   "country_code": "AU",
+   "city": "Melbourne",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "SPHERE, NHMRC Centre of Research Excellence, Department of General Practice, Monash University, Notting Hill, Victoria, Australia",
+    "Monash Centre for Health Research and Implementation, School of Public Health and Preventive Medicine, Faculty of Medicine, Nursing, and Health Sciences, Monash University, Clayton, Victoria, Australia",
+    "Central Clinical School, Faculty of Medicine, Nursing and Health Sciences, Monash University, Melbourne, VIC, Australia",
+    "School of Public Health and Preventive Medicine, Monash University, Alfred Hospital, Melbourne, Australia",
+    "Department of Epidemiology and Preventive Medicine, Monash University, Melbourne, VIC, Australia"
+   ],
+   "similar": [
+    {
+     "name": "Monash Health",
+     "city": "Melbourne"
+    },
+    {
+     "name": "Monash Medical Centre",
+     "city": "Clayton"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "unit_id": "v299",
+   "text": "Department of Preventive Medicine, Northwestern University, Chicago, IL, USA",
+   "institution_name": "Northwestern University",
+   "country_code": "US",
+   "city": "Evanston",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Northwestern University",
+    "Center for Prevention Implementation Methodology, Northwestern University, Chicago, IL 60611 USA",
+    "Department of Medicine, Division of Endocrinology, Metabolism and Molecular Medicine, Northwestern University, Feinberg School of Medicine, Chicago, IL 60611, USA",
+    "Department of Learning Sciences, Northwestern University School of Education and Social Policy, Evanston, IL 60208, USA",
+    "Segal Design Institute, Northwestern University, Evanston, IL, United States"
+   ],
+   "similar": [
+    {
+     "name": "Northwestern University Medical Center",
+     "city": "Chicago"
+    },
+    {
+     "name": "Northwestern Medicine",
+     "city": "Chicago"
+    },
+    {
+     "name": "Abbott Northwestern Hospital",
+     "city": "Minneapolis"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "unit_id": "v270",
+   "text": "MAP Centre for Urban Health Solutions, Li Ka Shing Knowledge Institute, Unity Health Toronto, Toronto, ON, Canada",
+   "institution_name": "Li Ka Shing Knowledge Institute",
+   "country_code": "CA",
+   "city": "Toronto",
+   "types": "facility",
+   "parent_names": "Unity Health Toronto",
+   "others": [
+    "Li Ka Shing Knowledge Institute, St Michael's Hospital, Toronto, ON, Canada",
+    "Division of Nephrology, St Michael's Hospital, University of Toronto, Toronto, Canada Li Ka Shing Knowledge Institute of St Michael's Hospital, Toronto, ON, M5C 2T2, Canada",
+    "Upstream Lab, MAP Centre for Urban Health Solutions, Li Ka Shing Knowledge Institute, Unity Health Toronto, 30 Bond Street, Toronto, ON, M5B 1W8, Canada",
+    "Centre for Research on Inner City Health, Keenan Research Centre, Li Ka Shing Knowledge Institute, St Michael's Hospital, 30 Bond Street, Toronto, ON, Canada M5B 1W8",
+    "Keenan Research Centre, Li Ka Shing Knowledge Institute of St, Michael's Hospital, Toronto, Canada"
+   ],
+   "similar": []
+  },
+  {
+   "id": "13",
+   "unit_id": "v071",
+   "text": "Departement de medecine de famille et de medecine d'urgence, Universte de Montreal, Montreal, QC, Canada",
+   "institution_name": "Université de Montréal",
+   "country_code": "CA",
+   "city": "Montreal",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Medicine, Faculty of Medicine, Universite de Montreal, Montreal, QC, Canada",
+    "Department of Social and Preventive Medicine, Ecole de Sante Publique, Universite de Montreal, Canada",
+    "Departement d'administration de la sant&-IRSPUM, Universite de Montreal - C.P. 6128 - Succ. Centre-ville, Montreal, QC H3C 3J7, Canada",
+    "Department of Social and Preventive Medicine, School of Public Health, Universite de Montreal, Montreal, QC, Canada",
+    "Faculte des sciences infirmieres, l'Universite de Montreal, Montreal, QC, Canada"
+   ],
+   "similar": [
+    {
+     "name": "Centre Hospitalier de l’Université de Montréal",
+     "city": "Montreal"
+    },
+    {
+     "name": "Montreal Heart Institute",
+     "city": "Montreal"
+    },
+    {
+     "name": "Polytechnique Montréal",
+     "city": "Montreal"
+    },
+    {
+     "name": "Hôpital du Sacré-Cœur de Montréal",
+     "city": "Montreal"
+    },
+    {
+     "name": "Montreal Children's Hospital",
+     "city": "Montreal"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "unit_id": "v008",
+   "text": "Skin Research Institute of Singapore, Agency for Science, Technology and Research, Singapore",
+   "institution_name": "Agency for Science, Technology and Research",
+   "country_code": "SG",
+   "city": "Singapore",
+   "types": "funder|government",
+   "parent_names": "",
+   "others": [
+    "Institute of High-Performance Computing, Agency for Science, Technology and Research, Singapore, 138632, Singapore",
+    "Singapore Institute for Clinical Sciences, Agency for Science Technology and Research, Singapore",
+    "Singapore Institute for Clinical Sciences, Agency for Science Technology and Research, Singapore, Republic of Singapore",
+    "Bioinformatics Institute, Agency for Science Technology and Research, Singapore, Singapore",
+    "Institute for Infocomm Research, Agency for Science Technology and Research, Singapore"
+   ],
+   "similar": []
+  },
+  {
+   "id": "15",
+   "unit_id": "v226",
+   "text": "Faculdade de Medicina, Univerdidade Federal da Bahia, Salvador, Brazil",
+   "institution_name": "Universidade Federal da Bahia",
+   "country_code": "BR",
+   "city": "Salvador",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Federal University of Bahia, Salvador, Brazil",
+    "Postgraduate Program in Genetics and Biodiversity, Federal University of Bahia (UFBA), Salvador, Bahia, Brazil",
+    "Instituto de Saude Coletiva, Federal University of Bahia, Rua Basilio da Gama, Campus Universitario Canela, Cep: 40.110-040 Salvador, BA, Brazil",
+    "Fundacao ProAR, Federal University of Bahia and GARD/WHO Planning Group, Salvador, Brazil",
+    "Universidade Federal da Bahia, Salvador da Bahia, 0170-115 Brazil"
+   ],
+   "similar": [
+    {
+     "name": "Instituto Federal da Bahia",
+     "city": "Salvador"
+    },
+    {
+     "name": "Southwest Bahia State University",
+     "city": "Vitória da Conquista"
+    },
+    {
+     "name": "Hospital Portugues da Bahia",
+     "city": "Salvador"
+    },
+    {
+     "name": "Secretaria da Saúde do Estado da Bahia",
+     "city": "Salvador"
+    },
+    {
+     "name": "Centro de Endocrinologia e Diabetes do Estado da Bahia",
+     "city": "Salvador"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "unit_id": "v269",
+   "text": "Companion SaMD Solutions, Novo Nordisk A/S, Denmark",
+   "institution_name": "Novo Nordisk (Denmark)",
+   "country_code": "DK",
+   "city": "Copenhagen",
+   "types": "company|funder",
+   "parent_names": "Novo Holdings (Denmark)",
+   "others": [
+    "Department of Data Science, Novo Nordisk A/S, Aalborg, Denmark",
+    "Integrated Omics, AI and Analytics, Development, Novo Nordisk A/S, 2860 Soborg, Denmark",
+    "Biostatistics, Novo Nordisk A/S, Aalborg East, Denmark",
+    "Bioinformatics and Data Mining, Global Research Technologies, Novo Nordisk A/S, Malov, Denmark",
+    "Novo Nordisk A/S, Novo Alle 1, 2880, Bagsvaerd, Denmark"
+   ],
+   "similar": [
+    {
+     "name": "Novo Nordisk Foundation",
+     "city": "Copenhagen"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "unit_id": "v006",
+   "text": "Department of Obstetrics and Gynecology, Shengjing Hospital of China Medical University, Shenyang, China",
+   "institution_name": "Shengjing Hospital of China Medical University",
+   "country_code": "CN",
+   "city": "Shenyang",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of radiology, Shengjing Hospital, China Medical University, Shenyang, Liaoning, China",
+    "Department of Gastroenterology, Endoscopic Center, Shengjing Hospital of China Medical University, Shenyang, 110004, People's Republic of China",
+    "Department of Radiology, Shengjing Hospital of China Medical University, Shenyang, Liaoning 110004, PR China",
+    "Department of Pediatrics, Shengjing Hospital of China Medical University, Shenyang, 110000, China",
+    "Department of Health Management, Shengjing Hospital of China Medical University, Shenyang, People's Republic of China"
+   ],
+   "similar": [
+    {
+     "name": "First Hospital of China Medical University",
+     "city": "Shenyang"
+    },
+    {
+     "name": "Fourth Affiliated Hospital of China Medical University",
+     "city": "Shenyang"
+    },
+    {
+     "name": "China Medical University",
+     "city": "Shenyang"
+    },
+    {
+     "name": "West China Hospital of Sichuan University",
+     "city": "Chengdu"
+    },
+    {
+     "name": "First Affiliated Hospital of University of South China",
+     "city": "Hengyang"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "unit_id": "v109",
+   "text": "Dean, Dr. Vasantrao Pawar Medical College, Hospital and Research Centre, Nashik, Maharashtra, India",
+   "institution_name": "Dr. Vasantrao Pawar Medical College, Hospital and Research Centre",
+   "country_code": "IN",
+   "city": "Nashik",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Associate Professor, Department of Community Medicine, Dr. Vasantrao Pawar Medical College, Hospital and Research Centre, Nashik, Maharashtra, India",
+    "Assistant Professor, Department of Community Medicine, Dr. Vasantrao Pawar Medical College, Hospital and Research Centre, Nashik, Maharashtra, India",
+    "Professor and Head, Department of Community Medicine, Dr. Vasantrao Pawar Medical College, Hospital and Research Centre, Nashik, Maharashtra, India"
+   ],
+   "similar": [
+    {
+     "name": "Dr. DY Patil Medical College, Hospital and Research Centre",
+     "city": "Pune"
+    },
+    {
+     "name": "Dr. D. Y. Patil Medical College, Hospital and Research Centre",
+     "city": "Pune"
+    },
+    {
+     "name": "Dr. Baba Saheb Ambedkar Medical College and Hospital",
+     "city": "Delhi"
+    },
+    {
+     "name": "Dr. D.Y Patil Hospital & Research Centre",
+     "city": "Mumbai"
+    },
+    {
+     "name": "KLES Dr. Prabhakar Kore Hospital & Research Centre",
+     "city": "Belgavi"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "unit_id": "v046",
+   "text": "inZights Consulting, LLC, Seattle, WA, United States",
+   "institution_name": "inZights Consulting, LLC",
+   "country_code": "US",
+   "city": "Seattle",
+   "types": "company",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Taan Consulting LLC",
+     "city": "Charlottesville"
+    },
+    {
+     "name": "All Voices Consulting, LLC",
+     "city": "Phoenix"
+    },
+    {
+     "name": "Premier Strategy Consulting LLC",
+     "city": "St. Louis"
+    },
+    {
+     "name": "Accenture (United States)",
+     "city": "New York"
+    },
+    {
+     "name": "FS Consulting",
+     "city": "Salem"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "unit_id": "v055",
+   "text": "Department of Neurosurgery, Fengtai District, Beijing Tiantan Hospital and Beijing Neurosurgical Institute, Capital Medical University, Nansihuanxi Road, Beijing, 100071, China",
+   "institution_name": "Beijing Tian Tan Hospital",
+   "country_code": "CN",
+   "city": "Beijing",
+   "types": "funder|healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of Interventional Neuroradiology, Beijing Neurosurgical Institute, Beijing Tiantan Hospital, Capital Medical University, Beijing, 100070, China"
+   ],
+   "similar": [
+    {
+     "name": "Beijing Hospital",
+     "city": "Beijing"
+    },
+    {
+     "name": "Beijing Airport Hospital",
+     "city": "Beijing"
+    },
+    {
+     "name": "Beijing Anzhen Hospital",
+     "city": "Beijing"
+    },
+    {
+     "name": "Beijing Chaoyang Hospital",
+     "city": "Beijing"
+    },
+    {
+     "name": "Beijing Chest Hospital",
+     "city": "Beijing"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "unit_id": "v261",
+   "text": "Department of Mechanical Engineering, University of California Berkeley, Berkeley, CA, USA",
+   "institution_name": "University of California, Berkeley",
+   "country_code": "US",
+   "city": "Berkeley",
+   "types": "education|funder",
+   "parent_names": "University of California System",
+   "others": [
+    "School of Social Welfare, University of California, Berkeley, Berkeley, California, USA",
+    "Miller Institute for Basic Research in Science, University of California Berkeley, Berkeley, CA 94720, USA",
+    "School of Optometry, University of California, Berkeley, 360 Minor Hall, Berkeley, CA, 94720-2020, USA",
+    "University of California Berkeley School of Optometry, Berkeley, California, USA",
+    "Division of Biostatistics, University of California, Berkeley, California"
+   ],
+   "similar": [
+    {
+     "name": "University of California System",
+     "city": "Oakland"
+    },
+    {
+     "name": "University of California, Davis",
+     "city": "Davis"
+    },
+    {
+     "name": "University of California, Irvine",
+     "city": "Irvine"
+    },
+    {
+     "name": "University of California, Merced",
+     "city": "Merced"
+    },
+    {
+     "name": "University of California, Riverside",
+     "city": "Riverside"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "unit_id": "v147",
+   "text": "Genetics, Genomics and Bioinformatics Department, National Biotechnology Research and Development Agency, Abuja, Nigeria",
+   "institution_name": "National Biotechnology Research and Development Agency",
+   "country_code": "NG",
+   "city": "Abuja",
+   "types": "government",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Foundation for Healthcare Innovation and Development",
+     "city": "Calabar"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "unit_id": "v179",
+   "text": "Beijing Tong Ren Tang Co., Ltd, Beijing, 100079, China",
+   "institution_name": "Beijing Tong Ren Tang Co., Ltd",
+   "country_code": "CN",
+   "city": "Beijing",
+   "types": "company",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Beijing Tong Ren Tang Technology Development Co., Ltd",
+     "city": "Beijing"
+    },
+    {
+     "name": "Genies Beijing Co., Ltd.",
+     "city": "Beijing"
+    },
+    {
+     "name": "Beijing AegleStem Therapeutics Co., Ltd",
+     "city": "Beijing"
+    },
+    {
+     "name": "Beijing Airdoc Technology Co, Ltd",
+     "city": "Beijing"
+    },
+    {
+     "name": "Beijing Certificate Authority Co., Ltd.",
+     "city": "Beijing"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "unit_id": "v079",
+   "text": "Department of Dermatology, The First Affiliated Hospital of Nanjing Medical University, Nanjing, 210000, People's Republic of China",
+   "institution_name": "Jiangsu Province Hospital",
+   "country_code": "CN",
+   "city": "Nanjing",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of Pediatrics, The First Affiliated Hospital of Nanjing Medical University, Nanjing, 21000, People's Republic of China",
+    "Department of Geriatric Endocrinology, The First Affiliated Hospital of Nanjing Medical University, Nanjing, China",
+    "Department of Critical Care Medicine, the First Affiliated Hospital of Nanjing Medical University, Nanjing 210029, Jiangsu, China. [name] is working on the Department of Critical Care Medicine, Yangzhou Friendliness Hospital, Yangzhou 225002, Jiangsu, China. Corresponding author: [name]",
+    "Jiangsu Province Hospital of Chinese Medicine, Nanjing, China",
+    "Department of Breast Surgery, The First Affiliated Hospital of Nanjing Medical University, Nanjing, Jiangsu Province, China"
+   ],
+   "similar": [
+    {
+     "name": "Nanjing Drum Tower Hospital",
+     "city": "Nanjing"
+    },
+    {
+     "name": "Nanjing Traditional Chinese Medicine Hospital",
+     "city": "Nanjing"
+    },
+    {
+     "name": "Second Affiliated Hospital of Nanjing Medical University",
+     "city": "Nanjing"
+    },
+    {
+     "name": "Suzhou Hospital, Affiliated Hospital of Medical School, Nanjing University",
+     "city": "Suzhou"
+    },
+    {
+     "name": "Affiliated Hangzhou First People's Hospital, Westlake University, School of Medicine",
+     "city": "Hangzhou"
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "unit_id": "v268",
+   "text": "Graduate Institute of Chinese Medicine, China Medical University, Taichung, Taiwan",
+   "institution_name": "China Medical University",
+   "country_code": "TW",
+   "city": "Taichung",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Health Services Administration, College of Public Health, China Medical University, Taichung, Taiwan",
+    "China Medical University and Beigang Hospital, Taichung, Taiwan",
+    "Graduate Institute of Biomedical Sciences, China Medical University, Taichung 40402, Taiwan",
+    "West China Medical College of Sichuan University, Chengdu, China",
+    "School of Post-Baccalaureate Chinese Medicine, China Medical University, Taichung, Taiwan"
+   ],
+   "similar": [
+    {
+     "name": "China Medical University Hospital",
+     "city": "Taichung"
+    },
+    {
+     "name": "China Medical University Beigang Hospital",
+     "city": "Chiayi City"
+    },
+    {
+     "name": "China Medical University Children's Hospital",
+     "city": "Taichung"
+    },
+    {
+     "name": "Chung Hwa University of Medical Technology",
+     "city": "Tainan City"
+    }
+   ]
+  }
+ ]
+}

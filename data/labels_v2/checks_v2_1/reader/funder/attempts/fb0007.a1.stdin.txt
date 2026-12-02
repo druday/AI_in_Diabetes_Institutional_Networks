@@ -1,0 +1,120 @@
+Check these 25 funding categories. Each block: [item id] the grants PubMed records for one publication, one per line, then the assigned category.
+
+[1] 335524/Academy of Finland/
+    312703/Strategic Research Council at the Academy of Finland/
+    project QCARE, Joensuu, Finland/Research Committee of the Kuopio University Hospital Catchment Area for State Research Funding/
+assigned category: non-US or international
+
+[2] U54 GM104942/GM/NIGMS NIH HHS/United States
+assigned category: US federal
+
+[3] No.BT/PR4256/BID/7/393/2012 dated 02.08.2012/Department of Biotechnology , Ministry of Science and Technology/
+assigned category: non-US or international
+
+[4] NA/Tel Aviv University Faculty of Medicine/
+    NA/Boehringer Ingelheim Foundation/
+assigned category: non-US or international
+
+[5] 202210055434/Nankai University/
+    202210055912/Nankai University/
+    20YFZCSY00460/Tianjin Research Program of Application Foundation and Advanced Technology of China/
+    81771979/National Natural Science Foundation of China/
+    32070988/National Natural Science Foundation of China/
+assigned category: non-US or international
+
+[6] 102738/International Development Research Centre (CA)/
+assigned category: non-US or international
+
+[7] K23 EY026518/EY/NEI NIH HHS/United States
+    R33 AG061699/AG/NIA NIH HHS/United States
+    UL1 TR000427/TR/NCATS NIH HHS/United States
+    UL1 TR002373/TR/NCATS NIH HHS/United States
+assigned category: US federal
+
+[8] RP-PG-0606-1184/DH_/Department of Health/United Kingdom
+assigned category: non-US or international
+
+[9] R01 HS026522/HS/AHRQ HHS/United States
+assigned category: US federal
+
+[10] MR/T019050/1/MRC_/Medical Research Council/United Kingdom
+assigned category: non-US or international
+
+[11] K23 DK067452/DK/NIDDK NIH HHS/United States
+    R01 HS013660-02/HS/AHRQ HHS/United States
+assigned category: US federal
+
+[12] R01 DK124789/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[13] MR/M016501/1/MRC_/Medical Research Council/United Kingdom
+assigned category: non-US or international
+
+[14] K24 NR012226/NR/NINR NIH HHS/United States
+    R01 DK100492/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[15] U19 HS024075/HS/AHRQ HHS/United States
+assigned category: US federal
+
+[16] K01 DK131287/DK/NIDDK NIH HHS/United States
+    R21 DK128682/DK/NIDDK NIH HHS/United States
+    R25 HL126145/HL/NHLBI NIH HHS/United States
+assigned category: US federal
+
+[17] 2024ZD0532001/Noncommunicable Chronic Diseases-National Science and Technology Major Project/
+    LJ2024121/Shanghai Leading Talent Program of Eastern Talent Plan/
+assigned category: non-US or international
+
+[18] 202162106067/the National Natural Science Foundation of China/
+    231111212400/the key specialized research and development program of Henan Province/
+    2021ZKCJ14/the Innovative Funds Plan of Henan University of Technology/
+assigned category: non-US or international
+
+[19] T32 HS000084/HS/AHRQ HHS/United States
+    K23 DK075006/DK/NIDDK NIH HHS/United States
+    K24 DK071933/DK/NIDDK NIH HHS/United States
+    P30 DK092949/DK/NIDDK NIH HHS/United States
+    P60 DK020595/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[20] U01 DK048412/DK/NIDDK NIH HHS/United States
+    U01 DK048375/DK/NIDDK NIH HHS/United States
+    U01 DK048434/DK/NIDDK NIH HHS/United States
+    U01 DK048413/DK/NIDDK NIH HHS/United States
+    U01 DK048339/DK/NIDDK NIH HHS/United States
+    U01 DK048468/DK/NIDDK NIH HHS/United States
+    U01 DK048387/DK/NIDDK NIH HHS/United States
+    U01 DK048404/DK/NIDDK NIH HHS/United States
+    U01 DK048437/DK/NIDDK NIH HHS/United States
+    U01 DK048407/DK/NIDDK NIH HHS/United States
+    U01 DK048397/DK/NIDDK NIH HHS/United States
+    U01 DK048381/DK/NIDDK NIH HHS/United States
+    U01 DK048514/DK/NIDDK NIH HHS/United States
+    U01 DK048485/DK/NIDDK NIH HHS/United States
+    U01 DK048411/DK/NIDDK NIH HHS/United States
+    U01 DK048443/DK/NIDDK NIH HHS/United States
+    U01 DK048380/DK/NIDDK NIH HHS/United States
+    U01 DK048400/DK/NIDDK NIH HHS/United States
+    U01 DK048489/DK/NIDDK NIH HHS/United States
+    U01 DK048349/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[21] T2341016/National Natural Science Foundation of China/
+    2023M743968/China Postdoctoral Science Foundation/
+    2023JJ40919/Natural Science Foundation of Hunan Province/
+assigned category: non-US or international
+
+[22] ITAH0603230110010001000100100/Ministry of Science and ICT, South Korea/
+assigned category: non-US or international
+
+[23] 1 R21 DA024294/DA/NIDA NIH HHS/United States
+assigned category: US federal
+
+[24] P30 CA225520/CA/NCI NIH HHS/United States
+    U54 GM104938/GM/NIGMS NIH HHS/United States
+assigned category: US federal
+
+[25] P50 CA148596/CA/NCI NIH HHS/United States
+    P50CA148596/CA/NCI NIH HHS/United States
+assigned category: US federal

@@ -1,0 +1,298 @@
+{
+ "batch_id": "fb0006",
+ "reading": "check_funder",
+ "attempt": 1,
+ "model_requested": "claude-opus-5-5",
+ "models_used": [
+  "claude-haiku-5-5",
+  "claude-opus-5-5"
+ ],
+ "answered_at": "2026-11-28T16:00:56+00:00",
+ "elapsed_s": 23.2,
+ "duration_ms": 22770,
+ "cost_usd": 0.08399849999999999,
+ "usage": {
+  "duration_api_ms": 23711,
+  "num_turns": 2,
+  "input_tokens": 2,
+  "output_tokens": 2993,
+  "cache_creation_input_tokens": 2920,
+  "cache_read_input_tokens": 2087,
+  "web_search_requests": 0,
+  "web_fetch_requests": 0,
+  "web_search_requests_by_model": 0,
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 3451,
+    "outputTokens": 16,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "webSearchRequests": 0,
+    "costUSD": 0.0003531
+   },
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 2993,
+    "cacheReadInputTokens": 2087,
+    "cacheCreationInputTokens": 2920,
+    "webSearchRequests": 0,
+    "costUSD": 0.0836454
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "subtype": "success"
+ },
+ "records": [
+  {
+   "id": "1",
+   "text_start": "DPI-2016-78831-C2-1-R/Ministerio de Econ",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grants come from a Spanish ministry and EU FEDER funds, so none is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f101",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "2",
+   "text_start": "19/0005984/DUK_/Diabetes UK/United Kingdom",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NIDDK P30 grants are US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f132",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "3",
+   "text_start": "P30 DK042086/DK/NIDDK NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Every grant is from the NIDDK, which is part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f128",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "4",
+   "text_start": "NO. ZRJY2023-QM07/the National High-Level Hospital",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Every funder is Chinese.",
+   "email_scrubbed": 0,
+   "unit_id": "f159",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "5",
+   "text_start": "RP-PG-0609-10135/DH_/Department of Healt",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "This is the UK Department of Health, with the country given as United Kingdom.",
+   "email_scrubbed": 0,
+   "unit_id": "f157",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "6",
+   "text_start": "T35 AG026758/AG/NIA NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from the NIA, which is part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f112",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "7",
+   "text_start": "2021YFE0204800/National Key R&D program of China/",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Both funders are Chinese, one national and one provincial.",
+   "email_scrubbed": 0,
+   "unit_id": "f010",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "8",
+   "text_start": "U01 DP006620/DP/NCCDPHP CDC HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The CDC NCCDPHP U01 grant is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f115",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "9",
+   "text_start": "K24 DK093699/DK/NIDDK NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from the NIDDK, which is part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f116",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "10",
+   "text_start": "R56 AG061911/AG/NIA NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NIA R56 grant is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f065",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "11",
+   "text_start": "P30 DK034933/DK/NIDDK NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grants are from the NIDDK and the NCI, both part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f025",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "12",
+   "text_start": "R01 CA076404/CA/NCI NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grants are from the NCI and the NIEHS, both part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f144",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "13",
+   "text_start": "TCRD-TPE-114-56/Taipei Tzu Chi Hospital, Buddhist",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The funder is a hospital foundation in Taiwan.",
+   "email_scrubbed": 0,
+   "unit_id": "f054",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "14",
+   "text_start": "LHJJ24HL08/Research Project of the \"Clinical Medicine",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The Air Force Military Medical University is Chinese, not the US Air Force.",
+   "email_scrubbed": 0,
+   "unit_id": "f088",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "15",
+   "text_start": "K12 HL137943/HL/NHLBI NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grants are from the NHLBI and the NIDDK, both part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f062",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "16",
+   "text_start": "P30 DK092950/DK/NIDDK NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from the NIDDK, which is part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f118",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "17",
+   "text_start": "R01 HL087679/HL/NHLBI NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NHLBI and NIMH grants are US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f107",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "18",
+   "text_start": "KL2 TR000370/TR/NCATS NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grants are from the NCATS and the NHLBI, both part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f081",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "19",
+   "text_start": "MR/T019050/1/MRC_/Medical Research Counc",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The only grant is from the UK Medical Research Council.",
+   "email_scrubbed": 0,
+   "unit_id": "f032",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "20",
+   "text_start": "HSRU1/CSO_/Chief Scientist Office/United",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Both grants are from the Chief Scientist Office in the UK.",
+   "email_scrubbed": 0,
+   "unit_id": "f119",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "21",
+   "text_start": "01ZX1904D/German ministry for research and",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Both grants are from the German BMBF.",
+   "email_scrubbed": 0,
+   "unit_id": "f012",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "22",
+   "text_start": "U54 MD007598/MD/NIMHD NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grants are from the NIMHD, NCI and NCRR, all part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f138",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "23",
+   "text_start": "202310660076/The 2023 National Undergraduate",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Every funder is Chinese.",
+   "email_scrubbed": 0,
+   "unit_id": "f135",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "24",
+   "text_start": "169650/CIHR/Canada",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from the CIHR in Canada.",
+   "email_scrubbed": 0,
+   "unit_id": "f023",
+   "batch_id": "fb0006"
+  },
+  {
+   "id": "25",
+   "text_start": "82260106/National Natural Science Foundation",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Every funder is Chinese.",
+   "email_scrubbed": 0,
+   "unit_id": "f090",
+   "batch_id": "fb0006"
+  }
+ ]
+}

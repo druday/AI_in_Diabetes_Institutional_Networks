@@ -1,0 +1,310 @@
+{
+ "batch_id": "fb0001",
+ "set": "funder",
+ "seed": 20261248,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "f092",
+   "text": "1173790/National Health and Medical Research Council/",
+   "grants": [
+    "1173790/National Health and Medical Research Council/",
+    "DP190100766/Australian Research Council/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "2",
+   "unit_id": "f158",
+   "text": "17181641/The Health and Medical Research Fund, Health Bureau, Government of the Hong Kong Special Administrative Region/",
+   "grants": [
+    "17181641/The Health and Medical Research Fund, Health Bureau, Government of the Hong Kong Special Administrative Region/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "3",
+   "unit_id": "f143",
+   "text": "20-1-20/Yiwu Research Institute of Fudan University/",
+   "grants": [
+    "20-1-20/Yiwu Research Institute of Fudan University/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "4",
+   "unit_id": "f173",
+   "text": "_2021_2/5x1000/",
+   "grants": [
+    "_2021_2/5x1000/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "5",
+   "unit_id": "f114",
+   "text": "n/a/Norwegian Association from the Blind and Partially Sighted/",
+   "grants": [
+    "n/a/Norwegian Association from the Blind and Partially Sighted/",
+    "Nr.EEA-RESEARCH-60/Baltic Research Programme's project Nr.EEA-RESEARCH-60 \"Integrated model for personalized diabetic retinopathy screening and monitoring using risk-stratification and automated AI-based fundus image analysis (PerDiRe)\" financially supported by the European/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "6",
+   "unit_id": "f086",
+   "text": "T15 LM007079/LM/NLM NIH HHS/United States",
+   "grants": [
+    "T15 LM007079/LM/NLM NIH HHS/United States",
+    "N01-LM07079/LM/NLM NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "7",
+   "unit_id": "f041",
+   "text": "R25 AI179582/AI/NIAID NIH HHS/United States",
+   "grants": [
+    "R25 AI179582/AI/NIAID NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "8",
+   "unit_id": "f104",
+   "text": "R01 DK127308/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "R01 DK127308/DK/NIDDK NIH HHS/United States",
+    "R21 DK119800/DK/NIDDK NIH HHS/United States",
+    "I01 BX001733/BX/BLRD VA/United States",
+    "R01 DK127236/DK/NIDDK NIH HHS/United States",
+    "R01 DK093954/DK/NIDDK NIH HHS/United States",
+    "U01 DK127786/DK/NIDDK NIH HHS/United States",
+    "R01 DK060581/DK/NIDDK NIH HHS/United States",
+    "U01 DK127382/DK/NIDDK NIH HHS/United States",
+    "P30 DK097512/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "9",
+   "unit_id": "f045",
+   "text": "UL1 TR001427/TR/NCATS NIH HHS/United States",
+   "grants": [
+    "UL1 TR001427/TR/NCATS NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "10",
+   "unit_id": "f181",
+   "text": "2037383/National Science Foundation (NSF)/",
+   "grants": [
+    "2037383/National Science Foundation (NSF)/"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "11",
+   "unit_id": "f196",
+   "text": "G12-RR03026-18/RR/NCRR NIH HHS/United States",
+   "grants": [
+    "G12-RR03026-18/RR/NCRR NIH HHS/United States",
+    "U54 RR021813/RR/NCRR NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "12",
+   "unit_id": "f150",
+   "text": "R01 HL167199/HL/NHLBI NIH HHS/United States",
+   "grants": [
+    "R01 HL167199/HL/NHLBI NIH HHS/United States",
+    "TL1 TR002549/TR/NCATS NIH HHS/United States",
+    "R01 HL173186/HL/NHLBI NIH HHS/United States",
+    "R01HL167199/NH/NIH HHS/United States",
+    "R01 HL165218/HL/NHLBI NIH HHS/United States",
+    "R01 HL177813/HL/NHLBI NIH HHS/United States",
+    "T32 GM007250/GM/NIGMS NIH HHS/United States",
+    "R35 ES031702/ES/NIEHS NIH HHS/United States",
+    "T32 GM007250/NH/NIH HHS/United States",
+    "T32 GM152319/GM/NIGMS NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "13",
+   "unit_id": "f070",
+   "text": "JCYJ20190809120205578/Shenzhen Basic Research Program/",
+   "grants": [
+    "JCYJ20190809120205578/Shenzhen Basic Research Program/",
+    "62071210/National Natural Science Foundation of China/",
+    "RCYX20210609103056042/Shenzhen Science and Technology Program/",
+    "JCYJ20200925153847004/Shenzhen Basic Research Program/",
+    "KCXFZ2020122117340001/Shenzhen Science and Technology Innovation Committee/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "14",
+   "unit_id": "f085",
+   "text": "P20 GM121341/GM/NIGMS NIH HHS/United States",
+   "grants": [
+    "P20 GM121341/GM/NIGMS NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "15",
+   "unit_id": "f136",
+   "text": "0147/2019/A3/Macao Science and Technology Development Fund/",
+   "grants": [
+    "0147/2019/A3/Macao Science and Technology Development Fund/",
+    "MYRG2018-00239-ICMS/Research Committee of the University of Macau/",
+    "GuiKe AA18118049/Guangxi Innovation driven Development Special Foundation Project/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "16",
+   "unit_id": "f191",
+   "text": "62172223/National Natural Science Foundation of China/",
+   "grants": [
+    "62172223/National Natural Science Foundation of China/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "17",
+   "unit_id": "f091",
+   "text": "62263008/National Natural Science Foundation of China/",
+   "grants": [
+    "62263008/National Natural Science Foundation of China/",
+    "2022GXNSFAA035507/Guangxi Natural Science Foundation of China/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "18",
+   "unit_id": "f030",
+   "text": "R01 DK077903/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "R01 DK077903/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "19",
+   "unit_id": "f155",
+   "text": "BK20200001/Natural Science Foundation of Jiangsu Province/",
+   "grants": [
+    "BK20200001/Natural Science Foundation of Jiangsu Province/",
+    "82072400/National Natural Science Foundation of China/",
+    "BK20200144/Natural Science Foundation of Hunan Province/",
+    "BE2019736/Jiangsu Provincial Key Research and Development Program/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "20",
+   "unit_id": "f106",
+   "text": "R01 DK085070/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "R01 DK085070/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "21",
+   "unit_id": "f156",
+   "text": "CIN 13-410/HX/HSRD VA/United States",
+   "grants": [
+    "CIN 13-410/HX/HSRD VA/United States",
+    "R01 NR019594/NR/NINR NIH HHS/United States",
+    "T32 DK007012/DK/NIDDK NIH HHS/United States",
+    "UL1 TR002553/TR/NCATS NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "22",
+   "unit_id": "f166",
+   "text": "5H2 ATH 01061-02-00/PHS HHS/United States",
+   "grants": [
+    "5H2 ATH 01061-02-00/PHS HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "23",
+   "unit_id": "f154",
+   "text": "N01-HC-95162/HC/NHLBI NIH HHS/United States",
+   "grants": [
+    "N01-HC-95162/HC/NHLBI NIH HHS/United States",
+    "N01-HC-85085/HC/NHLBI NIH HHS/United States",
+    "R56 AG020098/AG/NIA NIH HHS/United States",
+    "AG-027058/AG/NIA NIH HHS/United States",
+    "N01-HC-85082/HC/NHLBI NIH HHS/United States",
+    "N01 HC-55222/HC/NHLBI NIH HHS/United States",
+    "HHSN268201200036C/HL/NHLBI NIH HHS/United States",
+    "R01 AG020098/AG/NIA NIH HHS/United States",
+    "R56 AG023629/AG/NIA NIH HHS/United States",
+    "N01-HC-85084/HC/NHLBI NIH HHS/United States",
+    "N01-HC-95167/HC/NHLBI NIH HHS/United States",
+    "R01 AG015928/AG/NIA NIH HHS/United States",
+    "U01 HL080295/HL/NHLBI NIH HHS/United States",
+    "N01 HC095169/HL/NHLBI NIH HHS/United States",
+    "N01 HC075150/HC/NHLBI NIH HHS/United States",
+    "N01-HC-85081/HC/NHLBI NIH HHS/United States",
+    "U01-HL080295/HL/NHLBI NIH HHS/United States",
+    "N01-HC-95163/HC/NHLBI NIH HHS/United States",
+    "N01 HC085086/HL/NHLBI NIH HHS/United States",
+    "N01-HC-95168/HC/NHLBI NIH HHS/United States",
+    "AG-20098/AG/NIA NIH HHS/United States",
+    "N01-HC-95165/HC/NHLBI NIH HHS/United States",
+    "R01 HL094555/HL/NHLBI NIH HHS/United States",
+    "N01-HC-85086/HC/NHLBI NIH HHS/United States",
+    "N01 HC095159/HL/NHLBI NIH HHS/United States",
+    "N01 HC055222/HL/NHLBI NIH HHS/United States",
+    "N01-HC-95164/HC/NHLBI NIH HHS/United States",
+    "N01-HC-95169/HC/NHLBI NIH HHS/United States",
+    "N01 HC055222/HC/NHLBI NIH HHS/United States",
+    "N01-HC-85083/HC/NHLBI NIH HHS/United States",
+    "N01-HC-75150/HC/NHLBI NIH HHS/United States",
+    "N01-HC-85080/HC/NHLBI NIH HHS/United States",
+    "N01-HC-95160/HC/NHLBI NIH HHS/United States",
+    "R01 HL080295/HL/NHLBI NIH HHS/United States",
+    "R01-HL04555/HL/NHLBI NIH HHS/United States",
+    "N01-HC-85079/HC/NHLBI NIH HHS/United States",
+    "N01-HC-95161/HC/NHLBI NIH HHS/United States",
+    "N01-HC-85239/HC/NHLBI NIH HHS/United States",
+    "AG-023629/AG/NIA NIH HHS/United States",
+    "N01 HC085079/HC/NHLBI NIH HHS/United States",
+    "N01 HC075150/HL/NHLBI NIH HHS/United States",
+    "N01-HC-95166/HC/NHLBI NIH HHS/United States",
+    "R01 AG023629/AG/NIA NIH HHS/United States",
+    "R01 AG027058/AG/NIA NIH HHS/United States",
+    "N01 HC045133/HC/NHLBI NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "24",
+   "unit_id": "f117",
+   "text": "P30 DK072488/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "P30 DK072488/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "25",
+   "unit_id": "f040",
+   "text": "TB0486/Changhua Christian Hospital and Kaohsiung Medical University/",
+   "grants": [
+    "TB0486/Changhua Christian Hospital and Kaohsiung Medical University/"
+   ],
+   "category": "non-US or international"
+  }
+ ]
+}

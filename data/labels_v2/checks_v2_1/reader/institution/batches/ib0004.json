@@ -1,0 +1,870 @@
+{
+ "batch_id": "ib0004",
+ "set": "institution",
+ "seed": 20261246,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "v145",
+   "text": "Division of Internal Medicine, Asthma and Allergy, Barlicki University Hospital, Medical University of Lodz, Lodz, Poland",
+   "institution_name": "Medical University of Lodz",
+   "country_code": "PL",
+   "city": "Lodz",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Clinical Trials' Unit, Medical University of Lodz, Lodz, Poland",
+    "Department of Internal Medicine and Diabetology, Medical University of Lodz, Lodz, Poland",
+    "Department of Preventive Cardiology and Lipidology, Medical University of Lodz (MUL), Lodz, Poland",
+    "Department of Biostatistics and Translational Medicine, Diabetology, Endocrinology and Nephrology, Medical University of Lodz, Lodz, Poland",
+    "Department of Pediatrics, Oncology, Hematology and Diabetology, Medical University of Lodz, Lodz, Poland"
+   ],
+   "similar": [
+    {
+     "name": "Lodz University of Technology",
+     "city": "Lodz"
+    },
+    {
+     "name": "Medical University of Białystok",
+     "city": "Bialystok"
+    },
+    {
+     "name": "Medical University of Lublin",
+     "city": "Lublin"
+    },
+    {
+     "name": "Medical University of Silesia",
+     "city": "Katowice"
+    },
+    {
+     "name": "Pomeranian Medical University",
+     "city": "Szczecin"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "unit_id": "v240",
+   "text": "Boehringer Ingelheim International GmbH, Ingelheim am Rhein, Germany",
+   "institution_name": "Boehringer Ingelheim International GmbH",
+   "country_code": "DE",
+   "city": "Ingelheim am Rhein",
+   "types": "company",
+   "parent_names": "",
+   "others": [
+    "Boehringer Ingelheim International GmbH, Binger Strasse 173, Ingelheim am Rhein, 55216, Germany",
+    "TA Cardiometabolism & Respiratory Medicine [initials], Boehringer Ingelheim International GmbH, Ingelheim am Rhein, Germany",
+    "Clinical Development Cardiometabolism [initials], Boehringer Ingelheim International GmbH, Ingelheim am Rhein, Germany"
+   ],
+   "similar": [
+    {
+     "name": "Boehringer Ingelheim (Germany)",
+     "city": "Ingelheim"
+    },
+    {
+     "name": "Boehringer Ingelheim Pharma GmbH & Co KG",
+     "city": "Biberach an der Riss"
+    },
+    {
+     "name": "Carl Zeiss Vision International GmbH",
+     "city": "Aalen"
+    },
+    {
+     "name": "Dresden International University",
+     "city": "Dresden"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "unit_id": "v110",
+   "text": "Christine E. Lynn College of Nursing, Florida Atlantic University, Boca Raton, FL, United States",
+   "institution_name": "Florida Atlantic University",
+   "country_code": "US",
+   "city": "Boca Raton",
+   "types": "education|funder",
+   "parent_names": "State University System of Florida",
+   "others": [
+    "Department of Medicine, Florida Atlantic University Charles E. Schmidt College of Medicine, Boca Raton, USA",
+    "Charles E. Schmidt College of Medicine, Florida Atlantic University, FL, USA",
+    "College of Engineering & Computer Science, Florida Atlantic University, Boca Raton, FL, United States",
+    "Christine E. Lynn College of Nursing, Florida Atlantic University, Boca Raton, FL 33431, USA",
+    "College of Engineering & Computer Science, Florida Atlantic University, Boca Raton, FL 33431, USA"
+   ],
+   "similar": [
+    {
+     "name": "Florida International University",
+     "city": "Miami"
+    },
+    {
+     "name": "Florida Polytechnic University",
+     "city": "Lakeland"
+    },
+    {
+     "name": "Florida State University",
+     "city": "Tallahassee"
+    },
+    {
+     "name": "University of Florida",
+     "city": "Gainesville"
+    },
+    {
+     "name": "Florida Gulf Coast University",
+     "city": "Fort Myers"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "unit_id": "v196",
+   "text": "Bone Biology and Mineral Metabolism Laboratory, National Scientific and Technical Research Council (CONICET) School of Medicine, Rosario National University, Rosario, Santa Fe, Argentina",
+   "institution_name": "Consejo Nacional de Investigaciones Científicas y Técnicas",
+   "country_code": "AR",
+   "city": "Buenos Aires",
+   "types": "funder|government",
+   "parent_names": "Ministerio de Ciencia, Tecnología e Innovación|Argentine-German Geodetic Observatory",
+   "others": [
+    "Consejo Nacional de Investigaciones Cientificas y Tecnicas, CONICET, Argentina",
+    "Consejo Nacional de Investigaciones Cientificas y Tecnicas, Argentina",
+    "Systems Biology of Complex Diseases, Centro de Altos Estudios En Ciencias Humanas Y de la Salud (CAECIHS), Universidad Abierta Interamericana, Consejo Nacional de Investigaciones Cientificas Y Tecnicas (CONICET), Buenos Aires, Argentina",
+    "National Scientific and Technical Research Council, Buenos Aires, Argentina",
+    "Consejo Nacional de Investigaciones Cientificas y Tecnicas, CONICET, La Plata, Argentina"
+   ],
+   "similar": [
+    {
+     "name": "Comisión de Investigaciones Científicas",
+     "city": "La Plata"
+    },
+    {
+     "name": "Comisión Nacional de Energía Atómica",
+     "city": "Buenos Aires"
+    },
+    {
+     "name": "Universidad Nacional de Entre Ríos",
+     "city": "Concepción del Uruguay"
+    },
+    {
+     "name": "Universidad Nacional de La Plata",
+     "city": "La Plata"
+    },
+    {
+     "name": "National University of Mar del Plata",
+     "city": "Mar del Plata"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "unit_id": "v148",
+   "text": "Facultad de Medicina, Catedra Universidad de de Santiago de Compostela-SEMERGEN, Santiago de Compostela, Espana",
+   "institution_name": "Universidade de Santiago de Compostela",
+   "country_code": "ES",
+   "city": "Santiago de Compostela",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Departamento de Farmacologia, Farmacia y Tecnologia Farmaceutica, I+D Farma (GI-1645), Facultad de Farmacia and Health Research Institute of Santiago de Compostela (IDIS), Universidade de Santiago de Compostela, 15782 Santiago de Compostela, Spain",
+    "CiTIUS (Centro Singular de Investigacion en Tecnoloxias Intelixentes), Universidade de Santiago de Compostela, Santiago de Compostela 15782, Spain",
+    "University of Santiago de Compostela, Santiago de Compostela, Spain",
+    "Department of Psychiatry, Radiology, Public Health, Nursing and Medicine, University of Santiago de Compostela, Santiago de Compostela, Spain",
+    "Department of Physiology, CIMUS, University of Santiago de Compostela-Instituto de Investigacion Sanitaria, Santiago de Compostela 15782, Spain"
+   ],
+   "similar": [
+    {
+     "name": "Complexo Hospitalario Universidade de Santiago",
+     "city": "Santiago de Compostela"
+    },
+    {
+     "name": "Complejo Hospitalario de la Universidad de Santiago",
+     "city": "Santiago de Compostela"
+    },
+    {
+     "name": "Complexo Hospitalario Universitario de Santiago de Compostela",
+     "city": "Santiago de Compostela"
+    },
+    {
+     "name": "Hospital Clinico Universitario de Santiago de Compostela",
+     "city": "Santiago de Compostela"
+    },
+    {
+     "name": "University Clinical Hospital of Santiago",
+     "city": "Santiago de Compostela"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "unit_id": "v014",
+   "text": "Research Division, Instituto Nacional de Geriatria, Mexico City, Mexico",
+   "institution_name": "Instituto Nacional de Geriatria",
+   "country_code": "MX",
+   "city": "Mexico City",
+   "types": "facility",
+   "parent_names": "",
+   "others": [
+    "Instituto Nacional de Geriatria, Mexico City, Mexico",
+    "Instituto Nacional de Geriatria, 10200, Mexico City, Mexico",
+    "Division of Research, Instituto Nacional de Geriatria, Mexico City, Mexico",
+    "Direccion de Investigacion, Instituto Nacional de Geriatria, Mexico City, Mexico"
+   ],
+   "similar": [
+    {
+     "name": "Instituto Nacional de Cancerología",
+     "city": "Tlalpan"
+    },
+    {
+     "name": "Instituto Nacional de Cardiología",
+     "city": "Mexico City"
+    },
+    {
+     "name": "Instituto Nacional de Perinatología",
+     "city": "Mexico City"
+    },
+    {
+     "name": "Instituto Nacional de Psiquiatría Ramón de la Fuente Muñiz",
+     "city": "Mexico City"
+    },
+    {
+     "name": "Instituto Nacional de Rehabilitación",
+     "city": "Mexico City"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "unit_id": "v036",
+   "text": "Department of Infectious Diseases, St Vincent's Hospital, Darlinghurst, NSW, Australia",
+   "institution_name": "St Vincent's Hospital Melbourne",
+   "country_code": "AU",
+   "city": "Melbourne",
+   "types": "funder|healthcare",
+   "parent_names": "St Vincent's Health",
+   "others": [
+    "Department of Endocrinology & Diabetes, St Vincent's Hospital, Melbourne, Australia",
+    "St Vincent's Hospital, University of NSW, Australia",
+    "Department of Endocrinology & Diabetes, St Vincent's Hosptial Melbourne, Fitzroy, Victoria, Australia",
+    "Department of Endocrinology and Diabetes, St. Vincent's Hospital, Melbourne, Victoria, Australia",
+    "Department of Endocrinology and Diabetes and Department of Medicine, St Vincent's Hospital Melbourne, Fitzroy, Australia"
+   ],
+   "similar": [
+    {
+     "name": "St Vincent's Hospital Sydney",
+     "city": "Darlinghurst"
+    },
+    {
+     "name": "St Vincent’s Private Hospital Sydney",
+     "city": "Sydney"
+    },
+    {
+     "name": "St George Hospital",
+     "city": "Sydney"
+    },
+    {
+     "name": "The Royal Melbourne Hospital",
+     "city": "Melbourne"
+    },
+    {
+     "name": "Melbourne Polytechnic",
+     "city": "Melbourne"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "unit_id": "v185",
+   "text": "Hubert Department of Global Health, Rollins School of Public Health, Emory University, Atlanta, Georgia",
+   "institution_name": "Emory University",
+   "country_code": "US",
+   "city": "Atlanta",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Nutrition and Health Sciences PhD Program, Laney Graduate School, Emory University, Atlanta, GA",
+    "Department of Biology, College of Arts and Sciences, Emory University, Atlanta, GA, USA",
+    "Department of Computer Science, College of Arts and Sciences, Emory University, Atlanta, GA, USA",
+    "Department of Family and Preventive Medicine, School of Medicine, Emory University, Atlanta, Georgia, USA",
+    "Rollins School of Public Health, Emory University, USA"
+   ],
+   "similar": [
+    {
+     "name": "Emory University Hospital",
+     "city": "Atlanta"
+    },
+    {
+     "name": "Emory and Henry College",
+     "city": "Emory"
+    },
+    {
+     "name": "Emory University Hospital Midtown",
+     "city": "Atlanta"
+    },
+    {
+     "name": "Emory Healthcare",
+     "city": "Atlanta"
+    },
+    {
+     "name": "Emory National Primate Research Center",
+     "city": "Atlanta"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "unit_id": "v234",
+   "text": "Retina Foundation of the Southwest, 9600 N. Central Expressway, Suite 200, Dallas, TX, 75321, USA",
+   "institution_name": "Retina Foundation of the Southwest",
+   "country_code": "US",
+   "city": "Dallas",
+   "types": "nonprofit",
+   "parent_names": "",
+   "others": [
+    "Retina Foundation of the Southwest, 9600 North Central Expressway, Suite 200, Dallas, TX 75231, USA",
+    "Retina Foundation of the Southwest, Dallas, TX, USA"
+   ],
+   "similar": [
+    {
+     "name": "Retina Consultants of America",
+     "city": "Houston"
+    },
+    {
+     "name": "Retina Consultants of Minnesota",
+     "city": "Edina"
+    },
+    {
+     "name": "Retina Consultants of Texas",
+     "city": "Houston"
+    },
+    {
+     "name": "Retina Specialists of Michigan",
+     "city": "Grand Rapids"
+    },
+    {
+     "name": "University of the Pacific",
+     "city": "Stockton"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "unit_id": "v222",
+   "text": "Graduate School of Applied Informatics, University of Hyogo, Japan",
+   "institution_name": "University of Hyogo",
+   "country_code": "JP",
+   "city": "Kobe",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Graduate School of Engineering, University of Hyogo, Hyogo, Japan",
+    "Graduate School of Applied Informatics, University of Hyogo, Kobe, Japan",
+    "Graduate School of Engineering, University of Hyogo, Kobe 657-0013, Japan",
+    "Graduate School of Engineering, University of Hyogo, Himeji 678-1297, Hyogo, Japan"
+   ],
+   "similar": [
+    {
+     "name": "Hyogo Medical University",
+     "city": "Nishinomiya"
+    },
+    {
+     "name": "University of Shiga Prefecture",
+     "city": "Hikone"
+    },
+    {
+     "name": "Aomori University of Health and Welfare",
+     "city": "Aomori"
+    },
+    {
+     "name": "Fukushima Medical University",
+     "city": "Fukushima"
+    },
+    {
+     "name": "Hyogo Prefectural Nishinomiya Hospital",
+     "city": "Nishinomiya"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "unit_id": "v289",
+   "text": "School of Business and Law, CQUniversity, Melbourne, VIC, Australia",
+   "institution_name": "Central Queensland University",
+   "country_code": "AU",
+   "city": "Rockhampton",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Physical Activity Research Group, School of Human, Health and Social Sciences, Central Queensland University, Building 77, Bruce Highway, Rockhampton, QLD 4702, Australia",
+    "Institute for Health and Social Science Research, Central Queensland University, North Rockhampton, Australia",
+    "College of Information and Communications Technology, School of Engineering and Technology, Central Queensland University, Melbourne 3000, Australia",
+    "Faculty of Health, Medical and Applied Sciences, Central Queensland University, Mackay, Australia",
+    "School of Engineering and Technology, CQUniversity, Sydney, NSW, Australia"
+   ],
+   "similar": [
+    {
+     "name": "The University of Queensland",
+     "city": "Brisbane"
+    },
+    {
+     "name": "Queensland University of Technology",
+     "city": "Brisbane"
+    },
+    {
+     "name": "University of Southern Queensland",
+     "city": "Toowoomba"
+    },
+    {
+     "name": "Central Queensland Hospital and Health Service",
+     "city": "Rockhampton"
+    },
+    {
+     "name": "Diabetes Queensland",
+     "city": "Brisbane"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "unit_id": "v073",
+   "text": "Department of Maths, School of SASH, SASTRA Deemed University, Thanjavur 613401, India",
+   "institution_name": "SASTRA Deemed University",
+   "country_code": "IN",
+   "city": "Thanjavur",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "School of Computing, SASTRA Deemed to be University, Thanjavur, India",
+    "SASTRA Deemed University, Chennai, India",
+    "SASTRA Deemed to be University, Thanjavur, Tamil Nadu, India",
+    "School of Computing, SASTRA Deemed University, Thanjavur 613401, India",
+    "Department of Computer Science with specialization in Artificial Intelligence and Data Science, School of Computing, SASTRA Deemed University, Thanjavur, Tamilnadu, India"
+   ],
+   "similar": [
+    {
+     "name": "SASTRA University",
+     "city": "Thanjavur"
+    },
+    {
+     "name": "SASTRA Deemed University, SRC Kumbakonam",
+     "city": "Thanjavur"
+    },
+    {
+     "name": "Saveetha University",
+     "city": "Chennai"
+    },
+    {
+     "name": "Bharati Vidyapeeth (Deemed to be University)",
+     "city": "Pune"
+    },
+    {
+     "name": "Koneru Lakshmaiah Education Foundation",
+     "city": "Vijayawada"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "unit_id": "v171",
+   "text": "BGI-Research, Hangzhou 310030, China",
+   "institution_name": "BGI-Research",
+   "country_code": "CN",
+   "city": "Hangzhou",
+   "types": "",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "BGI Research",
+     "city": "Shenzhen"
+    },
+    {
+     "name": "BGI Research, Wuhan",
+     "city": "Wuhan"
+    },
+    {
+     "name": "BGI",
+     "city": "Shenzhen"
+    },
+    {
+     "name": "BGI Genomics",
+     "city": "Shenzhen"
+    },
+    {
+     "name": "BGI-Shenzhen",
+     "city": "Shenzhen"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "unit_id": "v020",
+   "text": "Department of Biomedical Informatics, School of Medicine, University of Utah, SLC, UT, USA",
+   "institution_name": "University of Utah",
+   "country_code": "US",
+   "city": "Salt Lake City",
+   "types": "education|funder",
+   "parent_names": "Utah System of Higher Education",
+   "others": [
+    "Department of Population Health Sciences, Spencer Fox Eccles School of Medicine, University of Utah, Salt Lake City, Utah, USA",
+    "Division of Nephrology and Hypertension, University of Utah School of Medicine, Salt Lake City, UT 84112, USA",
+    "Department of Medicinal Chemistry, College of Pharmacy, University of Utah, Salt Lake City, UT, United States",
+    "Department of Obstetrics and Gynecology, Division of Maternal-Fetal Medicine, University of Utah Health, 30 N. Mario Capecchi Dr., Level 5 South, Salt Lake City, UT, 84132, USA",
+    "Department of Surgery, George E Whalen Salt Lake City VA Health Care System, University of Utah, Salt Lake City, UT 84132, USA"
+   ],
+   "similar": [
+    {
+     "name": "Utah State University",
+     "city": "Logan"
+    },
+    {
+     "name": "Huntsman Cancer Institute",
+     "city": "Salt Lake City"
+    },
+    {
+     "name": "LDS Hospital",
+     "city": "Salt Lake City"
+    },
+    {
+     "name": "Utah Diabetes and Endocrinology Center",
+     "city": "Salt Lake City"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "unit_id": "v290",
+   "text": "Department of Children and Adolescents, Oulu University Hospital, Oulu, Finland",
+   "institution_name": "Oulu University Hospital",
+   "country_code": "FI",
+   "city": "Oulu",
+   "types": "funder|healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of Ophthalmology, Oulu University Hospital, Oulu, Finland",
+    "Research Unit of Biomedicine and Internal Medicine, Medical Research Center Oulu, Oulu University Hospital, University of Oulu, Oulu, Finland",
+    "Department of Diagnostic Radiology, Oulu University Hospital, Oulu, Finland",
+    "Department of Pediatrics, PEDEGO Research Unit and Medical Research Center, University of Oulu and Oulu University Hospital, PO Box 23, 90029 OYS, Oulu, Finland",
+    "The Research Unit of Surgery, Anesthesia and Intensive Care, Oulu University Hospital and University of Oulu, Oulu, Finland"
+   ],
+   "similar": [
+    {
+     "name": "Kuopio University Hospital",
+     "city": "Kuopio"
+    },
+    {
+     "name": "Turku University Hospital",
+     "city": "Turku"
+    },
+    {
+     "name": "University of Oulu",
+     "city": "Oulu"
+    },
+    {
+     "name": "Helsinki University Hospital",
+     "city": "Helsinki"
+    },
+    {
+     "name": "Oulu University of Applied Sciences",
+     "city": "Oulu"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "unit_id": "v121",
+   "text": "Bankstown Hospital, Sydney, New South Wales, Australia",
+   "institution_name": "Bankstown Hospital",
+   "country_code": "AU",
+   "city": "Sydney",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Bankstown Lidcombe Hospital",
+     "city": "Sydney"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "unit_id": "v153",
+   "text": "Department of Library and Information Science, Rutgers School of Communication and Information, New Brunswick, New Jersey, USA",
+   "institution_name": "Rutgers, The State University of New Jersey",
+   "country_code": "US",
+   "city": "New Brunswick",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Biostatistics and Epidemiology, Rutgers University, Piscataway, New Jersey",
+    "Department of Psychology, Rutgers, The State University of New Jersey, 152 Frelinghuysen Road, Piscataway, NJ 08854 USA",
+    "Associate professor, Department of Restorative Dentistry, Rutgers School of Dental Medicine, Newark, New Jersey",
+    "Professor and Associate Dean for Clinical Affairs, Rutgers School of Dental Medicine, Newark, New Jersey",
+    "Center for Health Policy and Research, Rutgers University, New Brunswick, New Jersey"
+   ],
+   "similar": [
+    {
+     "name": "Rutgers Health",
+     "city": "Newark"
+    },
+    {
+     "name": "Rutgers Cancer Institute",
+     "city": "New Brunswick"
+    },
+    {
+     "name": "Rutgers New Jersey Medical School",
+     "city": "Newark"
+    },
+    {
+     "name": "State University of New York",
+     "city": "Albany"
+    },
+    {
+     "name": "University of Florida",
+     "city": "Gainesville"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "unit_id": "v086",
+   "text": "Department of Ophthalmology, The First Affiliated Hospital of Hainan Medical University, Haikou, Hainan, China",
+   "institution_name": "The First Affiliated Hospital of Hainan Medical University",
+   "country_code": "CN",
+   "city": "Haikou",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "The First Affiliated Hospital of Hainan Medical University, Haikou, China",
+    "The First Affiliated Hospital of Hainan Medical University, Hainan Clinical Research Center for Metabolic Disease, Haikou, China",
+    "Department of Urology, The First Affiliated Hospital of Hainan Medical University, Haikou, Hainan, China",
+    "Department of Endocrinology, The First Affiliated Hospital of Hainan Medical University, Haikou, Hainan, China",
+    "Department of Endocrinology, The First Affiliated Hospital of Hainan Medical University, Haikou, China"
+   ],
+   "similar": [
+    {
+     "name": "The Second Affiliated Hospital of Hainan Medical University",
+     "city": "Haikou"
+    },
+    {
+     "name": "Affiliated Hospital of Hainan Medical College",
+     "city": "Haikou"
+    },
+    {
+     "name": "Hainan Medical University",
+     "city": "Haikou"
+    },
+    {
+     "name": "Hainan Hospital of PLA General Hospital",
+     "city": "Sanya"
+    },
+    {
+     "name": "Hainan University",
+     "city": "Haikou"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "unit_id": "v056",
+   "text": "PDPM Indian Institute of Information Technology, Design and Manufacturing, Jabalpur 482005, India",
+   "institution_name": "PDPM Indian Institute of Information Technology, Design & Manufacturing",
+   "country_code": "IN",
+   "city": "Jabalpur",
+   "types": "facility",
+   "parent_names": "",
+   "others": [
+    "PDPM Indian Institute of Information Technology, Design & Manufacturing (IIITDM), Jabalpur, India"
+   ],
+   "similar": [
+    {
+     "name": "Indian Institute of Information Technology Allahabad",
+     "city": "Prayagraj"
+    },
+    {
+     "name": "Indian Institute of Information Technology Bhagalpur",
+     "city": "Bhagalpur"
+    },
+    {
+     "name": "Indian Institute of Information Technology Ranchi",
+     "city": "Ranchi"
+    },
+    {
+     "name": "MIT Art, Design and Technology University",
+     "city": "Pune"
+    },
+    {
+     "name": "Indian Institute of Technology Bombay",
+     "city": "Mumbai"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "unit_id": "v176",
+   "text": "Ulster University, Centre for Stratified Medicine, Faculty of Life and Health Sciences, Magee Campus, Londonderry, Northern Ireland, United Kingdom",
+   "institution_name": "Ulster University",
+   "country_code": "GB",
+   "city": "Jordanstown",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Faculty of Computing and Engineering, Ulster University, Northern Ireland, United Kingdom",
+    "School of Biomedical Sciences, Ulster University, York St, Belfast BT15 1ED, United Kingdom",
+    "School of Computing, Ulster University, Jordanstown, UK",
+    "Faculty of Life and Health Sciences, School of Nursing, Ulster University, Magee, Northland Road, Derry, BT48 7JL UK",
+    "Integrated Diagnostics Laboratory, Ulster University, 3-5a Frederick St, Belfast, Northern Ireland, United Kingdom"
+   ],
+   "similar": [
+    {
+     "name": "University of Ulster",
+     "city": "Coleraine"
+    },
+    {
+     "name": "Ulster University, Derry-Londonderry Campus",
+     "city": "County Londonderry"
+    },
+    {
+     "name": "Ulster University, Jordanstown Campus",
+     "city": "Jordanstown"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "unit_id": "v198",
+   "text": "Institute of Health Sciences, Faculty of Medical and Health Sciences, University of Siedlce, Siedlce, Poland",
+   "institution_name": "University of Siedlce",
+   "country_code": "PL",
+   "city": "Siedlce",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "SWPS University of Social Sciences and Humanities",
+     "city": "Warsaw"
+    },
+    {
+     "name": "Jagiellonian University",
+     "city": "Krakow"
+    },
+    {
+     "name": "Medical University of Białystok",
+     "city": "Bialystok"
+    },
+    {
+     "name": "Medical University of Lodz",
+     "city": "Lodz"
+    },
+    {
+     "name": "Medical University of Lublin",
+     "city": "Lublin"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "unit_id": "v282",
+   "text": "Steno Diabetes Center North Denmark, Molleparkvej 4, 9000, Aalborg, Denmark",
+   "institution_name": "Steno Diabetes Centers",
+   "country_code": "DK",
+   "city": "Charlottenlund",
+   "types": "healthcare",
+   "parent_names": "Capital Region of Denmark|Copenhagen University Hospital",
+   "others": [
+    "Steno Diabetes Center Zealand, Holdbaek, Denmark",
+    "Steno Diabetes Centers, Aarhus, Denmark",
+    "Steno Diabetes Center North Denmark",
+    "Steno Diabetes Center Zealand, Holbaek, Denmark",
+    "Steno Diabetes Center Odense, 5000 Odense, Denmark"
+   ],
+   "similar": [
+    {
+     "name": "Steno Diabetes Center Aarhus",
+     "city": "Aarhus"
+    },
+    {
+     "name": "Steno Diabetes Center Copenhagen",
+     "city": "Herlev"
+    },
+    {
+     "name": "Steno Diabetes Center North Denmark",
+     "city": "Aalborg"
+    },
+    {
+     "name": "Steno Diabetes Center North Jutland",
+     "city": "Aalborg"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "unit_id": "v263",
+   "text": "School of Electronics Engineering, Vellore Institute of Technology, Chennai, India",
+   "institution_name": "Vellore Institute of Technology, Chennai",
+   "country_code": "IN",
+   "city": "Chennai",
+   "types": "facility",
+   "parent_names": "",
+   "others": [
+    "Centre for Healthcare Advancements, Innovation and Research, Vellore Institute of Technology, Chennai, India",
+    "Centre for Healthcare Advancements, Innovation and Research, Vellore Institute of Technology, Chennai, Tamil Nadu, India",
+    "School of Electronics and Engineering, Vellore Institute of Technology, Chennai, India",
+    "Professor & Deputy Director, Centre for Healthcare Advancement, Innovation & Research, Vellore Institute of Technology, Chennai, Tamil Nadu, India",
+    "Centre for Cyber Physical Systems, Vellore Institute of Technology, Chennai, India"
+   ],
+   "similar": [
+    {
+     "name": "Chennai Institute of Technology",
+     "city": "Chennai"
+    },
+    {
+     "name": "Vellore Institute of Technology",
+     "city": "Vellore"
+    },
+    {
+     "name": "Vellore Institute of Technology University",
+     "city": "Vellore"
+    },
+    {
+     "name": "Christian Medical College, Vellore",
+     "city": "Vellore"
+    },
+    {
+     "name": "Ragas Dental College & Hospital",
+     "city": "Chennai"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "unit_id": "v252",
+   "text": "Cigna Health and Life Insurance Company and Lundy-FettermanSchool of Business, Campbell University, Buies Creek, North Carolina",
+   "institution_name": "Campbell University",
+   "country_code": "US",
+   "city": "Buies Creek",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Campbell University School of Osteopathic Medicine, Lillington, NC, USA"
+   ],
+   "similar": [
+    {
+     "name": "Goodman Campbell Brain and Spine",
+     "city": "Carmel"
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "unit_id": "v192",
+   "text": "International Organization for Migration, Beirut, Lebanon",
+   "institution_name": "International Organization for Migration",
+   "country_code": "LB",
+   "city": "Beirut",
+   "types": "",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  }
+ ]
+}

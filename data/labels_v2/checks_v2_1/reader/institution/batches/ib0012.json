@@ -1,0 +1,821 @@
+{
+ "batch_id": "ib0012",
+ "set": "institution",
+ "seed": 20261246,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "v283",
+   "text": "Bangalore Endocrinology & Diabetes Research Centre and St. John's Medical College and Hospital, Bangalore, India",
+   "institution_name": "Bangalore Endocrinology & Diabetes Research Centre",
+   "country_code": "IN",
+   "city": "Bangalore",
+   "types": "facility",
+   "parent_names": "",
+   "others": [
+    "Bangalore Endocrinology & Diabetes Research Centre, Bangalore, Karnataka, 560003, India",
+    "Bangalore Endocrinology & Diabetes Research Centre, Bangalore, India",
+    "Bangalore Endocrinology & Diabetes Research Centre, Bangalore, Karnataka, India",
+    "Bangalore Endocrinology and Diabetes Research Centre, Karnataka, India"
+   ],
+   "similar": [
+    {
+     "name": "Bangalore Diabetes Centre",
+     "city": "Bengaluru"
+    },
+    {
+     "name": "Institute for Treatment and Research in Diabetes and Endocrinology",
+     "city": "Pune"
+    },
+    {
+     "name": "Center for Endocrinology Diabetes Arthritis and Rheumatology Superspeciality Clinic",
+     "city": "New Delhi"
+    },
+    {
+     "name": "Bangalore Medical College and Research Institute",
+     "city": "Bengaluru"
+    },
+    {
+     "name": "Karnataka Institute of Endocrinology and Research",
+     "city": "Bengaluru"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "unit_id": "v272",
+   "text": "Faculty of Medicine, National Yang-Ming University, Taipei, Taiwan, ROC",
+   "institution_name": "National Yang Ming Chiao Tung University",
+   "country_code": "TW",
+   "city": "Hsinchu",
+   "types": "education|funder",
+   "parent_names": "University System of Taiwan",
+   "others": [
+    "Institute of Hospital and Health Care Administration, National Yang Ming Chiao Tung University, Taipei City, Taiwan",
+    "National Yang Ming Chiao Tung University, School of Medicine, Department of Ophthalmology, Taipei, Taiwan",
+    "National Yang-Ming University, Taipei City, Taiwan",
+    "Institute of Public Health, School of Medicine, National Yang-Ming University, Taipei 112, Taiwan",
+    "Institute of Information Management, National Yang Ming Chiao Tung University, 1001 Ta-Hsueh Road, Hsinchu 300, Taiwan"
+   ],
+   "similar": [
+    {
+     "name": "National Chiao Tung University",
+     "city": "Hsinchu"
+    },
+    {
+     "name": "National Yang Ming University Hospital",
+     "city": "Yilan"
+    },
+    {
+     "name": "Ming Chi University of Technology",
+     "city": "Taipei"
+    },
+    {
+     "name": "Rong-Yang Clinic",
+     "city": "Taipei"
+    },
+    {
+     "name": "Kaohsiung Municipal Ta-Tung Hospital",
+     "city": "Kaohsiung"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "unit_id": "v277",
+   "text": "Department of Radiology, State University of New York Downstate Health Sciences University, 450 Clarkson Avenue, Brooklyn, NY 11203, USA",
+   "institution_name": "State University of New York",
+   "country_code": "US",
+   "city": "Albany",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Information Studies, State University of New York at Albany, Albany, NY, USA",
+    "Department of Computer Science, State University of New York at Binghamton, Binghamton, New York, USA",
+    "Department of Pharmaceutical Sciences, School of Pharmacy and Pharmaceutical Sciences, State University of New York at Buffalo, Buffalo, New York, USA",
+    "Division of Nephrology, Department of Medicine, University at Buffalo-The State University of New York, Buffalo, New York",
+    "Informatics Department, University at Albany, State University of New York, Albany, NY, USA"
+   ],
+   "similar": [
+    {
+     "name": "Binghamton University",
+     "city": "Binghamton"
+    },
+    {
+     "name": "New York University",
+     "city": "New York"
+    },
+    {
+     "name": "University at Buffalo, State University of New York",
+     "city": "Buffalo"
+    },
+    {
+     "name": "Stony Brook University",
+     "city": "Stony Brook"
+    },
+    {
+     "name": "SUNY New Paltz",
+     "city": "New Paltz"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "unit_id": "v164",
+   "text": "Jacobi Medical Center, New York, NY, United States of America",
+   "institution_name": "Jacobi Medical Center",
+   "country_code": "US",
+   "city": "New York",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Bronx-Lebanon Hospital Center",
+     "city": "New York"
+    },
+    {
+     "name": "James J. Peters VA Medical Center",
+     "city": "New York"
+    },
+    {
+     "name": "Jefferson Einstein Philadelphia Hospital",
+     "city": "Philadelphia"
+    },
+    {
+     "name": "Albert Einstein College of Medicine",
+     "city": "Bronx"
+    },
+    {
+     "name": "Bronx Care Health System",
+     "city": "Bronx"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "unit_id": "v238",
+   "text": "National Chromatographic R. and A. Center, Dalian Institute of Chemical Physics, Chinese Academy of Science, 116011 Dalian, P.R. China",
+   "institution_name": "Dalian Institute of Chemical Physics",
+   "country_code": "CN",
+   "city": "Dalian",
+   "types": "facility|funder",
+   "parent_names": "Chinese Academy of Sciences",
+   "others": [],
+   "similar": [
+    {
+     "name": "Institute of Physics",
+     "city": "Beijing"
+    },
+    {
+     "name": "Jilin Institute of Chemical Technology",
+     "city": ""
+    },
+    {
+     "name": "Xinjiang Technical Institute of Physics & Chemistry",
+     "city": "Ürümqi"
+    },
+    {
+     "name": "Dalian University of Technology",
+     "city": "Dalian"
+    },
+    {
+     "name": "Beijing University of Chemical Technology",
+     "city": "Beijing"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "unit_id": "v117",
+   "text": "Biochemistry and Molecular Cellular and Developmental Biology Program, University of Colorado, Boulder, Colorado, USA",
+   "institution_name": "University of Colorado Boulder",
+   "country_code": "US",
+   "city": "Boulder",
+   "types": "education|funder",
+   "parent_names": "University of Colorado System",
+   "others": [
+    "IQ Biology, Biofrontiers Institute, University of Colorado Boulder, Boulder, Colorado, USA",
+    "Department of Computer Science, University of Colorado Boulder, Boulder, Colorado, USA",
+    "Department of Integrative Physiology, University of Colorado Boulder, Boulder, CO"
+   ],
+   "similar": [
+    {
+     "name": "University of Colorado",
+     "city": ""
+    },
+    {
+     "name": "University of Colorado System",
+     "city": "Boulder"
+    },
+    {
+     "name": "University of Colorado Colorado Springs",
+     "city": "Colorado Springs"
+    },
+    {
+     "name": "University of Colorado Denver",
+     "city": "Denver"
+    },
+    {
+     "name": "University of Colorado Anschutz",
+     "city": "Aurora"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "unit_id": "v271",
+   "text": "School of Computer Science and Engineering (YS, DW), UNSW, Sydney, Australia; Data61 (DW), CSIRO, Sydney, Australia",
+   "institution_name": "UNSW Sydney",
+   "country_code": "AU",
+   "city": "Sydney",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "School of Clinical Medicine, Faculty of Medicine & Health, UNSW Sydney, Sydney, New South Wales, Australia",
+    "South West Sydney Clinical Campuses, UNSW Medicine and Health, University of New South Wales (UNSW), Sydney, NSW 2170, Australia",
+    "Faculty of Medicine, University of New South Wales, Sydney, New South Wales, Australia",
+    "School of Public Health and Community Medicine, University of New South Wales, Sydney, NSW, Australia",
+    "School of Humanities and Languages, UNSW Sydney, Sydney, NSW 1466, Australia"
+   ],
+   "similar": [
+    {
+     "name": "One Door Mental Health",
+     "city": "Gladesville"
+    },
+    {
+     "name": "University of New England",
+     "city": "Armidale"
+    },
+    {
+     "name": "Flinders University",
+     "city": "Adelaide"
+    },
+    {
+     "name": "NSW Health Pathology",
+     "city": "Newcastle"
+    },
+    {
+     "name": "The Sydney Clinic",
+     "city": "Bronte"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "unit_id": "v211",
+   "text": "Institute for Applied Healthcare Research GmbH (inav), Berlin, Germany",
+   "institution_name": "Institute for Applied Healthcare Research GmbH (inav)",
+   "country_code": "DE",
+   "city": "Berlin",
+   "types": "company",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Institute for Applied Health Services Research GmbH",
+     "city": "Berlin"
+    },
+    {
+     "name": "AQUA Institute for Applied Quality Improvement and Research in Healthcare GmbH",
+     "city": "Gottingen"
+    },
+    {
+     "name": "aQua-Institute for Applied Quality Improvement and Research in Health Care",
+     "city": "Goettingen"
+    },
+    {
+     "name": "Private Institute of Applied Ophthalmology",
+     "city": "Berlin"
+    },
+    {
+     "name": "University of Europe for Applied Sciences",
+     "city": "Potsdam"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "unit_id": "v101",
+   "text": "U.O. of Endocrinology, Metabolic diseases and Clinical Nutrition, ASLHospital, Brindisi, Italy",
+   "institution_name": "ASL Hospital",
+   "country_code": "IT",
+   "city": "Brindisi",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "ASL FG",
+     "city": "San Severo"
+    },
+    {
+     "name": "ASL Roma",
+     "city": "Rome"
+    },
+    {
+     "name": "ASL Sulcis",
+     "city": "Carbonia-Iglesias"
+    },
+    {
+     "name": "ASL TO5",
+     "city": "Turin"
+    },
+    {
+     "name": "Azienda Sanitaria Locale Salerno",
+     "city": "Salerno"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "unit_id": "v090",
+   "text": "Department of Anesthesiology, Xijing Hospital, The Fourth Military Medical University, Shaanxi Xi'an, 710032, China",
+   "institution_name": "Air Force Medical University",
+   "country_code": "CN",
+   "city": "Xi'an",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Urology, Xijing Hospital, Fourth Military Medical University, Xi'an, China",
+    "Department of Radiology, Department of Radiology and Functional and Molecular Imaging Key Lab of Shaanxi Province, The Affiliated Tangdu Hospital of Air Force Medical University (Fourth Military Medical University), Xi'an 710038, Shaanxi Province, China",
+    "Department of Military Health Statistics, Faculty of Preventive Medicine, Air Force Medical University/Ministry of Education Key Lab of Hazard Assessment and Control in Special Operational Environment, Xi'an, Shaanxi, China",
+    "Department of Endocrinology, Xijing Hospital, The Fourth Military Medical University, Shaanxi Xi'an, 710032, China",
+    "Department of Health Service, Air Force Medical University, Xi'an, Shaanxi, China"
+   ],
+   "similar": [
+    {
+     "name": "PLA Medical College",
+     "city": "Beijing"
+    },
+    {
+     "name": "The First Medical Center of PLA General Hospital",
+     "city": "Beijing"
+    },
+    {
+     "name": "Army Medical Centre Of PLA",
+     "city": "Zunyi"
+    },
+    {
+     "name": "Naval Medical Center of PLA",
+     "city": "Shanghai"
+    },
+    {
+     "name": "People's Hospital of Xinjiang Uygur Autonomous Region",
+     "city": "Ürümqi"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "unit_id": "v070",
+   "text": "Department of Cardiology, S. Maria Annunziata Hospital, Via dell'antella 58, Florence, Italy",
+   "institution_name": "S. Maria Annunziata Hospital",
+   "country_code": "IT",
+   "city": "Florence",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Ospedale S. Maria Annunziata",
+     "city": "Firenze"
+    },
+    {
+     "name": "S Maria Goretti Hospital",
+     "city": "Latina"
+    },
+    {
+     "name": "Ospedale \"Santa Maria delle Croci\" di Ravenna",
+     "city": "Ravenna"
+    },
+    {
+     "name": "S. Maria della Misericordia Hospital",
+     "city": "Perugia"
+    },
+    {
+     "name": "Arcispedale S. Maria Nuova",
+     "city": "Reggio Emilia"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "unit_id": "v216",
+   "text": "Department of Computer Science and Engineering, National Sun Yat-Sen University, Kaohsiung 804, Taiwan",
+   "institution_name": "National Sun Yat-sen University",
+   "country_code": "TW",
+   "city": "Kaohsiung",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Electrical Engineering, National Sun-Yat Sen University, Kaohsiung 80424, Taiwan",
+    "School of Medicine and Doctoral Program of Clinical and Experimental Medicine, College of Medicine and Center of Excellence for Metabolic Associated Fatty Liver Disease, National Sun Yat-sen University, Kaohsiung 80708, Taiwan",
+    "Department of Business Management, National Sun Yat-Sen University, Kaohsiung 80424, Taiwan",
+    "Department of Electrical Engineering, National Sun Yat-Sen University, Kaohsiung, Taiwan",
+    "Department of Computer Science and Engineering, National Sun Yat-sen University, Kaohsiung 80424, Taiwan"
+   ],
+   "similar": []
+  },
+  {
+   "id": "13",
+   "unit_id": "v026",
+   "text": "Department of Nephrology, Mohammed VI University Hospital, Faculty of Medicine and Pharmacy of Oujda, Mohammed First University, Oujda-Angad 60049, Oriental, Morocco",
+   "institution_name": "Centre Hospitalo-Universitaire Mohammed VI d'Oujda",
+   "country_code": "MA",
+   "city": "Oujda",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Diabetology and Endocrinology, Mohammed VI University Hospital, Medical School, Mohamed the First University, Oujda, MAR"
+   ],
+   "similar": [
+    {
+     "name": "Centre hospitalo-universitaire Mohammed VI",
+     "city": "Marrakech"
+    },
+    {
+     "name": "Mohammed VI Polytechnic University",
+     "city": "Benguerir"
+    },
+    {
+     "name": "Mohammed VI University of Health Sciences",
+     "city": "Casablanca"
+    },
+    {
+     "name": "Mohammed First University",
+     "city": "Oujda"
+    },
+    {
+     "name": "Mohammed V University",
+     "city": "Rabat"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "unit_id": "v028",
+   "text": "Department of Biostatistics, Harvard TH Chan School of Public Health, Boston, Massachusetts, USA",
+   "institution_name": "Harvard University",
+   "country_code": "US",
+   "city": "Cambridge",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "John A. Paulson School of Engineering and Applied Sciences, Harvard University, Cambridge, Massachusetts",
+    "Department of Oral Medicine, Infection and Immunity, Harvard School of Dental Medicine, Boston, Massachusetts",
+    "Harvard Medical School",
+    "Center for Biomedical Informatics, Harvard Medical School, 10 Shattuck Street Boston, MA. 02215, USA",
+    "Harvard University, Cambridge, MA, United States"
+   ],
+   "similar": [
+    {
+     "name": "Harvard College",
+     "city": "Cambridge"
+    },
+    {
+     "name": "Harvard Business School",
+     "city": "Boston"
+    },
+    {
+     "name": "Harvard Law School",
+     "city": "Cambridge"
+    },
+    {
+     "name": "Baim Institute for Clinical Research",
+     "city": "Boston"
+    },
+    {
+     "name": "Harvard Pilgrim Health Care",
+     "city": "Boston"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "unit_id": "v203",
+   "text": "Savana Research S.L., Madrid, Spain",
+   "institution_name": "Savana Research S.L.",
+   "country_code": "ES",
+   "city": "Madrid",
+   "types": "",
+   "parent_names": "",
+   "others": [
+    "Savana Research, 28013 Madrid, Spain",
+    "Savana Research S.L., 28010 Madrid, Spain",
+    "Savana Research SL, 28013 Madrid, Spain",
+    "Savana Research S.L, Madrid, Spain"
+   ],
+   "similar": [
+    {
+     "name": "BloodGenetics S.L.",
+     "city": "Barcelona"
+    },
+    {
+     "name": "INSOFT S.L.",
+     "city": "Santa Cruz de Tenerife"
+    },
+    {
+     "name": "Mysphera S.L.",
+     "city": "Paterna"
+    },
+    {
+     "name": "Anaxomics Biotech S.L.",
+     "city": "Barcelona"
+    },
+    {
+     "name": "Bayer Hispania S.L.",
+     "city": "Sant Joan Despi"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "unit_id": "v098",
+   "text": "Pr GIROUX-METGES Marie-Agnes, Service des EFR, Hopital de la Cavale Blanche, CHRU Brest, France",
+   "institution_name": "Hopital de la Cavale Blanche",
+   "country_code": "FR",
+   "city": "Brest",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Pr SARAUX Alain, Service de Rhumatologie, Hopital de la Cavale Blanche, CHRU Brest, France"
+   ],
+   "similar": [
+    {
+     "name": "Hôpital Edouard Herriot",
+     "city": "Lyon"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "unit_id": "v065",
+   "text": "Department of Medical Record Management Center, The First Affiliated Hospital, China Medical University, Shenyang, China",
+   "institution_name": "First Hospital of China Medical University",
+   "country_code": "CN",
+   "city": "Shenyang",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of Physical Examination Center, The First Affiliated Hospital of China Medical University, Shenyang, Liaoning Province, China",
+    "Department of Dermatology, The First Hospital of China Medical University, Shenyang, 110001, People's Republic of China",
+    "Department of Cardiology, The First Hospital of China Medical University, Shenyang, 110001, People's Republic of China",
+    "Department of General Practice, The First Hospital of China Medical University, Shenyang, Liaoning, China",
+    "Department of Ophthalmology, The First Hospital of China Medical University, Shenyang, Liaoning, China"
+   ],
+   "similar": [
+    {
+     "name": "First Affiliated Hospital of University of South China",
+     "city": "Hengyang"
+    },
+    {
+     "name": "Fourth Affiliated Hospital of China Medical University",
+     "city": "Shenyang"
+    },
+    {
+     "name": "Shengjing Hospital of China Medical University",
+     "city": "Shenyang"
+    },
+    {
+     "name": "China Medical University",
+     "city": "Shenyang"
+    },
+    {
+     "name": "North China University Affiliated Hospital",
+     "city": ""
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "unit_id": "v017",
+   "text": "Gnomon Informatics SA, Thessaloniki, Greece",
+   "institution_name": "Gnomon Informatics SA",
+   "country_code": "GR",
+   "city": "Thessaloniki",
+   "types": "company",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "19",
+   "unit_id": "v298",
+   "text": "Department of Digestive Surgery, Center of Bariatric Surgery, Hopital Edouard Herriot, Hospices Civils de Lyon, Lyon, France",
+   "institution_name": "Hospices Civils de Lyon",
+   "country_code": "FR",
+   "city": "Lyon",
+   "types": "funder|healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of Endocrinology, Diabetology, Nutrition, Hospices Civils de Lyon, Lyon, France",
+    "Department of Transplantation, Nephrology and Clinical Immunology, Edouard Herriot Hospital, Hospices Civils de Lyon, Lyon, France",
+    "Ophthalmology Department, Lyon la Croix-Rousse, Hospices civils de Lyon, Lyon, France",
+    "Pathophysiology of injury induced immunosuppression (PI3) Lab, Lyon 1 University / Hospices Civils de Lyon / bioMerieux, Lyon, France",
+    "DIAB-eCARE Diabetes Center, Hospices Civils de Lyon, Lyon, France"
+   ],
+   "similar": [
+    {
+     "name": "Université de Lyon",
+     "city": "Lyon"
+    },
+    {
+     "name": "Lyon 1 Université",
+     "city": "Villeurbanne"
+    },
+    {
+     "name": "Faculte de Medecine Lyon-Sud",
+     "city": "Lyon"
+    },
+    {
+     "name": "Centre de Recherche en Neurosciences de Lyon",
+     "city": "Bron"
+    },
+    {
+     "name": "Centre de RMN à Très Hauts Champs de Lyon",
+     "city": "Villeurbanne"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "unit_id": "v084",
+   "text": "Department of Mental Health, Korea University College of Medicine, Seoul, South Korea",
+   "institution_name": "Korea University",
+   "country_code": "KR",
+   "city": "Seoul",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Division of Maternal-Fetal Medicine, Department of Obstetrics and Gynecology, Korea University College of Medicine, Seoul 02841, Korea",
+    "Division of Foregut Surgery, Korea University College of Medicine, Seoul, Korea",
+    "Department of Health Policy & Management, College of Public Health Science, Korea University, Seoul, Republic of Korea",
+    "Department of Biostatistics, Korea University College of Medicine, Seoul, Korea",
+    "Center for Artificial Intelligence, Korea University College of Medicine, Seoul, Korea"
+   ],
+   "similar": [
+    {
+     "name": "Catholic University of Korea",
+     "city": "Seoul"
+    },
+    {
+     "name": "Cyber University of Korea",
+     "city": "Seoul"
+    },
+    {
+     "name": "Korea National Open University",
+     "city": "Seoul"
+    },
+    {
+     "name": "Korea University Anam Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Korea University Ansan Hospital",
+     "city": "Ansan-si"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "unit_id": "v293",
+   "text": "Handan City Eye Hospital, Handan, China",
+   "institution_name": "Handan City Eye Hospital",
+   "country_code": "CN",
+   "city": "Handan",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "First Hospital of Handan City",
+     "city": "Handan"
+    },
+    {
+     "name": "Handan Central Hospital",
+     "city": "Handan"
+    },
+    {
+     "name": "Handan Fukang Hospital",
+     "city": "Handan"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "unit_id": "v155",
+   "text": "Karolinska Institutet, Dept of Molecular Medicine & Surgery, Endocrine and Diabetes Unit, Stockholm, Sweden",
+   "institution_name": "Karolinska Institutet",
+   "country_code": "SE",
+   "city": "Stockholm",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Clinical Science, Intervention and Technology, Division of Pediatrics, KI CLINTEC, Huddinge, Sweden",
+    "Department of Medicine, Huddinge, Karolinska Institutet, Stockholm, Sweden",
+    "Renal Medicine and Baxter Novum, Department of Clinical Science, Intervention and Technology, Karolinska Institutet, Stockholm, Sweden",
+    "Department of Laboratory Medicine, Karolinska Institute, Stockholm, Sweden",
+    "Department of Clinical Sciences, Karolinska Institutet, Danderyd Hospital, Stockholm, Sweden"
+   ],
+   "similar": [
+    {
+     "name": "KTH Royal Institute of Technology",
+     "city": "Stockholm"
+    },
+    {
+     "name": "Karolinska University Hospital",
+     "city": "Stockholm"
+    },
+    {
+     "name": "Karolinska Hospital Huddinge",
+     "city": "Stockholm"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "unit_id": "v063",
+   "text": "The Shengcheng Street Health Center, Shouguang, 262700, China",
+   "institution_name": "The Shengcheng Street Health Center",
+   "country_code": "CN",
+   "city": "Shouguang",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Jianqiao Street Community Health Service Center",
+     "city": "Hangzhou"
+    },
+    {
+     "name": "Kangqiao Street Community Health Service Center",
+     "city": "Hangzhou"
+    },
+    {
+     "name": "Qixing Street Community Health Service Center",
+     "city": "Jiaxing"
+    },
+    {
+     "name": "Quxi Street Community Health Service Center",
+     "city": "Wenzhou"
+    },
+    {
+     "name": "Sanyuanli Street Community Health Service Center",
+     "city": "Guangzhou"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "unit_id": "v241",
+   "text": "Department of Pharmacy, Faculty of Medicine, University of Malaya, Kuala Lumpur, Malaysia",
+   "institution_name": "University of Malaya",
+   "country_code": "MY",
+   "city": "Kuala Lumpur",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Gastroenterology and Hepatology Unit, Department of Medicine, Faculty of Medicine, University of Malaya, Kuala Lumpur, Malaysia",
+    "Department of Chemistry, Faculty of Science, Universiti Malaya, 50603, Kuala Lumpur, Malaysia",
+    "Department of Biomedical Engineering, Faculty of Engineering, University of Malaya, Malaysia",
+    "Department of Primary Care Medicine, Faculty of Medicine, University Malaya, 50603, Kuala Lumpur, Malaysia",
+    "Institute of Biological Science, Faculty of Science, University of Malaya, Kuala Lumpur, 50603, Malaysia"
+   ],
+   "similar": [
+    {
+     "name": "University Malaya Medical Centre",
+     "city": "Kuala Lumpur"
+    },
+    {
+     "name": "Multimedia University",
+     "city": "Malacca"
+    },
+    {
+     "name": "SEGi University",
+     "city": "Petaling Jaya"
+    },
+    {
+     "name": "Sunway University",
+     "city": "Petaling Jaya"
+    },
+    {
+     "name": "UCSI University",
+     "city": "Kuala Lumpur"
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "unit_id": "v005",
+   "text": "Dronacharya College of Engineering, Gurugram, Haryana 122001 India",
+   "institution_name": "Dronacharya College of Engineering",
+   "country_code": "IN",
+   "city": "Gurugram",
+   "types": "education",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  }
+ ]
+}

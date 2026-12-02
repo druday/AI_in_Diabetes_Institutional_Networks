@@ -1,0 +1,296 @@
+Check these 25 institution assignments. Each block: [item id] the unit text, the assigned institution, other units under the same institution ID, and similar names in the same country.
+
+[1] Graduate School of Nursing, University of Massachusetts Worcester, Worcester, Massachusetts
+assigned institution: University of Massachusetts | country: US | city: Worcester | types: education | parents: (none)
+other units under the same institution ID:
+  (1) Department of Interventional Cardiology, University of Massachusetts, Worcester, MA, USA
+similar names in the same country (other institution IDs):
+  (a) University of Massachusetts Amherst | city: Amherst Center
+  (b) University of Massachusetts Boston | city: Boston
+  (c) University of Massachusetts Dartmouth | city: North Dartmouth
+  (d) University of Massachusetts Lowell | city: Lowell
+  (e) University of Massachusetts Chan Medical School | city: Worcester
+
+[2] Health Promotion Research, Steno Diabetes Center Copenhagen, Niels Steensens Vej 6, Copenhagen, 2820, Gentofte, Denmark
+assigned institution: Steno Diabetes Center Copenhagen | country: DK | city: Herlev | types: funder, healthcare | parents: Steno Diabetes Centers
+other units under the same institution ID:
+  (1) Department of Clinical Research, Steno Diabetes Center Copenhagen, Gentofte, Denmark
+  (2) Steno Diabetes Center, Copenhagen, Denmark
+  (3) Health Promotion, Steno Diabetes Center Copenhagen, Niels Steensens Vej 6, 2820, Gentofte, Denmark
+  (4) Clinical Epidemiological Research, Steno Diabetes Center Copenhagen, Herlev, Denmark
+  (5) Steno Diabetes Center Copenhagen, Borgmester Ib Juuls Vej 83, 2730, Herlev, Denmark
+similar names in the same country (other institution IDs):
+  (a) Steno Diabetes Center Aarhus | city: Aarhus
+  (b) Steno Diabetes Center North Denmark | city: Aalborg
+  (c) Steno Diabetes Center North Jutland | city: Aalborg
+  (d) Steno Diabetes Centers | city: Charlottenlund
+  (e) Copenhagen Municipality | city: Copenhagen
+
+[3] Alejandro Otero Research Foundation (FIBAO), Hospital Universitario Torrecardenas, 04009 Almeria, Spain
+assigned institution: Alejandro Otero Research Foundation | country: ES | city: Almeria | types: nonprofit | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs): (none)
+
+[4] Department of Cardiology, First Affiliated Hospital of Xinjiang Medical University, Urumqi, China
+assigned institution: First Affiliated Hospital of Xinjiang Medical University | country: CN | city: Ürümqi | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Heart Center, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, 830013, China
+  (2) Department of Respiratory Medicine, The First Affiliated Hospital of Xinjiang Medical University, China
+  (3) Department of Endocrinology, Changji Branch, First Affiliated Hospital of Xinjiang Medical University, Xinjiang, 831100, China
+  (4) Xinjiang Key Laboratory of Cardiovascular Disease Research, Clinical Medical Research Institute of The First Affiliated Hospital of Xinjiang Medical University, Urumqi, China
+  (5) Department of Gastroenterology, the First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang, 830000, People's Republic of China
+similar names in the same country (other institution IDs):
+  (a) Fifth Affiliated Hospital of Xinjiang Medical University | city: Ürümqi
+  (b) Second Affiliated Hospital of Xinjiang Medical University | city: Ürümqi
+  (c) The Xinjiang Medical University Affiliated Hospital of Traditional Chinese Medicine | city: Urumqi
+  (d) The Affiliated Hospital of Xinjiang University of Traditional Chinese Medicine | city: Urumqi
+  (e) Xinjiang Medical University | city: Ürümqi
+
+[5] Department of Public Health, University of Otago, Wellington, New Zealand
+assigned institution: University of Otago | country: NZ | city: Dunedin | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Medicine, University of Otago, Christchurch, New Zealand
+  (2) Department of Human Nutrition, University of Otago, Dunedin, New Zealand
+  (3) Department of Medicine, University of Otago, Dunedin, New Zealand
+  (4) Department of Primary Health Care and General Practice, University of Otago Wellington, Wellington, New Zealand
+  (5) Department of Medicine, University of Otago Christchurch, 8140, New Zealand
+similar names in the same country (other institution IDs): (none)
+
+[6] UniCamillus-Saint Camillus International University of Health Sciences, 00131 Rome, Italy
+assigned institution: Saint Camillus International University of Health Sciences | country: IT | city: Rome | types: education | parents: (none)
+other units under the same institution ID:
+  (1) Faculty of Medicine, Saint Camillus International University of Health Sciences, 00131 Rome, Italy
+  (2) Saint Camillus International University of Health Sciences, Faculty of Medicine, Rome, Italy
+similar names in the same country (other institution IDs):
+  (a) International Medical University Unicamillus | city: Rome
+  (b) UNINT University for International Studies | city: Rome
+  (c) Azienda Socio Sanitaria Territoriale Santi Paolo e Carlo | city: Milan
+  (d) Sovereign Military Order of Malta | city: Rome
+  (e) Biochemical System International | city: Arezzo
+
+[7] Faculty of Behavioral Sciences, Department of Psychology and Communication of Health and Risk, University of Twente, Enschede, The Netherlands
+assigned institution: University of Twente | country: NL | city: Enschede | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) University of Twente, 7500 AE, Enschede, The Netherlands
+  (2) Department of Magnetic Detection & Imaging, Technical Medical Centre, Faculty of Science and Technology, University of Twente, 7522 NH Enschede, The Netherlands
+  (3) University of Twente, Enschede, the Netherlands
+  (4) BIOS Lab on a Chip Group, University of Twente, Enschede, the Netherlands
+  (5) Industrial Engineering & Business Information Systems, University of Twente, Enschede, The Netherlands
+similar names in the same country (other institution IDs):
+  (a) Regional Community College of Twente | city: Hengelo
+  (b) Ziekenhuisgroep Twente | city: Almelo
+  (c) Hospital Group Twente | city: Almelo
+  (d) Medisch Spectrum Twente | city: Enschede
+  (e) Ziekenhuis Groep Twente | city: Almelo
+
+[8] Ann Arbor Department of Veterans Affairs Center for Clinical Management Research, Ann Arbor, Michigan
+assigned institution: VA Ann Arbor Healthcare System | country: US | city: Ann Arbor | types: healthcare | parents: VA Healthcare System Serving Ohio, Indiana and Michigan
+other units under the same institution ID:
+  (1) Ann Arbor Veterans Affairs Healthcare System, Ann Arbor, MI, United States
+  (2) VA Ann Arbor Healthcare System, Ann Arbor, MI, United States
+  (3) Healthcare System Center for Clinical Management Research, VA Ann Arbor, Ann Arbor, MI, United States
+  (4) Ann Arbor Veterans' Affairs Healthcare System, Ann Arbor, MI, USA
+  (5) Veterans Affairs Ann Arbor Healthcare System Center for Clinical Management Research, Ann Arbor, MI, United States
+similar names in the same country (other institution IDs):
+  (a) Veterans Affairs Ann Arbor Healthcare System | city: Ann Arbor
+  (b) John D. Dingell VA Medical Center | city: Detroit
+  (c) Miami VA Healthcare System | city: Miami
+  (d) VA Boston Healthcare System | city: Boston
+  (e) VA Connecticut Healthcare System | city: West Haven
+
+[9] School of Medicine, Oregon Health & Science University, Portland, OR, USA
+assigned institution: Oregon Health & Science University | country: US | city: Portland | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Division of Endocrinology, Diabetes and Metabolism, Department of Medicine, Oregon Health & Science University, Portland, OR, USA
+  (2) Department of Biomedical Engineering, Oregon Health & Science University, CHH 13B, 3303 SW Bond Avenue, Portland OR
+  (3) Artificial Intelligence for Medical Systems (AIMS) Lab, Department of Biomedical Engineering, Oregon Health & Science University, Portland, OR 97239, United States
+  (4) Division of Pediatric Endocrinology, Department of Pediatrics, Oregon Health and Science University, Portland, Oregon, USA
+  (5) Casey Eye Institute, Oregon Health and Science University, Portland, Oregon
+similar names in the same country (other institution IDs):
+  (a) University of Oregon | city: Eugene
+  (b) Eastern Oregon University | city: La Grande
+  (c) Oregon State University | city: Corvallis
+  (d) Pacific University Oregon | city: Hillsboro
+  (e) Ochin | city: Portland
+
+[10] Clinic for Cardiology, 256420Clinical Center Nis, Nis, Serbia
+assigned institution: Clinical Center Nis | country: RS | city: Nis | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Clinic for Endocrine Surgery, Clinical Center Nis, Nis, Serbia
+  (2) Department for Pediatric Surgery, Clinic for Anaesthesiology and Intensive Therapy, Clinical Center Nis, Nis, Serbia
+  (3) Clinic of Cardiovascular and Transplant Surgery, 256420Clinical Center Nis, Nis, Serbia
+  (4) Department for Cardiac Surgery, Clinic for Anaesthesiology and Intensive Therapy, 256420Clinical Center Nis, Nis, Serbia
+similar names in the same country (other institution IDs):
+  (a) University of Nis | city: Niš
+
+[11] Center for Neuropsychiatric Schizophrenia Research and Center for Clinical Intervention and Neuropsychiatric Schizophrenia Research, Psychiatric Center Glostrup, Glostrup Hospital, University of Copenhagen, Glostrup, Denmark
+assigned institution: Glostrup Hospital | country: DK | city: Glostrup Municipality | types: healthcare | parents: Rigshospitalet
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Glostrup University Hospital | city: Glostrup
+
+[12] Center of Excellence in Asthma and Allergy, Medica Sur Clinical Foundation and Hospital, Mexico City, Mexico
+assigned institution: Medica Sur Clinical Foundation and Hospital | country: MX | city: Mexico City | types: healthcare | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Medica Sur | city: Mexico City
+  (b) Fundacion Clinica Medica Sur | city: Mexico City
+  (c) El Colegio de la Frontera Sur | city: Campeche
+
+[13] Department of Nephrology, Hadassah-Hebrew University Medical Center, Jerusalem 91120, Israel
+assigned institution: Hadassah-Hebrew University Medical Center | country: IL | city: Jerusalem | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Hadassah-Hebrew University Medical Center, Jerusalem, Israel
+similar names in the same country (other institution IDs):
+  (a) Hadassah Medical Center | city: Jerusalem
+  (b) Hebrew University of Jerusalem | city: Jerusalem
+  (c) Hadassah University Hospital | city: Jerusalem
+  (d) Jerusalem Multidisciplinary College | city: Jerusalem
+
+[14] Health Informatics Research Group, School of Computer & Information Science, University of South Australia, Mawson Lakes, Australia
+assigned institution: Adelaide University | country: AU | city: Adelaide | types: education | parents: (none)
+other units under the same institution ID:
+  (1) UniSA Allied Health and Human Performance, University of South Australia, Adelaide, SA, 5000, Australia
+  (2) Adelaide Medical School, Faculty of Health and Medical Sciences, The University of Adelaide, Adelaide, Australia
+  (3) Discipline of Obstetrics & Gynecology and Robinson Research Institute, University of Adelaide, Adelaide, South Australia, Australia
+  (4) Faculty of Health and Medical Sciences, The University of Adelaide, Adelaide, SA 5005, Australia
+  (5) University of Adelaide, Discipline of Medicine, Adelaide, South Australia, Australia
+similar names in the same country (other institution IDs):
+  (a) Royal Adelaide Hospital | city: Adelaide
+  (b) Northern Adelaide Health Service | city: Adelaide
+  (c) Central Adelaide Local Health Network | city: Adelaide
+  (d) Northern Adelaide Local Health Network | city: Adelaide
+
+[15] Department of Statistics, National Cheng Kung University, Tainan, Taiwan
+assigned institution: National Cheng Kung University | country: TW | city: Tainan | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) MOST AI Biomedical Research Center, National Cheng Kung University, Tainan, Taiwan
+  (2) Institute of Gerontology, College of Medicine, National Cheng Kung University, Tainan City, Taiwan
+  (3) Population Health Data Center, National Cheng Kung University, Tainan, Taiwan
+  (4) Institute of Clinical Pharmacy and Pharmaceutical Sciences, National Cheng Kung University, Tainan, Taiwan
+  (5) Department of Industrial and Information Management, National Cheng Kung University, Tainan, Taiwan, ROC
+similar names in the same country (other institution IDs):
+  (a) National Cheng Kung University Hospital | city: Tainan City
+  (b) National Chung Cheng University | city: Minxiong
+  (c) Cheng Hsin General Hospital | city: Taipei
+  (d) Cheng Hsin Rehabilitation and Medical Center | city: Taipei
+  (e) New Taipei Municipal Tu Cheng Hospital | city: New Taipei
+
+[16] Scientific Department, Medical Laboratory CSD, Kyiv, Ukraine
+assigned institution: Medical Laboratory CSD | country: UA | city: Kyiv | types: facility | parents: (none)
+other units under the same institution ID:
+  (1) Medical Laboratory CSD, Kyiv 02000, Ukraine
+  (2) Medical Laboratory CSD, Kyiv, Ukraine
+similar names in the same country (other institution IDs): (none)
+
+[17] Environmental Health Services, British Columbia Centre for Disease Control, 655 West 12th Ave, Vancouver, BC, V5Z 4R4, Canada
+assigned institution: British Columbia Centre for Disease Control | country: CA | city: Vancouver | types: facility | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) University of British Columbia | city: Vancouver
+  (b) BC Children's Hospital | city: Vancouver
+  (c) British Columbia Institute of Technology | city: Burnaby
+  (d) University of British Columbia, Okanagan Campus | city: Kelowna
+  (e) University of Northern British Columbia | city: Prince George
+
+[18] Charite University Hospital, Berlin, Germany
+assigned institution: Charité – Universitätsmedizin Berlin | country: DE | city: Berlin | types: funder, healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Department of Cardiology, German Center for Cardiovascular Research, Partner Site Berlin, Charite Universitatsmedizin Berlin, Berlin, Germany
+  (2) Center for Cardiovascular Research, Charite - Universitatsmedizin Berlin and Berlin Institute of Health, Berlin, Germany
+  (3) Department of Pediatric Endocrinology and Diabetes, Charite - Universitatsmedizin Berlin, Berlin, Germany
+  (4) Charite Universitatsmedizin Berlin, Department of Endocrinology and Metabolic Diseases, Chariteplatz 1, 10117 Berlin, Germany
+  (5) Department of Paediatric Endocrinology and Diabetes, Charite - Universitatsmedizin Berlin, Berlin, Germany
+similar names in the same country (other institution IDs):
+  (a) Berlin Institute of Health at Charité - Universitätsmedizin Berlin | city: Berlin
+  (b) Humboldt-Universität zu Berlin | city: Berlin
+  (c) Alice-Salomon-Hochschule Berlin | city: Berlin
+  (d) Berlin Institute for the Foundations of Learning and Data | city: Berlin
+  (e) Freie Universität Berlin | city: Berlin
+
+[19] Emmes, Vaccine and Infectious Diseases, Rockville, Maryland
+assigned institution: Emmes (United States) | country: US | city: Rockville | types: company | parents: (none)
+other units under the same institution ID:
+  (1) Emmes, Vaccine and Infectious Diseases, USA
+  (2) Collaborative Islet Transplant Registry, The EMMES Company, Rockville, MD, USA
+  (3) The Emmes Corporation, 401 North Washington Street, Suite 700, Rockville, MD 20850 USA
+similar names in the same country (other institution IDs): (none)
+
+[20] College of Computer Science and Technology, Guizhou University, Guiyang, China
+assigned institution: Guizhou University | country: CN | city: Guiyang | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Guizhou University Medical College, Guiyang, 550002, China
+  (2) Institute for Artificial Intelligence, Guizhou University, Guiyang, China
+  (3) Guizhou Provincial People's Hospital, Guizhou University, Guiyang 550002, China
+  (4) Guizhou University Medical College, Guiyang 550025, Guizhou Province, China
+  (5) School of Medicine, Guizhou University, Guiyang, China
+similar names in the same country (other institution IDs):
+  (a) Guiyang Medical University | city: Guiyang
+  (b) Affiliated Hospital of Guizhou Medical University | city: Guiyang
+  (c) Anhui University | city: Hefei
+  (d) Beihua University | city: Jilin
+  (e) Chongqing University | city: Chongqing
+
+[21] Division of Adolescent Medicine, Department of Pediatrics, The Hospital for Sick Children, Toronto, ON, Canada
+assigned institution: The Hospital for Sick Children | country: CA | city: Toronto | types: funder, healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Peter Gilgan Centre for Research and Learning, The Hospital for Sick Children, Toronto, ON, Canada
+  (2) Research Institute, The Hospital for Sick Children, Toronto, ON, Canada
+  (3) Emergency Department, Hospital for Sick Children, Toronto, ON, M5G 1X8, Canada
+  (4) Department of Bioethics, The Hospital for Sick Children, Toronto, ON, Canada
+  (5) Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada, M5G 1X8
+similar names in the same country (other institution IDs):
+  (a) Sickkids Research Institute | city: Toronto
+
+[22] ISEP, Polytechnic of Porto, Porto, Portugal
+assigned institution: Universidade Técnica do Porto | country: PT | city: Porto | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Escola Superior de Tecnologia da Saude, Instituto Politecnico do Porto, 4400-330 Vila Nova de Gaia, Portugal
+  (2) Centro de Investigacao em Saude e Ambiente, Instituto Politecnico do Porto, Vila Nova de Gaia, 4400-330 Vila Nova de Gaia, Portugal
+  (3) Escola Superior de Tecnologia da Saude do Porto, Instituto Politecnico do Porto, Vila Nova de Gaia, 4400-330 Vila Nova de Gaia, Portugal
+  (4) Escola Superior de Tecnologia da Saude, Instituto Politecnico do Porto, Vila Nova de Gaia, 4400-330 Vila Nova de Gaia Portugal
+  (5) Escola Superior de Tecnologia da Saude do Porto, Instituto Politecnico do Porto, Vila Nova de Gaia, 4400-330 Vila Nova de Gaia Portugal
+similar names in the same country (other institution IDs):
+  (a) Universidade do Porto | city: Porto
+  (b) Portuguese Institute of Oncology of Porto | city: Oporto
+  (c) Institute of Public Health, University of Porto | city: Porto
+  (d) Instituto Superior de Engenharia do Porto | city: Paranhos
+  (e) IPO Porto | city: Porto
+
+[23] Department of Internal Medicine, China Medical University, Shenyang, China
+assigned institution: China Medical University | country: CN | city: Shenyang | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Social Medicine, China Medical University, P.R. China
+  (2) Department of Stem Cells and Regenerative Medicine, Key Laboratory of Cell Biology of Ministry of Public Health, China Medical University, No.77 Puhe Road, Shenyang North New Area, Shenyang, Liaoning Province, 110013, China
+  (3) Graduate School of China Medical University, Shenyang110122, China
+  (4) Department of Mathematics, School of Fundamental Sciences, China Medical University, Shenyang 110122, People's Republic of China
+  (5) The First Clinical Medical School, China Medical University, Shenyang, China
+similar names in the same country (other institution IDs):
+  (a) China Agricultural University | city: Beijing
+  (b) China Jiliang University | city: Hangzhou
+  (c) China Pharmaceutical University | city: Nanjing
+  (d) First Hospital of China Medical University | city: Shenyang
+  (e) Shengjing Hospital of China Medical University | city: Shenyang
+
+[24] Institute of Epidemiology, Kiel University, Kiel, Germany
+assigned institution: Christian-Albrechts-Universität zu Kiel | country: DE | city: Kiel | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Institute of Clinical Molecular Biology, Christian-Albrechts-University of Kiel, Rosalind-Franklin-Strasse 12, 24105 Kiel, Germany
+  (2) Institute for Medical Informatics and Statistics, Christian-Albrechts-University Kiel, D-24105, Kiel, Germany
+  (3) Institute of Medical Informatics and Statistics, Kiel University, Kiel, Germany
+  (4) Division of Endocrinology, Diabetes and Clinical Nutrition, Department of Medicine, University of Kiel, 24105 Kiel, Germany
+  (5) Institute of Clinical Molecular Biology, Kiel University, Kiel, Germany
+similar names in the same country (other institution IDs):
+  (a) Humboldt-Universität zu Berlin | city: Berlin
+  (b) University of Cologne | city: Cologne
+  (c) University of Lübeck | city: Lübeck
+  (d) General Hospital Kiel | city: Kiel
+  (e) Charité – Universitätsmedizin Berlin | city: Berlin
+
+[25] Department of Health Informatics, School of Public Health, College of Medicine and Health Science, Wollo University, Dessie, Ethiopia
+assigned institution: Wollo University | country: ET | city: Dessie | types: education | parents: (none)
+other units under the same institution ID:
+  (1) Computer Science, College of Informatics, Wollo University, Dessie, Ethiopia
+  (2) Department of Electrical and Computer Engineering, Wollo University, Ethiopia
+  (3) Information System, College of Informatics, Wollo University, Dessie, Ethiopia
+similar names in the same country (other institution IDs): (none)

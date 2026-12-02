@@ -1,0 +1,298 @@
+{
+ "batch_id": "fb0002",
+ "reading": "check_funder",
+ "attempt": 1,
+ "model_requested": "claude-opus-5-5",
+ "models_used": [
+  "claude-haiku-5-5",
+  "claude-opus-5-5"
+ ],
+ "answered_at": "2026-11-28T16:00:32+00:00",
+ "elapsed_s": 23.7,
+ "duration_ms": 23107,
+ "cost_usd": 0.098869,
+ "usage": {
+  "duration_api_ms": 24034,
+  "num_turns": 2,
+  "input_tokens": 2,
+  "output_tokens": 3006,
+  "cache_creation_input_tokens": 4801,
+  "cache_read_input_tokens": 0,
+  "web_search_requests": 0,
+  "web_fetch_requests": 0,
+  "web_search_requests_by_model": 0,
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 3245,
+    "outputTokens": 17,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "webSearchRequests": 0,
+    "costUSD": 0.000333
+   },
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 3006,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4801,
+    "webSearchRequests": 0,
+    "costUSD": 0.098536
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "subtype": "success"
+ },
+ "records": [
+  {
+   "id": "1",
+   "text_start": "R01 DK090372/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIDDK and NLM are NIH institutes, so this is US federal funding.",
+   "email_scrubbed": 0,
+   "unit_id": "f096",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "2",
+   "text_start": "MR/P027881/1/MRC_/Medical Research Counc",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The only grant is from the UK Medical Research Council.",
+   "email_scrubbed": 0,
+   "unit_id": "f172",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "3",
+   "text_start": "No. 62371303/National Natural Science Fo",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All the funders are Chinese.",
+   "email_scrubbed": 0,
+   "unit_id": "f043",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "4",
+   "text_start": "P01 HL047540/HL/NHLBI NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NHLBI is an NIH institute.",
+   "email_scrubbed": 0,
+   "unit_id": "f019",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "5",
+   "text_start": "2017/26/D/ST7/00355/Narodowym Centrum Na",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The funder is the Polish National Science Centre.",
+   "email_scrubbed": 0,
+   "unit_id": "f109",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "6",
+   "text_start": "82171808, 82200369/National Natural Scie",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All the funders are Chinese.",
+   "email_scrubbed": 0,
+   "unit_id": "f005",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "7",
+   "text_start": "P30 DK116074/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIDDK and NEI are NIH institutes.",
+   "email_scrubbed": 0,
+   "unit_id": "f027",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "8",
+   "text_start": "20241321/Project of Administration of Tr",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The funder is a Chinese provincial agency.",
+   "email_scrubbed": 0,
+   "unit_id": "f162",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "9",
+   "text_start": "R18DK122422/Foundation for the National",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "There are several NIH grants and an NSF grant.",
+   "email_scrubbed": 0,
+   "unit_id": "f057",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "10",
+   "text_start": "R01 DK120367/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIDDK is an NIH institute.",
+   "email_scrubbed": 0,
+   "unit_id": "f148",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "11",
+   "text_start": "2P30AG015272-11/AG/NIA NIH HHS/United St",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIA and NIMHD are NIH institutes.",
+   "email_scrubbed": 0,
+   "unit_id": "f127",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "12",
+   "text_start": "290-97-0018/PHS HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is PHS under HHS, with the country United States.",
+   "email_scrubbed": 0,
+   "unit_id": "f001",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "13",
+   "text_start": "5U01HL138635/HL/NHLBI NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NHLBI is an NIH institute.",
+   "email_scrubbed": 0,
+   "unit_id": "f071",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "14",
+   "text_start": "WY22B07/Wuhan Municipal Health Commissio",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The funder is a Chinese city agency.",
+   "email_scrubbed": 0,
+   "unit_id": "f083",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "15",
+   "text_start": "2015/03333-6/Fundacao de Amparo a Pesqui",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The funder is FAPESP, a Brazilian state foundation.",
+   "email_scrubbed": 0,
+   "unit_id": "f020",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "16",
+   "text_start": "No. (YDZJ202401205ZYTS)./Natural Science",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The funder is a Chinese provincial foundation.",
+   "email_scrubbed": 0,
+   "unit_id": "f187",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "17",
+   "text_start": "T32 HG008341/HG/NHGRI NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All the grants are from NIH institutes.",
+   "email_scrubbed": 0,
+   "unit_id": "f042",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "18",
+   "text_start": "R01 CA256969/CA/NCI NIH HHS/United State",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All the grants are from NCI, an NIH institute.",
+   "email_scrubbed": 0,
+   "unit_id": "f186",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "19",
+   "text_start": "[2016]50/National Health and Family Plan",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The funder is a Chinese national commission.",
+   "email_scrubbed": 0,
+   "unit_id": "f110",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "20",
+   "text_start": "YKK21230/Nanjing Health Science and Tech",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All the funders are Chinese.",
+   "email_scrubbed": 0,
+   "unit_id": "f171",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "21",
+   "text_start": "La Trobe University Industry Scholarship",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The funder is an Australian university.",
+   "email_scrubbed": 0,
+   "unit_id": "f129",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "22",
+   "text_start": "2017.30.005/Diabetes Fonds/",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Both funders are Dutch.",
+   "email_scrubbed": 0,
+   "unit_id": "f190",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "23",
+   "text_start": "WT_/Wellcome Trust/United Kingdom",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "It includes an NIDDK grant, which makes it US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f178",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "24",
+   "text_start": "MR/S036695/1/MRC_/Medical Research Counc",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The only grant is from the UK Medical Research Council.",
+   "email_scrubbed": 0,
+   "unit_id": "f098",
+   "batch_id": "fb0002"
+  },
+  {
+   "id": "25",
+   "text_start": "SLT002/16/00497/Pla Estrategic de Recerc",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The funders are Spanish public bodies and a company.",
+   "email_scrubbed": 0,
+   "unit_id": "f034",
+   "batch_id": "fb0002"
+  }
+ ]
+}

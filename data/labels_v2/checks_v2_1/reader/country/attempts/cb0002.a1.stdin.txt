@@ -1,0 +1,76 @@
+Check these 25 country labels. Each block: [item id] the unit text, then the assigned country.
+
+[1] MedStar Health Research Institute, Hyattsville, MD, United States
+assigned country: United States (US)
+
+[2] Department of Computer Science, Aalto University, Aalto, Finland
+assigned country: Finland (FI)
+
+[3] Center for Health Behavior and Health Education, Vanderbilt University Medical Center, Nashville, Tennessee
+assigned country: United States (US)
+
+[4] School of Medicine, University CEU San Pablo, Madrid, Spain
+assigned country: Spain (ES)
+
+[5] Department of Endocrinology and Metabolism, The Institute of Endocrinology, NHC Key Laboratory of Diagnosis and Treatment of Thyroid Disease, The First Hospital of China Medical University, Shenyang, P.R. China
+assigned country: China (CN)
+
+[6] School of Computer Science and Technology, Taiyuan Normal University, Jinzhong, Shanxi, China
+assigned country: China (CN)
+
+[7] National Center of Technology Innovation (Deep Processing of Highland Barley) in Food Industry, China Agricultural University, Haidian District, Beijing 100083, P.R. China
+assigned country: China (CN)
+
+[8] College of Medical Instruments, Shanghai University of Medicine and Health Sciences, Shanghai, China
+assigned country: China (CN)
+
+[9] Department of Statistics, Faculty of Science, King Abdulaziz University, Jeddah, 21551, Saudi Arabia
+assigned country: Saudi Arabia (SA)
+
+[10] Yenepoya Pharmacy College & Research Centre, Naringana, Mangaluru, India
+assigned country: India (IN)
+
+[11] Applied Biomedical Research Center, Mashhad University of Medical Sciences, Mashhad, Iran
+assigned country: Iran (IR)
+
+[12] Guy's & St. Thomas's Hospitals, University of London--King's College London, Dept of Endocrinology, Diabetes and Metabolic Medicine, United Kingdom
+assigned country: United Kingdom (GB)
+
+[13] Division of Systems Engineering, Department of Electrical and Computer Engineering, Department of Biomedical Engineering, Boston University, Boston, MA 02215
+assigned country: United States (US)
+
+[14] National Cancer Institute, Rockville, USA
+assigned country: United States (US)
+
+[15] Mohammed Bin Rashid University for Medicine and Health Science, Dubai, United Arab Emirates
+assigned country: United Arab Emirates (AE)
+
+[16] Department of Ophthalmology and Visual Sciences, University of Alberta, Edmonton
+assigned country: Canada (CA)
+
+[17] Department of Chemistry & Biochemistry, University of Delaware, Newark, DE, USA
+assigned country: United States (US)
+
+[18] Faculty of Health Sciences, University of Malta, Msida, Malta
+assigned country: Malta (MT)
+
+[19] School of Information and Control Engineering, China University of Mining and Technology, Xuzhou, China
+assigned country: China (CN)
+
+[20] Department of General Practice, The Affiliated Hospital of Qingdao University, Qingdao, China
+assigned country: China (CN)
+
+[21] Centre for Population Health Research and Implementation, SingHealth Regional Health System, Singapore, Singapore
+assigned country: Singapore (SG)
+
+[22] University of California, Davis, Department of Family and Community Medicine, 4860 Y Street, Suite 2300, Sacramento, CA 95817
+assigned country: United States (US)
+
+[23] School of Health Sciences, University of Aveiro, Aveiro, 3810-193 Aveiro, Portugal
+assigned country: Portugal (PT)
+
+[24] Department of Diabetes and Endocrinology, Yeovil District Hospital NHS Foundation Trust, Yeovil, UK
+assigned country: United Kingdom (GB)
+
+[25] Department of Electrical and Computer Engineering, Faculty of Engineering, King Mongkut's University of Technology North Bangkok, 1518 Pracharat Sai 1 Road, Bangsue, Bangkok 10800, Thailand
+assigned country: Thailand (TH)

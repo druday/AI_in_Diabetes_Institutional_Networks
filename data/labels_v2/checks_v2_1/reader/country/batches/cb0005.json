@@ -1,0 +1,182 @@
+{
+ "batch_id": "cb0005",
+ "set": "country",
+ "seed": 20261247,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "c016",
+   "text": "Aga-Khan University Dar es Salaam, Tanzania [initials]",
+   "label": "TZ",
+   "label_shown": "Tanzania (TZ)"
+  },
+  {
+   "id": "2",
+   "unit_id": "c076",
+   "text": "Department of General Medicine, SRM Medical College Hospital and Research Centre, SRM IST, Kattankulathur, Tamil Nadu, India",
+   "label": "IN",
+   "label_shown": "India (IN)"
+  },
+  {
+   "id": "3",
+   "unit_id": "c072",
+   "text": "Department of Applied Biosciences, Graduate School of Bioagricultural Sciences, Nagoya University, Nagoya, 464-8601, Japan",
+   "label": "JP",
+   "label_shown": "Japan (JP)"
+  },
+  {
+   "id": "4",
+   "unit_id": "c199",
+   "text": "Internal Medicine, University of Uyo, Uyo, Akwa Ibom, Nigeria",
+   "label": "NG",
+   "label_shown": "Nigeria (NG)"
+  },
+  {
+   "id": "5",
+   "unit_id": "c158",
+   "text": "Statistics, Wake Forest University, Winston-Salem, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "6",
+   "unit_id": "c106",
+   "text": "College of Information Science and Engineering, Xinjiang University, Urumqi, Xinjiang, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "7",
+   "unit_id": "c183",
+   "text": "Institute of Gerontology, College of Medicine, National Cheng Kung University, Tainan, Taiwan",
+   "label": "TW",
+   "label_shown": "Taiwan (TW)"
+  },
+  {
+   "id": "8",
+   "unit_id": "c011",
+   "text": "Kronikgune, Institute for Health Services Research, Spain",
+   "label": "ES",
+   "label_shown": "Spain (ES)"
+  },
+  {
+   "id": "9",
+   "unit_id": "c039",
+   "text": "University of Electronic Science and Technology of China, 611731, Chengdu, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "10",
+   "unit_id": "c053",
+   "text": "Department of Biomedical Engineering, Center for Modeling Integrated Metabolism Systems, Case Western Reserve University, Cleveland, OH, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "11",
+   "unit_id": "c175",
+   "text": "Grupo de Ciencias de la Vision, Universidad de Murcia., Murcia, Espana",
+   "label": "ES",
+   "label_shown": "Spain (ES)"
+  },
+  {
+   "id": "12",
+   "unit_id": "c138",
+   "text": "Beijing Research Institute of Chinese Medicine, Beijing University of Chinese Medicine, Beijing, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "13",
+   "unit_id": "c142",
+   "text": "Barts and The London School of Medicine and Dentistry Queen Mary University of London London UK",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "id": "14",
+   "unit_id": "c111",
+   "text": "Nuertingen-Geislingen University, Germany",
+   "label": "DE",
+   "label_shown": "Germany (DE)"
+  },
+  {
+   "id": "15",
+   "unit_id": "c110",
+   "text": "Department of Control and Automation Engineering, Instituto Federal do Espirito Santo, Brazil",
+   "label": "BR",
+   "label_shown": "Brazil (BR)"
+  },
+  {
+   "id": "16",
+   "unit_id": "c169",
+   "text": "University of Southern California, Los Angeles, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "17",
+   "unit_id": "c115",
+   "text": "School of Medicine, Zhejiang University, Hangzhou, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "18",
+   "unit_id": "c168",
+   "text": "Department of Medicine, Putrajaya Hospital, Ministry of Health Malaysia, Jalan P9, Presint 7, Putrajaya, Wilayah Persekutuan Putrajaya, Malaysia",
+   "label": "MY",
+   "label_shown": "Malaysia (MY)"
+  },
+  {
+   "id": "19",
+   "unit_id": "c088",
+   "text": "Department of Pharmacy Practice, Institute of Pharmacy, NIMS University, Jaipur, India",
+   "label": "IN",
+   "label_shown": "India (IN)"
+  },
+  {
+   "id": "20",
+   "unit_id": "c019",
+   "text": "Department of Pain Medicine, Third Hospital of Shanxi Medical University, Shanxi Bethune Hospital, Taiyuan, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "21",
+   "unit_id": "c038",
+   "text": "Advanced Center for Computing and Communication, RIKEN, Yokohama, Japan",
+   "label": "JP",
+   "label_shown": "Japan (JP)"
+  },
+  {
+   "id": "22",
+   "unit_id": "c070",
+   "text": "Center of Excellence for Innovation in Chemistry (PERCH-CIC), Faculty of Science, Mahidol University, Bangkok, Thailand",
+   "label": "TH",
+   "label_shown": "Thailand (TH)"
+  },
+  {
+   "id": "23",
+   "unit_id": "c089",
+   "text": "Electronic and Telecommunications Program, Universidad Autonoma Del Caribe, Barranquilla, Colombia",
+   "label": "CO",
+   "label_shown": "Colombia (CO)"
+  },
+  {
+   "id": "24",
+   "unit_id": "c071",
+   "text": "Department of Computer Science, University of Massachusetts Lowell, Lowell, MA, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "25",
+   "unit_id": "c018",
+   "text": "Department of Biochemistry, Faculty of Medicine, Kocaeli University, Kocaeli, Turkey",
+   "label": "TR",
+   "label_shown": "Türkiye (TR)"
+  }
+ ]
+}

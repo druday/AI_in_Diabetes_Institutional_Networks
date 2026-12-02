@@ -1,0 +1,76 @@
+Check these 25 country labels. Each block: [item id] the unit text, then the assigned country.
+
+[1] Ministry of Education-Shanghai Key Laboratory of Children's Environmental Health, Xinhua Hospital Affiliated to Shanghai Jiaotong University School of Medicine, Shanghai, China
+assigned country: China (CN)
+
+[2] Department of Health Economics and Health Policy, Hannover Medical School, Hannover, Germany
+assigned country: Germany (DE)
+
+[3] Medical Big Data Research Center & National Engineering Laboratory for Medical Big Data Application Technology, Chinese PLA General Hospital, Beijing, China
+assigned country: China (CN)
+
+[4] Department of Nephrology, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences, Beijing, China
+assigned country: China (CN)
+
+[5] Nephrology Department, Hospital Universitario Ramon y Cajal, Madrid, Spain
+assigned country: Spain (ES)
+
+[6] Department of Colorectal and Anal Surgery, The First Affiliated Hospital of Guizhou University of Traditional Chinese Medicine, Guiyang, Guizhou, China
+assigned country: China (CN)
+
+[7] PPI Member, c/o Faculty of Nursing, Midwifery and Palliative Care, King's College London, James Clerk Maxwell Building, 57 Waterloo Road, London, UK
+assigned country: United Kingdom (GB)
+
+[8] DNA Diagnostics Center, Fairfield, USA
+assigned country: United States (US)
+
+[9] School of Electrical Engineering and Computer Science, Russ College of Engineering and Technology, Ohio University, Athens, Ohio 45701, USA
+assigned country: United States (US)
+
+[10] Department of Neurology, Asan Medical Center, Ulsan University College of Medicine, Seoul, Republic of Korea
+assigned country: South Korea (KR)
+
+[11] Bioinformatics Research Centre (BiRC), Aarhus University, 8000 Aarhus C, Denmark
+assigned country: Denmark (DK)
+
+[12] Department of Pediatrics, Ministry of the National Guard-Health Affairs, King Abdulaziz Medical City, P.O. Box 9515, Jeddah, 21423, Saudi Arabia
+assigned country: Saudi Arabia (SA)
+
+[13] Universidad Politecnica de Madrid, Life Supporting Technologies Research Group, Madrid, Spain
+assigned country: Spain (ES)
+
+[14] Student Research Committee, Saveh University of Medical Sciences, Saveh, Iran
+assigned country: Iran (IR)
+
+[15] Melbourne Neuropsychiatry Centre, Department of Psychiatry, Melbourne Medical School, The University of Melbourne, Alan Gilbert Building, Level 3/161 Barry St, Carlton VIC 3053, Australia
+assigned country: Australia (AU)
+
+[16] Institute for Global Health Policy Research, National Center for Global Health and Medicine, Tokyo, Japan
+assigned country: Japan (JP)
+
+[17] Universidade Feevale, Novo Hamburgo, RS, Brazil
+assigned country: Brazil (BR)
+
+[18] Division of Endocrinology and Diabetes, CTO Andrea Alesini Hospital, 00145 Rome, Italy
+assigned country: Italy (IT)
+
+[19] University of Michigan, Center for Health Communication Research, Ann Arbor, MI, USA
+assigned country: United States (US)
+
+[20] School of AOAIR, Xidian University, Xi'an 710071, Shaanxi, China
+assigned country: China (CN)
+
+[21] China-Japan Friendship Hospital, China
+assigned country: China (CN)
+
+[22] Respiratory Medicine, University Hospital Principe de Asturias, Alcala de Henares, Madrid, Spain
+assigned country: Spain (ES)
+
+[23] Department of Hepatology, National Institute of Gastroenterology, Havana, Cuba
+assigned country: Cuba (CU)
+
+[24] Department of Statistics Osun State University Osogbo Nigeria
+assigned country: Nigeria (NG)
+
+[25] State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China
+assigned country: China (CN)

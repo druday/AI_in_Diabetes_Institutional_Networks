@@ -1,0 +1,298 @@
+{
+ "batch_id": "cb0006",
+ "reading": "check_country",
+ "attempt": 1,
+ "model_requested": "claude-opus-5-5",
+ "models_used": [
+  "claude-haiku-5-5",
+  "claude-opus-5-5"
+ ],
+ "answered_at": "2026-11-28T15:59:58+00:00",
+ "elapsed_s": 14.2,
+ "duration_ms": 13494,
+ "cost_usd": 0.052537299999999995,
+ "usage": {
+  "duration_api_ms": 14126,
+  "num_turns": 2,
+  "input_tokens": 2,
+  "output_tokens": 1760,
+  "cache_creation_input_tokens": 2080,
+  "cache_read_input_tokens": 2093,
+  "web_search_requests": 0,
+  "web_fetch_requests": 0,
+  "web_search_requests_by_model": 0,
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2612,
+    "outputTokens": 19,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "webSearchRequests": 0,
+    "costUSD": 0.0002707
+   },
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 1760,
+    "cacheReadInputTokens": 2093,
+    "cacheCreationInputTokens": 2080,
+    "webSearchRequests": 0,
+    "costUSD": 0.052266599999999996
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "subtype": "success"
+ },
+ "records": [
+  {
+   "id": "1",
+   "text_start": "Department of Therapy and Rehabilitation",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Kyiv, Ukraine.",
+   "email_scrubbed": 0,
+   "unit_id": "c063",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "2",
+   "text_start": "Department of Medicine, All India Instit",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is New Delhi, India.",
+   "email_scrubbed": 0,
+   "unit_id": "c001",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "3",
+   "text_start": "Diabetic Association of Bangladesh, Dhak",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Dhaka, Bangladesh.",
+   "email_scrubbed": 0,
+   "unit_id": "c104",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "4",
+   "text_start": "Department of Clinical Medicine, Faculty",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Copenhagen, Denmark.",
+   "email_scrubbed": 0,
+   "unit_id": "c034",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "5",
+   "text_start": "Department of Urinary Surgery, Hanzhong",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Shaanxi, China.",
+   "email_scrubbed": 0,
+   "unit_id": "c065",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "6",
+   "text_start": "Department of Medicine, Vanderbilt Unive",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is United States.",
+   "email_scrubbed": 0,
+   "unit_id": "c120",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "7",
+   "text_start": "Department of Biostatistics, Yale School",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is New Haven, CT, United States.",
+   "email_scrubbed": 0,
+   "unit_id": "c079",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "8",
+   "text_start": "Vision Sciences Department, UCL Institut",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is London, UK.",
+   "email_scrubbed": 0,
+   "unit_id": "c094",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "9",
+   "text_start": "Department of Biostatistics, La Paz Univ",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Madrid, Spain.",
+   "email_scrubbed": 0,
+   "unit_id": "c006",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "10",
+   "text_start": "Big Data Analytics Center, United Arab E",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Al Ain, United Arab Emirates.",
+   "email_scrubbed": 0,
+   "unit_id": "c023",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "11",
+   "text_start": "Yale Cancer Center, Yale School of Medic",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is United States of America.",
+   "email_scrubbed": 0,
+   "unit_id": "c055",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "12",
+   "text_start": "Clinical Institute of Urology and Renal",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Cluj-Napoca, Romania.",
+   "email_scrubbed": 0,
+   "unit_id": "c060",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "13",
+   "text_start": "Oxford Suzhou Centre for Advanced Resear",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Suzhou, China.",
+   "email_scrubbed": 0,
+   "unit_id": "c129",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "14",
+   "text_start": "Departamento de Medicina Interna, Facult",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Temuco, Chile.",
+   "email_scrubbed": 0,
+   "unit_id": "c176",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "15",
+   "text_start": "Research Division, Institute of Mental H",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Singapore.",
+   "email_scrubbed": 0,
+   "unit_id": "c132",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "16",
+   "text_start": "Department of Engineering and Geology, U",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Pescara, Italy.",
+   "email_scrubbed": 0,
+   "unit_id": "c017",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "17",
+   "text_start": "Department of Endocrinology, Diabetology",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Lyon, France.",
+   "email_scrubbed": 0,
+   "unit_id": "c012",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "18",
+   "text_start": "Pediatrics-Oncology, Baylor College of M",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Houston, TX USA.",
+   "email_scrubbed": 0,
+   "unit_id": "c130",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "19",
+   "text_start": "Department of Public Health and Communit",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Gothenburg, Sweden.",
+   "email_scrubbed": 0,
+   "unit_id": "c014",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "20",
+   "text_start": "Centro Interdisciplinar de Ciencias Soci",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Azores, Portugal.",
+   "email_scrubbed": 0,
+   "unit_id": "c200",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "21",
+   "text_start": "Biomedical Centre, Faculty of Medicine i",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Pilsen, Czech Republic.",
+   "email_scrubbed": 0,
+   "unit_id": "c075",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "22",
+   "text_start": "Warwickshire InStitute for Diabetes, End",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Coventry, United Kingdom.",
+   "email_scrubbed": 0,
+   "unit_id": "c005",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "23",
+   "text_start": "College of Biomedical Engineering and In",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Hangzhou, China.",
+   "email_scrubbed": 0,
+   "unit_id": "c064",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "24",
+   "text_start": "Virta Health, Denver, Colorado, USA",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Denver, Colorado, USA.",
+   "email_scrubbed": 0,
+   "unit_id": "c145",
+   "batch_id": "cb0006"
+  },
+  {
+   "id": "25",
+   "text_start": "Chongqing Municipal Health Commission Ke",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Chongqing, China.",
+   "email_scrubbed": 0,
+   "unit_id": "c078",
+   "batch_id": "cb0006"
+  }
+ ]
+}

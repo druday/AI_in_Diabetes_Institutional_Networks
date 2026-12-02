@@ -1,0 +1,182 @@
+{
+ "batch_id": "cb0004",
+ "set": "country",
+ "seed": 20261247,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "c061",
+   "text": "Institute for Medical Information Processing, Biometry and Epidemiology (IBE), Faculty of Medicine, LMU Munich, Pettenkofer School of Public Health, Munich, Germany",
+   "label": "DE",
+   "label_shown": "Germany (DE)"
+  },
+  {
+   "id": "2",
+   "unit_id": "c147",
+   "text": "Department of Media and Communication, City University of Hong Kong, M5010, 5/F Run Run Shaw Creative Media Centre, 18 Tat Hong Avenue, Hong Kong, China (Hong Kong), [phone]",
+   "label": "HK",
+   "label_shown": "Hong Kong (HK)"
+  },
+  {
+   "id": "3",
+   "unit_id": "c117",
+   "text": "AGE-Omics and Systems Biology Research Group, Warwick Medical School, Clinical Sciences Research Laboratories, University Hospital, Coventry CV2 2DX, U.K",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "id": "4",
+   "unit_id": "c167",
+   "text": "HIM SA, Brussels, Belgium",
+   "label": "BE",
+   "label_shown": "Belgium (BE)"
+  },
+  {
+   "id": "5",
+   "unit_id": "c128",
+   "text": "Department of Food Science and Technology, University of Gastronomic Sciences, 12042 Pollenzo, Italy",
+   "label": "IT",
+   "label_shown": "Italy (IT)"
+  },
+  {
+   "id": "6",
+   "unit_id": "c031",
+   "text": "Smart Medical and Healthcare, Service Systems Technology Center, Industrial Technology Research Institute, Hsinchu County 310, Taiwan",
+   "label": "TW",
+   "label_shown": "Taiwan (TW)"
+  },
+  {
+   "id": "7",
+   "unit_id": "c067",
+   "text": "Department of Neurology, Weifang People's Hospital, Shandong Second Medical University, Weifang, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "8",
+   "unit_id": "c040",
+   "text": "Department of Healthcare Policy and Research, Weil Cornell Medical College, Doha, Qatar",
+   "label": "QA",
+   "label_shown": "Qatar (QA)"
+  },
+  {
+   "id": "9",
+   "unit_id": "c195",
+   "text": "Department of Psychology, University of Utah, Salt Lake City, UT, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "10",
+   "unit_id": "c097",
+   "text": "Department of Pharmacology, Faculty of Medicine, National Autonomous University of Mexico, Mexico City 04510, Mexico",
+   "label": "MX",
+   "label_shown": "Mexico (MX)"
+  },
+  {
+   "id": "11",
+   "unit_id": "c162",
+   "text": "Department of Human Development and Family Sciences, The University of Connecticut, Storrs, CT, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "12",
+   "unit_id": "c043",
+   "text": "Beaumont Eye Institute, 3535 W 13 Mile Rd #555, Royal Oak, MI, 48073, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "13",
+   "unit_id": "c198",
+   "text": "Programs for Assessment of Technology in Health-PATH Research Institute-St. Joseph's Healthcare Hamilton, Hamilton, Ontario, Canada",
+   "label": "CA",
+   "label_shown": "Canada (CA)"
+  },
+  {
+   "id": "14",
+   "unit_id": "c045",
+   "text": "InfoClin Inc, Toronto, ON",
+   "label": "CA",
+   "label_shown": "Canada (CA)"
+  },
+  {
+   "id": "15",
+   "unit_id": "c137",
+   "text": "Medical Records and Statistics Room, Affiliated Banan Hospital of Chongqing Medical University, Chongqing, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "16",
+   "unit_id": "c087",
+   "text": "Center for Health and Technology, University of California, Davis, Sacramento, CA, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "17",
+   "unit_id": "c107",
+   "text": "Health Research Institute of Santiago de Compostela (IDIS), E-15782 Santiago de Compostela, Spain",
+   "label": "ES",
+   "label_shown": "Spain (ES)"
+  },
+  {
+   "id": "18",
+   "unit_id": "c144",
+   "text": "Department of Medical Information, Nantong University Medical School, Nantong, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "19",
+   "unit_id": "c160",
+   "text": "Stefan Wagner, Department of Engineering, Aarhus University, Finlandsgade 22, 8200 Aarhus N, Denmark",
+   "label": "DK",
+   "label_shown": "Denmark (DK)"
+  },
+  {
+   "id": "20",
+   "unit_id": "c166",
+   "text": "Center for Intelligent Medical Electronics, School of Information Science and Technology, Fudan University, Shanghai, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "21",
+   "unit_id": "c151",
+   "text": "Division of Oncological Sciences, Knight Cancer Institute, Oregon Health & Science University, Portland, Oregon, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "22",
+   "unit_id": "c139",
+   "text": "University of California, Davis",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "23",
+   "unit_id": "c122",
+   "text": "Department of Medicine and Oncology, Semmelweis University, Budapest, Hungary",
+   "label": "HU",
+   "label_shown": "Hungary (HU)"
+  },
+  {
+   "id": "24",
+   "unit_id": "c152",
+   "text": "Department of Ophthalmology and Visual Sciences, The Chinese University of Hong Kong (CUHK), Hong Kong, Hong Kong SAR, China",
+   "label": "HK",
+   "label_shown": "Hong Kong (HK)"
+  },
+  {
+   "id": "25",
+   "unit_id": "c092",
+   "text": "Division of Endocrinology and Metabolism, Department of Internal Medicine, Korea University College of MedicineSeoul, Seoul, Korea",
+   "label": "KR",
+   "label_shown": "South Korea (KR)"
+  }
+ ]
+}

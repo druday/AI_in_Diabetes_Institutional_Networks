@@ -1,0 +1,311 @@
+Check these 25 institution assignments. Each block: [item id] the unit text, the assigned institution, other units under the same institution ID, and similar names in the same country.
+
+[1] Department of Cardiology, National University of Ireland Galway, Galway, Ireland
+assigned institution: Ollscoil na Gaillimhe – University of Galway | country: IE | city: Galway | types: education, funder | parents: National University of Ireland
+other units under the same institution ID:
+  (1) Data Science Institute, Insight Centre for Data Analytics, National University of Ireland Galway, Ireland
+  (2) Health Innovation via Engineering (HIVE) Laboratory, Lambe Institute, University of Galway, Galway, Ireland
+  (3) Health Economics and Policy Analysis Centre (HEPAC), National University of Ireland, Galway, Ireland
+  (4) School of Medicine, University of Galway, Galway, Ireland
+  (5) Pharmacology and Therapeutics, School of Medicine, College of Medicine Nursing and Health Sciences, University of Galway, Galway, H91 W2TY, Ireland
+similar names in the same country (other institution IDs):
+  (a) National University of Ireland | city: Dublin
+  (b) University Hospital Galway | city: Galway
+  (c) National University of Ireland, Maynooth | city: Maynooth
+  (d) University College Dublin | city: Dublin
+  (e) Galway University Hospitals | city: Galway
+
+[2] Department of Endocrinology, Diabetes, Nutrition, Montpellier University Hospital, UMR CNRS 5203, INSERM U1191, University of Montpellier, Montpellier, France
+assigned institution: Université de Montpellier | country: FR | city: Montpellier | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Phymedexp, Universite de Montpellier, Inserm, CNRS, CHRU de Montpellier, Montpellier, France
+  (2) Institute of Functional Genomics, CNRS UMR 5203, INSERM U1191, University of Montpellier, France
+  (3) Institute of Functional Genomics, University of Montpellier, CNRS, Inserm, Montpellier, France
+  (4) Research Unit EA4556 Epsylon, University of Montpellier Paul Valery, University of Montpellier, Montpellier, France
+  (5) UFR Medecine site Nord, Department of General Practice, University of Montpellier, Montpellier, France
+similar names in the same country (other institution IDs):
+  (a) Centre Hospitalier Universitaire de Montpellier | city: Montpellier
+  (b) Université de Montpellier Paul-Valéry | city: Montpellier
+  (c) Universities of Montpellier | city: Montpellier
+  (d) Institute for Neurosciences of Montpellier | city: Montpellier
+  (e) Maison des Sciences de l'Homme SUD | city: Montpellier
+
+[3] Department of Public Health, Institute of Tropical Medicine, Antwerp, Belgium
+assigned institution: Instituut voor Tropische Geneeskunde | country: BE | city: Antwerp | types: funder, nonprofit | parents: (none)
+other units under the same institution ID:
+  (1) Health Policy Unit, Department of Public Health, Institute of Tropical Medicine, Antwerpen, Belgium
+  (2) Health Policy Unit, Department of Public Health, Institute of Tropical Medicine (Antwerp), Antwerp, Belgium
+  (3) Department of Public Health, Institute of Tropical Medicine, Maternal and Reproductive Health Unit, Antwerp, Belgium
+similar names in the same country (other institution IDs):
+  (a) University of Antwerp | city: Antwerp
+  (b) Antwerp University Hospital | city: Antwerp
+  (c) Institut Scientifique de Santé Publique | city: Brussels
+  (d) Flemish Institute for Technological Research | city: Mol
+
+[4] Department of Ophthalmology, Faculdade de Medicina, Universidade de Lisboa, 1649-028 Lisbon, Portugal
+assigned institution: University of Lisbon | country: PT | city: Lisbon | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Instituto de Ciencias Sociais da Universidade de Lisboa, Universidade de Lisboa, 1600-189 Lisboa, Portugal
+  (2) Universidade de Lisboa, 1649-003 Lisboa, Portugal
+  (3) Faculdade de Farmacia, Universidade de Lisboa, 1649-003 Lisboa, Portugal
+  (4) Chronic Diseases Research Center, NOVA Medical School, NOVA University of Lisbon, Lisbon, Portugal
+  (5) Faculdade de Medicina, Universidade de Lisboa, 1649-028 Lisboa, Portugal
+similar names in the same country (other institution IDs):
+  (a) Universidade Nova de Lisboa | city: Lisbon
+  (b) Universidade Politécnica de Lisboa | city: Lisbon
+  (c) Iscte – Instituto Universitário de Lisboa | city: Lisbon
+  (d) Comprehensive Health Research Centre | city: Lisbon
+  (e) Centro Hospitalar de Lisboa Ocidental | city: Lisbon
+
+[5] Hematology Department, Hospital Universitario La Fe, Avinguda de Fernando Abril Martorell 106, 46026 Valencia, Spain
+assigned institution: Hospital Universitari i Politècnic La Fe | country: ES | city: Valencia | types: healthcare | parents: Instituto de Investigación Sanitaria La Fe
+other units under the same institution ID:
+  (1) Home Care and Telemedicine Department, La Fe University and Polytechnic Hospital, 46026 Valencia, Spain
+  (2) Department of Nephrology, H.U. I P. La Fe, Valencia, Spain
+  (3) Hospital Universitario y Politecnico La Fe, Valencia, Spain
+  (4) Hospital Universitario y Politecnico La Fe, CIBERCV, IIS La Fe, 46026 Valencia, Spain
+  (5) Hospital La Fe, Valencia, Spain
+similar names in the same country (other institution IDs):
+  (a) Hospital Universitario La Fe | city: Valencia
+  (b) Hospital Universitari Germans Trias i Pujol | city: Barcelona
+  (c) Hospital Universitari de Tortosa Verge de la Cinta | city: Tortosa
+  (d) Instituto de Investigación Sanitaria La Fe | city: Valencia
+  (e) Hospital de Sant Pau | city: Barcelona
+
+[6] Fundacao Pro-Renal, Curitiba, PR, Brasil
+assigned institution: Fundacao Pro-Renal | country: BR | city: Curitiba | types: (none) | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Fundacao Pro-rim | city: Joinville
+  (b) Renal Care | city: Brasilia
+  (c) Ezequiel Dias Foundation | city: Gameleira
+  (d) Fundação Altino Ventura | city: Recife
+  (e) Fundação Oswaldo Cruz | city: Rio de Janeiro
+
+[7] ITAKA Research Group, Department of Computer Science and Mathematics, Universitat Rovira & Virgili, Institut d'Investigacions Sanitaries Pere Virgili (IISPV), 43007 Tarragona, Spain
+assigned institution: Universitat Rovira i Virgili | country: ES | city: Tarragona | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Reus-Priorat Health Care Area, Institut Catala de la Salut (ICS), Institut de Investigacio Sanitaria Pere Virgili (IISPV), Universitat Rovira i Virgili, Reus, Spain
+  (2) Department of Computer Engineering and Mathematics, Universitat Rovira & Virgili, 43204 Reus, Spain
+  (3) ITAKA Research Group, Department of Computer Science and Mathematics, Pere Virgili Health Research Institute (IISPV), Universitat Rovira i Virgili, 43007 Tarragona, Spain
+  (4) Department of Biostatistics, Universitat Rovira i Virgili, Reus, Spain
+  (5) Department of Computer Engineering and Mathematics, Universitat Rovira & Virgili, ITAKA-Intelligent Technologies for Advanced Knowledge Acquisition, Tarragona, Spain
+similar names in the same country (other institution IDs):
+  (a) Universitat Jaume I | city: Castellon
+  (b) Research Institute Hospital 12 de Octubre | city: Madrid
+  (c) Institut de Recerca Biomèdica Catalunya Sud | city: Tarragona
+  (d) Parque Sanitario Pere Virgili | city: Barcelona
+  (e) TicSalut | city: Mataró
+
+[8] Division of Maternal-Fetal Medicine, Northwestern University Feinberg School of Medicine, Chicago, IL
+assigned institution: Northwestern University | country: US | city: Evanston | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Center for Cardiovascular Innovation, Northwestern University Feinberg School of Medicine, Chicago, USA
+  (2) Department of Pediatrics, Northwestern University Feinberg School of Medicine, Chicago, IL, United States
+  (3) Division of General Internal Medicine, Department of Medicine, Feinberg School of Medicine, Northwestern University, Chicago, IL 60611, USA
+  (4) Division of Endocrinology, Metabolism and Molecular Medicine, Northwestern University Feinberg School of Medicine, Chicago, IL 60611, USA
+  (5) Department of Obstetrics and Gynecology, Division of Maternal-Fetal Medicine, Northwestern University Feinberg School of Medicine, Chicago, IL, USA
+similar names in the same country (other institution IDs):
+  (a) Northwestern University Medical Center | city: Chicago
+  (b) Northwestern Medicine | city: Chicago
+  (c) Abbott Northwestern Hospital | city: Minneapolis
+
+[9] Department of Pediatrics, Emory University, Atlanta, GA, United States
+assigned institution: Emory University | country: US | city: Atlanta | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Division of Cardiology, Department of Medicine, Emory University, 100 Woodruff Circle, Atlanta, GA, 30322, United States
+  (2) Wallace H. Coulter Department of Biomedical Engineering, Georgia Institute of Technology and Emory University, Atlanta, GA 30332, USA
+  (3) Emory Goizueta Alzheimer's Disease Research Center
+  (4) Emory University, Atlanta, Georgia [initials]
+  (5) Department of Ophthalmology, Emory University School of Medicine, Atlanta, Georgia3Ophthalmology Section, Atlanta Veterans Affairs Medical Center, Decatur, Georgia
+similar names in the same country (other institution IDs):
+  (a) Emory University Hospital | city: Atlanta
+  (b) Emory and Henry College | city: Emory
+  (c) Emory University Hospital Midtown | city: Atlanta
+  (d) Emory Healthcare | city: Atlanta
+  (e) Emory National Primate Research Center | city: Atlanta
+
+[10] Cedars-Sinai Health Systems, Los Angeles, CA, USA
+assigned institution: Cedars-Sinai | country: US | city: Beverly Hills | types: (none) | parents: (none)
+other units under the same institution ID:
+  (1) Cedars-Sinai, Beverly Hills, California
+similar names in the same country (other institution IDs):
+  (a) Cedars-Sinai Medical Center | city: Los Angeles
+  (b) Mount Sinai | city: New York
+  (c) Sinai Hospital | city: Baltimore
+  (d) Mount Sinai Hospital | city: New York
+  (e) Mount Sinai Morningside | city: New York
+
+[11] Department of Endocrinology and Metabolism, The First Affiliated Hospital of Kunming Medical University, Kunming, China
+assigned institution: First Affiliated Hospital of Kunming Medical University | country: CN | city: Kunming | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Organ Transplantation Center, The First Affiliated Hospital of Kunming Medical University, Kunming, Yunnan 650032, China
+  (2) Department of Nephrology, The First Affiliated Hospital of Kunming Medical University, Kunming, Yunnan 650032, China
+  (3) Department of Gastrointestinal Surgery, The First Affiliated Hospital of Kunming Medical University, Yun nan, China
+  (4) Department of Nephrology, The First Affiliated Hospital of Kunming Medical University, Kunming, 650000, China
+  (5) Department of Oncology, The First Affiliated Hospital of Kunming Medical University, Kunming, China
+similar names in the same country (other institution IDs):
+  (a) Sixth Affiliated Hospital of Kunming Medical University | city: Yuxi
+  (b) the Fifth Affiliated Hospital of Kunming Medical University | city: Kunming
+  (c) The First Hospital of Kunming | city: Kunming
+  (d) Yan'an Hospital Affiliated To Kunming Medical University | city: Kunming
+  (e) Kunming Medical University | city: Kunming
+
+[12] Renal Division, Department of Medicine, Beijing Miyun District Hospital, Beijing, China
+assigned institution: Beijing Miyun District Hospital | country: CN | city: Beijing | types: healthcare | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Beijing Fengtai Hospital | city: Beijing
+  (b) Beijing Hospital | city: Beijing
+  (c) Beijing Huairou District Yangsong Township Hospital | city: Beijing
+  (d) Beijing Pinggu District Xiagezhuang Township Hospital | city: Beijing
+  (e) Beijing Airport Hospital | city: Beijing
+
+[13] Guangdong Second Provincial General Hospital, Guangzhou, Guangdong 510317, China
+assigned institution: Guangdong Second Provincial General Hospital | country: CN | city: Guangzhou | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Guangdong-Hong Kong Metabolism & Reproduction Joint Laboratory, Guangdong Second Provincial General Hospital, School of Medicine, Jinan University, Guangzhou 510317, China
+  (2) Department of Orthopaedics, Guangdong Second Provincial General Hospital, Guangzhou 510317, China
+  (3) Department of Neurology, The Affiliated Guangdong Second Provincial General Hospital of Jinan University, Guangzhou, China
+  (4) Department of Ultrasound, The Affiliated Guangdong Second Provincial General Hospital of Jinan University, Guangzhou, China
+  (5) Guangdong Traditional Medical and Sports Injury Rehabilitation Research Institute, Guangdong Second Provincial General Hospital, Guangzhou 510317, China
+similar names in the same country (other institution IDs):
+  (a) Guangdong General Hospital | city: Guangzhou
+  (b) Guangdong Provincial Second Hospital of Traditional Chinese Medicine | city: Guangzhou
+  (c) Guangdong Provincial People's Hospital | city: Guangzhou
+  (d) Guangdong Provincial Hospital of Chinese Medicine | city: Guangzhou
+  (e) Guangdong Tongjiang Hospital | city: Foshan
+
+[14] Institute of Computational Biology, Helmholtz Zentrum Munchen, Ingolstadter Landstrasse 1, 85764 Neuherberg, Germany
+assigned institution: Institute of Computational Biology | country: DE | city: Munich | types: education | parents: Helmholtz Munich
+other units under the same institution ID:
+  (1) Helmholtz Zentrum Munchen-German Research Center for Environmental Health, Institute of Computational Biology, Neuherberg, Munich, Germany
+  (2) Institute of Computational Biology, Helmholtz Munich, 85764, Neuherberg, Germany
+  (3) Institute of Computational Biology, Helmholtz Center Munich, Munich, Germany
+  (4) Institute of Computational Biology, Helmholtz Zentrum Munchen, Neuherberg, Germany
+similar names in the same country (other institution IDs):
+  (a) Institute of Molecular Biology | city: Mainz
+  (b) Institute of Bioinformatics and Systems Biology | city: Oberschleißheim
+  (c) Max Planck Institute for Biology of Ageing | city: Cologne
+  (d) Max Planck Institute of Molecular Cell Biology and Genetics | city: Dresden
+  (e) Max Planck Institute for Developmental Biology | city: Tübingen
+
+[15] Centre for Health Technologies, Faculty of Engineeringand Information Technology, University of Technology, Sydney, NSW 2007, Australia
+assigned institution: University of Technology Sydney | country: AU | city: Sydney | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) School of Life Sciences and the Centre for Health Technologies, University of Technology Sydney, 15 Broadway, Ultimo, NSW 2007, Australia
+  (2) Discipline of Pharmacy, Graduate School of Health University of Technology Sydney Ultimo New South Wales Australia
+  (3) Faculty of Engineering & IT, University of Technology Sydney, Sydney, NSW 2007, Australia
+  (4) Centre for Health Economics Research and Evaluation, University of Technology Sydney, Sydney, NSW, Australia
+  (5) University of Technology Sydney, Sydney, Australia
+similar names in the same country (other institution IDs):
+  (a) Swinburne University of Technology Sydney | city: Sydney
+  (b) The University of Sydney | city: Sydney
+  (c) Western Sydney University | city: Richmond
+  (d) Victoria University Sydney | city: Sydney
+  (e) University of New England | city: Armidale
+
+[16] Department of Statistics, Faculty of Science, Begum Rokeya University, Rangpur, Bangladesh
+assigned institution: Begum Rokeya University | country: BD | city: Rangpur City | types: education, funder | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Rangpur Medical College | city: Rangpur City
+
+[17] University of Missouri Informatics Institute, University of Missouri, Columbia, MO, USA
+assigned institution: University of Missouri | country: US | city: Columbia | types: education, funder | parents: University of Missouri System
+other units under the same institution ID:
+  (1) Informatics Institute, University of Missouri, Columbia, Missouri, United States of America
+  (2) Department of Health Management and Informatics, University of Missouri, Columbia, MO 65212, USA
+  (3) University of Missouri, Columbia, MO, USA
+  (4) University of Missouri Institute for Data Science and Informatics, 5 Hospital Drive, Columbia, MO, 65212, USA
+  (5) Department of Medical Pharmacology and Physiology, University of Missouri, Columbia, Missouri
+similar names in the same country (other institution IDs):
+  (a) Missouri State University | city: Springfield
+  (b) University of Missouri–Kansas City | city: Kansas City
+  (c) University of Missouri–St. Louis | city: St Louis
+  (d) Columbia University | city: New York
+  (e) University of the District of Columbia | city: Washington
+
+[18] Ya'an Hospital of Traditional Chinese Medicine, Ya'an, China
+assigned institution: Ya'an Hospital of Traditional Chinese Medicine | country: CN | city: Ya'an | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Ya'an Hospital of Traditional Chinese Medicine
+similar names in the same country (other institution IDs):
+  (a) Ya'an Mingshan District Hospital of Traditional Chinese Medicine | city: Ya'an
+  (b) Guang'an Hospital of Traditional Chinese Medicine | city: Guang'an
+  (c) Ning 'an Hospital of Traditional Chinese Medicine | city: Ning 'an
+  (d) Xi’an Hospital of Traditional Chinese Medicine | city: Xi'an
+  (e) Shaanxi Provincial Hospital of Traditional Chinese Medicine | city: Xi'an
+
+[19] Cardiology Department, University Hospital Bicetre, Assistance Publique-Hopitaux de Paris, Paris Saclay University, Le Kremlin-Bicetre, France
+assigned institution: University Hospital Bicetre | country: FR | city: Le Kremlin-Bicetre | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Cardiology Department, University Hospital of Bicetre, Assistance Publique-Hopitaux de Paris, Kremlin Bicetre, France
+similar names in the same country (other institution IDs):
+  (a) Bicêtre Hospital | city: Le Kremlin-Bicêtre
+  (b) Hopital Bicetre | city: Le Kremlin-Bicetre
+  (c) CHU de Bicetre | city: Le Kremlin-Bicêtre
+
+[20] Perron Institute for Neurological and Translational Science, Nedlands, Western Australia 6009, Australia
+assigned institution: Perron Institute for Neurological and Translational Science | country: AU | city: Nedlands | types: facility, funder | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Harry Perkins Institute of Medical Research | city: Nedlands
+  (b) Australian Research Council | city: Canberra
+  (c) Government of Western Australia | city: Perth
+  (d) South Australian Health and Medical Research Institute | city: Adelaide
+  (e) Australian e-Health Research Centre | city: Brisbane
+
+[21] Department of Pharmacology, Physiology, and Cancer Biology, Sidney Kimmel Medical College, Thomas Jefferson University, Philadelphia, PA
+assigned institution: Thomas Jefferson University | country: US | city: Philadelphia | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Sidney Kimmel Medical College, Thomas Jefferson University, Philadelphia, Pennsylvania, USA
+  (2) Department of Ophthalmology, Thomas Jefferson University, Philadelphia, PA 19107, USA
+  (3) Mid Atlantic Retina, The Retina Service of Wills Eye Hospital, Thomas Jefferson University, Philadelphia, PA, USA
+  (4) Division of Maternal Fetal Medicine, Department of Obstetrics and Gynecology Sidney Kimmel Medical College, Thomas Jefferson University, Philadelphia, PA
+  (5) From the Connecticut Orthopaedics, Frank H. Netter School of Medicine at Quinnipiac University, Hamden, CT (Russo), Rothman Orthopaedic Institute at Thomas Jefferson University, Philadelphia, PA (Canseco, Chang, Levy, Nicholson, Karamian, Mangan, Fang, Vaccaro, Kepler)
+similar names in the same country (other institution IDs):
+  (a) Thomas Jefferson University Hospital | city: Philadelphia
+  (b) Thomas Jefferson University Medical Center | city: Philadelphia
+  (c) Thomas Edison State University | city: Trenton
+  (d) Jefferson Medical College | city: Philadelphia
+  (e) Abington Memorial Hospital | city: Horsham
+
+[22] Leeds Institute of Medical Research, University of Leeds, UK
+assigned institution: University of Leeds | country: GB | city: Leeds | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Leeds Orthopaedic & Trauma Sciences, Leeds General Infirmary, University of Leeds, Leeds LS2 9LU, UK
+  (2) The LIGHT Laboratories, Leeds Institute of Cardiovascular and Metabolic Medicine, University of Leeds, Leeds, UK
+  (3) School of Healthcare, University of Leeds, Leeds, United Kingdom
+  (4) Academic Department of Trauma & Orthopaedics, School of Medicine, University of Leeds, Leeds LS2 9LU, UK
+  (5) Nuffield Centre for International Health and Development, University of Leeds, Leeds, United Kingdom
+similar names in the same country (other institution IDs):
+  (a) Leeds Beckett University | city: Leeds
+  (b) Aberystwyth University | city: Aberystwyth
+  (c) Aston University | city: Birmingham
+  (d) Bangor University | city: Bangor
+  (e) Cardiff University | city: Cardiff
+
+[23] Qualcomm, San Diego, CA 92121, USA
+assigned institution: Qualcomm (United States) | country: US | city: San Diego | types: company, funder | parents: (none)
+other units under the same institution ID:
+  (1) Qualcomm, Inc., San Diego, California
+similar names in the same country (other institution IDs): (none)
+
+[24] Obstetrics and Gynecology, Attadawi Medical Clinic, Al-Qassim, SAU
+assigned institution: Attadawi Medical Clinic | country: SA | city: Al-Qassim | types: healthcare | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs): (none)
+
+[25] Department of Diabetes and Endocrinology, Princess Alexandra Hospital, Brisbane, Australia
+assigned institution: Princess Alexandra Hospital | country: AU | city: Brisbane | types: healthcare | parents: Queensland Health; Metro South Health
+other units under the same institution ID:
+  (1) Department of Diabetes and Endocrinology, Princess Alexandra Hospital, Brisbane, Queensland, Australia
+  (2) Diabetes and Endocrinology Department, Princess Alexandra Hospital, Brisbane, Australia
+  (3) Department of Diabetes and Endocrinology, The 1966 Princess Alexandra Hospital, Australia
+  (4) Princess Alexandra Hospital, Metro South Hospital and Health Service, Brisbane, Australia
+  (5) Pharmacy Department, Princess Alexandra Hospital, Brisbane, Australia
+similar names in the same country (other institution IDs):
+  (a) Logan Hospital | city: Logan City
+  (b) Children's Hospital at Westmead | city: Sydney
+  (c) Addiction and Mental Health Services - MSH | city: Brisbane

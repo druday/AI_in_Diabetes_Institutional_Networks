@@ -1,0 +1,182 @@
+{
+ "batch_id": "cb0006",
+ "set": "country",
+ "seed": 20261247,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "c063",
+   "text": "Department of Therapy and Rehabilitation, National University of Ukraine on Physical Education and Sport, Kyiv, Ukraine",
+   "label": "UA",
+   "label_shown": "Ukraine (UA)"
+  },
+  {
+   "id": "2",
+   "unit_id": "c001",
+   "text": "Department of Medicine, All India Institute of Medical Sciences, New Delhi, Delhi, India",
+   "label": "IN",
+   "label_shown": "India (IN)"
+  },
+  {
+   "id": "3",
+   "unit_id": "c104",
+   "text": "Diabetic Association of Bangladesh, Dhaka, Bangladesh",
+   "label": "BD",
+   "label_shown": "Bangladesh (BD)"
+  },
+  {
+   "id": "4",
+   "unit_id": "c034",
+   "text": "Department of Clinical Medicine, Faculty of Health and Medical Sciences, University of Copenhagen, 2200 Copenhagen, Denmark",
+   "label": "DK",
+   "label_shown": "Denmark (DK)"
+  },
+  {
+   "id": "5",
+   "unit_id": "c065",
+   "text": "Department of Urinary Surgery, Hanzhong Central Hospital Hanzhong 723000, Shaanxi, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "6",
+   "unit_id": "c120",
+   "text": "Department of Medicine, Vanderbilt University Medical Center, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "7",
+   "unit_id": "c079",
+   "text": "Department of Biostatistics, Yale School of Public Health, Yale University, New Haven, CT, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "8",
+   "unit_id": "c094",
+   "text": "Vision Sciences Department, UCL Institute of Ophthalmology, 11-43 Bath St, London, UK",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "id": "9",
+   "unit_id": "c006",
+   "text": "Department of Biostatistics, La Paz University Hospital, Madrid, Spain",
+   "label": "ES",
+   "label_shown": "Spain (ES)"
+  },
+  {
+   "id": "10",
+   "unit_id": "c023",
+   "text": "Big Data Analytics Center, United Arab Emirates University, 15551, Al Ain, United Arab Emirates",
+   "label": "AE",
+   "label_shown": "United Arab Emirates (AE)"
+  },
+  {
+   "id": "11",
+   "unit_id": "c055",
+   "text": "Yale Cancer Center, Yale School of Medicine, New Haven, Connecticut, United States of America",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "12",
+   "unit_id": "c060",
+   "text": "Clinical Institute of Urology and Renal Transplantation, Cluj-Napoca, Romania",
+   "label": "RO",
+   "label_shown": "Romania (RO)"
+  },
+  {
+   "id": "13",
+   "unit_id": "c129",
+   "text": "Oxford Suzhou Centre for Advanced Research, Suzhou 215123, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "14",
+   "unit_id": "c176",
+   "text": "Departamento de Medicina Interna, Facultad de Medicina, Universidad de La Frontera, Temuco 4811230, Chile",
+   "label": "CL",
+   "label_shown": "Chile (CL)"
+  },
+  {
+   "id": "15",
+   "unit_id": "c132",
+   "text": "Research Division, Institute of Mental Health, Singapore, Singapore",
+   "label": "SG",
+   "label_shown": "Singapore (SG)"
+  },
+  {
+   "id": "16",
+   "unit_id": "c017",
+   "text": "Department of Engineering and Geology, University \"G. d'Annunzio\" of Chieti-Pescara, Pescara, Italy",
+   "label": "IT",
+   "label_shown": "Italy (IT)"
+  },
+  {
+   "id": "17",
+   "unit_id": "c012",
+   "text": "Department of Endocrinology, Diabetology, Nutrition, Hospices Civils de Lyon, Lyon, France",
+   "label": "FR",
+   "label_shown": "France (FR)"
+  },
+  {
+   "id": "18",
+   "unit_id": "c130",
+   "text": "Pediatrics-Oncology, Baylor College of Medicine, Houston, TX USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "19",
+   "unit_id": "c014",
+   "text": "Department of Public Health and Community Medicine, Sahlgrenska University Hospital, Gothenburg, Sweden",
+   "label": "SE",
+   "label_shown": "Sweden (SE)"
+  },
+  {
+   "id": "20",
+   "unit_id": "c200",
+   "text": "Centro Interdisciplinar de Ciencias Sociais, Universidade dos Acores, Sao Miguel, 9501-855 Ponta Delgada, Regiao Autonoma dos Acores Portugal",
+   "label": "PT",
+   "label_shown": "Portugal (PT)"
+  },
+  {
+   "id": "21",
+   "unit_id": "c075",
+   "text": "Biomedical Centre, Faculty of Medicine in Pilsen, Charles University in Prague, Pilsen, Czech Republic",
+   "label": "CZ",
+   "label_shown": "Czechia (CZ)"
+  },
+  {
+   "id": "22",
+   "unit_id": "c005",
+   "text": "Warwickshire InStitute for Diabetes, Endocrinology & Metabolism, University Hospitals Coventry & Warwickshire NHS Trust, Coventry, United Kingdom",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "id": "23",
+   "unit_id": "c064",
+   "text": "College of Biomedical Engineering and Instrument Science, Ministry of Education Key Laboratory of Biomedical Engineering, Zhejiang University, Hangzhou, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "24",
+   "unit_id": "c145",
+   "text": "Virta Health, Denver, Colorado, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "25",
+   "unit_id": "c078",
+   "text": "Chongqing Municipal Health Commission Key Laboratory of Oral Biomedical Engineering, Chongqing, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  }
+ ]
+}

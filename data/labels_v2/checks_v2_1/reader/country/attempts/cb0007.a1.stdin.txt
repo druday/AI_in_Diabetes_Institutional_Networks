@@ -1,0 +1,76 @@
+Check these 25 country labels. Each block: [item id] the unit text, then the assigned country.
+
+[1] GENEWIZ, South Plainfield, New Jersey, USA
+assigned country: United States (US)
+
+[2] NFF Center for Basic Metabolic Research and Department of Biomedical Sciences, University of Copenhagen, Copenhagen, Denmark
+assigned country: Denmark (DK)
+
+[3] Professor, Department of Computer Science and Engineering, Saveetha School of Engineering, Saveetha Institute of Medical And Technical Sciences, Tamil Nadu, 602105, India
+assigned country: India (IN)
+
+[4] University College London, UK [initials]
+assigned country: United Kingdom (GB)
+
+[5] Department of Law and Criminology, University of East London, East London, UK
+assigned country: United Kingdom (GB)
+
+[6] Department of Otolaryngology, Head and Neck Surgery, Universitatsmedizin Mainz, Mainz, Germany
+assigned country: Germany (DE)
+
+[7] Institute of Pathology, University Hospital of Cologne, Cologne, Germany
+assigned country: Germany (DE)
+
+[8] Department of Endocrinology and Nutrition, Hospital de la Santa Creu i Sant Pau, Centro de Investigacion Biomedica En Red- Biotecnologia Biomedicina Nanotecnologia, Barcelona, Spain
+assigned country: Spain (ES)
+
+[9] Department of Human Genetics, David Geffen School of Medicine at UCLA, University of California, Los Angeles, Los Angeles CA, USA
+assigned country: United States (US)
+
+[10] Department of Surgery, Heilongjiang Academy of Traditional Chinese Medicine, Harbin, China
+assigned country: China (CN)
+
+[11] University of Jeddah, Jeddah, Saudi Arabia
+assigned country: Saudi Arabia (SA)
+
+[12] Department of Computer Science, College of Computer Engineering and Sciences, Prince Sattam Bin Abdulaziz University, 16273, Al-Kharj, Saudi Arabia
+assigned country: Saudi Arabia (SA)
+
+[13] Sidney Kimmel Medical School, Thomas Jefferson University, Philadelphia, PA 19107, USA
+assigned country: United States (US)
+
+[14] Department of Obstetrics and Gynecology, Inha University Hospital, Inha University College of Medicine, Incheon 22212, Republic of Korea
+assigned country: South Korea (KR)
+
+[15] Carle Illinois College of Medicine, University of Illinois at Urbana-Champaign, Urbana, IL 61801, USA
+assigned country: United States (US)
+
+[16] Department of Pediatrics, Montreal Children's Hospital, Montreal, QC, Canada
+assigned country: Canada (CA)
+
+[17] Department of Health Outcomes and Policy, University of Florida, Gainesville, FL, United States
+assigned country: United States (US)
+
+[18] Unilever R&D, Colworth Science Park, Sharnbrook MK44 1LQ, UK
+assigned country: United Kingdom (GB)
+
+[19] Health Information Management Research Center, Department of Health Information Management and Technology, School of Allied Health Professions, Kashan University of Medical Sciences, Pezeshk Blvd, 5th of Qotbe Ravandi Blvd - Pardis Daneshgah, Kashan, IR Iran
+assigned country: Iran (IR)
+
+[20] Division of Nephrology, University of Washington, Seattle [initials]
+assigned country: United States (US)
+
+[21] Division of Endocrinology, Diabetes and Metabolism, Department of Medicine, SUNY Upstate Medical University, Syracuse, New York
+assigned country: United States (US)
+
+[22] winDiab gGmbH, Scientific Institute of Resident Diabetologists, Neuss, Germany
+assigned country: Germany (DE)
+
+[23] Biomedical Science Department, College of Health Technology of Coimbra, Polytechnic Institute of Coimbra, Sao Martinho do Bispo, 3046-854 Coimbra, Portugal
+assigned country: Portugal (PT)
+
+[24] Institute of Diabetes, School of Medicine, Southeast University, Nanjing, People's Republic of China
+assigned country: China (CN)
+
+[25] Nagasaki University Graduate School of Biomedical Sciences, Nagasaki, Japan
+assigned country: Japan (JP)

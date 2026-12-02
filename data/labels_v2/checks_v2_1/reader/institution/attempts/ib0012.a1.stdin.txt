@@ -1,0 +1,296 @@
+Check these 25 institution assignments. Each block: [item id] the unit text, the assigned institution, other units under the same institution ID, and similar names in the same country.
+
+[1] Bangalore Endocrinology & Diabetes Research Centre and St. John's Medical College and Hospital, Bangalore, India
+assigned institution: Bangalore Endocrinology & Diabetes Research Centre | country: IN | city: Bangalore | types: facility | parents: (none)
+other units under the same institution ID:
+  (1) Bangalore Endocrinology & Diabetes Research Centre, Bangalore, Karnataka, 560003, India
+  (2) Bangalore Endocrinology & Diabetes Research Centre, Bangalore, India
+  (3) Bangalore Endocrinology & Diabetes Research Centre, Bangalore, Karnataka, India
+  (4) Bangalore Endocrinology and Diabetes Research Centre, Karnataka, India
+similar names in the same country (other institution IDs):
+  (a) Bangalore Diabetes Centre | city: Bengaluru
+  (b) Institute for Treatment and Research in Diabetes and Endocrinology | city: Pune
+  (c) Center for Endocrinology Diabetes Arthritis and Rheumatology Superspeciality Clinic | city: New Delhi
+  (d) Bangalore Medical College and Research Institute | city: Bengaluru
+  (e) Karnataka Institute of Endocrinology and Research | city: Bengaluru
+
+[2] Faculty of Medicine, National Yang-Ming University, Taipei, Taiwan, ROC
+assigned institution: National Yang Ming Chiao Tung University | country: TW | city: Hsinchu | types: education, funder | parents: University System of Taiwan
+other units under the same institution ID:
+  (1) Institute of Hospital and Health Care Administration, National Yang Ming Chiao Tung University, Taipei City, Taiwan
+  (2) National Yang Ming Chiao Tung University, School of Medicine, Department of Ophthalmology, Taipei, Taiwan
+  (3) National Yang-Ming University, Taipei City, Taiwan
+  (4) Institute of Public Health, School of Medicine, National Yang-Ming University, Taipei 112, Taiwan
+  (5) Institute of Information Management, National Yang Ming Chiao Tung University, 1001 Ta-Hsueh Road, Hsinchu 300, Taiwan
+similar names in the same country (other institution IDs):
+  (a) National Chiao Tung University | city: Hsinchu
+  (b) National Yang Ming University Hospital | city: Yilan
+  (c) Ming Chi University of Technology | city: Taipei
+  (d) Rong-Yang Clinic | city: Taipei
+  (e) Kaohsiung Municipal Ta-Tung Hospital | city: Kaohsiung
+
+[3] Department of Radiology, State University of New York Downstate Health Sciences University, 450 Clarkson Avenue, Brooklyn, NY 11203, USA
+assigned institution: State University of New York | country: US | city: Albany | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Information Studies, State University of New York at Albany, Albany, NY, USA
+  (2) Department of Computer Science, State University of New York at Binghamton, Binghamton, New York, USA
+  (3) Department of Pharmaceutical Sciences, School of Pharmacy and Pharmaceutical Sciences, State University of New York at Buffalo, Buffalo, New York, USA
+  (4) Division of Nephrology, Department of Medicine, University at Buffalo-The State University of New York, Buffalo, New York
+  (5) Informatics Department, University at Albany, State University of New York, Albany, NY, USA
+similar names in the same country (other institution IDs):
+  (a) Binghamton University | city: Binghamton
+  (b) New York University | city: New York
+  (c) University at Buffalo, State University of New York | city: Buffalo
+  (d) Stony Brook University | city: Stony Brook
+  (e) SUNY New Paltz | city: New Paltz
+
+[4] Jacobi Medical Center, New York, NY, United States of America
+assigned institution: Jacobi Medical Center | country: US | city: New York | types: healthcare | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Bronx-Lebanon Hospital Center | city: New York
+  (b) James J. Peters VA Medical Center | city: New York
+  (c) Jefferson Einstein Philadelphia Hospital | city: Philadelphia
+  (d) Albert Einstein College of Medicine | city: Bronx
+  (e) Bronx Care Health System | city: Bronx
+
+[5] National Chromatographic R. and A. Center, Dalian Institute of Chemical Physics, Chinese Academy of Science, 116011 Dalian, P.R. China
+assigned institution: Dalian Institute of Chemical Physics | country: CN | city: Dalian | types: facility, funder | parents: Chinese Academy of Sciences
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Institute of Physics | city: Beijing
+  (b) Jilin Institute of Chemical Technology | city: (none)
+  (c) Xinjiang Technical Institute of Physics & Chemistry | city: Ürümqi
+  (d) Dalian University of Technology | city: Dalian
+  (e) Beijing University of Chemical Technology | city: Beijing
+
+[6] Biochemistry and Molecular Cellular and Developmental Biology Program, University of Colorado, Boulder, Colorado, USA
+assigned institution: University of Colorado Boulder | country: US | city: Boulder | types: education, funder | parents: University of Colorado System
+other units under the same institution ID:
+  (1) IQ Biology, Biofrontiers Institute, University of Colorado Boulder, Boulder, Colorado, USA
+  (2) Department of Computer Science, University of Colorado Boulder, Boulder, Colorado, USA
+  (3) Department of Integrative Physiology, University of Colorado Boulder, Boulder, CO
+similar names in the same country (other institution IDs):
+  (a) University of Colorado | city: (none)
+  (b) University of Colorado System | city: Boulder
+  (c) University of Colorado Colorado Springs | city: Colorado Springs
+  (d) University of Colorado Denver | city: Denver
+  (e) University of Colorado Anschutz | city: Aurora
+
+[7] School of Computer Science and Engineering (YS, DW), UNSW, Sydney, Australia; Data61 (DW), CSIRO, Sydney, Australia
+assigned institution: UNSW Sydney | country: AU | city: Sydney | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) School of Clinical Medicine, Faculty of Medicine & Health, UNSW Sydney, Sydney, New South Wales, Australia
+  (2) South West Sydney Clinical Campuses, UNSW Medicine and Health, University of New South Wales (UNSW), Sydney, NSW 2170, Australia
+  (3) Faculty of Medicine, University of New South Wales, Sydney, New South Wales, Australia
+  (4) School of Public Health and Community Medicine, University of New South Wales, Sydney, NSW, Australia
+  (5) School of Humanities and Languages, UNSW Sydney, Sydney, NSW 1466, Australia
+similar names in the same country (other institution IDs):
+  (a) One Door Mental Health | city: Gladesville
+  (b) University of New England | city: Armidale
+  (c) Flinders University | city: Adelaide
+  (d) NSW Health Pathology | city: Newcastle
+  (e) The Sydney Clinic | city: Bronte
+
+[8] Institute for Applied Healthcare Research GmbH (inav), Berlin, Germany
+assigned institution: Institute for Applied Healthcare Research GmbH (inav) | country: DE | city: Berlin | types: company | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Institute for Applied Health Services Research GmbH | city: Berlin
+  (b) AQUA Institute for Applied Quality Improvement and Research in Healthcare GmbH | city: Gottingen
+  (c) aQua-Institute for Applied Quality Improvement and Research in Health Care | city: Goettingen
+  (d) Private Institute of Applied Ophthalmology | city: Berlin
+  (e) University of Europe for Applied Sciences | city: Potsdam
+
+[9] U.O. of Endocrinology, Metabolic diseases and Clinical Nutrition, ASLHospital, Brindisi, Italy
+assigned institution: ASL Hospital | country: IT | city: Brindisi | types: healthcare | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) ASL FG | city: San Severo
+  (b) ASL Roma | city: Rome
+  (c) ASL Sulcis | city: Carbonia-Iglesias
+  (d) ASL TO5 | city: Turin
+  (e) Azienda Sanitaria Locale Salerno | city: Salerno
+
+[10] Department of Anesthesiology, Xijing Hospital, The Fourth Military Medical University, Shaanxi Xi'an, 710032, China
+assigned institution: Air Force Medical University | country: CN | city: Xi'an | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Urology, Xijing Hospital, Fourth Military Medical University, Xi'an, China
+  (2) Department of Radiology, Department of Radiology and Functional and Molecular Imaging Key Lab of Shaanxi Province, The Affiliated Tangdu Hospital of Air Force Medical University (Fourth Military Medical University), Xi'an 710038, Shaanxi Province, China
+  (3) Department of Military Health Statistics, Faculty of Preventive Medicine, Air Force Medical University/Ministry of Education Key Lab of Hazard Assessment and Control in Special Operational Environment, Xi'an, Shaanxi, China
+  (4) Department of Endocrinology, Xijing Hospital, The Fourth Military Medical University, Shaanxi Xi'an, 710032, China
+  (5) Department of Health Service, Air Force Medical University, Xi'an, Shaanxi, China
+similar names in the same country (other institution IDs):
+  (a) PLA Medical College | city: Beijing
+  (b) The First Medical Center of PLA General Hospital | city: Beijing
+  (c) Army Medical Centre Of PLA | city: Zunyi
+  (d) Naval Medical Center of PLA | city: Shanghai
+  (e) People's Hospital of Xinjiang Uygur Autonomous Region | city: Ürümqi
+
+[11] Department of Cardiology, S. Maria Annunziata Hospital, Via dell'antella 58, Florence, Italy
+assigned institution: S. Maria Annunziata Hospital | country: IT | city: Florence | types: healthcare | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Ospedale S. Maria Annunziata | city: Firenze
+  (b) S Maria Goretti Hospital | city: Latina
+  (c) Ospedale "Santa Maria delle Croci" di Ravenna | city: Ravenna
+  (d) S. Maria della Misericordia Hospital | city: Perugia
+  (e) Arcispedale S. Maria Nuova | city: Reggio Emilia
+
+[12] Department of Computer Science and Engineering, National Sun Yat-Sen University, Kaohsiung 804, Taiwan
+assigned institution: National Sun Yat-sen University | country: TW | city: Kaohsiung | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Electrical Engineering, National Sun-Yat Sen University, Kaohsiung 80424, Taiwan
+  (2) School of Medicine and Doctoral Program of Clinical and Experimental Medicine, College of Medicine and Center of Excellence for Metabolic Associated Fatty Liver Disease, National Sun Yat-sen University, Kaohsiung 80708, Taiwan
+  (3) Department of Business Management, National Sun Yat-Sen University, Kaohsiung 80424, Taiwan
+  (4) Department of Electrical Engineering, National Sun Yat-Sen University, Kaohsiung, Taiwan
+  (5) Department of Computer Science and Engineering, National Sun Yat-sen University, Kaohsiung 80424, Taiwan
+similar names in the same country (other institution IDs): (none)
+
+[13] Department of Nephrology, Mohammed VI University Hospital, Faculty of Medicine and Pharmacy of Oujda, Mohammed First University, Oujda-Angad 60049, Oriental, Morocco
+assigned institution: Centre Hospitalo-Universitaire Mohammed VI d'Oujda | country: MA | city: Oujda | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Diabetology and Endocrinology, Mohammed VI University Hospital, Medical School, Mohamed the First University, Oujda, MAR
+similar names in the same country (other institution IDs):
+  (a) Centre hospitalo-universitaire Mohammed VI | city: Marrakech
+  (b) Mohammed VI Polytechnic University | city: Benguerir
+  (c) Mohammed VI University of Health Sciences | city: Casablanca
+  (d) Mohammed First University | city: Oujda
+  (e) Mohammed V University | city: Rabat
+
+[14] Department of Biostatistics, Harvard TH Chan School of Public Health, Boston, Massachusetts, USA
+assigned institution: Harvard University | country: US | city: Cambridge | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) John A. Paulson School of Engineering and Applied Sciences, Harvard University, Cambridge, Massachusetts
+  (2) Department of Oral Medicine, Infection and Immunity, Harvard School of Dental Medicine, Boston, Massachusetts
+  (3) Harvard Medical School
+  (4) Center for Biomedical Informatics, Harvard Medical School, 10 Shattuck Street Boston, MA. 02215, USA
+  (5) Harvard University, Cambridge, MA, United States
+similar names in the same country (other institution IDs):
+  (a) Harvard College | city: Cambridge
+  (b) Harvard Business School | city: Boston
+  (c) Harvard Law School | city: Cambridge
+  (d) Baim Institute for Clinical Research | city: Boston
+  (e) Harvard Pilgrim Health Care | city: Boston
+
+[15] Savana Research S.L., Madrid, Spain
+assigned institution: Savana Research S.L. | country: ES | city: Madrid | types: (none) | parents: (none)
+other units under the same institution ID:
+  (1) Savana Research, 28013 Madrid, Spain
+  (2) Savana Research S.L., 28010 Madrid, Spain
+  (3) Savana Research SL, 28013 Madrid, Spain
+  (4) Savana Research S.L, Madrid, Spain
+similar names in the same country (other institution IDs):
+  (a) BloodGenetics S.L. | city: Barcelona
+  (b) INSOFT S.L. | city: Santa Cruz de Tenerife
+  (c) Mysphera S.L. | city: Paterna
+  (d) Anaxomics Biotech S.L. | city: Barcelona
+  (e) Bayer Hispania S.L. | city: Sant Joan Despi
+
+[16] Pr GIROUX-METGES Marie-Agnes, Service des EFR, Hopital de la Cavale Blanche, CHRU Brest, France
+assigned institution: Hopital de la Cavale Blanche | country: FR | city: Brest | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Pr SARAUX Alain, Service de Rhumatologie, Hopital de la Cavale Blanche, CHRU Brest, France
+similar names in the same country (other institution IDs):
+  (a) Hôpital Edouard Herriot | city: Lyon
+
+[17] Department of Medical Record Management Center, The First Affiliated Hospital, China Medical University, Shenyang, China
+assigned institution: First Hospital of China Medical University | country: CN | city: Shenyang | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Department of Physical Examination Center, The First Affiliated Hospital of China Medical University, Shenyang, Liaoning Province, China
+  (2) Department of Dermatology, The First Hospital of China Medical University, Shenyang, 110001, People's Republic of China
+  (3) Department of Cardiology, The First Hospital of China Medical University, Shenyang, 110001, People's Republic of China
+  (4) Department of General Practice, The First Hospital of China Medical University, Shenyang, Liaoning, China
+  (5) Department of Ophthalmology, The First Hospital of China Medical University, Shenyang, Liaoning, China
+similar names in the same country (other institution IDs):
+  (a) First Affiliated Hospital of University of South China | city: Hengyang
+  (b) Fourth Affiliated Hospital of China Medical University | city: Shenyang
+  (c) Shengjing Hospital of China Medical University | city: Shenyang
+  (d) China Medical University | city: Shenyang
+  (e) North China University Affiliated Hospital | city: (none)
+
+[18] Gnomon Informatics SA, Thessaloniki, Greece
+assigned institution: Gnomon Informatics SA | country: GR | city: Thessaloniki | types: company | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs): (none)
+
+[19] Department of Digestive Surgery, Center of Bariatric Surgery, Hopital Edouard Herriot, Hospices Civils de Lyon, Lyon, France
+assigned institution: Hospices Civils de Lyon | country: FR | city: Lyon | types: funder, healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Department of Endocrinology, Diabetology, Nutrition, Hospices Civils de Lyon, Lyon, France
+  (2) Department of Transplantation, Nephrology and Clinical Immunology, Edouard Herriot Hospital, Hospices Civils de Lyon, Lyon, France
+  (3) Ophthalmology Department, Lyon la Croix-Rousse, Hospices civils de Lyon, Lyon, France
+  (4) Pathophysiology of injury induced immunosuppression (PI3) Lab, Lyon 1 University / Hospices Civils de Lyon / bioMerieux, Lyon, France
+  (5) DIAB-eCARE Diabetes Center, Hospices Civils de Lyon, Lyon, France
+similar names in the same country (other institution IDs):
+  (a) Université de Lyon | city: Lyon
+  (b) Lyon 1 Université | city: Villeurbanne
+  (c) Faculte de Medecine Lyon-Sud | city: Lyon
+  (d) Centre de Recherche en Neurosciences de Lyon | city: Bron
+  (e) Centre de RMN à Très Hauts Champs de Lyon | city: Villeurbanne
+
+[20] Department of Mental Health, Korea University College of Medicine, Seoul, South Korea
+assigned institution: Korea University | country: KR | city: Seoul | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Division of Maternal-Fetal Medicine, Department of Obstetrics and Gynecology, Korea University College of Medicine, Seoul 02841, Korea
+  (2) Division of Foregut Surgery, Korea University College of Medicine, Seoul, Korea
+  (3) Department of Health Policy & Management, College of Public Health Science, Korea University, Seoul, Republic of Korea
+  (4) Department of Biostatistics, Korea University College of Medicine, Seoul, Korea
+  (5) Center for Artificial Intelligence, Korea University College of Medicine, Seoul, Korea
+similar names in the same country (other institution IDs):
+  (a) Catholic University of Korea | city: Seoul
+  (b) Cyber University of Korea | city: Seoul
+  (c) Korea National Open University | city: Seoul
+  (d) Korea University Anam Hospital | city: Seoul
+  (e) Korea University Ansan Hospital | city: Ansan-si
+
+[21] Handan City Eye Hospital, Handan, China
+assigned institution: Handan City Eye Hospital | country: CN | city: Handan | types: healthcare | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) First Hospital of Handan City | city: Handan
+  (b) Handan Central Hospital | city: Handan
+  (c) Handan Fukang Hospital | city: Handan
+
+[22] Karolinska Institutet, Dept of Molecular Medicine & Surgery, Endocrine and Diabetes Unit, Stockholm, Sweden
+assigned institution: Karolinska Institutet | country: SE | city: Stockholm | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Clinical Science, Intervention and Technology, Division of Pediatrics, KI CLINTEC, Huddinge, Sweden
+  (2) Department of Medicine, Huddinge, Karolinska Institutet, Stockholm, Sweden
+  (3) Renal Medicine and Baxter Novum, Department of Clinical Science, Intervention and Technology, Karolinska Institutet, Stockholm, Sweden
+  (4) Department of Laboratory Medicine, Karolinska Institute, Stockholm, Sweden
+  (5) Department of Clinical Sciences, Karolinska Institutet, Danderyd Hospital, Stockholm, Sweden
+similar names in the same country (other institution IDs):
+  (a) KTH Royal Institute of Technology | city: Stockholm
+  (b) Karolinska University Hospital | city: Stockholm
+  (c) Karolinska Hospital Huddinge | city: Stockholm
+
+[23] The Shengcheng Street Health Center, Shouguang, 262700, China
+assigned institution: The Shengcheng Street Health Center | country: CN | city: Shouguang | types: healthcare | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Jianqiao Street Community Health Service Center | city: Hangzhou
+  (b) Kangqiao Street Community Health Service Center | city: Hangzhou
+  (c) Qixing Street Community Health Service Center | city: Jiaxing
+  (d) Quxi Street Community Health Service Center | city: Wenzhou
+  (e) Sanyuanli Street Community Health Service Center | city: Guangzhou
+
+[24] Department of Pharmacy, Faculty of Medicine, University of Malaya, Kuala Lumpur, Malaysia
+assigned institution: University of Malaya | country: MY | city: Kuala Lumpur | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Gastroenterology and Hepatology Unit, Department of Medicine, Faculty of Medicine, University of Malaya, Kuala Lumpur, Malaysia
+  (2) Department of Chemistry, Faculty of Science, Universiti Malaya, 50603, Kuala Lumpur, Malaysia
+  (3) Department of Biomedical Engineering, Faculty of Engineering, University of Malaya, Malaysia
+  (4) Department of Primary Care Medicine, Faculty of Medicine, University Malaya, 50603, Kuala Lumpur, Malaysia
+  (5) Institute of Biological Science, Faculty of Science, University of Malaya, Kuala Lumpur, 50603, Malaysia
+similar names in the same country (other institution IDs):
+  (a) University Malaya Medical Centre | city: Kuala Lumpur
+  (b) Multimedia University | city: Malacca
+  (c) SEGi University | city: Petaling Jaya
+  (d) Sunway University | city: Petaling Jaya
+  (e) UCSI University | city: Kuala Lumpur
+
+[25] Dronacharya College of Engineering, Gurugram, Haryana 122001 India
+assigned institution: Dronacharya College of Engineering | country: IN | city: Gurugram | types: education | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs): (none)

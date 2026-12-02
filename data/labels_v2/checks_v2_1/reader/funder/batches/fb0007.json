@@ -1,0 +1,276 @@
+{
+ "batch_id": "fb0007",
+ "set": "funder",
+ "seed": 20261248,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "f039",
+   "text": "335524/Academy of Finland/",
+   "grants": [
+    "335524/Academy of Finland/",
+    "312703/Strategic Research Council at the Academy of Finland/",
+    "project QCARE, Joensuu, Finland/Research Committee of the Kuopio University Hospital Catchment Area for State Research Funding/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "2",
+   "unit_id": "f189",
+   "text": "U54 GM104942/GM/NIGMS NIH HHS/United States",
+   "grants": [
+    "U54 GM104942/GM/NIGMS NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "3",
+   "unit_id": "f177",
+   "text": "No.BT/PR4256/BID/7/393/2012 dated 02.08.2012/Department of Biotechnology , Ministry of Science and Technology/",
+   "grants": [
+    "No.BT/PR4256/BID/7/393/2012 dated 02.08.2012/Department of Biotechnology , Ministry of Science and Technology/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "4",
+   "unit_id": "f197",
+   "text": "NA/Tel Aviv University Faculty of Medicine/",
+   "grants": [
+    "NA/Tel Aviv University Faculty of Medicine/",
+    "NA/Boehringer Ingelheim Foundation/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "5",
+   "unit_id": "f056",
+   "text": "202210055434/Nankai University/",
+   "grants": [
+    "202210055434/Nankai University/",
+    "202210055912/Nankai University/",
+    "20YFZCSY00460/Tianjin Research Program of Application Foundation and Advanced Technology of China/",
+    "81771979/National Natural Science Foundation of China/",
+    "32070988/National Natural Science Foundation of China/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "6",
+   "unit_id": "f183",
+   "text": "102738/International Development Research Centre (CA)/",
+   "grants": [
+    "102738/International Development Research Centre (CA)/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "7",
+   "unit_id": "f139",
+   "text": "K23 EY026518/EY/NEI NIH HHS/United States",
+   "grants": [
+    "K23 EY026518/EY/NEI NIH HHS/United States",
+    "R33 AG061699/AG/NIA NIH HHS/United States",
+    "UL1 TR000427/TR/NCATS NIH HHS/United States",
+    "UL1 TR002373/TR/NCATS NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "8",
+   "unit_id": "f108",
+   "text": "RP-PG-0606-1184/DH_/Department of Health/United Kingdom",
+   "grants": [
+    "RP-PG-0606-1184/DH_/Department of Health/United Kingdom"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "9",
+   "unit_id": "f079",
+   "text": "R01 HS026522/HS/AHRQ HHS/United States",
+   "grants": [
+    "R01 HS026522/HS/AHRQ HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "10",
+   "unit_id": "f077",
+   "text": "MR/T019050/1/MRC_/Medical Research Council/United Kingdom",
+   "grants": [
+    "MR/T019050/1/MRC_/Medical Research Council/United Kingdom"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "11",
+   "unit_id": "f124",
+   "text": "K23 DK067452/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "K23 DK067452/DK/NIDDK NIH HHS/United States",
+    "R01 HS013660-02/HS/AHRQ HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "12",
+   "unit_id": "f037",
+   "text": "R01 DK124789/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "R01 DK124789/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "13",
+   "unit_id": "f076",
+   "text": "MR/M016501/1/MRC_/Medical Research Council/United Kingdom",
+   "grants": [
+    "MR/M016501/1/MRC_/Medical Research Council/United Kingdom"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "14",
+   "unit_id": "f097",
+   "text": "K24 NR012226/NR/NINR NIH HHS/United States",
+   "grants": [
+    "K24 NR012226/NR/NINR NIH HHS/United States",
+    "R01 DK100492/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "15",
+   "unit_id": "f055",
+   "text": "U19 HS024075/HS/AHRQ HHS/United States",
+   "grants": [
+    "U19 HS024075/HS/AHRQ HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "16",
+   "unit_id": "f075",
+   "text": "K01 DK131287/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "K01 DK131287/DK/NIDDK NIH HHS/United States",
+    "R21 DK128682/DK/NIDDK NIH HHS/United States",
+    "R25 HL126145/HL/NHLBI NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "17",
+   "unit_id": "f140",
+   "text": "2024ZD0532001/Noncommunicable Chronic Diseases-National Science and Technology Major Project/",
+   "grants": [
+    "2024ZD0532001/Noncommunicable Chronic Diseases-National Science and Technology Major Project/",
+    "LJ2024121/Shanghai Leading Talent Program of Eastern Talent Plan/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "18",
+   "unit_id": "f134",
+   "text": "202162106067/the National Natural Science Foundation of China/",
+   "grants": [
+    "202162106067/the National Natural Science Foundation of China/",
+    "231111212400/the key specialized research and development program of Henan Province/",
+    "2021ZKCJ14/the Innovative Funds Plan of Henan University of Technology/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "19",
+   "unit_id": "f053",
+   "text": "T32 HS000084/HS/AHRQ HHS/United States",
+   "grants": [
+    "T32 HS000084/HS/AHRQ HHS/United States",
+    "K23 DK075006/DK/NIDDK NIH HHS/United States",
+    "K24 DK071933/DK/NIDDK NIH HHS/United States",
+    "P30 DK092949/DK/NIDDK NIH HHS/United States",
+    "P60 DK020595/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "20",
+   "unit_id": "f049",
+   "text": "U01 DK048412/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "U01 DK048412/DK/NIDDK NIH HHS/United States",
+    "U01 DK048375/DK/NIDDK NIH HHS/United States",
+    "U01 DK048434/DK/NIDDK NIH HHS/United States",
+    "U01 DK048413/DK/NIDDK NIH HHS/United States",
+    "U01 DK048339/DK/NIDDK NIH HHS/United States",
+    "U01 DK048468/DK/NIDDK NIH HHS/United States",
+    "U01 DK048387/DK/NIDDK NIH HHS/United States",
+    "U01 DK048404/DK/NIDDK NIH HHS/United States",
+    "U01 DK048437/DK/NIDDK NIH HHS/United States",
+    "U01 DK048407/DK/NIDDK NIH HHS/United States",
+    "U01 DK048397/DK/NIDDK NIH HHS/United States",
+    "U01 DK048381/DK/NIDDK NIH HHS/United States",
+    "U01 DK048514/DK/NIDDK NIH HHS/United States",
+    "U01 DK048485/DK/NIDDK NIH HHS/United States",
+    "U01 DK048411/DK/NIDDK NIH HHS/United States",
+    "U01 DK048443/DK/NIDDK NIH HHS/United States",
+    "U01 DK048380/DK/NIDDK NIH HHS/United States",
+    "U01 DK048400/DK/NIDDK NIH HHS/United States",
+    "U01 DK048489/DK/NIDDK NIH HHS/United States",
+    "U01 DK048349/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "21",
+   "unit_id": "f182",
+   "text": "T2341016/National Natural Science Foundation of China/",
+   "grants": [
+    "T2341016/National Natural Science Foundation of China/",
+    "2023M743968/China Postdoctoral Science Foundation/",
+    "2023JJ40919/Natural Science Foundation of Hunan Province/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "22",
+   "unit_id": "f199",
+   "text": "ITAH0603230110010001000100100/Ministry of Science and ICT, South Korea/",
+   "grants": [
+    "ITAH0603230110010001000100100/Ministry of Science and ICT, South Korea/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "23",
+   "unit_id": "f068",
+   "text": "1 R21 DA024294/DA/NIDA NIH HHS/United States",
+   "grants": [
+    "1 R21 DA024294/DA/NIDA NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "24",
+   "unit_id": "f149",
+   "text": "P30 CA225520/CA/NCI NIH HHS/United States",
+   "grants": [
+    "P30 CA225520/CA/NCI NIH HHS/United States",
+    "U54 GM104938/GM/NIGMS NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "25",
+   "unit_id": "f180",
+   "text": "P50 CA148596/CA/NCI NIH HHS/United States",
+   "grants": [
+    "P50 CA148596/CA/NCI NIH HHS/United States",
+    "P50CA148596/CA/NCI NIH HHS/United States"
+   ],
+   "category": "US federal"
+  }
+ ]
+}

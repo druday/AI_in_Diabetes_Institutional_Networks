@@ -1,0 +1,298 @@
+{
+ "batch_id": "fb0008",
+ "reading": "check_funder",
+ "attempt": 1,
+ "model_requested": "claude-opus-5-5",
+ "models_used": [
+  "claude-haiku-5-5",
+  "claude-opus-5-5"
+ ],
+ "answered_at": "2026-11-28T16:00:57+00:00",
+ "elapsed_s": 24.9,
+ "duration_ms": 24347,
+ "cost_usd": 0.09041319999999999,
+ "usage": {
+  "duration_api_ms": 26227,
+  "num_turns": 2,
+  "input_tokens": 2,
+  "output_tokens": 3297,
+  "cache_creation_input_tokens": 2947,
+  "cache_read_input_tokens": 2087,
+  "web_search_requests": 0,
+  "web_fetch_requests": 0,
+  "web_search_requests_by_model": 0,
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 3478,
+    "outputTokens": 248,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "webSearchRequests": 0,
+    "costUSD": 0.0004718000000000001
+   },
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 3297,
+    "cacheReadInputTokens": 2087,
+    "cacheCreationInputTokens": 2947,
+    "webSearchRequests": 0,
+    "costUSD": 0.08994139999999999
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "subtype": "success"
+ },
+ "records": [
+  {
+   "id": "1",
+   "text_start": "2023-YBSF-046/Key Research and Developme",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Chinese provincial funder only.",
+   "email_scrubbed": 0,
+   "unit_id": "f179",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "2",
+   "text_start": "KL2 TR000131/TR/NCATS NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NCATS and NIDDK grants are NIH, so US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f011",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "3",
+   "text_start": "Contract no: A150091/Sanofi-aventis Neth",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The only funder is a company in the Netherlands.",
+   "email_scrubbed": 0,
+   "unit_id": "f099",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "4",
+   "text_start": "K23 DK107914/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIDDK is an NIH institute.",
+   "email_scrubbed": 0,
+   "unit_id": "f063",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "5",
+   "text_start": "R01 HL147662/HL/NHLBI NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NHLBI and NIAID are NIH institutes.",
+   "email_scrubbed": 0,
+   "unit_id": "f064",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "6",
+   "text_start": "P30 DK092926/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIDDK grant, listed twice, is NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f024",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "7",
+   "text_start": "DH_/Department of Health/United Kingdom",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The Department of Health here is the UK one.",
+   "email_scrubbed": 0,
+   "unit_id": "f145",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "8",
+   "text_start": "R01 DK134955/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIDDK is an NIH institute.",
+   "email_scrubbed": 0,
+   "unit_id": "f120",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "9",
+   "text_start": "FS/IPBSRF/22/27060/BHF_/British Heart Fo",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All funders are UK (BHF and UK Department of Health).",
+   "email_scrubbed": 0,
+   "unit_id": "f198",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "10",
+   "text_start": "JPMJCR2123/MEXT | Japan Science and Tech",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The Japan Science and Technology Agency is a Japanese funder.",
+   "email_scrubbed": 0,
+   "unit_id": "f069",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "11",
+   "text_start": "R01 HL109501/HL/NHLBI NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All grants are from NIH institutes.",
+   "email_scrubbed": 0,
+   "unit_id": "f176",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "12",
+   "text_start": "CIHR/Canada",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "CIHR is a Canadian funder.",
+   "email_scrubbed": 0,
+   "unit_id": "f031",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "13",
+   "text_start": "BHTPP2022034/Beijing Health Science and",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Both funders are in Beijing, China.",
+   "email_scrubbed": 0,
+   "unit_id": "f147",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "14",
+   "text_start": "PROMETEO/2019/109/Generalitat Valenciana",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Both funders are Spanish.",
+   "email_scrubbed": 0,
+   "unit_id": "f036",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "15",
+   "text_start": "MR/P017568/1/MRC_/Medical Research Counc",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The MRC is a UK funder.",
+   "email_scrubbed": 0,
+   "unit_id": "f050",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "16",
+   "text_start": "TL1 TR003106/TR/NCATS NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NCATS is an NIH center.",
+   "email_scrubbed": 0,
+   "unit_id": "f170",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "17",
+   "text_start": "R56 AI155505/AI/NIAID NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIAID is an NIH institute.",
+   "email_scrubbed": 0,
+   "unit_id": "f087",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "18",
+   "text_start": "HHSN268201500003C/HL/NHLBI NIH HHS/Unite",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Many NIH grants and contracts (NHLBI, NIDDK, NCATS, NIA).",
+   "email_scrubbed": 0,
+   "unit_id": "f163",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "19",
+   "text_start": "R21 AG057382/AG/NIA NIH HHS/United State",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIA and NCATS grants are NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f152",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "20",
+   "text_start": "P30 EY011373/EY/NEI NIH HHS/United State",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NEI and NCATS are part of NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f035",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "21",
+   "text_start": "NSTC112-2314-B-039-041-MY2/National Scie",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All funders are Taiwanese (NSTC, China Medical University and its hospital).",
+   "email_scrubbed": 0,
+   "unit_id": "f084",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "22",
+   "text_start": "TDZKSS20241/President's Fund of Tarim Un",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All funders are Chinese (Xinjiang).",
+   "email_scrubbed": 0,
+   "unit_id": "f089",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "23",
+   "text_start": "P30 DK116074/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIDDK is an NIH institute.",
+   "email_scrubbed": 0,
+   "unit_id": "f094",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "24",
+   "text_start": "D43 TW008332/TW/FIC NIH HHS/United State",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "FIC, NHLBI and NIDDK are part of NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f105",
+   "batch_id": "fb0008"
+  },
+  {
+   "id": "25",
+   "text_start": "DPI2017-88438-R/Ministerio de Economia,",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The only funder is a Spanish government ministry.",
+   "email_scrubbed": 0,
+   "unit_id": "f194",
+   "batch_id": "fb0008"
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+Check these 25 institution assignments. Each block: [item id] the unit text, the assigned institution, other units under the same institution ID, and similar names in the same country.
+
+[1] Department of Life Science, Tunghai University, Taichung, Taiwan
+assigned institution: Tunghai University | country: TW | city: Taichung | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Industrial Engineering and Enterprise Information, Tunghai University, Taichung 407224, Taiwan
+  (2) Department of Computer Science, Tunghai University, Taichung, Taiwan
+  (3) Department of Applied Mathematics, Tunghai University, Taichung, Taiwan
+  (4) College of Engineering, Tunghai University, Taichung 407224, Taiwan
+  (5) AI Center, Tunghai University, Taichung 407224, Taiwan
+similar names in the same country (other institution IDs):
+  (a) Asia University | city: Taichung
+  (b) Chang Jung Christian University | city: Tainan
+  (c) Feng Chia University | city: Taichung
+  (d) Fu Jen Catholic University | city: Taipei
+  (e) Providence University | city: Taichung
+
+[2] Department of Chemistry, College of Science, Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh 11623, Saudi Arabia
+assigned institution: Imam Mohammad ibn Saud Islamic University | country: SA | city: Riyadh | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) College of Computer and Information Sciences, Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh, 11673, Saudi Arabia
+  (2) Information Systems Department, Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh 11432, Saudi Arabia
+  (3) Information Technology Department, College of Computer and Information Sciences, Al-Imam Mohammad Ibn Saud Islamic University, Riyadh, Saudi Arabia
+  (4) College of Computer and Information Sciences, Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh, 13318, Saudi Arabia
+  (5) Department of Mathematics and Statistics, Faculty of Science, Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh 13318, Saudi Arabia
+similar names in the same country (other institution IDs):
+  (a) King Saud University | city: Riyadh
+  (b) Imam Abdulrahman Bin Faisal University | city: Dammam
+  (c) King Saud University Medical City | city: Riyadh
+  (d) Prince Mohammad bin Fahd University | city: Khobar
+  (e) King Saud bin Abdulaziz University for Health Sciences | city: Riyadh
+
+[3] IDx LLC, Coralville, IA 52241 USA
+assigned institution: IDx LLC | country: US | city: Iowa City | types: company | parents: (none)
+other units under the same institution ID:
+  (1) IDx LLC, Iowa City, IA, USA
+  (2) IDx LLC, Iowa City, Iowa, United States
+similar names in the same country (other institution IDs):
+  (a) IDx | city: Coralville
+  (b) IDx Technologies | city: Coralville
+
+[4] Molecular Cancer Research Center (MKFZ), Medical Department of Hematology, Oncology, and Tumour Immunology, Charite-Universitatsmedizin Berlin, Corporate Member of Freie Universitat Berlin, Humboldt-Universitat zu Berlin and Berlin Institute of Health, Berlin, Germany
+assigned institution: Humboldt-Universität zu Berlin | country: DE | city: Berlin | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Charite - Universitatsmedizin Berlin, corporate member of Freie Universitat Berlin and Humboldt Universitat zu Berlin, Berlin, Germany
+  (2) Faculty of Life Science, Institute for Biology, Systems Medicine of the Liver, Humboldt-Universitat zu Berlin, Berlin, Germany
+  (3) Charite - Universitatsmedizin Berlin, corporate member of Freie Universitat Berlin and Humboldt-Universitat zu Berlin, Germany
+  (4) Department of Radiology, Charite - Universitatsmedizin Berlin, Corporate Member of Freie Universitat Berlin and Humboldt-Universitat zu Berlin, Chariteplatz 1, 10117, Berlin, Germany
+  (5) Charite-Universitatsmedizin Berlin, Corporate Member of Freie Universitat Berlin, and Humboldt-Universitat zu Berlin, Department of Endocrinology and Metabolism, Berlin, Germany
+similar names in the same country (other institution IDs):
+  (a) Freie Universität Berlin | city: Berlin
+  (b) Technische Universität Berlin | city: Berlin
+  (c) University of Cologne | city: Cologne
+  (d) University of Lübeck | city: Lübeck
+  (e) Alice-Salomon-Hochschule Berlin | city: Berlin
+
+[5] School of Graduate Studies, Hebei North University, Zhangjiakou, China
+assigned institution: Hebei North University | country: CN | city: Zhangjiakou | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Hebei North University, Zhangjiakou, Hebei, China
+  (2) Hebei North University, Zhangjiakou 075000, China
+  (3) Graduate School of Hebei North University, Zhangjiakou, Hebei, China
+  (4) Hebei North University, Zhangjiakou, Hebei, 075000, China
+  (5) Department of Graduate School, Hebei North University, Zhangjiakou, China
+similar names in the same country (other institution IDs):
+  (a) Hebei University | city: Baoding
+  (b) Hebei Finance University | city: Baoding
+  (c) Hebei Medical University | city: Shijiazhuang
+  (d) North China University of Science and Technology | city: Tangshan
+  (e) North Minzu University | city: Yinchuan
+
+[6] Department of Information Systems, Zefat Academic College, Zefat, Israel
+assigned institution: Zefat Academic College | country: IL | city: Safed | types: education | parents: (none)
+other units under the same institution ID:
+  (1) Galilee Digital Health Research Center, Zefat Academic College, Zefat, Israel
+  (2) Zefat Academic College, Zefat, Israel
+  (3) Department of Physical Therapy, Zefat Academic College, 13206, Zefat, Israel
+  (4) Galilee Digital Health Research Center (GDH), Zefat Academic College, Zefat, Israel
+similar names in the same country (other institution IDs): (none)
+
+[7] Department of Computer Science and Engineering, SVR Engineering College, affiliated with JNTUA, Nandyala, Andhra Pradesh, 518502, India
+assigned institution: SVR Engineering College | country: IN | city: Nandyala | types: education | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs): (none)
+
+[8] Department of Medicine, Faculty of Medicine, University of Malaya, Kuala Lumpur, 50603, Malaysia
+assigned institution: University of Malaya | country: MY | city: Kuala Lumpur | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Jeffrey Cheah School of Medicine and Health Sciences, Faculty of Medicine, University of Malaya, 50603, Kuala Lumpur, Malaysia
+  (2) Faculty of Medicine, University of Malaya, Kuala Lumpur, Malaysia
+  (3) Department of Primary Care Medicine, Faculty of Medicine, Universiti Malaya, Kuala Lumpur, Malaysia
+  (4) Department of Artificial Intelligence, Faculty of Computer Science and Information Technology, University of Malaya, Kuala Lumpur 50603, Malaysia
+  (5) Mushroom Research Centre, University of Malaya, Kuala Lumpur, 50603, Malaysia
+similar names in the same country (other institution IDs):
+  (a) University Malaya Medical Centre | city: Kuala Lumpur
+  (b) Multimedia University | city: Malacca
+  (c) SEGi University | city: Petaling Jaya
+  (d) Sunway University | city: Petaling Jaya
+  (e) UCSI University | city: Kuala Lumpur
+
+[9] Department of Rehabilitation, Municipality of Guldborgsund, Nykoebing F, Denmark
+assigned institution: Municipality of Guldborgsund | country: DK | city: Nykoebing F | types: (none) | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Copenhagen Municipality | city: Copenhagen
+
+[10] ICES Sunnybrook Health Sciences Centre Toronto ON Canada
+assigned institution: ICES | country: CA | city: Toronto | types: (none) | parents: (none)
+other units under the same institution ID:
+  (1) ICES, Toronto, Canada
+  (2) ICES, Sunnybrook Health Sciences Centre, Toronto, Ontario, Canada
+  (3) ICES, Toronto, ON, USA
+  (4) ICES Central, Toronto, Ontario, Canada
+similar names in the same country (other institution IDs): (none)
+
+[11] Department of Bioengineering, Carlos III University, Av. de la Universidad, 30, Leganes, 28911 Madrid, Spain
+assigned institution: Universidad Carlos III de Madrid | country: ES | city: Madrid | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Telematic Engineering and UC3M-BS Institute of Financial Big Data, Universidad Carlos III de Madrid, 28911 Leganes, Madrid, Spain
+  (2) Department of Telematic Engineering, Universidad Carlos III de Madrid, Leganes, 28911 Madrid, Spain
+  (3) Universidad Carlos III Madrid, Madrid, Spain
+  (4) Department of Telematic Engineering, Universidad Carlos III de Madrid, 28911 Leganes, Madrid, Spain
+  (5) Telematic Engineering Department and UC3M-BS Institute of Financial Big Data, Universidad Carlos III de Madrid, Leganes, 28911 Madrid, Spain
+similar names in the same country (other institution IDs):
+  (a) Universidad Complutense de Madrid | city: Madrid
+  (b) Universidad Autónoma de Madrid | city: Madrid
+  (c) Universidad Europea de Madrid | city: Madrid
+  (d) Universidad Politécnica de Madrid | city: Madrid
+  (e) Instituto de Salud Carlos III | city: Madrid
+
+[12] Emperra GmbH E-Health Technologies, Potsdam, Germany
+assigned institution: Emperra GmbH E-Health Technologies | country: DE | city: Potsdam | types: company | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Agilent Technologies (Germany) | city: Frankfurt am Main
+
+[13] Department of Prevention, Corktown Health, Detroit, MI, United States
+assigned institution: Corktown Health | country: US | city: Detroit | types: (none) | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs): (none)
+
+[14] CIBER Fisiopatologia de la Obesidad y Nutricion (CIBEROBN), 28029 Madrid, Spain
+assigned institution: Spanish Biomedical Research Centre in Physiopathology of Obesity and Nutrition | country: ES | city: Madrid | types: facility, funder | parents: (none)
+other units under the same institution ID:
+  (1) CIBER-OBN, Barcelona, Spain
+  (2) Instituto de Salud Carlos III, Centro de Investigacion Biomedica en Red de Fisiopatologia de la Obesidad y Nutricion (CIBEROBN), Madrid 28029, Spain
+similar names in the same country (other institution IDs):
+  (a) Centro de Investigación Biomédica en Red | city: Madrid
+  (b) Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine | city: Madrid
+  (c) Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas | city: Madrid
+  (d) Centro de Investigación Biomédica en Red de Epidemiología y Salud Pública | city: Madrid
+  (e) Centro de Investigación Biomédica en Red de Fragilidad y Envejecimiento Saludable | city: Madrid
+
+[15] Endocrinology, Apollo and Cloud Nine Hospitals, Navi Mumbai, IND
+assigned institution: Apollo Hospitals | country: IN | city: Navi Mumbai | types: healthcare | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Apollo Hospitals | city: Chennai
+  (b) Apollo Hospitals | city: New Delhi
+  (c) Apollo Multispecialty Hospitals | city: Kolkata
+  (d) Indraprastha Apollo Hospitals | city: New Delhi
+  (e) Apollo Hospitals, Jubilee Hills | city: Hyderabad
+
+[16] Centre for Xin'an Medicine and Modernization of Traditional Chinese Medicine of IHM, Hefei, 230031, Anhui, China
+assigned institution: IHM | country: CN | city: Hefei | types: (none) | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs): (none)
+
+[17] Global Consulting, IQVIA, Plymouth Meeting, Pennsylvania, USA
+assigned institution: IQVIA (United States) | country: US | city: Durham | types: company | parents: (none)
+other units under the same institution ID:
+  (1) AI for Healthcare & MedTech, IQVIA, Wayne, PA 19087, United States
+  (2) Therapeutic Center of Excellence, IQVIA, Durham, North Carolina, USA
+  (3) IQVIA, 1 IMS Drive, Plymouth Meeting, PA, 19462, USA
+  (4) IQVIA Real World Insights, USA
+  (5) IQVIA, Durham, North Carolina, USA
+similar names in the same country (other institution IDs): (none)
+
+[18] Centre Medical St Damien, Ambanja, Madagascar
+assigned institution: Centre Medical St Damien | country: MG | city: Ambanja | types: facility | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs): (none)
+
+[19] Microbiology, Faculty of Medicine, Alexandria, Egypt
+assigned institution: Faculty of Medicine | country: EG | city: Alexandria | types: education | parents: (none)
+other units under the same institution ID:
+  (1) Human Genetics, Faculty of Medicine, Alexandria, Egypt
+  (2) Clinical Oncology and Nuclear Medicine, Faculty of Medicine, Alexandria, Egypt
+  (3) Clinical and Experimental Surgery, Faculty of Medicine, Alexandria, Egypt
+similar names in the same country (other institution IDs): (none)
+
+[20] Maimonides Biomedical Research Institute of Cordoba (IMIBIC), Reina Sofia University Hospital, University of Cordoba, Cordoba, Spain
+assigned institution: Instituto Maimónides de Investigación Biomédica de Córdoba | country: ES | city: Córdoba | types: facility | parents: (none)
+other units under the same institution ID:
+  (1) Hospital Universitario Reina Sofia, Instituto Maimonides de Investigacion Biomedica de Cordoba (IMIBIC), Universidad de Cordoba, 14014 Cordoba, Spain
+  (2) Maimonides Institute of Biomedical Research of Cordoba (IMIBIC), Cordoba, Spain
+  (3) Maimonides Institute for Biomedical Research in Cordoba (IMIBIC), Cordoba, Spain
+  (4) Unit of Biostatistics, Maimonides Biomedical Research Institute of Cordoba (IMIBIC), Cordoba, Cordoba, 14004, Spain
+  (5) Maimonides Institute for Biomedical Research of Cordoba (IMIBIC), University of Cordoba, 14004 Cordoba, Spain
+similar names in the same country (other institution IDs):
+  (a) Instituto de Investigacion Biomedica de Navarra | city: Pamplona
+  (b) Instituto de Investigación Biomédica de Lleida | city: Lleida
+  (c) Instituto de Investigación Biomédica de Málaga | city: Málaga
+  (d) Instituto de Investigación Biomédica de Salamanca | city: Salamanca
+  (e) Biomedical Research and Innovation Institute of Cadiz | city: Cadiz
+
+[21] INSERM, Centre d'Investigation Clinique CIC-P 9501, Nancy, France
+assigned institution: Inserm | country: FR | city: Paris | types: funder, government | parents: (none)
+other units under the same institution ID:
+  (1) Center for Research in Epidemiology and Population Health (CESP), INSERM, Villejuif (Paris), Ile-de-France, France
+  (2) Sorbonne Paris Cite, UMR U1153 Inserm/U1125 Inra/Cnam/Universite Paris 13, Bobigny, France
+  (3) Institut National de la Sante et de la Recherche Medicale (INSERM), Universite Paul Sabatier Toulouse III, UMR1048, Institute of Metabolic and Cardiovascular Diseases, Laboratoire de Biochimie, CHU Toulouse, Toulouse, France
+  (4) INSERM U1082, Poitiers, France
+  (5) Institut National de la Sante et de la Recherche Medicale (U986), Bicetre Hospital, Paris-Sud University, Paris, France
+similar names in the same country (other institution IDs):
+  (a) Bordeaux Population Health | city: Bordeaux
+  (b) Centre International de Recherche en Infectiologie | city: Lyon
+  (c) CIC Rennes | city: Rennes
+  (d) Institut national de recherche en sciences et technologies du numérique | city: Le Chesnay-Rocquencourt
+  (e) Centre National de la Recherche Scientifique | city: Paris
+
+[22] Institute for Family Medicine, University Medical Center Schleswig-Holstein, Lubeck Campus, Lubeck, Germany
+assigned institution: University Medical Center Schleswig-Holstein, Campus Lubeck | country: DE | city: Lubeck | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Division of Paediatric Endocrinology and Diabetology, University Medical Center Schleswig-Holstein, Campus Lubeck, Lubeck, Germany
+similar names in the same country (other institution IDs):
+  (a) University Medical Centre of Schleswig-Holstein | city: Luebeck
+  (b) University Hospital Schleswig-Holstein | city: Kiel
+  (c) University of Lübeck | city: Lübeck
+  (d) HELIOS Klinikum Schleswig | city: Schleswig
+  (e) Rhon Klinikum - Campus Bad Neustadt | city: Bad Neustadt an der Saale
+
+[23] Tower Hamlets Network 1 Primary Care Network, London, UK
+assigned institution: Tower Hamlets Network 1 Primary Care Network | country: GB | city: London | types: (none) | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Brooklands and Northenden (Wythenshawe) Primary Care Network | city: Manchester
+  (b) Health Innovation Network South London | city: London
+
+[24] Agilent Technologies UK Ltd, Agilent Technologies UK Ltd., Edinburgh, UK
+assigned institution: Agilent Technologies UK Ltd | country: GB | city: Edinburgh | types: company | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Amazon UK Services Ltd. | city: London
+  (b) Arthritis UK | city: London
+  (c) Diabetes UK | city: London
+  (d) epHealth UK | city: London
+  (e) Cancer Research UK | city: London
+
+[25] Tandem Diabetes Care, San Diego, California, USA
+assigned institution: Tandem Diabetes Care (United States) | country: US | city: San Diego | types: company, funder | parents: (none)
+other units under the same institution ID:
+  (1) Tandem Diabetes Care, San Diego, California
+similar names in the same country (other institution IDs): (none)

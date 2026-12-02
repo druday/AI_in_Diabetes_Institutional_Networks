@@ -1,0 +1,294 @@
+Check these 25 institution assignments. Each block: [item id] the unit text, the assigned institution, other units under the same institution ID, and similar names in the same country.
+
+[1] Center for International Health (CIH), Ludwig-Maximilians-Universitat (LMU), Leopoldstrasse 7, 80802, Munich, Germany
+assigned institution: Ludwig-Maximilians-Universität München | country: DE | city: Munich | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Institute of Ethics, History and Theory of Medicine, Ludwig-Maximilians-University, Munich, Germany
+  (2) Institute for Medical Information Processing, Ludwig-Maximilians-University, Biometry, and Epidemiology, Munich, Germany
+  (3) Pathologisches Institut, Medizinische Fakultat, LMU Munchen, Munich, Germany
+  (4) Department of Psychological Methods and Assessment, Ludwigs-Maximilian University Munich, Munich, Germany
+  (5) Chair of Epidemiology, Ludwig-Maximilians-University Munchen, Munich, Germany
+similar names in the same country (other institution IDs):
+  (a) Technical University of Munich | city: Munich
+  (b) Universität der Bundeswehr München | city: Munich
+  (c) University of Freiburg | city: Freiburg im Breisgau
+  (d) University of Würzburg | city: Würzburg
+  (e) TUM Klinikum | city: Munich
+
+[2] Global Health, York University, Toronto, Ontario, Canada
+assigned institution: York University | country: CA | city: Toronto | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) School of Health Policy and Management, Faculty of Health, York University, Toronto, ON, Canada
+  (2) Department of Mathematics & Statistics, York University, Toronto, Canada
+  (3) York University, Toronto, Canada
+  (4) Pain Mechanisms Lab, Department of Psychology, York University, Toronto, ON, Canada
+  (5) Department of Mathematics and Statistics, York University, 4700 Keele Street, Toronto, Ontario, M3J 1P3, Canada
+similar names in the same country (other institution IDs):
+  (a) North York General Hospital | city: Toronto
+
+[3] Walgreens, 1640 South Main Street, Athol, Massachusetts, USA
+assigned institution: Walgreens (United States) | country: US | city: Grayslake | types: company, funder | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs): (none)
+
+[4] Dr. B. C. Roy College of Pharmacy & Allied Health Sciences, Durgapur, 713206, India
+assigned institution: Dr. B. C. Roy College of Pharmacy & Allied Health Sciences | country: IN | city: Durgapur | types: education | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Dr. NTR University of Health Sciences | city: Vijayawada
+  (b) Dr Mahalingam College of Engineering & Technology | city: Pollachi
+  (c) KLE Technological University | city: Hubballi
+  (d) Pandit Bhagwat Dayal Sharma University of Health Sciences | city: Rohtak
+  (e) D.B.F. Dayanand College of Arts & Science | city: Solapur
+
+[5] Centre for Research in Health and Social Care Management (CERGAS), Government, Health and Non Profit Division, SDA Bocconi, Via Sarfatti 10, 20136, Milan, Italy
+assigned institution: SDA Bocconi | country: IT | city: Milan | types: (none) | parents: (none)
+other units under the same institution ID:
+  (1) Centre for Research on Health and Social Care Management (CERGAS), Government, Health and Not for Profit Division, SDA Bocconi School of Management, Milan, Italy
+  (2) Centre for Research in Health and Social Care Management (CERGAS), Government, Health and Non Profit Division, SDA Bocconi, Milan, Italy
+similar names in the same country (other institution IDs):
+  (a) Bocconi University | city: Milan
+
+[6] Thrombosis Expertise Center, Heart and Vascular Center, Maastricht University Medical Center, Maastricht, The Netherlands
+assigned institution: Maastricht University Medical Centre | country: NL | city: Maastricht | types: funder, healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Heart and Vascular Centre, Maastricht University Medical Centre+, Maastricht, The Netherlands
+  (2) Department of Plastic, Reconstructive, and Hand Surgery, Maastricht University Medical Center+, P.O. Box 5800, Maastricht, AZ 6202, the Netherlands
+  (3) Department of Endocrinology and Internal Medicine, Maastricht University Medical Centre, Maastricht, Netherlands
+  (4) Department of Clinical Genetics, Maastricht University Medical Center, Maastricht, the Netherlands
+  (5) Department of Internal Medicine, Division of General Internal Medicine, Maastricht University Medical Centre+, Maastricht, the Netherlands
+similar names in the same country (other institution IDs):
+  (a) Maastricht University | city: Maastricht
+  (b) Amsterdam UMC | city: Amsterdam
+  (c) University Medical Center Utrecht | city: Utrecht
+  (d) Amsterdam UMC locatie AMC | city: Amsterdam
+  (e) Amsterdam UMC Location University of Amsterdam | city: Amsterdam
+
+[7] UKM Medical Molecular Biology Institute (UMBI), Universiti Kebangsaan Malaysia (UKM), 56000, Kuala Lumpur, Malaysia
+assigned institution: National University of Malaysia | country: MY | city: Bangi | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Public Health Medicine, Faculty of Medicine, Universiti Kebangsaan Malaysia, 56000, Kuala Lumpur, Malaysia
+  (2) Centre for Software Technology and Management, Faculty of Information Science and Technology, Universiti Kebangsaan Malaysia (UKM), Bangi 43600, Selangor, Malaysia
+  (3) Faculty of Medicine, Universiti Kebangsaan Malaysia, Cheras, Kuala Lumpur, Malaysia
+  (4) Tuanku Muhriz Royal Chair, National University of Malaysia, Bangi, Malaysia
+  (5) Department of Electrical, Electronic and System Engineering, Universiti Kebangsaan Malaysia, Bangi 43600, Selangor, Malaysia
+similar names in the same country (other institution IDs):
+  (a) National Defence University of Malaysia | city: Kuala Lumpur
+  (b) University Kebangsaan Malaysia Medical Centre | city: Kuala Lumpur
+  (c) University of Malaysia | city: Kuala Lumpur
+  (d) Universiti Malaysia Kelantan | city: Kota Bharu
+  (e) Universiti Malaysia Perlis | city: Perlis
+
+[8] Translational Bioinformatics Group, MRI-UQ, TRI, Brisbane, Australia
+assigned institution: MRI-UQ | country: AU | city: Brisbane | types: (none) | parents: (none)
+other units under the same institution ID:
+  (1) Cancer Immunotherapies Group, MRI-UQ, TRI, Brisbane, Australia
+similar names in the same country (other institution IDs): (none)
+
+[9] Computer Centre, Semmelweis University, Budapest, Hungary
+assigned institution: Semmelweis University | country: HU | city: Budapest | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Doctoral School, Semmelweis University, Budapest, Hungary
+  (2) Department of Medicine and Oncology, Semmelweis University, Budapest, Hungary
+  (3) Department of Surgery Transplantation and Gastroenterology, Semmelweis University, Budapest, Hungary
+  (4) Department of Urology, Semmelweis University, Budapest, Hungary
+  (5) Centre for Health Technology Assessment, Semmelweis University, Budapest, Hungary
+similar names in the same country (other institution IDs):
+  (a) Obuda University | city: Budapest
+  (b) University of Debrecen | city: Debrecen
+  (c) University of Pannonia | city: Veszprém
+  (d) Corvinus University of Budapest | city: Budapest
+  (e) Széchenyi István University | city: Győr
+
+[10] Department of Interventional Medicine, Jin Qiu Hospital of Liaoning Province, Shenyang 110016, Liaoning Province, China
+assigned institution: Jin Qiu Hospital | country: CN | city: Shenyang | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Health Management Center, Jin Qiu Hospital, Liaoning, China
+similar names in the same country (other institution IDs): (none)
+
+[11] Binzhou Hospital of Chinese Medicine, Binzhou, Shandong Province, China
+assigned institution: Binzhou Hospital of Chinese Medicine | country: CN | city: Binzhou | types: healthcare | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Shandong Medical and Pharmaceutical University | city: Yantai
+
+[12] Department of Internal Medicine, Section on Endocrinology and Metabolism, Wake Forest School of Medicine, Winston-Salem, NC, USA
+assigned institution: Wake Forest School of Medicine | country: US | city: Winston-Salem | types: education | parents: (none)
+other units under the same institution ID:
+  (1) Department of Biostatistics and Data Science, Division of Public Health Sciences, Wake Forest School of Medicine, Winston-Salem, North Carolina
+  (2) Wake Forest School of Medicine, Winston Salem, NC
+  (3) Division of Public Health Sciences, Wake Forest School of Medicine, Winston-Salem, NC, USA
+  (4) Departments of Epidemiology and Prevention, and Ophthalmology, Wake Forest School of Medicine, Winston-Salem, NC, USA
+  (5) Department of Physician Assistant Studies, Wake Forest School of Medicine, Winston-Salem, North Carolina, USA
+similar names in the same country (other institution IDs):
+  (a) Wake Forest University | city: Winston-Salem
+  (b) Wake Forest Baptist Health | city: Winston Salem
+  (c) Atrium Health Wake Forest Baptist | city: Winston-Salem
+  (d) Wake Forest University Health Sciences | city: Winston-Salem
+  (e) Wake County Human Services | city: Raleigh
+
+[13] Department of Urology, The First Affiliated Hospital of Chongqing Medical University, Chongqing, China
+assigned institution: The Affiliated Yongchuan Hospital of Chongqing Medical University | country: CN | city: Chongqing | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Department of Emergency, The First Affiliated Hospital of Chongqing Medical University, Yuzhong District, Chongqing, 400016, China
+  (2) Department of Orthopaedic Surgery, Chongqing Municipal Health Commission Key Laboratory of Musculoskeletal Regeneration and Translational Medicine/Orthopaedic Research Laboratory, The First Affiliated Hospital of Chongqing Medical University, Chongqing, China
+  (3) Department of Orthopedics, The First Affiliated Hospital of Chongqing Medical University, Chongqing 400016, China
+  (4) Department of Infectious Diseases, The First Affiliated Hospital of Chongqing Medical University, Chongqing, China
+  (5) Department of Nursing, the First Affiliated Hospital of Chongqing Medical University, Chongqing, China
+similar names in the same country (other institution IDs):
+  (a) Second Affiliated Hospital of Chongqing Medical University | city: Chongqing
+  (b) Children's Hospital of Chongqing Medical University | city: Chongqing
+  (c) Chongqing Medical University | city: Chongqing
+  (d) Chongqing University of Technology | city: Chongqing
+  (e) Chongqing University of Posts and Telecommunications | city: Chongqing
+
+[14] Child Study Center, Yale School of Medicine, New Haven, CT, United States
+assigned institution: Yale University | country: US | city: New Haven | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Yale University School of Medicine, New Haven, Connecticut
+  (2) Department of Computer Science, Yale University, New Haven, CT, USA
+  (3) Department of Ophthalmology and Visual Science, Yale University, 300 George Street, New Haven, CT, 06511, United States, 1 2037763539
+  (4) Department of Medicine, Yale University, New Haven, Connecticut
+  (5) Yale School of Medicine, New Haven, Connecticut
+similar names in the same country (other institution IDs):
+  (a) Yale Cancer Center | city: New Haven
+  (b) Yale New Haven Hospital | city: New Haven
+  (c) Yale School of Nursing | city: West Haven
+  (d) Yale New Haven Health System | city: New Haven
+  (e) Yale School of Public Health | city: New Haven
+
+[15] Section for Nutrition Research, Department of Metabolism, Digestion and Reproduction, Imperial College London, London, United Kingdom
+assigned institution: Imperial College London | country: GB | city: London | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Imperial College London, South Kensington, London SW7 2BX, UK
+  (2) Department of Diabetes, Endocrinology, and Reproduction, Imperial College London, London, United Kingdom
+  (3) Department of Electrical and Electronic Engineering, Centre for Bio-Inspired Technology, Institute of Biomedical Engineering, Imperial College London, London, United Kingdom
+  (4) Health Data Research UK London at Imperial College London, Exhibition Road, London, SW7 2AZ, UK
+  (5) Faculty of Medicine, 4615Imperial College London, London, UK
+similar names in the same country (other institution IDs):
+  (a) University College London | city: London
+  (b) Imperial College Health Partners | city: London
+  (c) King's College London | city: London
+  (d) Queen Mary University of London | city: London
+  (e) Imperial College Healthcare NHS Trust | city: London
+
+[16] Faculty of Medicine, Tartu University, 50411, Tartu, Estonia
+assigned institution: University of Tartu | country: EE | city: Tartu | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Institute of Computer Science, University of Tartu, 51009, Tartu, Estonia
+  (2) Quretec, Software Technology and Applications Competence Center, University of Tartu, Tartu, Estonia
+  (3) University of Tartu, Tartu, Estonia
+  (4) Department of Biotechnology, Institute of Molecular and Cell Biology, University of Tartu, Tartu, Estonia
+  (5) Estonian Genome Center, University of Tartu, Tartu, Estonia
+similar names in the same country (other institution IDs):
+  (a) Tartu University Hospital | city: Tartu
+
+[17] Hefei Cancer Hospital, Chinese Academy of Sciences, Hefei, Anhui, China
+assigned institution: Chinese Academy of Sciences | country: CN | city: Beijing | types: funder, government | parents: (none)
+other units under the same institution ID:
+  (1) Zhuhai Institute of Advanced Technology Chinese Academy of Sciences, Zhuhai 519000, China
+  (2) ShenZhen Key Lab of Computer Vision and Pattern Recognition, Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, China
+  (3) Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing 100094, China
+  (4) Guangdong-Hong Kong-Macao Joint Laboratory of Human-Machine Intelligence-Synergy Systems, Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, China
+  (5) Academy of Mathematics and Systems Science, Chinese Academy of Sciences Beijing, China
+similar names in the same country (other institution IDs): (none)
+
+[18] Renal Division, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA
+assigned institution: Brigham and Women's Hospital | country: US | city: Boston | types: funder, healthcare | parents: Mass General Brigham; Tufts University
+other units under the same institution ID:
+  (1) Artificial Intelligence in Medicine (AIM) Program, Brigham and Women's Hospital - Harvard Medical School, Boston, MA, USA
+  (2) Brigham and Women's Hospital Heart and Vascular Center, Department of Medicine, Harvard Medical School, Boston, MA, USA
+  (3) Department of Dermatology, Brigham and Women's Hospital, Harvard Medical School, Boston, Massachusetts 02115, USA
+  (4) Division of Endocrinology, Brigham and Women's Hospital, Harvard Medical School, Boston, MA 02115, USA
+  (5) Division of Endocrinology, Department of Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, Massachusetts, USA
+similar names in the same country (other institution IDs):
+  (a) Brigham and Women's Faulkner Hospital | city: Boston
+  (b) Brigham Young University | city: Provo
+  (c) Mass General Brigham | city: Boston
+
+[19] Center for Data Science, New York University, New York City, New York, USA
+assigned institution: New York University | country: US | city: New York | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Medicine, NYU Grossman School of Medicine, New York, NY, United States
+  (2) Department of Ophthalmology, New York University School of Medicine, New York
+  (3) Department of Population Health, NYU Langone Medical Center, New York University, New York, New York
+  (4) Department of Biology, New York University, New York, NY 10003, USA New York University Center for Genomics and Systems Biology, New York, NY 10003, USA Computer Science Department, New York University, New York, NY 10003, USA Simons Center for Data Analysis, Simons Foundation, New York, NY 10010, USA Simons Foundation, New York, NY 10010, USA
+  (5) Department of Biology, New York University, New York, NY 10003, USA New York University Center for Genomics and Systems Biology, New York, NY 10003, USA
+similar names in the same country (other institution IDs):
+  (a) State University of New York | city: Albany
+  (b) City University of New York | city: New York
+  (c) Binghamton University | city: Binghamton
+  (d) Brooklyn College | city: Brooklyn
+  (e) New York Medical College | city: Valhalla
+
+[20] Linde Inc., Tonawanda, NY 14150, USA
+assigned institution: Linde (United States) | country: US | city: Bridgewater | types: company | parents: Linde (Germany)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Linde Engineering Americas | city: Tonawanda
+
+[21] Department of Clinical and Molecular MedicineNorwegian University of Science and Technology (NTNU)7491TrondheimNorway
+assigned institution: Norwegian University of Science and Technology | country: NO | city: Trondheim | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of ICT and Natural Sciences, Norwegian University of Science and Technology, Alesund, Norway
+  (2) ISB, Norwegian University of Science and Technology, Trondheim, Norway
+  (3) K.G. Jebsen Center for Genetic Epidemiology, Department of Public Health and Nursing, Faculty of Medicine and Health, Norwegian University of Science and Technology, Trondheim, Norway
+  (4) Jebsen Centre for Genetic Epidemiology, Department of Public Health and Nursing, Norwegian University of Science and Technology, Trondheim 7491, Norway
+  (5) Department of Neuroscience, Norwegian Electronic Health Record Research Centre, Faculty of Medicine and Health Sciences, Norwegian University of Science and Technology, Trondheim, Norway
+similar names in the same country (other institution IDs):
+  (a) Norwegian University of Life Sciences | city: Ås
+  (b) UiT The Arctic University of Norway | city: Tromsø
+  (c) Norwegian School of Economics | city: Bergen
+  (d) Norwegian Institute of Public Health | city: Oslo
+  (e) Norges Blindeforbund | city: Oslo
+
+[22] School of Computing, SASTRA Deemed to be University, Thanjavur, India
+assigned institution: SASTRA Deemed University | country: IN | city: Thanjavur | types: education | parents: (none)
+other units under the same institution ID:
+  (1) SASTRA Deemed University, Chennai, India
+  (2) Department of Information Technology, School of Computing, SASTRA Deemed University, Thanjavur, 613401, Tamilnadu, India
+  (3) SASTRA Deemed to be University, Thanjavur, Tamil Nadu, India
+  (4) School of Computing, SASTRA Deemed University, Thanjavur 613401, India
+  (5) Department of Maths, School of SASH, SASTRA Deemed University, Thanjavur 613401, India
+similar names in the same country (other institution IDs):
+  (a) SASTRA University | city: Thanjavur
+  (b) SASTRA Deemed University, SRC Kumbakonam | city: Thanjavur
+  (c) Saveetha University | city: Chennai
+  (d) Bharati Vidyapeeth (Deemed to be University) | city: Pune
+  (e) Koneru Lakshmaiah Education Foundation | city: Vijayawada
+
+[23] Doheny Eye Institute, University of California Los Angeles, Los Angeles, USA
+assigned institution: Doheny Eye Institute | country: US | city: Los Angeles | types: facility | parents: (none)
+other units under the same institution ID:
+  (1) Doheny Image Reading and Research Laboratory, Doheny Eye Institute, 150 North Orange Grove Blvd, Pasadena, CA 91103, USA
+  (2) Doheny Image Reading Center, Doheny Eye Institute
+  (3) Doheny Image Reading Center, Doheny Eye Institute, Los Angeles, California
+  (4) Doheny Eye Institute, UCLA, Los Angeles, California
+  (5) Doheny Image Analysis Laboratory, Doheny Eye Institute, 150 N. Orange Grove Blvd., Pasadena, CA 91103, USA
+similar names in the same country (other institution IDs):
+  (a) Doheny Eye Center | city: Arcadia
+
+[24] Division of Pediatric Endocrinology, Stanford University, Palo Alto, California
+assigned institution: Stanford University | country: US | city: Stanford | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Immunology Program, Stanford University School of Medicine, 240 Pasteur Drive, Palo Alto CA, 94304, United States
+  (2) Department of Health Research and Policy, Stanford University School of Medicine, Stanford, CA, United States
+  (3) Department of Genetics, Center for Genomics and Personalized Medicine, Stanford University School of Medicine, Stanford, CA, USA
+  (4) Department of Emergency Medicine, Stanford School of Medicine, Stanford, CA, USA
+  (5) Program in Epithelial Biology, Stanford University School of Medicine, Stanford, California 94305, USA
+similar names in the same country (other institution IDs):
+  (a) Stanford Medicine | city: Stanford
+  (b) SRI International | city: Menlo Park
+  (c) Stanford Blood Center | city: Palo Alto
+  (d) Stanford Health Care | city: Stanford
+  (e) Stanford Medical Center | city: Palo Alto
+
+[25] Guangzhou Panyu District Maternal and Child Health Hospital
+assigned institution: Guangzhou Panyu District Maternal and Child Health Hospital | country: CN | city: Guangzhou | types: healthcare | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Tianhe District Maternal and Child Hospital of Guangzhou | city: Guangzhou
+  (b) The Guangzhou Development District Hospital | city: Guangzhou
+  (c) Guangzhou Center for Disease Control and Prevention | city: Guangzhou
+  (d) Guangzhou Occupational Disease Prevention and Treatment Hospital | city: Guangzhou
+  (e) Guangzhou Regenerative Medicine and Health Guangdong Laboratory | city: Guangzhou

@@ -1,0 +1,298 @@
+{
+ "batch_id": "cb0001",
+ "reading": "check_country",
+ "attempt": 1,
+ "model_requested": "claude-opus-5-5",
+ "models_used": [
+  "claude-haiku-5-5",
+  "claude-opus-5-5"
+ ],
+ "answered_at": "2026-11-28T15:59:44+00:00",
+ "elapsed_s": 24.6,
+ "duration_ms": 23552,
+ "cost_usd": 0.10053340000000001,
+ "usage": {
+  "duration_api_ms": 24528,
+  "num_turns": 2,
+  "input_tokens": 2,
+  "output_tokens": 3284,
+  "cache_creation_input_tokens": 4320,
+  "cache_read_input_tokens": 0,
+  "web_search_requests": 0,
+  "web_fetch_requests": 0,
+  "web_search_requests_by_model": 0,
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2759,
+    "outputTokens": 19,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "webSearchRequests": 0,
+    "costUSD": 0.00028540000000000005
+   },
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 3284,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4320,
+    "webSearchRequests": 0,
+    "costUSD": 0.100248
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "subtype": "success"
+ },
+ "records": [
+  {
+   "id": "1",
+   "text_start": "Nanjing University of Aeronautics and As",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Nanjing, China.",
+   "email_scrubbed": 0,
+   "unit_id": "c098",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "2",
+   "text_start": "Mercer University School of Medicine, Sa",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Savannah, GA, USA.",
+   "email_scrubbed": 0,
+   "unit_id": "c121",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "3",
+   "text_start": "Department of Health Policy and Manageme",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names New Orleans, LA, United States.",
+   "email_scrubbed": 0,
+   "unit_id": "c133",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "4",
+   "text_start": "Institute of Diabetes and Regeneration R",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Garching, Germany.",
+   "email_scrubbed": 0,
+   "unit_id": "c003",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "5",
+   "text_start": "Department of Information Technology, Sc",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Jaipur, Rajasthan, India.",
+   "email_scrubbed": 0,
+   "unit_id": "c126",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "6",
+   "text_start": "Helen Schneider Hospital for Women, Rabi",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Petach Tikva, Israel.",
+   "email_scrubbed": 0,
+   "unit_id": "c091",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "7",
+   "text_start": "Shanghai Belt and Road International Joi",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The last place named is Shanghai, China.",
+   "email_scrubbed": 0,
+   "unit_id": "c188",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "8",
+   "text_start": "Heyuan People's Hospital, Heyuan 517000,",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Heyuan, China.",
+   "email_scrubbed": 0,
+   "unit_id": "c196",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "9",
+   "text_start": "Vanderbilt University Medical Center, Na",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Nashville, USA.",
+   "email_scrubbed": 0,
+   "unit_id": "c118",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "10",
+   "text_start": "Metabolic, Cardiovascular, and Aging Clu",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Jakarta, Indonesia.",
+   "email_scrubbed": 0,
+   "unit_id": "c112",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "11",
+   "text_start": "Centre for Measurement & Information in",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names London, U.K.",
+   "email_scrubbed": 0,
+   "unit_id": "c113",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "12",
+   "text_start": "BRAC James P. Grant School of Public Hea",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Dhaka, Bangladesh.",
+   "email_scrubbed": 0,
+   "unit_id": "c020",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "13",
+   "text_start": "Center for Biomedicine and Community Hea",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Hanoi, Vietnam.",
+   "email_scrubbed": 0,
+   "unit_id": "c054",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "14",
+   "text_start": "Norwich Medical School, University of Ea",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Norwich, UK.",
+   "email_scrubbed": 0,
+   "unit_id": "c077",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "15",
+   "text_start": "School of Mathematics, Computer Science",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names London, United Kingdom.",
+   "email_scrubbed": 0,
+   "unit_id": "c074",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "16",
+   "text_start": "Department of Cardiology, Rijnstate Hosp",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Arnhem, The Netherlands.",
+   "email_scrubbed": 0,
+   "unit_id": "c036",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "17",
+   "text_start": "LAUM, UMR CNRS 6613, Le Mans, France",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Le Mans, France.",
+   "email_scrubbed": 0,
+   "unit_id": "c066",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "18",
+   "text_start": "Antenatal Care Clinic, Shuangliu Materna",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Chengdu, China.",
+   "email_scrubbed": 0,
+   "unit_id": "c108",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "19",
+   "text_start": "School of Data Science, City University",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Hong Kong SAR is named before China, so the territory code HK applies.",
+   "email_scrubbed": 0,
+   "unit_id": "c114",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "20",
+   "text_start": "El Campello Primary Health Care Center,",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Alicante, Spain.",
+   "email_scrubbed": 0,
+   "unit_id": "c190",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "21",
+   "text_start": "Ipsos Healthcare, New York, NY, United S",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names New York, NY, United States.",
+   "email_scrubbed": 0,
+   "unit_id": "c004",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "22",
+   "text_start": "Department of Physiology, University of",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Porto, Portugal.",
+   "email_scrubbed": 0,
+   "unit_id": "c010",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "23",
+   "text_start": "Direttore Generale, Azienda Ospedaliero-",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Roma is Rome, which is read as Italy, and the Italian institution supports this.",
+   "email_scrubbed": 0,
+   "unit_id": "c007",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "24",
+   "text_start": "Department of Computer Science, Faculty",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Tromso, Norway.",
+   "email_scrubbed": 0,
+   "unit_id": "c184",
+   "batch_id": "cb0001"
+  },
+  {
+   "id": "25",
+   "text_start": "Hepatitis Research CenterCollege of Medi",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "The text names Kaohsiung, Taiwan.",
+   "email_scrubbed": 0,
+   "unit_id": "c082",
+   "batch_id": "cb0001"
+  }
+ ]
+}

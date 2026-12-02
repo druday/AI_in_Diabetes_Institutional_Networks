@@ -1,0 +1,182 @@
+{
+ "batch_id": "cb0007",
+ "set": "country",
+ "seed": 20261247,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "c042",
+   "text": "GENEWIZ, South Plainfield, New Jersey, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "2",
+   "unit_id": "c057",
+   "text": "NFF Center for Basic Metabolic Research and Department of Biomedical Sciences, University of Copenhagen, Copenhagen, Denmark",
+   "label": "DK",
+   "label_shown": "Denmark (DK)"
+  },
+  {
+   "id": "3",
+   "unit_id": "c099",
+   "text": "Professor, Department of Computer Science and Engineering, Saveetha School of Engineering, Saveetha Institute of Medical And Technical Sciences, Tamil Nadu, 602105, India",
+   "label": "IN",
+   "label_shown": "India (IN)"
+  },
+  {
+   "id": "4",
+   "unit_id": "c136",
+   "text": "University College London, UK [initials]",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "id": "5",
+   "unit_id": "c033",
+   "text": "Department of Law and Criminology, University of East London, East London, UK",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "id": "6",
+   "unit_id": "c096",
+   "text": "Department of Otolaryngology, Head and Neck Surgery, Universitatsmedizin Mainz, Mainz, Germany",
+   "label": "DE",
+   "label_shown": "Germany (DE)"
+  },
+  {
+   "id": "7",
+   "unit_id": "c143",
+   "text": "Institute of Pathology, University Hospital of Cologne, Cologne, Germany",
+   "label": "DE",
+   "label_shown": "Germany (DE)"
+  },
+  {
+   "id": "8",
+   "unit_id": "c161",
+   "text": "Department of Endocrinology and Nutrition, Hospital de la Santa Creu i Sant Pau, Centro de Investigacion Biomedica En Red- Biotecnologia Biomedicina Nanotecnologia, Barcelona, Spain",
+   "label": "ES",
+   "label_shown": "Spain (ES)"
+  },
+  {
+   "id": "9",
+   "unit_id": "c008",
+   "text": "Department of Human Genetics, David Geffen School of Medicine at UCLA, University of California, Los Angeles, Los Angeles CA, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "10",
+   "unit_id": "c103",
+   "text": "Department of Surgery, Heilongjiang Academy of Traditional Chinese Medicine, Harbin, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "11",
+   "unit_id": "c171",
+   "text": "University of Jeddah, Jeddah, Saudi Arabia",
+   "label": "SA",
+   "label_shown": "Saudi Arabia (SA)"
+  },
+  {
+   "id": "12",
+   "unit_id": "c164",
+   "text": "Department of Computer Science, College of Computer Engineering and Sciences, Prince Sattam Bin Abdulaziz University, 16273, Al-Kharj, Saudi Arabia",
+   "label": "SA",
+   "label_shown": "Saudi Arabia (SA)"
+  },
+  {
+   "id": "13",
+   "unit_id": "c181",
+   "text": "Sidney Kimmel Medical School, Thomas Jefferson University, Philadelphia, PA 19107, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "14",
+   "unit_id": "c135",
+   "text": "Department of Obstetrics and Gynecology, Inha University Hospital, Inha University College of Medicine, Incheon 22212, Republic of Korea",
+   "label": "KR",
+   "label_shown": "South Korea (KR)"
+  },
+  {
+   "id": "15",
+   "unit_id": "c194",
+   "text": "Carle Illinois College of Medicine, University of Illinois at Urbana-Champaign, Urbana, IL 61801, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "16",
+   "unit_id": "c165",
+   "text": "Department of Pediatrics, Montreal Children's Hospital, Montreal, QC, Canada",
+   "label": "CA",
+   "label_shown": "Canada (CA)"
+  },
+  {
+   "id": "17",
+   "unit_id": "c073",
+   "text": "Department of Health Outcomes and Policy, University of Florida, Gainesville, FL, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "18",
+   "unit_id": "c154",
+   "text": "Unilever R&D, Colworth Science Park, Sharnbrook MK44 1LQ, UK",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "id": "19",
+   "unit_id": "c124",
+   "text": "Health Information Management Research Center, Department of Health Information Management and Technology, School of Allied Health Professions, Kashan University of Medical Sciences, Pezeshk Blvd, 5th of Qotbe Ravandi Blvd - Pardis Daneshgah, Kashan, IR Iran",
+   "label": "IR",
+   "label_shown": "Iran (IR)"
+  },
+  {
+   "id": "20",
+   "unit_id": "c022",
+   "text": "Division of Nephrology, University of Washington, Seattle [initials]",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "21",
+   "unit_id": "c009",
+   "text": "Division of Endocrinology, Diabetes and Metabolism, Department of Medicine, SUNY Upstate Medical University, Syracuse, New York",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "22",
+   "unit_id": "c049",
+   "text": "winDiab gGmbH, Scientific Institute of Resident Diabetologists, Neuss, Germany",
+   "label": "DE",
+   "label_shown": "Germany (DE)"
+  },
+  {
+   "id": "23",
+   "unit_id": "c172",
+   "text": "Biomedical Science Department, College of Health Technology of Coimbra, Polytechnic Institute of Coimbra, Sao Martinho do Bispo, 3046-854 Coimbra, Portugal",
+   "label": "PT",
+   "label_shown": "Portugal (PT)"
+  },
+  {
+   "id": "24",
+   "unit_id": "c163",
+   "text": "Institute of Diabetes, School of Medicine, Southeast University, Nanjing, People's Republic of China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "25",
+   "unit_id": "c035",
+   "text": "Nagasaki University Graduate School of Biomedical Sciences, Nagasaki, Japan",
+   "label": "JP",
+   "label_shown": "Japan (JP)"
+  }
+ ]
+}

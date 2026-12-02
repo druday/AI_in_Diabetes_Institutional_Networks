@@ -1,0 +1,298 @@
+{
+ "batch_id": "fb0003",
+ "reading": "check_funder",
+ "attempt": 1,
+ "model_requested": "claude-opus-5-5",
+ "models_used": [
+  "claude-haiku-5-5",
+  "claude-opus-5-5"
+ ],
+ "answered_at": "2026-11-28T16:00:32+00:00",
+ "elapsed_s": 24.6,
+ "duration_ms": 23822,
+ "cost_usd": 0.0940776,
+ "usage": {
+  "duration_api_ms": 25365,
+  "num_turns": 2,
+  "input_tokens": 2,
+  "output_tokens": 2887,
+  "cache_creation_input_tokens": 4492,
+  "cache_read_input_tokens": 0,
+  "web_search_requests": 0,
+  "web_fetch_requests": 0,
+  "web_search_requests_by_model": 0,
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2936,
+    "outputTokens": 200,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "webSearchRequests": 0,
+    "costUSD": 0.00039359999999999997
+   },
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 2887,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4492,
+    "webSearchRequests": 0,
+    "costUSD": 0.093684
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "subtype": "success"
+ },
+ "records": [
+  {
+   "id": "1",
+   "text_start": "P30 AG044281/AG/NIA NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NIA, NIDA and NCATS grants are NIH, which is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f102",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "2",
+   "text_start": "K01 DK120807/DK/NIDDK NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NIDDK grant is NIH, which is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f009",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "3",
+   "text_start": "P30 AG010124/AG/NIA NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NIA and NINDS grants are NIH, which is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f061",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "4",
+   "text_start": "801790/ERC_/European Research Council/In",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The only grant is from the European Research Council, which is not US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f067",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "5",
+   "text_start": "HHSN268200900027C/HL/NHLBI NIH HHS/Unite",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NHLBI and NIA grants are NIH, which is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f006",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "6",
+   "text_start": "HRBI_/Health Research Board/Ireland",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The only grant is from Ireland's Health Research Board.",
+   "email_scrubbed": 0,
+   "unit_id": "f122",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "7",
+   "text_start": "5 R01 NS35610-05/NS/NINDS NIH HHS/United",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NINDS grant is NIH, which is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f078",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "8",
+   "text_start": "P50 MD017351/MD/NIMHD NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NIMHD and NIEHS grants are NIH, which is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f126",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "9",
+   "text_start": "WT_/Wellcome Trust/United Kingdom",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Both grants are from UK funders (Wellcome Trust and MRC).",
+   "email_scrubbed": 0,
+   "unit_id": "f033",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "10",
+   "text_start": "ST 01-10024/0006018/01/156/156/0/2024/st",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "A statutory work grant is recorded and it names no US federal agency.",
+   "email_scrubbed": 0,
+   "unit_id": "f151",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "11",
+   "text_start": "K12 DK094712/DK/NIDDK NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NIDDK grant is NIH, which is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f168",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "12",
+   "text_start": "R01 GM115833/GM/NIGMS NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NIGMS and NIBIB grants are NIH, which is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f044",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "13",
+   "text_start": "20012531/Ministry of Trade, Industry and",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Both grants are from Korean funders (the trade ministry and ETRI).",
+   "email_scrubbed": 0,
+   "unit_id": "f066",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "14",
+   "text_start": "I1200/224/2021/Consejo Nacional de Cienc",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The only grant is from Mexico's CONACYT (Consejo Nacional de Ciencia y Tecnologia).",
+   "email_scrubbed": 0,
+   "unit_id": "f141",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "15",
+   "text_start": "K23 DK114497/DK/NIDDK NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NIDDK, NIBIB and NINDS grants are NIH, which is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f185",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "16",
+   "text_start": "R01 DK032493/DK/NIDDK NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NIDDK grant is NIH, which is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f133",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "17",
+   "text_start": "P30 AR48311/AR/NIAMS NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NIAMS, NIDDK, NCRR and NIAID grants are NIH, which is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f082",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "18",
+   "text_start": "LGF22H050005,LGF20G010006/Zhejiang Publi",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All grants are from Chinese provincial and local programs.",
+   "email_scrubbed": 0,
+   "unit_id": "f013",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "19",
+   "text_start": "MR/S019669/1/MRC_/Medical Research Coun",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The only grant is from the UK Medical Research Council.",
+   "email_scrubbed": 0,
+   "unit_id": "f100",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "20",
+   "text_start": "R01 HD097778/HD/NICHD NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NICHD grants are NIH, which is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f015",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "21",
+   "text_start": "R01 AG089193/AG/NIA NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NIA and NLM grants are NIH, which is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f188",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "22",
+   "text_start": "AC22080002/Specific Research Project of",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Both grants are from Guangxi programs in China.",
+   "email_scrubbed": 0,
+   "unit_id": "f022",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "23",
+   "text_start": "001/WHO_/World Health Organization/Inter",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "One grant is from the CDC (HHS, United States), which is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f038",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "24",
+   "text_start": "82072024/National Natural Science Founda",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The only grant is from China's NSFC, which is not US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f046",
+   "batch_id": "fb0003"
+  },
+  {
+   "id": "25",
+   "text_start": "U54 MD007597/MD/NIMHD NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NIMHD grant is NIH, which is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f192",
+   "batch_id": "fb0003"
+  }
+ ]
+}

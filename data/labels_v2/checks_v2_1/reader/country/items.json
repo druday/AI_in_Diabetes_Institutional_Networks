@@ -1,0 +1,1259 @@
+{
+ "set": "country",
+ "n": 200,
+ "items_sha256": "4a74771c599af3a37e6f27134b0e4d684f83397ddd179d8cbf109611f20625b8",
+ "items": [
+  {
+   "item": "c001",
+   "text": "Department of Medicine, All India Institute of Medical Sciences, New Delhi, Delhi, India",
+   "label": "IN",
+   "label_shown": "India (IN)"
+  },
+  {
+   "item": "c002",
+   "text": "School of Electrical Engineering and Computer Science, Russ College of Engineering and Technology, Ohio University, Athens, Ohio 45701, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c003",
+   "text": "Institute of Diabetes and Regeneration Research, Institute of Stem Cell Research, Helmholtz Zentrum Munchen, Business Campus Garching, Parkring 11, 85748 Garching, Germany",
+   "label": "DE",
+   "label_shown": "Germany (DE)"
+  },
+  {
+   "item": "c004",
+   "text": "Ipsos Healthcare, New York, NY, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c005",
+   "text": "Warwickshire InStitute for Diabetes, Endocrinology & Metabolism, University Hospitals Coventry & Warwickshire NHS Trust, Coventry, United Kingdom",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "item": "c006",
+   "text": "Department of Biostatistics, La Paz University Hospital, Madrid, Spain",
+   "label": "ES",
+   "label_shown": "Spain (ES)"
+  },
+  {
+   "item": "c007",
+   "text": "Direttore Generale, Azienda Ospedaliero-Universitaria Sant'Andrea, Roma",
+   "label": "IT",
+   "label_shown": "Italy (IT)"
+  },
+  {
+   "item": "c008",
+   "text": "Department of Human Genetics, David Geffen School of Medicine at UCLA, University of California, Los Angeles, Los Angeles CA, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c009",
+   "text": "Division of Endocrinology, Diabetes and Metabolism, Department of Medicine, SUNY Upstate Medical University, Syracuse, New York",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c010",
+   "text": "Department of Physiology, University of Porto, Porto, Portugal",
+   "label": "PT",
+   "label_shown": "Portugal (PT)"
+  },
+  {
+   "item": "c011",
+   "text": "Kronikgune, Institute for Health Services Research, Spain",
+   "label": "ES",
+   "label_shown": "Spain (ES)"
+  },
+  {
+   "item": "c012",
+   "text": "Department of Endocrinology, Diabetology, Nutrition, Hospices Civils de Lyon, Lyon, France",
+   "label": "FR",
+   "label_shown": "France (FR)"
+  },
+  {
+   "item": "c013",
+   "text": "Respiratory Medicine, University Hospital Principe de Asturias, Alcala de Henares, Madrid, Spain",
+   "label": "ES",
+   "label_shown": "Spain (ES)"
+  },
+  {
+   "item": "c014",
+   "text": "Department of Public Health and Community Medicine, Sahlgrenska University Hospital, Gothenburg, Sweden",
+   "label": "SE",
+   "label_shown": "Sweden (SE)"
+  },
+  {
+   "item": "c015",
+   "text": "Nephrology Department, Hospital Universitario Ramon y Cajal, Madrid, Spain",
+   "label": "ES",
+   "label_shown": "Spain (ES)"
+  },
+  {
+   "item": "c016",
+   "text": "Aga-Khan University Dar es Salaam, Tanzania [initials]",
+   "label": "TZ",
+   "label_shown": "Tanzania (TZ)"
+  },
+  {
+   "item": "c017",
+   "text": "Department of Engineering and Geology, University \"G. d'Annunzio\" of Chieti-Pescara, Pescara, Italy",
+   "label": "IT",
+   "label_shown": "Italy (IT)"
+  },
+  {
+   "item": "c018",
+   "text": "Department of Biochemistry, Faculty of Medicine, Kocaeli University, Kocaeli, Turkey",
+   "label": "TR",
+   "label_shown": "Türkiye (TR)"
+  },
+  {
+   "item": "c019",
+   "text": "Department of Pain Medicine, Third Hospital of Shanxi Medical University, Shanxi Bethune Hospital, Taiyuan, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c020",
+   "text": "BRAC James P. Grant School of Public Health, BRAC University, Mohakhali, Dhaka, 1212, Bangladesh",
+   "label": "BD",
+   "label_shown": "Bangladesh (BD)"
+  },
+  {
+   "item": "c021",
+   "text": "University of California, Davis, Department of Family and Community Medicine, 4860 Y Street, Suite 2300, Sacramento, CA 95817",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c022",
+   "text": "Division of Nephrology, University of Washington, Seattle [initials]",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c023",
+   "text": "Big Data Analytics Center, United Arab Emirates University, 15551, Al Ain, United Arab Emirates",
+   "label": "AE",
+   "label_shown": "United Arab Emirates (AE)"
+  },
+  {
+   "item": "c024",
+   "text": "Department of Chemistry & Biochemistry, University of Delaware, Newark, DE, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c025",
+   "text": "Center for Health Behavior and Health Education, Vanderbilt University Medical Center, Nashville, Tennessee",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c026",
+   "text": "Guy's & St. Thomas's Hospitals, University of London--King's College London, Dept of Endocrinology, Diabetes and Metabolic Medicine, United Kingdom",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "item": "c027",
+   "text": "Ministry of Education-Shanghai Key Laboratory of Children's Environmental Health, Xinhua Hospital Affiliated to Shanghai Jiaotong University School of Medicine, Shanghai, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c028",
+   "text": "MedStar Health Research Institute, Hyattsville, MD, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c029",
+   "text": "Department of General Practice, The Affiliated Hospital of Qingdao University, Qingdao, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c030",
+   "text": "Department of Cancer and Inflammation Research, Institute of Molecular Medicine, University of Southern Denmark, Odense, Denmark",
+   "label": "DK",
+   "label_shown": "Denmark (DK)"
+  },
+  {
+   "item": "c031",
+   "text": "Smart Medical and Healthcare, Service Systems Technology Center, Industrial Technology Research Institute, Hsinchu County 310, Taiwan",
+   "label": "TW",
+   "label_shown": "Taiwan (TW)"
+  },
+  {
+   "item": "c032",
+   "text": "Department of Clinical Sciences Malmo, Lund University & Department of Internal Medicine, Skane, Sweden",
+   "label": "SE",
+   "label_shown": "Sweden (SE)"
+  },
+  {
+   "item": "c033",
+   "text": "Department of Law and Criminology, University of East London, East London, UK",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "item": "c034",
+   "text": "Department of Clinical Medicine, Faculty of Health and Medical Sciences, University of Copenhagen, 2200 Copenhagen, Denmark",
+   "label": "DK",
+   "label_shown": "Denmark (DK)"
+  },
+  {
+   "item": "c035",
+   "text": "Nagasaki University Graduate School of Biomedical Sciences, Nagasaki, Japan",
+   "label": "JP",
+   "label_shown": "Japan (JP)"
+  },
+  {
+   "item": "c036",
+   "text": "Department of Cardiology, Rijnstate Hospital, 6815 AD Arnhem, The Netherlands",
+   "label": "NL",
+   "label_shown": "Netherlands (NL)"
+  },
+  {
+   "item": "c037",
+   "text": "State Key Laboratory for Novel Software Technology, Nanjing University, Nanjing, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c038",
+   "text": "Advanced Center for Computing and Communication, RIKEN, Yokohama, Japan",
+   "label": "JP",
+   "label_shown": "Japan (JP)"
+  },
+  {
+   "item": "c039",
+   "text": "University of Electronic Science and Technology of China, 611731, Chengdu, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c040",
+   "text": "Department of Healthcare Policy and Research, Weil Cornell Medical College, Doha, Qatar",
+   "label": "QA",
+   "label_shown": "Qatar (QA)"
+  },
+  {
+   "item": "c041",
+   "text": "CIMAINA and Dipartimento di Fisica, Universita degli Studi di Milano, via Celoria 16, 20133, Milan, Italy",
+   "label": "IT",
+   "label_shown": "Italy (IT)"
+  },
+  {
+   "item": "c042",
+   "text": "GENEWIZ, South Plainfield, New Jersey, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c043",
+   "text": "Beaumont Eye Institute, 3535 W 13 Mile Rd #555, Royal Oak, MI, 48073, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c044",
+   "text": "Faculty of Health Sciences, University of Malta, Msida, Malta",
+   "label": "MT",
+   "label_shown": "Malta (MT)"
+  },
+  {
+   "item": "c045",
+   "text": "InfoClin Inc, Toronto, ON",
+   "label": "CA",
+   "label_shown": "Canada (CA)"
+  },
+  {
+   "item": "c046",
+   "text": "Department of Family Medicine, Seoul National University Bundang Hospital, Seoul, South Korea",
+   "label": "KR",
+   "label_shown": "South Korea (KR)"
+  },
+  {
+   "item": "c047",
+   "text": "Institute of Computational Biology, Helmholtz Munich, 85764, Neuherberg, Germany",
+   "label": "DE",
+   "label_shown": "Germany (DE)"
+  },
+  {
+   "item": "c048",
+   "text": "Department of Ophthalmology and Visual Sciences, University of Alberta, Edmonton",
+   "label": "CA",
+   "label_shown": "Canada (CA)"
+  },
+  {
+   "item": "c049",
+   "text": "winDiab gGmbH, Scientific Institute of Resident Diabetologists, Neuss, Germany",
+   "label": "DE",
+   "label_shown": "Germany (DE)"
+  },
+  {
+   "item": "c050",
+   "text": "Department of Statistics, Faculty of Science, King Abdulaziz University, Jeddah, 21551, Saudi Arabia",
+   "label": "SA",
+   "label_shown": "Saudi Arabia (SA)"
+  },
+  {
+   "item": "c051",
+   "text": "Flinders Health Economics Group, Flinders University, Adelaide, 5001 Australia",
+   "label": "AU",
+   "label_shown": "Australia (AU)"
+  },
+  {
+   "item": "c052",
+   "text": "Service d'ophtalmologique, hopital Gui De Chauliac, 80, avenue Augustin Fliche, 34295 Montpellier, France",
+   "label": "FR",
+   "label_shown": "France (FR)"
+  },
+  {
+   "item": "c053",
+   "text": "Department of Biomedical Engineering, Center for Modeling Integrated Metabolism Systems, Case Western Reserve University, Cleveland, OH, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c054",
+   "text": "Center for Biomedicine and Community Health, International School, Vietnam National University, Hanoi, Vietnam",
+   "label": "VN",
+   "label_shown": "Viet Nam (VN)"
+  },
+  {
+   "item": "c055",
+   "text": "Yale Cancer Center, Yale School of Medicine, New Haven, Connecticut, United States of America",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c056",
+   "text": "Division of General Internal Medicine, Massachusetts General Hospital, Boston, MA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c057",
+   "text": "NFF Center for Basic Metabolic Research and Department of Biomedical Sciences, University of Copenhagen, Copenhagen, Denmark",
+   "label": "DK",
+   "label_shown": "Denmark (DK)"
+  },
+  {
+   "item": "c058",
+   "text": "Mohammed Bin Rashid University for Medicine and Health Science, Dubai, United Arab Emirates",
+   "label": "AE",
+   "label_shown": "United Arab Emirates (AE)"
+  },
+  {
+   "item": "c059",
+   "text": "Applied Biomedical Research Center, Mashhad University of Medical Sciences, Mashhad, Iran",
+   "label": "IR",
+   "label_shown": "Iran (IR)"
+  },
+  {
+   "item": "c060",
+   "text": "Clinical Institute of Urology and Renal Transplantation, Cluj-Napoca, Romania",
+   "label": "RO",
+   "label_shown": "Romania (RO)"
+  },
+  {
+   "item": "c061",
+   "text": "Institute for Medical Information Processing, Biometry and Epidemiology (IBE), Faculty of Medicine, LMU Munich, Pettenkofer School of Public Health, Munich, Germany",
+   "label": "DE",
+   "label_shown": "Germany (DE)"
+  },
+  {
+   "item": "c062",
+   "text": "School of AOAIR, Xidian University, Xi'an 710071, Shaanxi, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c063",
+   "text": "Department of Therapy and Rehabilitation, National University of Ukraine on Physical Education and Sport, Kyiv, Ukraine",
+   "label": "UA",
+   "label_shown": "Ukraine (UA)"
+  },
+  {
+   "item": "c064",
+   "text": "College of Biomedical Engineering and Instrument Science, Ministry of Education Key Laboratory of Biomedical Engineering, Zhejiang University, Hangzhou, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c065",
+   "text": "Department of Urinary Surgery, Hanzhong Central Hospital Hanzhong 723000, Shaanxi, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c066",
+   "text": "LAUM, UMR CNRS 6613, Le Mans, France",
+   "label": "FR",
+   "label_shown": "France (FR)"
+  },
+  {
+   "item": "c067",
+   "text": "Department of Neurology, Weifang People's Hospital, Shandong Second Medical University, Weifang, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c068",
+   "text": "DNA Diagnostics Center, Fairfield, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c069",
+   "text": "Department of Psychiatry, School of Medicine, University of Colorado, Aurora, Colorado",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c070",
+   "text": "Center of Excellence for Innovation in Chemistry (PERCH-CIC), Faculty of Science, Mahidol University, Bangkok, Thailand",
+   "label": "TH",
+   "label_shown": "Thailand (TH)"
+  },
+  {
+   "item": "c071",
+   "text": "Department of Computer Science, University of Massachusetts Lowell, Lowell, MA, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c072",
+   "text": "Department of Applied Biosciences, Graduate School of Bioagricultural Sciences, Nagoya University, Nagoya, 464-8601, Japan",
+   "label": "JP",
+   "label_shown": "Japan (JP)"
+  },
+  {
+   "item": "c073",
+   "text": "Department of Health Outcomes and Policy, University of Florida, Gainesville, FL, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c074",
+   "text": "School of Mathematics, Computer Science and Engineering, City, University of London, London, United Kingdom",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "item": "c075",
+   "text": "Biomedical Centre, Faculty of Medicine in Pilsen, Charles University in Prague, Pilsen, Czech Republic",
+   "label": "CZ",
+   "label_shown": "Czechia (CZ)"
+  },
+  {
+   "item": "c076",
+   "text": "Department of General Medicine, SRM Medical College Hospital and Research Centre, SRM IST, Kattankulathur, Tamil Nadu, India",
+   "label": "IN",
+   "label_shown": "India (IN)"
+  },
+  {
+   "item": "c077",
+   "text": "Norwich Medical School, University of East Anglia and Norfolk and Norwich University Hospital, Norwich, NR4 7TJ, UK",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "item": "c078",
+   "text": "Chongqing Municipal Health Commission Key Laboratory of Oral Biomedical Engineering, Chongqing, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c079",
+   "text": "Department of Biostatistics, Yale School of Public Health, Yale University, New Haven, CT, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c080",
+   "text": "Yenepoya Pharmacy College & Research Centre, Naringana, Mangaluru, India",
+   "label": "IN",
+   "label_shown": "India (IN)"
+  },
+  {
+   "item": "c081",
+   "text": "Student Research Committee, Saveh University of Medical Sciences, Saveh, Iran",
+   "label": "IR",
+   "label_shown": "Iran (IR)"
+  },
+  {
+   "item": "c082",
+   "text": "Hepatitis Research CenterCollege of MedicineKaohsiung Medical UniversityKaohsiungTaiwan",
+   "label": "TW",
+   "label_shown": "Taiwan (TW)"
+  },
+  {
+   "item": "c083",
+   "text": "Centre Medico Chirurgical du Mans, Le Mans, France",
+   "label": "FR",
+   "label_shown": "France (FR)"
+  },
+  {
+   "item": "c084",
+   "text": "Universidad Politecnica de Madrid, Life Supporting Technologies Research Group, Madrid, Spain",
+   "label": "ES",
+   "label_shown": "Spain (ES)"
+  },
+  {
+   "item": "c085",
+   "text": "Centre for Population Health Research and Implementation, SingHealth Regional Health System, Singapore, Singapore",
+   "label": "SG",
+   "label_shown": "Singapore (SG)"
+  },
+  {
+   "item": "c086",
+   "text": "National Center of Technology Innovation (Deep Processing of Highland Barley) in Food Industry, China Agricultural University, Haidian District, Beijing 100083, P.R. China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c087",
+   "text": "Center for Health and Technology, University of California, Davis, Sacramento, CA, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c088",
+   "text": "Department of Pharmacy Practice, Institute of Pharmacy, NIMS University, Jaipur, India",
+   "label": "IN",
+   "label_shown": "India (IN)"
+  },
+  {
+   "item": "c089",
+   "text": "Electronic and Telecommunications Program, Universidad Autonoma Del Caribe, Barranquilla, Colombia",
+   "label": "CO",
+   "label_shown": "Colombia (CO)"
+  },
+  {
+   "item": "c090",
+   "text": "Department of Cardiology, University of Bergan, Stavanger University Hospital, Stavanger, Norway",
+   "label": "NO",
+   "label_shown": "Norway (NO)"
+  },
+  {
+   "item": "c091",
+   "text": "Helen Schneider Hospital for Women, Rabin Medical Center, 39 Zabotinski St., 4941492, Petach Tikva, Israel",
+   "label": "IL",
+   "label_shown": "Israel (IL)"
+  },
+  {
+   "item": "c092",
+   "text": "Division of Endocrinology and Metabolism, Department of Internal Medicine, Korea University College of MedicineSeoul, Seoul, Korea",
+   "label": "KR",
+   "label_shown": "South Korea (KR)"
+  },
+  {
+   "item": "c093",
+   "text": "Department of Biomedical Engineering, Faculty of Engineering, Tel Aviv University, Tel Aviv 69978, Israel",
+   "label": "IL",
+   "label_shown": "Israel (IL)"
+  },
+  {
+   "item": "c094",
+   "text": "Vision Sciences Department, UCL Institute of Ophthalmology, 11-43 Bath St, London, UK",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "item": "c095",
+   "text": "Bioinformatics Research Centre (BiRC), Aarhus University, 8000 Aarhus C, Denmark",
+   "label": "DK",
+   "label_shown": "Denmark (DK)"
+  },
+  {
+   "item": "c096",
+   "text": "Department of Otolaryngology, Head and Neck Surgery, Universitatsmedizin Mainz, Mainz, Germany",
+   "label": "DE",
+   "label_shown": "Germany (DE)"
+  },
+  {
+   "item": "c097",
+   "text": "Department of Pharmacology, Faculty of Medicine, National Autonomous University of Mexico, Mexico City 04510, Mexico",
+   "label": "MX",
+   "label_shown": "Mexico (MX)"
+  },
+  {
+   "item": "c098",
+   "text": "Nanjing University of Aeronautics and Astronautics, Nanjing, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c099",
+   "text": "Professor, Department of Computer Science and Engineering, Saveetha School of Engineering, Saveetha Institute of Medical And Technical Sciences, Tamil Nadu, 602105, India",
+   "label": "IN",
+   "label_shown": "India (IN)"
+  },
+  {
+   "item": "c100",
+   "text": "Department of Statistics Osun State University Osogbo Nigeria",
+   "label": "NG",
+   "label_shown": "Nigeria (NG)"
+  },
+  {
+   "item": "c101",
+   "text": "Division of Systems Engineering, Department of Electrical and Computer Engineering, Department of Biomedical Engineering, Boston University, Boston, MA 02215",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c102",
+   "text": "Department of Colorectal and Anal Surgery, The First Affiliated Hospital of Guizhou University of Traditional Chinese Medicine, Guiyang, Guizhou, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c103",
+   "text": "Department of Surgery, Heilongjiang Academy of Traditional Chinese Medicine, Harbin, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c104",
+   "text": "Diabetic Association of Bangladesh, Dhaka, Bangladesh",
+   "label": "BD",
+   "label_shown": "Bangladesh (BD)"
+  },
+  {
+   "item": "c105",
+   "text": "Library Services, Unity Health Toronto, St. Michael's Hospital, Toronto, ON, Canada",
+   "label": "CA",
+   "label_shown": "Canada (CA)"
+  },
+  {
+   "item": "c106",
+   "text": "College of Information Science and Engineering, Xinjiang University, Urumqi, Xinjiang, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c107",
+   "text": "Health Research Institute of Santiago de Compostela (IDIS), E-15782 Santiago de Compostela, Spain",
+   "label": "ES",
+   "label_shown": "Spain (ES)"
+  },
+  {
+   "item": "c108",
+   "text": "Antenatal Care Clinic, Shuangliu Maternal and Child Health Hospital, Chengdu, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c109",
+   "text": "Medical Big Data Research Center & National Engineering Laboratory for Medical Big Data Application Technology, Chinese PLA General Hospital, Beijing, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c110",
+   "text": "Department of Control and Automation Engineering, Instituto Federal do Espirito Santo, Brazil",
+   "label": "BR",
+   "label_shown": "Brazil (BR)"
+  },
+  {
+   "item": "c111",
+   "text": "Nuertingen-Geislingen University, Germany",
+   "label": "DE",
+   "label_shown": "Germany (DE)"
+  },
+  {
+   "item": "c112",
+   "text": "Metabolic, Cardiovascular, and Aging Cluster, The Indonesian Medical Education and Research Institute, Faculty of Medicine, Universitas Indonesia, Jakarta, Indonesia",
+   "label": "ID",
+   "label_shown": "Indonesia (ID)"
+  },
+  {
+   "item": "c113",
+   "text": "Centre for Measurement & Information in Medicine, Department of Systems Science, City University, London, U.K",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "item": "c114",
+   "text": "School of Data Science, City University of Hong Kong, Kowloon, Hong Kong SAR, China",
+   "label": "HK",
+   "label_shown": "Hong Kong (HK)"
+  },
+  {
+   "item": "c115",
+   "text": "School of Medicine, Zhejiang University, Hangzhou, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c116",
+   "text": "School of Medicine, University CEU San Pablo, Madrid, Spain",
+   "label": "ES",
+   "label_shown": "Spain (ES)"
+  },
+  {
+   "item": "c117",
+   "text": "AGE-Omics and Systems Biology Research Group, Warwick Medical School, Clinical Sciences Research Laboratories, University Hospital, Coventry CV2 2DX, U.K",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "item": "c118",
+   "text": "Vanderbilt University Medical Center, Nashville, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c119",
+   "text": "Department of Nephrology, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences, Beijing, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c120",
+   "text": "Department of Medicine, Vanderbilt University Medical Center, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c121",
+   "text": "Mercer University School of Medicine, Savannah, GA, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c122",
+   "text": "Department of Medicine and Oncology, Semmelweis University, Budapest, Hungary",
+   "label": "HU",
+   "label_shown": "Hungary (HU)"
+  },
+  {
+   "item": "c123",
+   "text": "Melbourne Neuropsychiatry Centre, Department of Psychiatry, Melbourne Medical School, The University of Melbourne, Alan Gilbert Building, Level 3/161 Barry St, Carlton VIC 3053, Australia",
+   "label": "AU",
+   "label_shown": "Australia (AU)"
+  },
+  {
+   "item": "c124",
+   "text": "Health Information Management Research Center, Department of Health Information Management and Technology, School of Allied Health Professions, Kashan University of Medical Sciences, Pezeshk Blvd, 5th of Qotbe Ravandi Blvd - Pardis Daneshgah, Kashan, IR Iran",
+   "label": "IR",
+   "label_shown": "Iran (IR)"
+  },
+  {
+   "item": "c125",
+   "text": "Department of Clinical Therapeutics, School of Medicine, National and Kapodistrian University of Athens, Athens, Greece",
+   "label": "GR",
+   "label_shown": "Greece (GR)"
+  },
+  {
+   "item": "c126",
+   "text": "Department of Information Technology, School of Computing and Information Technology, Manipal University Jaipur, Jaipur, Rajasthan 303007, India",
+   "label": "IN",
+   "label_shown": "India (IN)"
+  },
+  {
+   "item": "c127",
+   "text": "Department of Diabetes and Endocrinology, Yeovil District Hospital NHS Foundation Trust, Yeovil, UK",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "item": "c128",
+   "text": "Department of Food Science and Technology, University of Gastronomic Sciences, 12042 Pollenzo, Italy",
+   "label": "IT",
+   "label_shown": "Italy (IT)"
+  },
+  {
+   "item": "c129",
+   "text": "Oxford Suzhou Centre for Advanced Research, Suzhou 215123, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c130",
+   "text": "Pediatrics-Oncology, Baylor College of Medicine, Houston, TX USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c131",
+   "text": "Rose Research Center, Raleigh, NC 27617, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c132",
+   "text": "Research Division, Institute of Mental Health, Singapore, Singapore",
+   "label": "SG",
+   "label_shown": "Singapore (SG)"
+  },
+  {
+   "item": "c133",
+   "text": "Department of Health Policy and Management, Tulane University School of Public Health and Tropical Medicine, New Orleans, LA, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c134",
+   "text": "Department of Nursing, Chinese PLA General Hospital, Beijing 100853, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c135",
+   "text": "Department of Obstetrics and Gynecology, Inha University Hospital, Inha University College of Medicine, Incheon 22212, Republic of Korea",
+   "label": "KR",
+   "label_shown": "South Korea (KR)"
+  },
+  {
+   "item": "c136",
+   "text": "University College London, UK [initials]",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "item": "c137",
+   "text": "Medical Records and Statistics Room, Affiliated Banan Hospital of Chongqing Medical University, Chongqing, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c138",
+   "text": "Beijing Research Institute of Chinese Medicine, Beijing University of Chinese Medicine, Beijing, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c139",
+   "text": "University of California, Davis",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c140",
+   "text": "General Surgery Department; Guangdong Provincial Key Laboratory of Major Obstetric Diseases; Guangdong Provincial Clinical Research Center for Obstetrics and Gynecology; The Third Affiliated Hospital of Guangzhou Medical University, Guangzhou, People's Republic of China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c141",
+   "text": "PPI Member, c/o Faculty of Nursing, Midwifery and Palliative Care, King's College London, James Clerk Maxwell Building, 57 Waterloo Road, London, UK",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "item": "c142",
+   "text": "Barts and The London School of Medicine and Dentistry Queen Mary University of London London UK",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "item": "c143",
+   "text": "Institute of Pathology, University Hospital of Cologne, Cologne, Germany",
+   "label": "DE",
+   "label_shown": "Germany (DE)"
+  },
+  {
+   "item": "c144",
+   "text": "Department of Medical Information, Nantong University Medical School, Nantong, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c145",
+   "text": "Virta Health, Denver, Colorado, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c146",
+   "text": "Universidade Feevale, Novo Hamburgo, RS, Brazil",
+   "label": "BR",
+   "label_shown": "Brazil (BR)"
+  },
+  {
+   "item": "c147",
+   "text": "Department of Media and Communication, City University of Hong Kong, M5010, 5/F Run Run Shaw Creative Media Centre, 18 Tat Hong Avenue, Hong Kong, China (Hong Kong), [phone]",
+   "label": "HK",
+   "label_shown": "Hong Kong (HK)"
+  },
+  {
+   "item": "c148",
+   "text": "Institute for Global Health Policy Research, National Center for Global Health and Medicine, Tokyo, Japan",
+   "label": "JP",
+   "label_shown": "Japan (JP)"
+  },
+  {
+   "item": "c149",
+   "text": "School of Information and Control Engineering, China University of Mining and Technology, Xuzhou, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c150",
+   "text": "Department of Health Economics and Health Policy, Hannover Medical School, Hannover, Germany",
+   "label": "DE",
+   "label_shown": "Germany (DE)"
+  },
+  {
+   "item": "c151",
+   "text": "Division of Oncological Sciences, Knight Cancer Institute, Oregon Health & Science University, Portland, Oregon, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c152",
+   "text": "Department of Ophthalmology and Visual Sciences, The Chinese University of Hong Kong (CUHK), Hong Kong, Hong Kong SAR, China",
+   "label": "HK",
+   "label_shown": "Hong Kong (HK)"
+  },
+  {
+   "item": "c153",
+   "text": "National Cancer Institute, Rockville, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c154",
+   "text": "Unilever R&D, Colworth Science Park, Sharnbrook MK44 1LQ, UK",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "item": "c155",
+   "text": "Department of Ophthalmology, The Quzhou Affiliated Hospital of Wenzhou Medical University, Quzhou People's Hospital, Quzhou, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c156",
+   "text": "Center for Geriatrics & Gerontology, Taichung Veterans General Hospital, Taichung, Taiwan",
+   "label": "TW",
+   "label_shown": "Taiwan (TW)"
+  },
+  {
+   "item": "c157",
+   "text": "Department of Hepatology, National Institute of Gastroenterology, Havana, Cuba",
+   "label": "CU",
+   "label_shown": "Cuba (CU)"
+  },
+  {
+   "item": "c158",
+   "text": "Statistics, Wake Forest University, Winston-Salem, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c159",
+   "text": "School of Health Sciences, University of Aveiro, Aveiro, 3810-193 Aveiro, Portugal",
+   "label": "PT",
+   "label_shown": "Portugal (PT)"
+  },
+  {
+   "item": "c160",
+   "text": "Stefan Wagner, Department of Engineering, Aarhus University, Finlandsgade 22, 8200 Aarhus N, Denmark",
+   "label": "DK",
+   "label_shown": "Denmark (DK)"
+  },
+  {
+   "item": "c161",
+   "text": "Department of Endocrinology and Nutrition, Hospital de la Santa Creu i Sant Pau, Centro de Investigacion Biomedica En Red- Biotecnologia Biomedicina Nanotecnologia, Barcelona, Spain",
+   "label": "ES",
+   "label_shown": "Spain (ES)"
+  },
+  {
+   "item": "c162",
+   "text": "Department of Human Development and Family Sciences, The University of Connecticut, Storrs, CT, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c163",
+   "text": "Institute of Diabetes, School of Medicine, Southeast University, Nanjing, People's Republic of China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c164",
+   "text": "Department of Computer Science, College of Computer Engineering and Sciences, Prince Sattam Bin Abdulaziz University, 16273, Al-Kharj, Saudi Arabia",
+   "label": "SA",
+   "label_shown": "Saudi Arabia (SA)"
+  },
+  {
+   "item": "c165",
+   "text": "Department of Pediatrics, Montreal Children's Hospital, Montreal, QC, Canada",
+   "label": "CA",
+   "label_shown": "Canada (CA)"
+  },
+  {
+   "item": "c166",
+   "text": "Center for Intelligent Medical Electronics, School of Information Science and Technology, Fudan University, Shanghai, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c167",
+   "text": "HIM SA, Brussels, Belgium",
+   "label": "BE",
+   "label_shown": "Belgium (BE)"
+  },
+  {
+   "item": "c168",
+   "text": "Department of Medicine, Putrajaya Hospital, Ministry of Health Malaysia, Jalan P9, Presint 7, Putrajaya, Wilayah Persekutuan Putrajaya, Malaysia",
+   "label": "MY",
+   "label_shown": "Malaysia (MY)"
+  },
+  {
+   "item": "c169",
+   "text": "University of Southern California, Los Angeles, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c170",
+   "text": "Division of Endocrinology and Diabetes, CTO Andrea Alesini Hospital, 00145 Rome, Italy",
+   "label": "IT",
+   "label_shown": "Italy (IT)"
+  },
+  {
+   "item": "c171",
+   "text": "University of Jeddah, Jeddah, Saudi Arabia",
+   "label": "SA",
+   "label_shown": "Saudi Arabia (SA)"
+  },
+  {
+   "item": "c172",
+   "text": "Biomedical Science Department, College of Health Technology of Coimbra, Polytechnic Institute of Coimbra, Sao Martinho do Bispo, 3046-854 Coimbra, Portugal",
+   "label": "PT",
+   "label_shown": "Portugal (PT)"
+  },
+  {
+   "item": "c173",
+   "text": "Iterative Consulting, Albuquerque, New Mexico",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c174",
+   "text": "China-Japan Friendship Hospital, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c175",
+   "text": "Grupo de Ciencias de la Vision, Universidad de Murcia., Murcia, Espana",
+   "label": "ES",
+   "label_shown": "Spain (ES)"
+  },
+  {
+   "item": "c176",
+   "text": "Departamento de Medicina Interna, Facultad de Medicina, Universidad de La Frontera, Temuco 4811230, Chile",
+   "label": "CL",
+   "label_shown": "Chile (CL)"
+  },
+  {
+   "item": "c177",
+   "text": "Department of Pediatrics, Ministry of the National Guard-Health Affairs, King Abdulaziz Medical City, P.O. Box 9515, Jeddah, 21423, Saudi Arabia",
+   "label": "SA",
+   "label_shown": "Saudi Arabia (SA)"
+  },
+  {
+   "item": "c178",
+   "text": "Department of Neurology, Asan Medical Center, Ulsan University College of Medicine, Seoul, Republic of Korea",
+   "label": "KR",
+   "label_shown": "South Korea (KR)"
+  },
+  {
+   "item": "c179",
+   "text": "Department of Computer Science, Aalto University, Aalto, Finland",
+   "label": "FI",
+   "label_shown": "Finland (FI)"
+  },
+  {
+   "item": "c180",
+   "text": "College of Medical Instruments, Shanghai University of Medicine and Health Sciences, Shanghai, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c181",
+   "text": "Sidney Kimmel Medical School, Thomas Jefferson University, Philadelphia, PA 19107, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c182",
+   "text": "Department of Pharmacology, Yonsei University College of Medicine, Seoul, Korea",
+   "label": "KR",
+   "label_shown": "South Korea (KR)"
+  },
+  {
+   "item": "c183",
+   "text": "Institute of Gerontology, College of Medicine, National Cheng Kung University, Tainan, Taiwan",
+   "label": "TW",
+   "label_shown": "Taiwan (TW)"
+  },
+  {
+   "item": "c184",
+   "text": "Department of Computer Science, Faculty of Science and Technology, UiT The Arctic University of Norway, 9037, Tromso, Norway",
+   "label": "NO",
+   "label_shown": "Norway (NO)"
+  },
+  {
+   "item": "c185",
+   "text": "Department of Surgery, New York University Grossman School of Medicine, New York, NY, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c186",
+   "text": "Department and Clinic of Internal Diseases and Metabolic Disorders, Poznan University of Medical Sciences, Poznan, Poland",
+   "label": "PL",
+   "label_shown": "Poland (PL)"
+  },
+  {
+   "item": "c187",
+   "text": "Department of Electrical and Computer Engineering, Faculty of Engineering, King Mongkut's University of Technology North Bangkok, 1518 Pracharat Sai 1 Road, Bangsue, Bangkok 10800, Thailand",
+   "label": "TH",
+   "label_shown": "Thailand (TH)"
+  },
+  {
+   "item": "c188",
+   "text": "Shanghai Belt and Road International Joint Laboratory of Intelligent Prevention and Treatment for Metabolic Diseases, Department of Computer Science and Engineering, School of Electronic, Information, and Electrical Engineering, Institute for Proactive Healthcare, Shanghai Jiao Tong University, Department of Endocrinology and Metabolism, Shanghai Sixth People's Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai Diabetes Institute, Shanghai Clinical Centre for Diabetes, Shanghai Key Laboratory of Diabetes Mellitus, Shanghai, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c189",
+   "text": "Qingdao Blood Center, Qingdao, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c190",
+   "text": "El Campello Primary Health Care Center, Alicante, Spain",
+   "label": "ES",
+   "label_shown": "Spain (ES)"
+  },
+  {
+   "item": "c191",
+   "text": "University of Michigan, Center for Health Communication Research, Ann Arbor, MI, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c192",
+   "text": "Duke University School of Medicine, Durham, NC",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c193",
+   "text": "Department of Endocrinology and Metabolism, The Institute of Endocrinology, NHC Key Laboratory of Diagnosis and Treatment of Thyroid Disease, The First Hospital of China Medical University, Shenyang, P.R. China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c194",
+   "text": "Carle Illinois College of Medicine, University of Illinois at Urbana-Champaign, Urbana, IL 61801, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c195",
+   "text": "Department of Psychology, University of Utah, Salt Lake City, UT, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "item": "c196",
+   "text": "Heyuan People's Hospital, Heyuan 517000, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c197",
+   "text": "School of Computer Science and Technology, Taiyuan Normal University, Jinzhong, Shanxi, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "item": "c198",
+   "text": "Programs for Assessment of Technology in Health-PATH Research Institute-St. Joseph's Healthcare Hamilton, Hamilton, Ontario, Canada",
+   "label": "CA",
+   "label_shown": "Canada (CA)"
+  },
+  {
+   "item": "c199",
+   "text": "Internal Medicine, University of Uyo, Uyo, Akwa Ibom, Nigeria",
+   "label": "NG",
+   "label_shown": "Nigeria (NG)"
+  },
+  {
+   "item": "c200",
+   "text": "Centro Interdisciplinar de Ciencias Sociais, Universidade dos Acores, Sao Miguel, 9501-855 Ponta Delgada, Regiao Autonoma dos Acores Portugal",
+   "label": "PT",
+   "label_shown": "Portugal (PT)"
+  }
+ ],
+ "human_order": [
+  "c090",
+  "c068",
+  "c062",
+  "c130",
+  "c050",
+  "c155",
+  "c162",
+  "c165",
+  "c074",
+  "c044",
+  "c122",
+  "c127",
+  "c139",
+  "c134",
+  "c012",
+  "c124",
+  "c040",
+  "c045",
+  "c109",
+  "c193",
+  "c002",
+  "c154",
+  "c003",
+  "c150",
+  "c149",
+  "c060",
+  "c114",
+  "c161",
+  "c027",
+  "c065",
+  "c184",
+  "c059",
+  "c185",
+  "c115",
+  "c028",
+  "c167",
+  "c084",
+  "c010",
+  "c163",
+  "c128",
+  "c021",
+  "c056",
+  "c194",
+  "c005",
+  "c133",
+  "c078",
+  "c159",
+  "c095",
+  "c111",
+  "c061"
+ ]
+}

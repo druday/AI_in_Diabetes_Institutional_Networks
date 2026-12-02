@@ -1,0 +1,298 @@
+{
+ "batch_id": "fb0005",
+ "reading": "check_funder",
+ "attempt": 1,
+ "model_requested": "claude-opus-5-5",
+ "models_used": [
+  "claude-haiku-5-5",
+  "claude-opus-5-5"
+ ],
+ "answered_at": "2026-11-28T16:00:52+00:00",
+ "elapsed_s": 27.0,
+ "duration_ms": 26559,
+ "cost_usd": 0.0917389,
+ "usage": {
+  "duration_api_ms": 28654,
+  "num_turns": 2,
+  "input_tokens": 2,
+  "output_tokens": 3418,
+  "cache_creation_input_tokens": 2814,
+  "cache_read_input_tokens": 2087,
+  "web_search_requests": 0,
+  "web_fetch_requests": 0,
+  "web_search_requests_by_model": 0,
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 3345,
+    "outputTokens": 214,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "webSearchRequests": 0,
+    "costUSD": 0.0004415
+   },
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 3418,
+    "cacheReadInputTokens": 2087,
+    "cacheCreationInputTokens": 2814,
+    "webSearchRequests": 0,
+    "costUSD": 0.0912974
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "subtype": "success"
+ },
+ "records": [
+  {
+   "id": "1",
+   "text_start": "MR/R02040X/2/MRC_/Medical Research Counc",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The only grant is from the UK Medical Research Council.",
+   "email_scrubbed": 0,
+   "unit_id": "f121",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "2",
+   "text_start": "P30 DK020572/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Both grants are from NIDDK, which is part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f026",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "3",
+   "text_start": "82471095/National Natural Science Founda",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All grants come from Chinese funders.",
+   "email_scrubbed": 0,
+   "unit_id": "f058",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "4",
+   "text_start": "R01 LM013362/LM/NLM NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from NLM, which is part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f047",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "5",
+   "text_start": "Vice Chancellors Research Scholarship/Ul",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The only grant is a scholarship from a UK university.",
+   "email_scrubbed": 0,
+   "unit_id": "f018",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "6",
+   "text_start": "R01 DK096028/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Both grants are from NIH institutes (NIDDK and NCATS).",
+   "email_scrubbed": 0,
+   "unit_id": "f073",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "7",
+   "text_start": "2017YFC0113400/national key research and",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Both grants come from Chinese national programs.",
+   "email_scrubbed": 0,
+   "unit_id": "f195",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "8",
+   "text_start": "WT_/Wellcome Trust/United Kingdom",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All grants are from UK funders (Wellcome, the UK Department of Health and the MRC).",
+   "email_scrubbed": 0,
+   "unit_id": "f021",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "9",
+   "text_start": "R01 DK091331/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All grants are from NIDDK, which is part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f130",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "10",
+   "text_start": "I01 BX004730/BX/BLRD VA/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grants are from the VA and from NIA, which is part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f004",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "11",
+   "text_start": "P20RR016456/RR/NCRR NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from NCRR, which was part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f142",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "12",
+   "text_start": "RG-1435-066/Deanship of Scientific Resea",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from King Saud University in Saudi Arabia.",
+   "email_scrubbed": 0,
+   "unit_id": "f184",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "13",
+   "text_start": "P30 DK092924/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grants are from NIDDK and AHRQ, both US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f200",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "14",
+   "text_start": "2019/02522-0/Sao Paulo Research Foundati",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All grants come from Brazilian funders.",
+   "email_scrubbed": 0,
+   "unit_id": "f051",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "15",
+   "text_start": "P30 DK111022/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from NIDDK, which is part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f074",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "16",
+   "text_start": "K23 HL141640/HL/NHLBI NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from NHLBI, which is part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f007",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "17",
+   "text_start": "R01 DK134326/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from NIDDK, which is part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f052",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "18",
+   "text_start": "the Commonwealth's Cooperative Research",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from the Australian Cooperative Research Centres Programme, which is not US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f103",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "19",
+   "text_start": "U01 DK127505/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All grants are from NIDDK, which is part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f029",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "20",
+   "text_start": "FS/PHD/21/29110/BHF_/British Heart Found",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All grants are from UK funders (the British Heart Foundation and the UK Department of Health).",
+   "email_scrubbed": 0,
+   "unit_id": "f161",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "21",
+   "text_start": "T15 LM011271/LM/NLM NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "This is one NLM grant written in two forms, and NLM is part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f008",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "22",
+   "text_start": "202403021221210/Shanxi Province Basic Re",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Both grants are from Chinese provincial and city programs.",
+   "email_scrubbed": 0,
+   "unit_id": "f164",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "23",
+   "text_start": "T32 NR014205/NR/NINR NIH HHS/United Stat",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "One of the grants is from NINR, which is part of the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f131",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "24",
+   "text_start": "HEALTH-2013-602904/HEALTH-2013-602904/",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The number matches the format of an EU FP7 HEALTH grant, and there is nothing pointing to a US federal agency.",
+   "email_scrubbed": 0,
+   "unit_id": "f028",
+   "batch_id": "fb0005"
+  },
+  {
+   "id": "25",
+   "text_start": "R01 AG082721/AG/NIA NIH HHS/United State",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All grants are from NIH institutes.",
+   "email_scrubbed": 0,
+   "unit_id": "f016",
+   "batch_id": "fb0005"
+  }
+ ]
+}

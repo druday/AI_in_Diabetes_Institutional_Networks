@@ -1,0 +1,298 @@
+{
+ "batch_id": "fb0004",
+ "reading": "check_funder",
+ "attempt": 1,
+ "model_requested": "claude-opus-5-5",
+ "models_used": [
+  "claude-haiku-5-5",
+  "claude-opus-5-5"
+ ],
+ "answered_at": "2026-11-28T16:00:32+00:00",
+ "elapsed_s": 24.8,
+ "duration_ms": 24372,
+ "cost_usd": 0.09933070000000001,
+ "usage": {
+  "duration_api_ms": 25844,
+  "num_turns": 2,
+  "input_tokens": 2,
+  "output_tokens": 3243,
+  "cache_creation_input_tokens": 4263,
+  "cache_read_input_tokens": 0,
+  "web_search_requests": 0,
+  "web_fetch_requests": 0,
+  "web_search_requests_by_model": 0,
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2707,
+    "outputTokens": 176,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "webSearchRequests": 0,
+    "costUSD": 0.0003587
+   },
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 3243,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4263,
+    "webSearchRequests": 0,
+    "costUSD": 0.098972
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "subtype": "success"
+ },
+ "records": [
+  {
+   "id": "1",
+   "text_start": "AGAUR 2017 SGR 00030-2021/Agencia de Ges",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "These are Catalan and URV university funders, and none is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f125",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "2",
+   "text_start": "118S300/Turkiye Bilimsel ve Teknolojik A",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "TUBITAK is a Turkish agency.",
+   "email_scrubbed": 0,
+   "unit_id": "f095",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "3",
+   "text_start": "DP3 DK106907/DK/NIDDK NIH HHS/United Sta",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIDDK is an NIH institute, so this is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f003",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "4",
+   "text_start": "NIHR 132075/National Institute for Healt",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIHR is the UK funder, not the NIH.",
+   "email_scrubbed": 0,
+   "unit_id": "f059",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "5",
+   "text_start": "R21 HS19792-01A1/HS/AHRQ HHS/United Stat",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "AHRQ is a US federal HHS agency.",
+   "email_scrubbed": 0,
+   "unit_id": "f175",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "6",
+   "text_start": "I01 HX003577/HX/HSRD VA/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "VA Health Services Research and Development is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f002",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "7",
+   "text_start": "CSTB2022TIAD-KPX0166/Jia Cao/",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "These are Chinese grants listed under a person's name, and none is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f193",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "8",
+   "text_start": "RC1 LM010460/LM/NLM NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NLM is part of the NIH, so this is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f153",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "9",
+   "text_start": "U01 HL125215/HL/NHLBI NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The NHLBI grant makes it US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f111",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "10",
+   "text_start": "694968/European Union's Horizon 2020/",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "EU Horizon 2020 is a non-US funder.",
+   "email_scrubbed": 0,
+   "unit_id": "f048",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "11",
+   "text_start": "82071342/National Natural Science Founda",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NSFC is a Chinese funder.",
+   "email_scrubbed": 0,
+   "unit_id": "f169",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "12",
+   "text_start": "KAFGH_E_111043/Kaohsiung Armed Forces Ge",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "This is a Taiwanese military hospital, not a US agency.",
+   "email_scrubbed": 0,
+   "unit_id": "f160",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "13",
+   "text_start": "81772170/National Natural Science Founda",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Both funders are Chinese.",
+   "email_scrubbed": 0,
+   "unit_id": "f072",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "14",
+   "text_start": "R18 HS026609/HS/AHRQ HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "AHRQ is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f093",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "15",
+   "text_start": "T32 NR014205/NR/NINR NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NINR is an NIH institute, so this is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f113",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "16",
+   "text_start": "Project Code: ECS00000041; Project CUP:",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "EU Next Generation EU is a non-US funder.",
+   "email_scrubbed": 0,
+   "unit_id": "f165",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "17",
+   "text_start": "R01 DK068314/DK/NIDDK NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIDDK is part of the NIH, so this is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f146",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "18",
+   "text_start": "K12 HS026407/HS/AHRQ HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "AHRQ, NIMHD and NIA grants are all US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f014",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "19",
+   "text_start": "61671242/National Natural Science Founda",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All funders are Chinese.",
+   "email_scrubbed": 0,
+   "unit_id": "f123",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "20",
+   "text_start": "K23 DK111986/DK/NIDDK NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NIDDK is part of the NIH, so this is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f017",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "21",
+   "text_start": "IITM/iHub and HCIF-IIT Mandi/VD/412/IIT",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "IIT Mandi is an Indian institution.",
+   "email_scrubbed": 0,
+   "unit_id": "f137",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "22",
+   "text_start": "DH_/Department of Health/United Kingdom",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant's country is the United Kingdom, so it is not US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f060",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "23",
+   "text_start": "2022SK2114/Hunan Provincial Science and",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All funders are Chinese.",
+   "email_scrubbed": 0,
+   "unit_id": "f080",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "24",
+   "text_start": "R01 HL139793/HL/NHLBI NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "NHLBI is part of the NIH, so this is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f174",
+   "batch_id": "fb0004"
+  },
+  {
+   "id": "25",
+   "text_start": "81670888/the Natural Science Foundation",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "These are Chinese national and provincial funders.",
+   "email_scrubbed": 0,
+   "unit_id": "f167",
+   "batch_id": "fb0004"
+  }
+ ]
+}

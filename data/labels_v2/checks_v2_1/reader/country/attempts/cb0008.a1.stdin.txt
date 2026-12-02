@@ -1,0 +1,76 @@
+Check these 25 country labels. Each block: [item id] the unit text, then the assigned country.
+
+[1] Department of Clinical Sciences Malmo, Lund University & Department of Internal Medicine, Skane, Sweden
+assigned country: Sweden (SE)
+
+[2] Centre Medico Chirurgical du Mans, Le Mans, France
+assigned country: France (FR)
+
+[3] Center for Geriatrics & Gerontology, Taichung Veterans General Hospital, Taichung, Taiwan
+assigned country: Taiwan (TW)
+
+[4] Qingdao Blood Center, Qingdao, China
+assigned country: China (CN)
+
+[5] Department of Family Medicine, Seoul National University Bundang Hospital, Seoul, South Korea
+assigned country: South Korea (KR)
+
+[6] Institute of Computational Biology, Helmholtz Munich, 85764, Neuherberg, Germany
+assigned country: Germany (DE)
+
+[7] CIMAINA and Dipartimento di Fisica, Universita degli Studi di Milano, via Celoria 16, 20133, Milan, Italy
+assigned country: Italy (IT)
+
+[8] Department of Clinical Therapeutics, School of Medicine, National and Kapodistrian University of Athens, Athens, Greece
+assigned country: Greece (GR)
+
+[9] Department of Nursing, Chinese PLA General Hospital, Beijing 100853, China
+assigned country: China (CN)
+
+[10] Department of Ophthalmology, The Quzhou Affiliated Hospital of Wenzhou Medical University, Quzhou People's Hospital, Quzhou, China
+assigned country: China (CN)
+
+[11] Division of General Internal Medicine, Massachusetts General Hospital, Boston, MA
+assigned country: United States (US)
+
+[12] Department and Clinic of Internal Diseases and Metabolic Disorders, Poznan University of Medical Sciences, Poznan, Poland
+assigned country: Poland (PL)
+
+[13] Service d'ophtalmologique, hopital Gui De Chauliac, 80, avenue Augustin Fliche, 34295 Montpellier, France
+assigned country: France (FR)
+
+[14] Duke University School of Medicine, Durham, NC
+assigned country: United States (US)
+
+[15] Library Services, Unity Health Toronto, St. Michael's Hospital, Toronto, ON, Canada
+assigned country: Canada (CA)
+
+[16] Department of Biomedical Engineering, Faculty of Engineering, Tel Aviv University, Tel Aviv 69978, Israel
+assigned country: Israel (IL)
+
+[17] Department of Cancer and Inflammation Research, Institute of Molecular Medicine, University of Southern Denmark, Odense, Denmark
+assigned country: Denmark (DK)
+
+[18] Department of Pharmacology, Yonsei University College of Medicine, Seoul, Korea
+assigned country: South Korea (KR)
+
+[19] Department of Cardiology, University of Bergan, Stavanger University Hospital, Stavanger, Norway
+assigned country: Norway (NO)
+
+[20] Rose Research Center, Raleigh, NC 27617, United States
+assigned country: United States (US)
+
+[21] Iterative Consulting, Albuquerque, New Mexico
+assigned country: United States (US)
+
+[22] Flinders Health Economics Group, Flinders University, Adelaide, 5001 Australia
+assigned country: Australia (AU)
+
+[23] General Surgery Department; Guangdong Provincial Key Laboratory of Major Obstetric Diseases; Guangdong Provincial Clinical Research Center for Obstetrics and Gynecology; The Third Affiliated Hospital of Guangzhou Medical University, Guangzhou, People's Republic of China
+assigned country: China (CN)
+
+[24] Department of Surgery, New York University Grossman School of Medicine, New York, NY, United States
+assigned country: United States (US)
+
+[25] Department of Psychiatry, School of Medicine, University of Colorado, Aurora, Colorado
+assigned country: United States (US)

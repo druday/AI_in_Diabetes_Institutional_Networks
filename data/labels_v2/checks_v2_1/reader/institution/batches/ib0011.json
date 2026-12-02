@@ -1,0 +1,753 @@
+{
+ "batch_id": "ib0011",
+ "set": "institution",
+ "seed": 20261246,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "v041",
+   "text": "Center for International Health (CIH), Ludwig-Maximilians-Universitat (LMU), Leopoldstrasse 7, 80802, Munich, Germany",
+   "institution_name": "Ludwig-Maximilians-Universität München",
+   "country_code": "DE",
+   "city": "Munich",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Institute of Ethics, History and Theory of Medicine, Ludwig-Maximilians-University, Munich, Germany",
+    "Institute for Medical Information Processing, Ludwig-Maximilians-University, Biometry, and Epidemiology, Munich, Germany",
+    "Pathologisches Institut, Medizinische Fakultat, LMU Munchen, Munich, Germany",
+    "Department of Psychological Methods and Assessment, Ludwigs-Maximilian University Munich, Munich, Germany",
+    "Chair of Epidemiology, Ludwig-Maximilians-University Munchen, Munich, Germany"
+   ],
+   "similar": [
+    {
+     "name": "Technical University of Munich",
+     "city": "Munich"
+    },
+    {
+     "name": "Universität der Bundeswehr München",
+     "city": "Munich"
+    },
+    {
+     "name": "University of Freiburg",
+     "city": "Freiburg im Breisgau"
+    },
+    {
+     "name": "University of Würzburg",
+     "city": "Würzburg"
+    },
+    {
+     "name": "TUM Klinikum",
+     "city": "Munich"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "unit_id": "v009",
+   "text": "Global Health, York University, Toronto, Ontario, Canada",
+   "institution_name": "York University",
+   "country_code": "CA",
+   "city": "Toronto",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "School of Health Policy and Management, Faculty of Health, York University, Toronto, ON, Canada",
+    "Department of Mathematics & Statistics, York University, Toronto, Canada",
+    "York University, Toronto, Canada",
+    "Pain Mechanisms Lab, Department of Psychology, York University, Toronto, ON, Canada",
+    "Department of Mathematics and Statistics, York University, 4700 Keele Street, Toronto, Ontario, M3J 1P3, Canada"
+   ],
+   "similar": [
+    {
+     "name": "North York General Hospital",
+     "city": "Toronto"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "unit_id": "v291",
+   "text": "Walgreens, 1640 South Main Street, Athol, Massachusetts, USA",
+   "institution_name": "Walgreens (United States)",
+   "country_code": "US",
+   "city": "Grayslake",
+   "types": "company|funder",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "4",
+   "unit_id": "v280",
+   "text": "Dr. B. C. Roy College of Pharmacy & Allied Health Sciences, Durgapur, 713206, India",
+   "institution_name": "Dr. B. C. Roy College of Pharmacy & Allied Health Sciences",
+   "country_code": "IN",
+   "city": "Durgapur",
+   "types": "education",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Dr. NTR University of Health Sciences",
+     "city": "Vijayawada"
+    },
+    {
+     "name": "Dr Mahalingam College of Engineering & Technology",
+     "city": "Pollachi"
+    },
+    {
+     "name": "KLE Technological University",
+     "city": "Hubballi"
+    },
+    {
+     "name": "Pandit Bhagwat Dayal Sharma University of Health Sciences",
+     "city": "Rohtak"
+    },
+    {
+     "name": "D.B.F. Dayanand College of Arts & Science",
+     "city": "Solapur"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "unit_id": "v137",
+   "text": "Centre for Research in Health and Social Care Management (CERGAS), Government, Health and Non Profit Division, SDA Bocconi, Via Sarfatti 10, 20136, Milan, Italy",
+   "institution_name": "SDA Bocconi",
+   "country_code": "IT",
+   "city": "Milan",
+   "types": "",
+   "parent_names": "",
+   "others": [
+    "Centre for Research on Health and Social Care Management (CERGAS), Government, Health and Not for Profit Division, SDA Bocconi School of Management, Milan, Italy",
+    "Centre for Research in Health and Social Care Management (CERGAS), Government, Health and Non Profit Division, SDA Bocconi, Milan, Italy"
+   ],
+   "similar": [
+    {
+     "name": "Bocconi University",
+     "city": "Milan"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "unit_id": "v247",
+   "text": "Thrombosis Expertise Center, Heart and Vascular Center, Maastricht University Medical Center, Maastricht, The Netherlands",
+   "institution_name": "Maastricht University Medical Centre",
+   "country_code": "NL",
+   "city": "Maastricht",
+   "types": "funder|healthcare",
+   "parent_names": "",
+   "others": [
+    "Heart and Vascular Centre, Maastricht University Medical Centre+, Maastricht, The Netherlands",
+    "Department of Plastic, Reconstructive, and Hand Surgery, Maastricht University Medical Center+, P.O. Box 5800, Maastricht, AZ 6202, the Netherlands",
+    "Department of Endocrinology and Internal Medicine, Maastricht University Medical Centre, Maastricht, Netherlands",
+    "Department of Clinical Genetics, Maastricht University Medical Center, Maastricht, the Netherlands",
+    "Department of Internal Medicine, Division of General Internal Medicine, Maastricht University Medical Centre+, Maastricht, the Netherlands"
+   ],
+   "similar": [
+    {
+     "name": "Maastricht University",
+     "city": "Maastricht"
+    },
+    {
+     "name": "Amsterdam UMC",
+     "city": "Amsterdam"
+    },
+    {
+     "name": "University Medical Center Utrecht",
+     "city": "Utrecht"
+    },
+    {
+     "name": "Amsterdam UMC locatie AMC",
+     "city": "Amsterdam"
+    },
+    {
+     "name": "Amsterdam UMC Location University of Amsterdam",
+     "city": "Amsterdam"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "unit_id": "v274",
+   "text": "UKM Medical Molecular Biology Institute (UMBI), Universiti Kebangsaan Malaysia (UKM), 56000, Kuala Lumpur, Malaysia",
+   "institution_name": "National University of Malaysia",
+   "country_code": "MY",
+   "city": "Bangi",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Public Health Medicine, Faculty of Medicine, Universiti Kebangsaan Malaysia, 56000, Kuala Lumpur, Malaysia",
+    "Centre for Software Technology and Management, Faculty of Information Science and Technology, Universiti Kebangsaan Malaysia (UKM), Bangi 43600, Selangor, Malaysia",
+    "Faculty of Medicine, Universiti Kebangsaan Malaysia, Cheras, Kuala Lumpur, Malaysia",
+    "Tuanku Muhriz Royal Chair, National University of Malaysia, Bangi, Malaysia",
+    "Department of Electrical, Electronic and System Engineering, Universiti Kebangsaan Malaysia, Bangi 43600, Selangor, Malaysia"
+   ],
+   "similar": [
+    {
+     "name": "National Defence University of Malaysia",
+     "city": "Kuala Lumpur"
+    },
+    {
+     "name": "University Kebangsaan Malaysia Medical Centre",
+     "city": "Kuala Lumpur"
+    },
+    {
+     "name": "University of Malaysia",
+     "city": "Kuala Lumpur"
+    },
+    {
+     "name": "Universiti Malaysia Kelantan",
+     "city": "Kota Bharu"
+    },
+    {
+     "name": "Universiti Malaysia Perlis",
+     "city": "Perlis"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "unit_id": "v221",
+   "text": "Translational Bioinformatics Group, MRI-UQ, TRI, Brisbane, Australia",
+   "institution_name": "MRI-UQ",
+   "country_code": "AU",
+   "city": "Brisbane",
+   "types": "",
+   "parent_names": "",
+   "others": [
+    "Cancer Immunotherapies Group, MRI-UQ, TRI, Brisbane, Australia"
+   ],
+   "similar": []
+  },
+  {
+   "id": "9",
+   "unit_id": "v050",
+   "text": "Computer Centre, Semmelweis University, Budapest, Hungary",
+   "institution_name": "Semmelweis University",
+   "country_code": "HU",
+   "city": "Budapest",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Doctoral School, Semmelweis University, Budapest, Hungary",
+    "Department of Medicine and Oncology, Semmelweis University, Budapest, Hungary",
+    "Department of Surgery Transplantation and Gastroenterology, Semmelweis University, Budapest, Hungary",
+    "Department of Urology, Semmelweis University, Budapest, Hungary",
+    "Centre for Health Technology Assessment, Semmelweis University, Budapest, Hungary"
+   ],
+   "similar": [
+    {
+     "name": "Obuda University",
+     "city": "Budapest"
+    },
+    {
+     "name": "University of Debrecen",
+     "city": "Debrecen"
+    },
+    {
+     "name": "University of Pannonia",
+     "city": "Veszprém"
+    },
+    {
+     "name": "Corvinus University of Budapest",
+     "city": "Budapest"
+    },
+    {
+     "name": "Széchenyi István University",
+     "city": "Győr"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "unit_id": "v178",
+   "text": "Department of Interventional Medicine, Jin Qiu Hospital of Liaoning Province, Shenyang 110016, Liaoning Province, China",
+   "institution_name": "Jin Qiu Hospital",
+   "country_code": "CN",
+   "city": "Shenyang",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Health Management Center, Jin Qiu Hospital, Liaoning, China"
+   ],
+   "similar": []
+  },
+  {
+   "id": "11",
+   "unit_id": "v023",
+   "text": "Binzhou Hospital of Chinese Medicine, Binzhou, Shandong Province, China",
+   "institution_name": "Binzhou Hospital of Chinese Medicine",
+   "country_code": "CN",
+   "city": "Binzhou",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Shandong Medical and Pharmaceutical University",
+     "city": "Yantai"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "unit_id": "v188",
+   "text": "Department of Internal Medicine, Section on Endocrinology and Metabolism, Wake Forest School of Medicine, Winston-Salem, NC, USA",
+   "institution_name": "Wake Forest School of Medicine",
+   "country_code": "US",
+   "city": "Winston-Salem",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Department of Biostatistics and Data Science, Division of Public Health Sciences, Wake Forest School of Medicine, Winston-Salem, North Carolina",
+    "Wake Forest School of Medicine, Winston Salem, NC",
+    "Division of Public Health Sciences, Wake Forest School of Medicine, Winston-Salem, NC, USA",
+    "Departments of Epidemiology and Prevention, and Ophthalmology, Wake Forest School of Medicine, Winston-Salem, NC, USA",
+    "Department of Physician Assistant Studies, Wake Forest School of Medicine, Winston-Salem, North Carolina, USA"
+   ],
+   "similar": [
+    {
+     "name": "Wake Forest University",
+     "city": "Winston-Salem"
+    },
+    {
+     "name": "Wake Forest Baptist Health",
+     "city": "Winston Salem"
+    },
+    {
+     "name": "Atrium Health Wake Forest Baptist",
+     "city": "Winston-Salem"
+    },
+    {
+     "name": "Wake Forest University Health Sciences",
+     "city": "Winston-Salem"
+    },
+    {
+     "name": "Wake County Human Services",
+     "city": "Raleigh"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "unit_id": "v051",
+   "text": "Department of Urology, The First Affiliated Hospital of Chongqing Medical University, Chongqing, China",
+   "institution_name": "The Affiliated Yongchuan Hospital of Chongqing Medical University",
+   "country_code": "CN",
+   "city": "Chongqing",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of Emergency, The First Affiliated Hospital of Chongqing Medical University, Yuzhong District, Chongqing, 400016, China",
+    "Department of Orthopaedic Surgery, Chongqing Municipal Health Commission Key Laboratory of Musculoskeletal Regeneration and Translational Medicine/Orthopaedic Research Laboratory, The First Affiliated Hospital of Chongqing Medical University, Chongqing, China",
+    "Department of Orthopedics, The First Affiliated Hospital of Chongqing Medical University, Chongqing 400016, China",
+    "Department of Infectious Diseases, The First Affiliated Hospital of Chongqing Medical University, Chongqing, China",
+    "Department of Nursing, the First Affiliated Hospital of Chongqing Medical University, Chongqing, China"
+   ],
+   "similar": [
+    {
+     "name": "Second Affiliated Hospital of Chongqing Medical University",
+     "city": "Chongqing"
+    },
+    {
+     "name": "Children's Hospital of Chongqing Medical University",
+     "city": "Chongqing"
+    },
+    {
+     "name": "Chongqing Medical University",
+     "city": "Chongqing"
+    },
+    {
+     "name": "Chongqing University of Technology",
+     "city": "Chongqing"
+    },
+    {
+     "name": "Chongqing University of Posts and Telecommunications",
+     "city": "Chongqing"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "unit_id": "v062",
+   "text": "Child Study Center, Yale School of Medicine, New Haven, CT, United States",
+   "institution_name": "Yale University",
+   "country_code": "US",
+   "city": "New Haven",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Yale University School of Medicine, New Haven, Connecticut",
+    "Department of Computer Science, Yale University, New Haven, CT, USA",
+    "Department of Ophthalmology and Visual Science, Yale University, 300 George Street, New Haven, CT, 06511, United States, 1 2037763539",
+    "Department of Medicine, Yale University, New Haven, Connecticut",
+    "Yale School of Medicine, New Haven, Connecticut"
+   ],
+   "similar": [
+    {
+     "name": "Yale Cancer Center",
+     "city": "New Haven"
+    },
+    {
+     "name": "Yale New Haven Hospital",
+     "city": "New Haven"
+    },
+    {
+     "name": "Yale School of Nursing",
+     "city": "West Haven"
+    },
+    {
+     "name": "Yale New Haven Health System",
+     "city": "New Haven"
+    },
+    {
+     "name": "Yale School of Public Health",
+     "city": "New Haven"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "unit_id": "v053",
+   "text": "Section for Nutrition Research, Department of Metabolism, Digestion and Reproduction, Imperial College London, London, United Kingdom",
+   "institution_name": "Imperial College London",
+   "country_code": "GB",
+   "city": "London",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Imperial College London, South Kensington, London SW7 2BX, UK",
+    "Department of Diabetes, Endocrinology, and Reproduction, Imperial College London, London, United Kingdom",
+    "Department of Electrical and Electronic Engineering, Centre for Bio-Inspired Technology, Institute of Biomedical Engineering, Imperial College London, London, United Kingdom",
+    "Health Data Research UK London at Imperial College London, Exhibition Road, London, SW7 2AZ, UK",
+    "Faculty of Medicine, 4615Imperial College London, London, UK"
+   ],
+   "similar": [
+    {
+     "name": "University College London",
+     "city": "London"
+    },
+    {
+     "name": "Imperial College Health Partners",
+     "city": "London"
+    },
+    {
+     "name": "King's College London",
+     "city": "London"
+    },
+    {
+     "name": "Queen Mary University of London",
+     "city": "London"
+    },
+    {
+     "name": "Imperial College Healthcare NHS Trust",
+     "city": "London"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "unit_id": "v043",
+   "text": "Faculty of Medicine, Tartu University, 50411, Tartu, Estonia",
+   "institution_name": "University of Tartu",
+   "country_code": "EE",
+   "city": "Tartu",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Institute of Computer Science, University of Tartu, 51009, Tartu, Estonia",
+    "Quretec, Software Technology and Applications Competence Center, University of Tartu, Tartu, Estonia",
+    "University of Tartu, Tartu, Estonia",
+    "Department of Biotechnology, Institute of Molecular and Cell Biology, University of Tartu, Tartu, Estonia",
+    "Estonian Genome Center, University of Tartu, Tartu, Estonia"
+   ],
+   "similar": [
+    {
+     "name": "Tartu University Hospital",
+     "city": "Tartu"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "unit_id": "v257",
+   "text": "Hefei Cancer Hospital, Chinese Academy of Sciences, Hefei, Anhui, China",
+   "institution_name": "Chinese Academy of Sciences",
+   "country_code": "CN",
+   "city": "Beijing",
+   "types": "funder|government",
+   "parent_names": "",
+   "others": [
+    "Zhuhai Institute of Advanced Technology Chinese Academy of Sciences, Zhuhai 519000, China",
+    "ShenZhen Key Lab of Computer Vision and Pattern Recognition, Institutes of Advanced Technology, Chinese Academy of Sciences, Shenzhen, China",
+    "Aerospace Information Research Institute, Chinese Academy of Sciences, Beijing 100094, China",
+    "Guangdong-Hong Kong-Macao Joint Laboratory of Human-Machine Intelligence-Synergy Systems, Shenzhen Institutes of Advanced Technology, Chinese Academy of Sciences, China",
+    "Academy of Mathematics and Systems Science, Chinese Academy of Sciences Beijing, China"
+   ],
+   "similar": []
+  },
+  {
+   "id": "18",
+   "unit_id": "v173",
+   "text": "Renal Division, Brigham and Women's Hospital, Harvard Medical School, Boston, MA, USA",
+   "institution_name": "Brigham and Women's Hospital",
+   "country_code": "US",
+   "city": "Boston",
+   "types": "funder|healthcare",
+   "parent_names": "Mass General Brigham|Tufts University",
+   "others": [
+    "Artificial Intelligence in Medicine (AIM) Program, Brigham and Women's Hospital - Harvard Medical School, Boston, MA, USA",
+    "Brigham and Women's Hospital Heart and Vascular Center, Department of Medicine, Harvard Medical School, Boston, MA, USA",
+    "Department of Dermatology, Brigham and Women's Hospital, Harvard Medical School, Boston, Massachusetts 02115, USA",
+    "Division of Endocrinology, Brigham and Women's Hospital, Harvard Medical School, Boston, MA 02115, USA",
+    "Division of Endocrinology, Department of Medicine, Brigham and Women's Hospital, Harvard Medical School, Boston, Massachusetts, USA"
+   ],
+   "similar": [
+    {
+     "name": "Brigham and Women's Faulkner Hospital",
+     "city": "Boston"
+    },
+    {
+     "name": "Brigham Young University",
+     "city": "Provo"
+    },
+    {
+     "name": "Mass General Brigham",
+     "city": "Boston"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "unit_id": "v057",
+   "text": "Center for Data Science, New York University, New York City, New York, USA",
+   "institution_name": "New York University",
+   "country_code": "US",
+   "city": "New York",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Medicine, NYU Grossman School of Medicine, New York, NY, United States",
+    "Department of Ophthalmology, New York University School of Medicine, New York",
+    "Department of Population Health, NYU Langone Medical Center, New York University, New York, New York",
+    "Department of Biology, New York University, New York, NY 10003, USA New York University Center for Genomics and Systems Biology, New York, NY 10003, USA Computer Science Department, New York University, New York, NY 10003, USA Simons Center for Data Analysis, Simons Foundation, New York, NY 10010, USA Simons Foundation, New York, NY 10010, USA",
+    "Department of Biology, New York University, New York, NY 10003, USA New York University Center for Genomics and Systems Biology, New York, NY 10003, USA"
+   ],
+   "similar": [
+    {
+     "name": "State University of New York",
+     "city": "Albany"
+    },
+    {
+     "name": "City University of New York",
+     "city": "New York"
+    },
+    {
+     "name": "Binghamton University",
+     "city": "Binghamton"
+    },
+    {
+     "name": "Brooklyn College",
+     "city": "Brooklyn"
+    },
+    {
+     "name": "New York Medical College",
+     "city": "Valhalla"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "unit_id": "v180",
+   "text": "Linde Inc., Tonawanda, NY 14150, USA",
+   "institution_name": "Linde (United States)",
+   "country_code": "US",
+   "city": "Bridgewater",
+   "types": "company",
+   "parent_names": "Linde (Germany)",
+   "others": [],
+   "similar": [
+    {
+     "name": "Linde Engineering Americas",
+     "city": "Tonawanda"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "unit_id": "v087",
+   "text": "Department of Clinical and Molecular MedicineNorwegian University of Science and Technology (NTNU)7491TrondheimNorway",
+   "institution_name": "Norwegian University of Science and Technology",
+   "country_code": "NO",
+   "city": "Trondheim",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of ICT and Natural Sciences, Norwegian University of Science and Technology, Alesund, Norway",
+    "ISB, Norwegian University of Science and Technology, Trondheim, Norway",
+    "K.G. Jebsen Center for Genetic Epidemiology, Department of Public Health and Nursing, Faculty of Medicine and Health, Norwegian University of Science and Technology, Trondheim, Norway",
+    "Jebsen Centre for Genetic Epidemiology, Department of Public Health and Nursing, Norwegian University of Science and Technology, Trondheim 7491, Norway",
+    "Department of Neuroscience, Norwegian Electronic Health Record Research Centre, Faculty of Medicine and Health Sciences, Norwegian University of Science and Technology, Trondheim, Norway"
+   ],
+   "similar": [
+    {
+     "name": "Norwegian University of Life Sciences",
+     "city": "Ås"
+    },
+    {
+     "name": "UiT The Arctic University of Norway",
+     "city": "Tromsø"
+    },
+    {
+     "name": "Norwegian School of Economics",
+     "city": "Bergen"
+    },
+    {
+     "name": "Norwegian Institute of Public Health",
+     "city": "Oslo"
+    },
+    {
+     "name": "Norges Blindeforbund",
+     "city": "Oslo"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "unit_id": "v089",
+   "text": "School of Computing, SASTRA Deemed to be University, Thanjavur, India",
+   "institution_name": "SASTRA Deemed University",
+   "country_code": "IN",
+   "city": "Thanjavur",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "SASTRA Deemed University, Chennai, India",
+    "Department of Information Technology, School of Computing, SASTRA Deemed University, Thanjavur, 613401, Tamilnadu, India",
+    "SASTRA Deemed to be University, Thanjavur, Tamil Nadu, India",
+    "School of Computing, SASTRA Deemed University, Thanjavur 613401, India",
+    "Department of Maths, School of SASH, SASTRA Deemed University, Thanjavur 613401, India"
+   ],
+   "similar": [
+    {
+     "name": "SASTRA University",
+     "city": "Thanjavur"
+    },
+    {
+     "name": "SASTRA Deemed University, SRC Kumbakonam",
+     "city": "Thanjavur"
+    },
+    {
+     "name": "Saveetha University",
+     "city": "Chennai"
+    },
+    {
+     "name": "Bharati Vidyapeeth (Deemed to be University)",
+     "city": "Pune"
+    },
+    {
+     "name": "Koneru Lakshmaiah Education Foundation",
+     "city": "Vijayawada"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "unit_id": "v158",
+   "text": "Doheny Eye Institute, University of California Los Angeles, Los Angeles, USA",
+   "institution_name": "Doheny Eye Institute",
+   "country_code": "US",
+   "city": "Los Angeles",
+   "types": "facility",
+   "parent_names": "",
+   "others": [
+    "Doheny Image Reading and Research Laboratory, Doheny Eye Institute, 150 North Orange Grove Blvd, Pasadena, CA 91103, USA",
+    "Doheny Image Reading Center, Doheny Eye Institute",
+    "Doheny Image Reading Center, Doheny Eye Institute, Los Angeles, California",
+    "Doheny Eye Institute, UCLA, Los Angeles, California",
+    "Doheny Image Analysis Laboratory, Doheny Eye Institute, 150 N. Orange Grove Blvd., Pasadena, CA 91103, USA"
+   ],
+   "similar": [
+    {
+     "name": "Doheny Eye Center",
+     "city": "Arcadia"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "unit_id": "v111",
+   "text": "Division of Pediatric Endocrinology, Stanford University, Palo Alto, California",
+   "institution_name": "Stanford University",
+   "country_code": "US",
+   "city": "Stanford",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Immunology Program, Stanford University School of Medicine, 240 Pasteur Drive, Palo Alto CA, 94304, United States",
+    "Department of Health Research and Policy, Stanford University School of Medicine, Stanford, CA, United States",
+    "Department of Genetics, Center for Genomics and Personalized Medicine, Stanford University School of Medicine, Stanford, CA, USA",
+    "Department of Emergency Medicine, Stanford School of Medicine, Stanford, CA, USA",
+    "Program in Epithelial Biology, Stanford University School of Medicine, Stanford, California 94305, USA"
+   ],
+   "similar": [
+    {
+     "name": "Stanford Medicine",
+     "city": "Stanford"
+    },
+    {
+     "name": "SRI International",
+     "city": "Menlo Park"
+    },
+    {
+     "name": "Stanford Blood Center",
+     "city": "Palo Alto"
+    },
+    {
+     "name": "Stanford Health Care",
+     "city": "Stanford"
+    },
+    {
+     "name": "Stanford Medical Center",
+     "city": "Palo Alto"
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "unit_id": "v264",
+   "text": "Guangzhou Panyu District Maternal and Child Health Hospital",
+   "institution_name": "Guangzhou Panyu District Maternal and Child Health Hospital",
+   "country_code": "CN",
+   "city": "Guangzhou",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Tianhe District Maternal and Child Hospital of Guangzhou",
+     "city": "Guangzhou"
+    },
+    {
+     "name": "The Guangzhou Development District Hospital",
+     "city": "Guangzhou"
+    },
+    {
+     "name": "Guangzhou Center for Disease Control and Prevention",
+     "city": "Guangzhou"
+    },
+    {
+     "name": "Guangzhou Occupational Disease Prevention and Treatment Hospital",
+     "city": "Guangzhou"
+    },
+    {
+     "name": "Guangzhou Regenerative Medicine and Health Guangdong Laboratory",
+     "city": "Guangzhou"
+    }
+   ]
+  }
+ ]
+}

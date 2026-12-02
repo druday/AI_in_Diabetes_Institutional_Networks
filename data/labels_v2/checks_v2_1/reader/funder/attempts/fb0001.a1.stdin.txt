@@ -1,0 +1,154 @@
+Check these 25 funding categories. Each block: [item id] the grants PubMed records for one publication, one per line, then the assigned category.
+
+[1] 1173790/National Health and Medical Research Council/
+    DP190100766/Australian Research Council/
+assigned category: non-US or international
+
+[2] 17181641/The Health and Medical Research Fund, Health Bureau, Government of the Hong Kong Special Administrative Region/
+assigned category: non-US or international
+
+[3] 20-1-20/Yiwu Research Institute of Fudan University/
+assigned category: non-US or international
+
+[4] _2021_2/5x1000/
+assigned category: non-US or international
+
+[5] n/a/Norwegian Association from the Blind and Partially Sighted/
+    Nr.EEA-RESEARCH-60/Baltic Research Programme's project Nr.EEA-RESEARCH-60 "Integrated model for personalized diabetic retinopathy screening and monitoring using risk-stratification and automated AI-based fundus image analysis (PerDiRe)" financially supported by the European/
+assigned category: non-US or international
+
+[6] T15 LM007079/LM/NLM NIH HHS/United States
+    N01-LM07079/LM/NLM NIH HHS/United States
+assigned category: US federal
+
+[7] R25 AI179582/AI/NIAID NIH HHS/United States
+assigned category: US federal
+
+[8] R01 DK127308/DK/NIDDK NIH HHS/United States
+    R21 DK119800/DK/NIDDK NIH HHS/United States
+    I01 BX001733/BX/BLRD VA/United States
+    R01 DK127236/DK/NIDDK NIH HHS/United States
+    R01 DK093954/DK/NIDDK NIH HHS/United States
+    U01 DK127786/DK/NIDDK NIH HHS/United States
+    R01 DK060581/DK/NIDDK NIH HHS/United States
+    U01 DK127382/DK/NIDDK NIH HHS/United States
+    P30 DK097512/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[9] UL1 TR001427/TR/NCATS NIH HHS/United States
+assigned category: US federal
+
+[10] 2037383/National Science Foundation (NSF)/
+assigned category: US federal
+
+[11] G12-RR03026-18/RR/NCRR NIH HHS/United States
+    U54 RR021813/RR/NCRR NIH HHS/United States
+assigned category: US federal
+
+[12] R01 HL167199/HL/NHLBI NIH HHS/United States
+    TL1 TR002549/TR/NCATS NIH HHS/United States
+    R01 HL173186/HL/NHLBI NIH HHS/United States
+    R01HL167199/NH/NIH HHS/United States
+    R01 HL165218/HL/NHLBI NIH HHS/United States
+    R01 HL177813/HL/NHLBI NIH HHS/United States
+    T32 GM007250/GM/NIGMS NIH HHS/United States
+    R35 ES031702/ES/NIEHS NIH HHS/United States
+    T32 GM007250/NH/NIH HHS/United States
+    T32 GM152319/GM/NIGMS NIH HHS/United States
+assigned category: US federal
+
+[13] JCYJ20190809120205578/Shenzhen Basic Research Program/
+    62071210/National Natural Science Foundation of China/
+    RCYX20210609103056042/Shenzhen Science and Technology Program/
+    JCYJ20200925153847004/Shenzhen Basic Research Program/
+    KCXFZ2020122117340001/Shenzhen Science and Technology Innovation Committee/
+assigned category: non-US or international
+
+[14] P20 GM121341/GM/NIGMS NIH HHS/United States
+assigned category: US federal
+
+[15] 0147/2019/A3/Macao Science and Technology Development Fund/
+    MYRG2018-00239-ICMS/Research Committee of the University of Macau/
+    GuiKe AA18118049/Guangxi Innovation driven Development Special Foundation Project/
+assigned category: non-US or international
+
+[16] 62172223/National Natural Science Foundation of China/
+assigned category: non-US or international
+
+[17] 62263008/National Natural Science Foundation of China/
+    2022GXNSFAA035507/Guangxi Natural Science Foundation of China/
+assigned category: non-US or international
+
+[18] R01 DK077903/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[19] BK20200001/Natural Science Foundation of Jiangsu Province/
+    82072400/National Natural Science Foundation of China/
+    BK20200144/Natural Science Foundation of Hunan Province/
+    BE2019736/Jiangsu Provincial Key Research and Development Program/
+assigned category: non-US or international
+
+[20] R01 DK085070/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[21] CIN 13-410/HX/HSRD VA/United States
+    R01 NR019594/NR/NINR NIH HHS/United States
+    T32 DK007012/DK/NIDDK NIH HHS/United States
+    UL1 TR002553/TR/NCATS NIH HHS/United States
+assigned category: US federal
+
+[22] 5H2 ATH 01061-02-00/PHS HHS/United States
+assigned category: US federal
+
+[23] N01-HC-95162/HC/NHLBI NIH HHS/United States
+    N01-HC-85085/HC/NHLBI NIH HHS/United States
+    R56 AG020098/AG/NIA NIH HHS/United States
+    AG-027058/AG/NIA NIH HHS/United States
+    N01-HC-85082/HC/NHLBI NIH HHS/United States
+    N01 HC-55222/HC/NHLBI NIH HHS/United States
+    HHSN268201200036C/HL/NHLBI NIH HHS/United States
+    R01 AG020098/AG/NIA NIH HHS/United States
+    R56 AG023629/AG/NIA NIH HHS/United States
+    N01-HC-85084/HC/NHLBI NIH HHS/United States
+    N01-HC-95167/HC/NHLBI NIH HHS/United States
+    R01 AG015928/AG/NIA NIH HHS/United States
+    U01 HL080295/HL/NHLBI NIH HHS/United States
+    N01 HC095169/HL/NHLBI NIH HHS/United States
+    N01 HC075150/HC/NHLBI NIH HHS/United States
+    N01-HC-85081/HC/NHLBI NIH HHS/United States
+    U01-HL080295/HL/NHLBI NIH HHS/United States
+    N01-HC-95163/HC/NHLBI NIH HHS/United States
+    N01 HC085086/HL/NHLBI NIH HHS/United States
+    N01-HC-95168/HC/NHLBI NIH HHS/United States
+    AG-20098/AG/NIA NIH HHS/United States
+    N01-HC-95165/HC/NHLBI NIH HHS/United States
+    R01 HL094555/HL/NHLBI NIH HHS/United States
+    N01-HC-85086/HC/NHLBI NIH HHS/United States
+    N01 HC095159/HL/NHLBI NIH HHS/United States
+    N01 HC055222/HL/NHLBI NIH HHS/United States
+    N01-HC-95164/HC/NHLBI NIH HHS/United States
+    N01-HC-95169/HC/NHLBI NIH HHS/United States
+    N01 HC055222/HC/NHLBI NIH HHS/United States
+    N01-HC-85083/HC/NHLBI NIH HHS/United States
+    N01-HC-75150/HC/NHLBI NIH HHS/United States
+    N01-HC-85080/HC/NHLBI NIH HHS/United States
+    N01-HC-95160/HC/NHLBI NIH HHS/United States
+    R01 HL080295/HL/NHLBI NIH HHS/United States
+    R01-HL04555/HL/NHLBI NIH HHS/United States
+    N01-HC-85079/HC/NHLBI NIH HHS/United States
+    N01-HC-95161/HC/NHLBI NIH HHS/United States
+    N01-HC-85239/HC/NHLBI NIH HHS/United States
+    AG-023629/AG/NIA NIH HHS/United States
+    N01 HC085079/HC/NHLBI NIH HHS/United States
+    N01 HC075150/HL/NHLBI NIH HHS/United States
+    N01-HC-95166/HC/NHLBI NIH HHS/United States
+    R01 AG023629/AG/NIA NIH HHS/United States
+    R01 AG027058/AG/NIA NIH HHS/United States
+    N01 HC045133/HC/NHLBI NIH HHS/United States
+assigned category: US federal
+
+[24] P30 DK072488/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[25] TB0486/Changhua Christian Hospital and Kaohsiung Medical University/
+assigned category: non-US or international

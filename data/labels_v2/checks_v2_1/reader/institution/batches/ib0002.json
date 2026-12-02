@@ -1,0 +1,847 @@
+{
+ "batch_id": "ib0002",
+ "set": "institution",
+ "seed": 20261246,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "v002",
+   "text": "Department of Cardiology, National University of Ireland Galway, Galway, Ireland",
+   "institution_name": "Ollscoil na Gaillimhe – University of Galway",
+   "country_code": "IE",
+   "city": "Galway",
+   "types": "education|funder",
+   "parent_names": "National University of Ireland",
+   "others": [
+    "Data Science Institute, Insight Centre for Data Analytics, National University of Ireland Galway, Ireland",
+    "Health Innovation via Engineering (HIVE) Laboratory, Lambe Institute, University of Galway, Galway, Ireland",
+    "Health Economics and Policy Analysis Centre (HEPAC), National University of Ireland, Galway, Ireland",
+    "School of Medicine, University of Galway, Galway, Ireland",
+    "Pharmacology and Therapeutics, School of Medicine, College of Medicine Nursing and Health Sciences, University of Galway, Galway, H91 W2TY, Ireland"
+   ],
+   "similar": [
+    {
+     "name": "National University of Ireland",
+     "city": "Dublin"
+    },
+    {
+     "name": "University Hospital Galway",
+     "city": "Galway"
+    },
+    {
+     "name": "National University of Ireland, Maynooth",
+     "city": "Maynooth"
+    },
+    {
+     "name": "University College Dublin",
+     "city": "Dublin"
+    },
+    {
+     "name": "Galway University Hospitals",
+     "city": "Galway"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "unit_id": "v156",
+   "text": "Department of Endocrinology, Diabetes, Nutrition, Montpellier University Hospital, UMR CNRS 5203, INSERM U1191, University of Montpellier, Montpellier, France",
+   "institution_name": "Université de Montpellier",
+   "country_code": "FR",
+   "city": "Montpellier",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Phymedexp, Universite de Montpellier, Inserm, CNRS, CHRU de Montpellier, Montpellier, France",
+    "Institute of Functional Genomics, CNRS UMR 5203, INSERM U1191, University of Montpellier, France",
+    "Institute of Functional Genomics, University of Montpellier, CNRS, Inserm, Montpellier, France",
+    "Research Unit EA4556 Epsylon, University of Montpellier Paul Valery, University of Montpellier, Montpellier, France",
+    "UFR Medecine site Nord, Department of General Practice, University of Montpellier, Montpellier, France"
+   ],
+   "similar": [
+    {
+     "name": "Centre Hospitalier Universitaire de Montpellier",
+     "city": "Montpellier"
+    },
+    {
+     "name": "Université de Montpellier Paul-Valéry",
+     "city": "Montpellier"
+    },
+    {
+     "name": "Universities of Montpellier",
+     "city": "Montpellier"
+    },
+    {
+     "name": "Institute for Neurosciences of Montpellier",
+     "city": "Montpellier"
+    },
+    {
+     "name": "Maison des Sciences de l'Homme SUD",
+     "city": "Montpellier"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "unit_id": "v060",
+   "text": "Department of Public Health, Institute of Tropical Medicine, Antwerp, Belgium",
+   "institution_name": "Instituut voor Tropische Geneeskunde",
+   "country_code": "BE",
+   "city": "Antwerp",
+   "types": "funder|nonprofit",
+   "parent_names": "",
+   "others": [
+    "Health Policy Unit, Department of Public Health, Institute of Tropical Medicine, Antwerpen, Belgium",
+    "Health Policy Unit, Department of Public Health, Institute of Tropical Medicine (Antwerp), Antwerp, Belgium",
+    "Department of Public Health, Institute of Tropical Medicine, Maternal and Reproductive Health Unit, Antwerp, Belgium"
+   ],
+   "similar": [
+    {
+     "name": "University of Antwerp",
+     "city": "Antwerp"
+    },
+    {
+     "name": "Antwerp University Hospital",
+     "city": "Antwerp"
+    },
+    {
+     "name": "Institut Scientifique de Santé Publique",
+     "city": "Brussels"
+    },
+    {
+     "name": "Flemish Institute for Technological Research",
+     "city": "Mol"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "unit_id": "v154",
+   "text": "Department of Ophthalmology, Faculdade de Medicina, Universidade de Lisboa, 1649-028 Lisbon, Portugal",
+   "institution_name": "University of Lisbon",
+   "country_code": "PT",
+   "city": "Lisbon",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Instituto de Ciencias Sociais da Universidade de Lisboa, Universidade de Lisboa, 1600-189 Lisboa, Portugal",
+    "Universidade de Lisboa, 1649-003 Lisboa, Portugal",
+    "Faculdade de Farmacia, Universidade de Lisboa, 1649-003 Lisboa, Portugal",
+    "Chronic Diseases Research Center, NOVA Medical School, NOVA University of Lisbon, Lisbon, Portugal",
+    "Faculdade de Medicina, Universidade de Lisboa, 1649-028 Lisboa, Portugal"
+   ],
+   "similar": [
+    {
+     "name": "Universidade Nova de Lisboa",
+     "city": "Lisbon"
+    },
+    {
+     "name": "Universidade Politécnica de Lisboa",
+     "city": "Lisbon"
+    },
+    {
+     "name": "Iscte – Instituto Universitário de Lisboa",
+     "city": "Lisbon"
+    },
+    {
+     "name": "Comprehensive Health Research Centre",
+     "city": "Lisbon"
+    },
+    {
+     "name": "Centro Hospitalar de Lisboa Ocidental",
+     "city": "Lisbon"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "unit_id": "v082",
+   "text": "Hematology Department, Hospital Universitario La Fe, Avinguda de Fernando Abril Martorell 106, 46026 Valencia, Spain",
+   "institution_name": "Hospital Universitari i Politècnic La Fe",
+   "country_code": "ES",
+   "city": "Valencia",
+   "types": "healthcare",
+   "parent_names": "Instituto de Investigación Sanitaria La Fe",
+   "others": [
+    "Home Care and Telemedicine Department, La Fe University and Polytechnic Hospital, 46026 Valencia, Spain",
+    "Department of Nephrology, H.U. I P. La Fe, Valencia, Spain",
+    "Hospital Universitario y Politecnico La Fe, Valencia, Spain",
+    "Hospital Universitario y Politecnico La Fe, CIBERCV, IIS La Fe, 46026 Valencia, Spain",
+    "Hospital La Fe, Valencia, Spain"
+   ],
+   "similar": [
+    {
+     "name": "Hospital Universitario La Fe",
+     "city": "Valencia"
+    },
+    {
+     "name": "Hospital Universitari Germans Trias i Pujol",
+     "city": "Barcelona"
+    },
+    {
+     "name": "Hospital Universitari de Tortosa Verge de la Cinta",
+     "city": "Tortosa"
+    },
+    {
+     "name": "Instituto de Investigación Sanitaria La Fe",
+     "city": "Valencia"
+    },
+    {
+     "name": "Hospital de Sant Pau",
+     "city": "Barcelona"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "unit_id": "v208",
+   "text": "Fundacao Pro-Renal, Curitiba, PR, Brasil",
+   "institution_name": "Fundacao Pro-Renal",
+   "country_code": "BR",
+   "city": "Curitiba",
+   "types": "",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Fundacao Pro-rim",
+     "city": "Joinville"
+    },
+    {
+     "name": "Renal Care",
+     "city": "Brasilia"
+    },
+    {
+     "name": "Ezequiel Dias Foundation",
+     "city": "Gameleira"
+    },
+    {
+     "name": "Fundação Altino Ventura",
+     "city": "Recife"
+    },
+    {
+     "name": "Fundação Oswaldo Cruz",
+     "city": "Rio de Janeiro"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "unit_id": "v058",
+   "text": "ITAKA Research Group, Department of Computer Science and Mathematics, Universitat Rovira & Virgili, Institut d'Investigacions Sanitaries Pere Virgili (IISPV), 43007 Tarragona, Spain",
+   "institution_name": "Universitat Rovira i Virgili",
+   "country_code": "ES",
+   "city": "Tarragona",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Reus-Priorat Health Care Area, Institut Catala de la Salut (ICS), Institut de Investigacio Sanitaria Pere Virgili (IISPV), Universitat Rovira i Virgili, Reus, Spain",
+    "Department of Computer Engineering and Mathematics, Universitat Rovira & Virgili, 43204 Reus, Spain",
+    "ITAKA Research Group, Department of Computer Science and Mathematics, Pere Virgili Health Research Institute (IISPV), Universitat Rovira i Virgili, 43007 Tarragona, Spain",
+    "Department of Biostatistics, Universitat Rovira i Virgili, Reus, Spain",
+    "Department of Computer Engineering and Mathematics, Universitat Rovira & Virgili, ITAKA-Intelligent Technologies for Advanced Knowledge Acquisition, Tarragona, Spain"
+   ],
+   "similar": [
+    {
+     "name": "Universitat Jaume I",
+     "city": "Castellon"
+    },
+    {
+     "name": "Research Institute Hospital 12 de Octubre",
+     "city": "Madrid"
+    },
+    {
+     "name": "Institut de Recerca Biomèdica Catalunya Sud",
+     "city": "Tarragona"
+    },
+    {
+     "name": "Parque Sanitario Pere Virgili",
+     "city": "Barcelona"
+    },
+    {
+     "name": "TicSalut",
+     "city": "Mataró"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "unit_id": "v259",
+   "text": "Division of Maternal-Fetal Medicine, Northwestern University Feinberg School of Medicine, Chicago, IL",
+   "institution_name": "Northwestern University",
+   "country_code": "US",
+   "city": "Evanston",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Center for Cardiovascular Innovation, Northwestern University Feinberg School of Medicine, Chicago, USA",
+    "Department of Pediatrics, Northwestern University Feinberg School of Medicine, Chicago, IL, United States",
+    "Division of General Internal Medicine, Department of Medicine, Feinberg School of Medicine, Northwestern University, Chicago, IL 60611, USA",
+    "Division of Endocrinology, Metabolism and Molecular Medicine, Northwestern University Feinberg School of Medicine, Chicago, IL 60611, USA",
+    "Department of Obstetrics and Gynecology, Division of Maternal-Fetal Medicine, Northwestern University Feinberg School of Medicine, Chicago, IL, USA"
+   ],
+   "similar": [
+    {
+     "name": "Northwestern University Medical Center",
+     "city": "Chicago"
+    },
+    {
+     "name": "Northwestern Medicine",
+     "city": "Chicago"
+    },
+    {
+     "name": "Abbott Northwestern Hospital",
+     "city": "Minneapolis"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "unit_id": "v126",
+   "text": "Department of Pediatrics, Emory University, Atlanta, GA, United States",
+   "institution_name": "Emory University",
+   "country_code": "US",
+   "city": "Atlanta",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Division of Cardiology, Department of Medicine, Emory University, 100 Woodruff Circle, Atlanta, GA, 30322, United States",
+    "Wallace H. Coulter Department of Biomedical Engineering, Georgia Institute of Technology and Emory University, Atlanta, GA 30332, USA",
+    "Emory Goizueta Alzheimer's Disease Research Center",
+    "Emory University, Atlanta, Georgia [initials]",
+    "Department of Ophthalmology, Emory University School of Medicine, Atlanta, Georgia3Ophthalmology Section, Atlanta Veterans Affairs Medical Center, Decatur, Georgia"
+   ],
+   "similar": [
+    {
+     "name": "Emory University Hospital",
+     "city": "Atlanta"
+    },
+    {
+     "name": "Emory and Henry College",
+     "city": "Emory"
+    },
+    {
+     "name": "Emory University Hospital Midtown",
+     "city": "Atlanta"
+    },
+    {
+     "name": "Emory Healthcare",
+     "city": "Atlanta"
+    },
+    {
+     "name": "Emory National Primate Research Center",
+     "city": "Atlanta"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "unit_id": "v032",
+   "text": "Cedars-Sinai Health Systems, Los Angeles, CA, USA",
+   "institution_name": "Cedars-Sinai",
+   "country_code": "US",
+   "city": "Beverly Hills",
+   "types": "",
+   "parent_names": "",
+   "others": [
+    "Cedars-Sinai, Beverly Hills, California"
+   ],
+   "similar": [
+    {
+     "name": "Cedars-Sinai Medical Center",
+     "city": "Los Angeles"
+    },
+    {
+     "name": "Mount Sinai",
+     "city": "New York"
+    },
+    {
+     "name": "Sinai Hospital",
+     "city": "Baltimore"
+    },
+    {
+     "name": "Mount Sinai Hospital",
+     "city": "New York"
+    },
+    {
+     "name": "Mount Sinai Morningside",
+     "city": "New York"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "unit_id": "v139",
+   "text": "Department of Endocrinology and Metabolism, The First Affiliated Hospital of Kunming Medical University, Kunming, China",
+   "institution_name": "First Affiliated Hospital of Kunming Medical University",
+   "country_code": "CN",
+   "city": "Kunming",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Organ Transplantation Center, The First Affiliated Hospital of Kunming Medical University, Kunming, Yunnan 650032, China",
+    "Department of Nephrology, The First Affiliated Hospital of Kunming Medical University, Kunming, Yunnan 650032, China",
+    "Department of Gastrointestinal Surgery, The First Affiliated Hospital of Kunming Medical University, Yun nan, China",
+    "Department of Nephrology, The First Affiliated Hospital of Kunming Medical University, Kunming, 650000, China",
+    "Department of Oncology, The First Affiliated Hospital of Kunming Medical University, Kunming, China"
+   ],
+   "similar": [
+    {
+     "name": "Sixth Affiliated Hospital of Kunming Medical University",
+     "city": "Yuxi"
+    },
+    {
+     "name": "the Fifth Affiliated Hospital of Kunming Medical University",
+     "city": "Kunming"
+    },
+    {
+     "name": "The First Hospital of Kunming",
+     "city": "Kunming"
+    },
+    {
+     "name": "Yan'an Hospital Affiliated To Kunming Medical University",
+     "city": "Kunming"
+    },
+    {
+     "name": "Kunming Medical University",
+     "city": "Kunming"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "unit_id": "v214",
+   "text": "Renal Division, Department of Medicine, Beijing Miyun District Hospital, Beijing, China",
+   "institution_name": "Beijing Miyun District Hospital",
+   "country_code": "CN",
+   "city": "Beijing",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Beijing Fengtai Hospital",
+     "city": "Beijing"
+    },
+    {
+     "name": "Beijing Hospital",
+     "city": "Beijing"
+    },
+    {
+     "name": "Beijing Huairou District Yangsong Township Hospital",
+     "city": "Beijing"
+    },
+    {
+     "name": "Beijing Pinggu District Xiagezhuang Township Hospital",
+     "city": "Beijing"
+    },
+    {
+     "name": "Beijing Airport Hospital",
+     "city": "Beijing"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "unit_id": "v237",
+   "text": "Guangdong Second Provincial General Hospital, Guangzhou, Guangdong 510317, China",
+   "institution_name": "Guangdong Second Provincial General Hospital",
+   "country_code": "CN",
+   "city": "Guangzhou",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Guangdong-Hong Kong Metabolism & Reproduction Joint Laboratory, Guangdong Second Provincial General Hospital, School of Medicine, Jinan University, Guangzhou 510317, China",
+    "Department of Orthopaedics, Guangdong Second Provincial General Hospital, Guangzhou 510317, China",
+    "Department of Neurology, The Affiliated Guangdong Second Provincial General Hospital of Jinan University, Guangzhou, China",
+    "Department of Ultrasound, The Affiliated Guangdong Second Provincial General Hospital of Jinan University, Guangzhou, China",
+    "Guangdong Traditional Medical and Sports Injury Rehabilitation Research Institute, Guangdong Second Provincial General Hospital, Guangzhou 510317, China"
+   ],
+   "similar": [
+    {
+     "name": "Guangdong General Hospital",
+     "city": "Guangzhou"
+    },
+    {
+     "name": "Guangdong Provincial Second Hospital of Traditional Chinese Medicine",
+     "city": "Guangzhou"
+    },
+    {
+     "name": "Guangdong Provincial People's Hospital",
+     "city": "Guangzhou"
+    },
+    {
+     "name": "Guangdong Provincial Hospital of Chinese Medicine",
+     "city": "Guangzhou"
+    },
+    {
+     "name": "Guangdong Tongjiang Hospital",
+     "city": "Foshan"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "unit_id": "v286",
+   "text": "Institute of Computational Biology, Helmholtz Zentrum Munchen, Ingolstadter Landstrasse 1, 85764 Neuherberg, Germany",
+   "institution_name": "Institute of Computational Biology",
+   "country_code": "DE",
+   "city": "Munich",
+   "types": "education",
+   "parent_names": "Helmholtz Munich",
+   "others": [
+    "Helmholtz Zentrum Munchen-German Research Center for Environmental Health, Institute of Computational Biology, Neuherberg, Munich, Germany",
+    "Institute of Computational Biology, Helmholtz Munich, 85764, Neuherberg, Germany",
+    "Institute of Computational Biology, Helmholtz Center Munich, Munich, Germany",
+    "Institute of Computational Biology, Helmholtz Zentrum Munchen, Neuherberg, Germany"
+   ],
+   "similar": [
+    {
+     "name": "Institute of Molecular Biology",
+     "city": "Mainz"
+    },
+    {
+     "name": "Institute of Bioinformatics and Systems Biology",
+     "city": "Oberschleißheim"
+    },
+    {
+     "name": "Max Planck Institute for Biology of Ageing",
+     "city": "Cologne"
+    },
+    {
+     "name": "Max Planck Institute of Molecular Cell Biology and Genetics",
+     "city": "Dresden"
+    },
+    {
+     "name": "Max Planck Institute for Developmental Biology",
+     "city": "Tübingen"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "unit_id": "v004",
+   "text": "Centre for Health Technologies, Faculty of Engineeringand Information Technology, University of Technology, Sydney, NSW 2007, Australia",
+   "institution_name": "University of Technology Sydney",
+   "country_code": "AU",
+   "city": "Sydney",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "School of Life Sciences and the Centre for Health Technologies, University of Technology Sydney, 15 Broadway, Ultimo, NSW 2007, Australia",
+    "Discipline of Pharmacy, Graduate School of Health University of Technology Sydney Ultimo New South Wales Australia",
+    "Faculty of Engineering & IT, University of Technology Sydney, Sydney, NSW 2007, Australia",
+    "Centre for Health Economics Research and Evaluation, University of Technology Sydney, Sydney, NSW, Australia",
+    "University of Technology Sydney, Sydney, Australia"
+   ],
+   "similar": [
+    {
+     "name": "Swinburne University of Technology Sydney",
+     "city": "Sydney"
+    },
+    {
+     "name": "The University of Sydney",
+     "city": "Sydney"
+    },
+    {
+     "name": "Western Sydney University",
+     "city": "Richmond"
+    },
+    {
+     "name": "Victoria University Sydney",
+     "city": "Sydney"
+    },
+    {
+     "name": "University of New England",
+     "city": "Armidale"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "unit_id": "v295",
+   "text": "Department of Statistics, Faculty of Science, Begum Rokeya University, Rangpur, Bangladesh",
+   "institution_name": "Begum Rokeya University",
+   "country_code": "BD",
+   "city": "Rangpur City",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Rangpur Medical College",
+     "city": "Rangpur City"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "unit_id": "v187",
+   "text": "University of Missouri Informatics Institute, University of Missouri, Columbia, MO, USA",
+   "institution_name": "University of Missouri",
+   "country_code": "US",
+   "city": "Columbia",
+   "types": "education|funder",
+   "parent_names": "University of Missouri System",
+   "others": [
+    "Informatics Institute, University of Missouri, Columbia, Missouri, United States of America",
+    "Department of Health Management and Informatics, University of Missouri, Columbia, MO 65212, USA",
+    "University of Missouri, Columbia, MO, USA",
+    "University of Missouri Institute for Data Science and Informatics, 5 Hospital Drive, Columbia, MO, 65212, USA",
+    "Department of Medical Pharmacology and Physiology, University of Missouri, Columbia, Missouri"
+   ],
+   "similar": [
+    {
+     "name": "Missouri State University",
+     "city": "Springfield"
+    },
+    {
+     "name": "University of Missouri–Kansas City",
+     "city": "Kansas City"
+    },
+    {
+     "name": "University of Missouri–St. Louis",
+     "city": "St Louis"
+    },
+    {
+     "name": "Columbia University",
+     "city": "New York"
+    },
+    {
+     "name": "University of the District of Columbia",
+     "city": "Washington"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "unit_id": "v273",
+   "text": "Ya'an Hospital of Traditional Chinese Medicine, Ya'an, China",
+   "institution_name": "Ya'an Hospital of Traditional Chinese Medicine",
+   "country_code": "CN",
+   "city": "Ya'an",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Ya'an Hospital of Traditional Chinese Medicine"
+   ],
+   "similar": [
+    {
+     "name": "Ya'an Mingshan District Hospital of Traditional Chinese Medicine",
+     "city": "Ya'an"
+    },
+    {
+     "name": "Guang'an Hospital of Traditional Chinese Medicine",
+     "city": "Guang'an"
+    },
+    {
+     "name": "Ning 'an Hospital of Traditional Chinese Medicine",
+     "city": "Ning 'an"
+    },
+    {
+     "name": "Xi’an Hospital of Traditional Chinese Medicine",
+     "city": "Xi'an"
+    },
+    {
+     "name": "Shaanxi Provincial Hospital of Traditional Chinese Medicine",
+     "city": "Xi'an"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "unit_id": "v239",
+   "text": "Cardiology Department, University Hospital Bicetre, Assistance Publique-Hopitaux de Paris, Paris Saclay University, Le Kremlin-Bicetre, France",
+   "institution_name": "University Hospital Bicetre",
+   "country_code": "FR",
+   "city": "Le Kremlin-Bicetre",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Cardiology Department, University Hospital of Bicetre, Assistance Publique-Hopitaux de Paris, Kremlin Bicetre, France"
+   ],
+   "similar": [
+    {
+     "name": "Bicêtre Hospital",
+     "city": "Le Kremlin-Bicêtre"
+    },
+    {
+     "name": "Hopital Bicetre",
+     "city": "Le Kremlin-Bicetre"
+    },
+    {
+     "name": "CHU de Bicetre",
+     "city": "Le Kremlin-Bicêtre"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "unit_id": "v253",
+   "text": "Perron Institute for Neurological and Translational Science, Nedlands, Western Australia 6009, Australia",
+   "institution_name": "Perron Institute for Neurological and Translational Science",
+   "country_code": "AU",
+   "city": "Nedlands",
+   "types": "facility|funder",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Harry Perkins Institute of Medical Research",
+     "city": "Nedlands"
+    },
+    {
+     "name": "Australian Research Council",
+     "city": "Canberra"
+    },
+    {
+     "name": "Government of Western Australia",
+     "city": "Perth"
+    },
+    {
+     "name": "South Australian Health and Medical Research Institute",
+     "city": "Adelaide"
+    },
+    {
+     "name": "Australian e-Health Research Centre",
+     "city": "Brisbane"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "unit_id": "v150",
+   "text": "Department of Pharmacology, Physiology, and Cancer Biology, Sidney Kimmel Medical College, Thomas Jefferson University, Philadelphia, PA",
+   "institution_name": "Thomas Jefferson University",
+   "country_code": "US",
+   "city": "Philadelphia",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Sidney Kimmel Medical College, Thomas Jefferson University, Philadelphia, Pennsylvania, USA",
+    "Department of Ophthalmology, Thomas Jefferson University, Philadelphia, PA 19107, USA",
+    "Mid Atlantic Retina, The Retina Service of Wills Eye Hospital, Thomas Jefferson University, Philadelphia, PA, USA",
+    "Division of Maternal Fetal Medicine, Department of Obstetrics and Gynecology Sidney Kimmel Medical College, Thomas Jefferson University, Philadelphia, PA",
+    "From the Connecticut Orthopaedics, Frank H. Netter School of Medicine at Quinnipiac University, Hamden, CT (Russo), Rothman Orthopaedic Institute at Thomas Jefferson University, Philadelphia, PA (Canseco, Chang, Levy, Nicholson, Karamian, Mangan, Fang, Vaccaro, Kepler)"
+   ],
+   "similar": [
+    {
+     "name": "Thomas Jefferson University Hospital",
+     "city": "Philadelphia"
+    },
+    {
+     "name": "Thomas Jefferson University Medical Center",
+     "city": "Philadelphia"
+    },
+    {
+     "name": "Thomas Edison State University",
+     "city": "Trenton"
+    },
+    {
+     "name": "Jefferson Medical College",
+     "city": "Philadelphia"
+    },
+    {
+     "name": "Abington Memorial Hospital",
+     "city": "Horsham"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "unit_id": "v170",
+   "text": "Leeds Institute of Medical Research, University of Leeds, UK",
+   "institution_name": "University of Leeds",
+   "country_code": "GB",
+   "city": "Leeds",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Leeds Orthopaedic & Trauma Sciences, Leeds General Infirmary, University of Leeds, Leeds LS2 9LU, UK",
+    "The LIGHT Laboratories, Leeds Institute of Cardiovascular and Metabolic Medicine, University of Leeds, Leeds, UK",
+    "School of Healthcare, University of Leeds, Leeds, United Kingdom",
+    "Academic Department of Trauma & Orthopaedics, School of Medicine, University of Leeds, Leeds LS2 9LU, UK",
+    "Nuffield Centre for International Health and Development, University of Leeds, Leeds, United Kingdom"
+   ],
+   "similar": [
+    {
+     "name": "Leeds Beckett University",
+     "city": "Leeds"
+    },
+    {
+     "name": "Aberystwyth University",
+     "city": "Aberystwyth"
+    },
+    {
+     "name": "Aston University",
+     "city": "Birmingham"
+    },
+    {
+     "name": "Bangor University",
+     "city": "Bangor"
+    },
+    {
+     "name": "Cardiff University",
+     "city": "Cardiff"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "unit_id": "v266",
+   "text": "Qualcomm, San Diego, CA 92121, USA",
+   "institution_name": "Qualcomm (United States)",
+   "country_code": "US",
+   "city": "San Diego",
+   "types": "company|funder",
+   "parent_names": "",
+   "others": [
+    "Qualcomm, Inc., San Diego, California"
+   ],
+   "similar": []
+  },
+  {
+   "id": "24",
+   "unit_id": "v027",
+   "text": "Obstetrics and Gynecology, Attadawi Medical Clinic, Al-Qassim, SAU",
+   "institution_name": "Attadawi Medical Clinic",
+   "country_code": "SA",
+   "city": "Al-Qassim",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "25",
+   "unit_id": "v209",
+   "text": "Department of Diabetes and Endocrinology, Princess Alexandra Hospital, Brisbane, Australia",
+   "institution_name": "Princess Alexandra Hospital",
+   "country_code": "AU",
+   "city": "Brisbane",
+   "types": "healthcare",
+   "parent_names": "Queensland Health|Metro South Health",
+   "others": [
+    "Department of Diabetes and Endocrinology, Princess Alexandra Hospital, Brisbane, Queensland, Australia",
+    "Diabetes and Endocrinology Department, Princess Alexandra Hospital, Brisbane, Australia",
+    "Department of Diabetes and Endocrinology, The 1966 Princess Alexandra Hospital, Australia",
+    "Princess Alexandra Hospital, Metro South Hospital and Health Service, Brisbane, Australia",
+    "Pharmacy Department, Princess Alexandra Hospital, Brisbane, Australia"
+   ],
+   "similar": [
+    {
+     "name": "Logan Hospital",
+     "city": "Logan City"
+    },
+    {
+     "name": "Children's Hospital at Westmead",
+     "city": "Sydney"
+    },
+    {
+     "name": "Addiction and Mental Health Services - MSH",
+     "city": "Brisbane"
+    }
+   ]
+  }
+ ]
+}

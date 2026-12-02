@@ -1,0 +1,665 @@
+{
+ "batch_id": "ib0008",
+ "set": "institution",
+ "seed": 20261246,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "v181",
+   "text": "Department of Life Science, Tunghai University, Taichung, Taiwan",
+   "institution_name": "Tunghai University",
+   "country_code": "TW",
+   "city": "Taichung",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Industrial Engineering and Enterprise Information, Tunghai University, Taichung 407224, Taiwan",
+    "Department of Computer Science, Tunghai University, Taichung, Taiwan",
+    "Department of Applied Mathematics, Tunghai University, Taichung, Taiwan",
+    "College of Engineering, Tunghai University, Taichung 407224, Taiwan",
+    "AI Center, Tunghai University, Taichung 407224, Taiwan"
+   ],
+   "similar": [
+    {
+     "name": "Asia University",
+     "city": "Taichung"
+    },
+    {
+     "name": "Chang Jung Christian University",
+     "city": "Tainan"
+    },
+    {
+     "name": "Feng Chia University",
+     "city": "Taichung"
+    },
+    {
+     "name": "Fu Jen Catholic University",
+     "city": "Taipei"
+    },
+    {
+     "name": "Providence University",
+     "city": "Taichung"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "unit_id": "v227",
+   "text": "Department of Chemistry, College of Science, Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh 11623, Saudi Arabia",
+   "institution_name": "Imam Mohammad ibn Saud Islamic University",
+   "country_code": "SA",
+   "city": "Riyadh",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "College of Computer and Information Sciences, Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh, 11673, Saudi Arabia",
+    "Information Systems Department, Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh 11432, Saudi Arabia",
+    "Information Technology Department, College of Computer and Information Sciences, Al-Imam Mohammad Ibn Saud Islamic University, Riyadh, Saudi Arabia",
+    "College of Computer and Information Sciences, Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh, 13318, Saudi Arabia",
+    "Department of Mathematics and Statistics, Faculty of Science, Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh 13318, Saudi Arabia"
+   ],
+   "similar": [
+    {
+     "name": "King Saud University",
+     "city": "Riyadh"
+    },
+    {
+     "name": "Imam Abdulrahman Bin Faisal University",
+     "city": "Dammam"
+    },
+    {
+     "name": "King Saud University Medical City",
+     "city": "Riyadh"
+    },
+    {
+     "name": "Prince Mohammad bin Fahd University",
+     "city": "Khobar"
+    },
+    {
+     "name": "King Saud bin Abdulaziz University for Health Sciences",
+     "city": "Riyadh"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "unit_id": "v195",
+   "text": "IDx LLC, Coralville, IA 52241 USA",
+   "institution_name": "IDx LLC",
+   "country_code": "US",
+   "city": "Iowa City",
+   "types": "company",
+   "parent_names": "",
+   "others": [
+    "IDx LLC, Iowa City, IA, USA",
+    "IDx LLC, Iowa City, Iowa, United States"
+   ],
+   "similar": [
+    {
+     "name": "IDx",
+     "city": "Coralville"
+    },
+    {
+     "name": "IDx Technologies",
+     "city": "Coralville"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "unit_id": "v035",
+   "text": "Molecular Cancer Research Center (MKFZ), Medical Department of Hematology, Oncology, and Tumour Immunology, Charite-Universitatsmedizin Berlin, Corporate Member of Freie Universitat Berlin, Humboldt-Universitat zu Berlin and Berlin Institute of Health, Berlin, Germany",
+   "institution_name": "Humboldt-Universität zu Berlin",
+   "country_code": "DE",
+   "city": "Berlin",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Charite - Universitatsmedizin Berlin, corporate member of Freie Universitat Berlin and Humboldt Universitat zu Berlin, Berlin, Germany",
+    "Faculty of Life Science, Institute for Biology, Systems Medicine of the Liver, Humboldt-Universitat zu Berlin, Berlin, Germany",
+    "Charite - Universitatsmedizin Berlin, corporate member of Freie Universitat Berlin and Humboldt-Universitat zu Berlin, Germany",
+    "Department of Radiology, Charite - Universitatsmedizin Berlin, Corporate Member of Freie Universitat Berlin and Humboldt-Universitat zu Berlin, Chariteplatz 1, 10117, Berlin, Germany",
+    "Charite-Universitatsmedizin Berlin, Corporate Member of Freie Universitat Berlin, and Humboldt-Universitat zu Berlin, Department of Endocrinology and Metabolism, Berlin, Germany"
+   ],
+   "similar": [
+    {
+     "name": "Freie Universität Berlin",
+     "city": "Berlin"
+    },
+    {
+     "name": "Technische Universität Berlin",
+     "city": "Berlin"
+    },
+    {
+     "name": "University of Cologne",
+     "city": "Cologne"
+    },
+    {
+     "name": "University of Lübeck",
+     "city": "Lübeck"
+    },
+    {
+     "name": "Alice-Salomon-Hochschule Berlin",
+     "city": "Berlin"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "unit_id": "v033",
+   "text": "School of Graduate Studies, Hebei North University, Zhangjiakou, China",
+   "institution_name": "Hebei North University",
+   "country_code": "CN",
+   "city": "Zhangjiakou",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Hebei North University, Zhangjiakou, Hebei, China",
+    "Hebei North University, Zhangjiakou 075000, China",
+    "Graduate School of Hebei North University, Zhangjiakou, Hebei, China",
+    "Hebei North University, Zhangjiakou, Hebei, 075000, China",
+    "Department of Graduate School, Hebei North University, Zhangjiakou, China"
+   ],
+   "similar": [
+    {
+     "name": "Hebei University",
+     "city": "Baoding"
+    },
+    {
+     "name": "Hebei Finance University",
+     "city": "Baoding"
+    },
+    {
+     "name": "Hebei Medical University",
+     "city": "Shijiazhuang"
+    },
+    {
+     "name": "North China University of Science and Technology",
+     "city": "Tangshan"
+    },
+    {
+     "name": "North Minzu University",
+     "city": "Yinchuan"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "unit_id": "v141",
+   "text": "Department of Information Systems, Zefat Academic College, Zefat, Israel",
+   "institution_name": "Zefat Academic College",
+   "country_code": "IL",
+   "city": "Safed",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Galilee Digital Health Research Center, Zefat Academic College, Zefat, Israel",
+    "Zefat Academic College, Zefat, Israel",
+    "Department of Physical Therapy, Zefat Academic College, 13206, Zefat, Israel",
+    "Galilee Digital Health Research Center (GDH), Zefat Academic College, Zefat, Israel"
+   ],
+   "similar": []
+  },
+  {
+   "id": "7",
+   "unit_id": "v136",
+   "text": "Department of Computer Science and Engineering, SVR Engineering College, affiliated with JNTUA, Nandyala, Andhra Pradesh, 518502, India",
+   "institution_name": "SVR Engineering College",
+   "country_code": "IN",
+   "city": "Nandyala",
+   "types": "education",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "8",
+   "unit_id": "v039",
+   "text": "Department of Medicine, Faculty of Medicine, University of Malaya, Kuala Lumpur, 50603, Malaysia",
+   "institution_name": "University of Malaya",
+   "country_code": "MY",
+   "city": "Kuala Lumpur",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Jeffrey Cheah School of Medicine and Health Sciences, Faculty of Medicine, University of Malaya, 50603, Kuala Lumpur, Malaysia",
+    "Faculty of Medicine, University of Malaya, Kuala Lumpur, Malaysia",
+    "Department of Primary Care Medicine, Faculty of Medicine, Universiti Malaya, Kuala Lumpur, Malaysia",
+    "Department of Artificial Intelligence, Faculty of Computer Science and Information Technology, University of Malaya, Kuala Lumpur 50603, Malaysia",
+    "Mushroom Research Centre, University of Malaya, Kuala Lumpur, 50603, Malaysia"
+   ],
+   "similar": [
+    {
+     "name": "University Malaya Medical Centre",
+     "city": "Kuala Lumpur"
+    },
+    {
+     "name": "Multimedia University",
+     "city": "Malacca"
+    },
+    {
+     "name": "SEGi University",
+     "city": "Petaling Jaya"
+    },
+    {
+     "name": "Sunway University",
+     "city": "Petaling Jaya"
+    },
+    {
+     "name": "UCSI University",
+     "city": "Kuala Lumpur"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "unit_id": "v243",
+   "text": "Department of Rehabilitation, Municipality of Guldborgsund, Nykoebing F, Denmark",
+   "institution_name": "Municipality of Guldborgsund",
+   "country_code": "DK",
+   "city": "Nykoebing F",
+   "types": "",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Copenhagen Municipality",
+     "city": "Copenhagen"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "unit_id": "v225",
+   "text": "ICES Sunnybrook Health Sciences Centre Toronto ON Canada",
+   "institution_name": "ICES",
+   "country_code": "CA",
+   "city": "Toronto",
+   "types": "",
+   "parent_names": "",
+   "others": [
+    "ICES, Toronto, Canada",
+    "ICES, Sunnybrook Health Sciences Centre, Toronto, Ontario, Canada",
+    "ICES, Toronto, ON, USA",
+    "ICES Central, Toronto, Ontario, Canada"
+   ],
+   "similar": []
+  },
+  {
+   "id": "11",
+   "unit_id": "v135",
+   "text": "Department of Bioengineering, Carlos III University, Av. de la Universidad, 30, Leganes, 28911 Madrid, Spain",
+   "institution_name": "Universidad Carlos III de Madrid",
+   "country_code": "ES",
+   "city": "Madrid",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Telematic Engineering and UC3M-BS Institute of Financial Big Data, Universidad Carlos III de Madrid, 28911 Leganes, Madrid, Spain",
+    "Department of Telematic Engineering, Universidad Carlos III de Madrid, Leganes, 28911 Madrid, Spain",
+    "Universidad Carlos III Madrid, Madrid, Spain",
+    "Department of Telematic Engineering, Universidad Carlos III de Madrid, 28911 Leganes, Madrid, Spain",
+    "Telematic Engineering Department and UC3M-BS Institute of Financial Big Data, Universidad Carlos III de Madrid, Leganes, 28911 Madrid, Spain"
+   ],
+   "similar": [
+    {
+     "name": "Universidad Complutense de Madrid",
+     "city": "Madrid"
+    },
+    {
+     "name": "Universidad Autónoma de Madrid",
+     "city": "Madrid"
+    },
+    {
+     "name": "Universidad Europea de Madrid",
+     "city": "Madrid"
+    },
+    {
+     "name": "Universidad Politécnica de Madrid",
+     "city": "Madrid"
+    },
+    {
+     "name": "Instituto de Salud Carlos III",
+     "city": "Madrid"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "unit_id": "v085",
+   "text": "Emperra GmbH E-Health Technologies, Potsdam, Germany",
+   "institution_name": "Emperra GmbH E-Health Technologies",
+   "country_code": "DE",
+   "city": "Potsdam",
+   "types": "company",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Agilent Technologies (Germany)",
+     "city": "Frankfurt am Main"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "unit_id": "v246",
+   "text": "Department of Prevention, Corktown Health, Detroit, MI, United States",
+   "institution_name": "Corktown Health",
+   "country_code": "US",
+   "city": "Detroit",
+   "types": "",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "14",
+   "unit_id": "v201",
+   "text": "CIBER Fisiopatologia de la Obesidad y Nutricion (CIBEROBN), 28029 Madrid, Spain",
+   "institution_name": "Spanish Biomedical Research Centre in Physiopathology of Obesity and Nutrition",
+   "country_code": "ES",
+   "city": "Madrid",
+   "types": "facility|funder",
+   "parent_names": "",
+   "others": [
+    "CIBER-OBN, Barcelona, Spain",
+    "Instituto de Salud Carlos III, Centro de Investigacion Biomedica en Red de Fisiopatologia de la Obesidad y Nutricion (CIBEROBN), Madrid 28029, Spain"
+   ],
+   "similar": [
+    {
+     "name": "Centro de Investigación Biomédica en Red",
+     "city": "Madrid"
+    },
+    {
+     "name": "Biomedical Research Networking Center in Bioengineering, Biomaterials and Nanomedicine",
+     "city": "Madrid"
+    },
+    {
+     "name": "Centro de Investigación Biomédica en Red de Enfermedades Hepáticas y Digestivas",
+     "city": "Madrid"
+    },
+    {
+     "name": "Centro de Investigación Biomédica en Red de Epidemiología y Salud Pública",
+     "city": "Madrid"
+    },
+    {
+     "name": "Centro de Investigación Biomédica en Red de Fragilidad y Envejecimiento Saludable",
+     "city": "Madrid"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "unit_id": "v013",
+   "text": "Endocrinology, Apollo and Cloud Nine Hospitals, Navi Mumbai, IND",
+   "institution_name": "Apollo Hospitals",
+   "country_code": "IN",
+   "city": "Navi Mumbai",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Apollo Hospitals",
+     "city": "Chennai"
+    },
+    {
+     "name": "Apollo Hospitals",
+     "city": "New Delhi"
+    },
+    {
+     "name": "Apollo Multispecialty Hospitals",
+     "city": "Kolkata"
+    },
+    {
+     "name": "Indraprastha Apollo Hospitals",
+     "city": "New Delhi"
+    },
+    {
+     "name": "Apollo Hospitals, Jubilee Hills",
+     "city": "Hyderabad"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "unit_id": "v296",
+   "text": "Centre for Xin'an Medicine and Modernization of Traditional Chinese Medicine of IHM, Hefei, 230031, Anhui, China",
+   "institution_name": "IHM",
+   "country_code": "CN",
+   "city": "Hefei",
+   "types": "",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "17",
+   "unit_id": "v133",
+   "text": "Global Consulting, IQVIA, Plymouth Meeting, Pennsylvania, USA",
+   "institution_name": "IQVIA (United States)",
+   "country_code": "US",
+   "city": "Durham",
+   "types": "company",
+   "parent_names": "",
+   "others": [
+    "AI for Healthcare & MedTech, IQVIA, Wayne, PA 19087, United States",
+    "Therapeutic Center of Excellence, IQVIA, Durham, North Carolina, USA",
+    "IQVIA, 1 IMS Drive, Plymouth Meeting, PA, 19462, USA",
+    "IQVIA Real World Insights, USA",
+    "IQVIA, Durham, North Carolina, USA"
+   ],
+   "similar": []
+  },
+  {
+   "id": "18",
+   "unit_id": "v096",
+   "text": "Centre Medical St Damien, Ambanja, Madagascar",
+   "institution_name": "Centre Medical St Damien",
+   "country_code": "MG",
+   "city": "Ambanja",
+   "types": "facility",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "19",
+   "unit_id": "v131",
+   "text": "Microbiology, Faculty of Medicine, Alexandria, Egypt",
+   "institution_name": "Faculty of Medicine",
+   "country_code": "EG",
+   "city": "Alexandria",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Human Genetics, Faculty of Medicine, Alexandria, Egypt",
+    "Clinical Oncology and Nuclear Medicine, Faculty of Medicine, Alexandria, Egypt",
+    "Clinical and Experimental Surgery, Faculty of Medicine, Alexandria, Egypt"
+   ],
+   "similar": []
+  },
+  {
+   "id": "20",
+   "unit_id": "v061",
+   "text": "Maimonides Biomedical Research Institute of Cordoba (IMIBIC), Reina Sofia University Hospital, University of Cordoba, Cordoba, Spain",
+   "institution_name": "Instituto Maimónides de Investigación Biomédica de Córdoba",
+   "country_code": "ES",
+   "city": "Córdoba",
+   "types": "facility",
+   "parent_names": "",
+   "others": [
+    "Hospital Universitario Reina Sofia, Instituto Maimonides de Investigacion Biomedica de Cordoba (IMIBIC), Universidad de Cordoba, 14014 Cordoba, Spain",
+    "Maimonides Institute of Biomedical Research of Cordoba (IMIBIC), Cordoba, Spain",
+    "Maimonides Institute for Biomedical Research in Cordoba (IMIBIC), Cordoba, Spain",
+    "Unit of Biostatistics, Maimonides Biomedical Research Institute of Cordoba (IMIBIC), Cordoba, Cordoba, 14004, Spain",
+    "Maimonides Institute for Biomedical Research of Cordoba (IMIBIC), University of Cordoba, 14004 Cordoba, Spain"
+   ],
+   "similar": [
+    {
+     "name": "Instituto de Investigacion Biomedica de Navarra",
+     "city": "Pamplona"
+    },
+    {
+     "name": "Instituto de Investigación Biomédica de Lleida",
+     "city": "Lleida"
+    },
+    {
+     "name": "Instituto de Investigación Biomédica de Málaga",
+     "city": "Málaga"
+    },
+    {
+     "name": "Instituto de Investigación Biomédica de Salamanca",
+     "city": "Salamanca"
+    },
+    {
+     "name": "Biomedical Research and Innovation Institute of Cadiz",
+     "city": "Cadiz"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "unit_id": "v076",
+   "text": "INSERM, Centre d'Investigation Clinique CIC-P 9501, Nancy, France",
+   "institution_name": "Inserm",
+   "country_code": "FR",
+   "city": "Paris",
+   "types": "funder|government",
+   "parent_names": "",
+   "others": [
+    "Center for Research in Epidemiology and Population Health (CESP), INSERM, Villejuif (Paris), Ile-de-France, France",
+    "Sorbonne Paris Cite, UMR U1153 Inserm/U1125 Inra/Cnam/Universite Paris 13, Bobigny, France",
+    "Institut National de la Sante et de la Recherche Medicale (INSERM), Universite Paul Sabatier Toulouse III, UMR1048, Institute of Metabolic and Cardiovascular Diseases, Laboratoire de Biochimie, CHU Toulouse, Toulouse, France",
+    "INSERM U1082, Poitiers, France",
+    "Institut National de la Sante et de la Recherche Medicale (U986), Bicetre Hospital, Paris-Sud University, Paris, France"
+   ],
+   "similar": [
+    {
+     "name": "Bordeaux Population Health",
+     "city": "Bordeaux"
+    },
+    {
+     "name": "Centre International de Recherche en Infectiologie",
+     "city": "Lyon"
+    },
+    {
+     "name": "CIC Rennes",
+     "city": "Rennes"
+    },
+    {
+     "name": "Institut national de recherche en sciences et technologies du numérique",
+     "city": "Le Chesnay-Rocquencourt"
+    },
+    {
+     "name": "Centre National de la Recherche Scientifique",
+     "city": "Paris"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "unit_id": "v193",
+   "text": "Institute for Family Medicine, University Medical Center Schleswig-Holstein, Lubeck Campus, Lubeck, Germany",
+   "institution_name": "University Medical Center Schleswig-Holstein, Campus Lubeck",
+   "country_code": "DE",
+   "city": "Lubeck",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Division of Paediatric Endocrinology and Diabetology, University Medical Center Schleswig-Holstein, Campus Lubeck, Lubeck, Germany"
+   ],
+   "similar": [
+    {
+     "name": "University Medical Centre of Schleswig-Holstein",
+     "city": "Luebeck"
+    },
+    {
+     "name": "University Hospital Schleswig-Holstein",
+     "city": "Kiel"
+    },
+    {
+     "name": "University of Lübeck",
+     "city": "Lübeck"
+    },
+    {
+     "name": "HELIOS Klinikum Schleswig",
+     "city": "Schleswig"
+    },
+    {
+     "name": "Rhon Klinikum - Campus Bad Neustadt",
+     "city": "Bad Neustadt an der Saale"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "unit_id": "v114",
+   "text": "Tower Hamlets Network 1 Primary Care Network, London, UK",
+   "institution_name": "Tower Hamlets Network 1 Primary Care Network",
+   "country_code": "GB",
+   "city": "London",
+   "types": "",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Brooklands and Northenden (Wythenshawe) Primary Care Network",
+     "city": "Manchester"
+    },
+    {
+     "name": "Health Innovation Network South London",
+     "city": "London"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "unit_id": "v069",
+   "text": "Agilent Technologies UK Ltd, Agilent Technologies UK Ltd., Edinburgh, UK",
+   "institution_name": "Agilent Technologies UK Ltd",
+   "country_code": "GB",
+   "city": "Edinburgh",
+   "types": "company",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Amazon UK Services Ltd.",
+     "city": "London"
+    },
+    {
+     "name": "Arthritis UK",
+     "city": "London"
+    },
+    {
+     "name": "Diabetes UK",
+     "city": "London"
+    },
+    {
+     "name": "epHealth UK",
+     "city": "London"
+    },
+    {
+     "name": "Cancer Research UK",
+     "city": "London"
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "unit_id": "v231",
+   "text": "Tandem Diabetes Care, San Diego, California, USA",
+   "institution_name": "Tandem Diabetes Care (United States)",
+   "country_code": "US",
+   "city": "San Diego",
+   "types": "company|funder",
+   "parent_names": "",
+   "others": [
+    "Tandem Diabetes Care, San Diego, California"
+   ],
+   "similar": []
+  }
+ ]
+}

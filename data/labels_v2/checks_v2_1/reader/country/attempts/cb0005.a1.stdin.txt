@@ -1,0 +1,76 @@
+Check these 25 country labels. Each block: [item id] the unit text, then the assigned country.
+
+[1] Aga-Khan University Dar es Salaam, Tanzania [initials]
+assigned country: Tanzania (TZ)
+
+[2] Department of General Medicine, SRM Medical College Hospital and Research Centre, SRM IST, Kattankulathur, Tamil Nadu, India
+assigned country: India (IN)
+
+[3] Department of Applied Biosciences, Graduate School of Bioagricultural Sciences, Nagoya University, Nagoya, 464-8601, Japan
+assigned country: Japan (JP)
+
+[4] Internal Medicine, University of Uyo, Uyo, Akwa Ibom, Nigeria
+assigned country: Nigeria (NG)
+
+[5] Statistics, Wake Forest University, Winston-Salem, USA
+assigned country: United States (US)
+
+[6] College of Information Science and Engineering, Xinjiang University, Urumqi, Xinjiang, China
+assigned country: China (CN)
+
+[7] Institute of Gerontology, College of Medicine, National Cheng Kung University, Tainan, Taiwan
+assigned country: Taiwan (TW)
+
+[8] Kronikgune, Institute for Health Services Research, Spain
+assigned country: Spain (ES)
+
+[9] University of Electronic Science and Technology of China, 611731, Chengdu, China
+assigned country: China (CN)
+
+[10] Department of Biomedical Engineering, Center for Modeling Integrated Metabolism Systems, Case Western Reserve University, Cleveland, OH, USA
+assigned country: United States (US)
+
+[11] Grupo de Ciencias de la Vision, Universidad de Murcia., Murcia, Espana
+assigned country: Spain (ES)
+
+[12] Beijing Research Institute of Chinese Medicine, Beijing University of Chinese Medicine, Beijing, China
+assigned country: China (CN)
+
+[13] Barts and The London School of Medicine and Dentistry Queen Mary University of London London UK
+assigned country: United Kingdom (GB)
+
+[14] Nuertingen-Geislingen University, Germany
+assigned country: Germany (DE)
+
+[15] Department of Control and Automation Engineering, Instituto Federal do Espirito Santo, Brazil
+assigned country: Brazil (BR)
+
+[16] University of Southern California, Los Angeles, USA
+assigned country: United States (US)
+
+[17] School of Medicine, Zhejiang University, Hangzhou, China
+assigned country: China (CN)
+
+[18] Department of Medicine, Putrajaya Hospital, Ministry of Health Malaysia, Jalan P9, Presint 7, Putrajaya, Wilayah Persekutuan Putrajaya, Malaysia
+assigned country: Malaysia (MY)
+
+[19] Department of Pharmacy Practice, Institute of Pharmacy, NIMS University, Jaipur, India
+assigned country: India (IN)
+
+[20] Department of Pain Medicine, Third Hospital of Shanxi Medical University, Shanxi Bethune Hospital, Taiyuan, China
+assigned country: China (CN)
+
+[21] Advanced Center for Computing and Communication, RIKEN, Yokohama, Japan
+assigned country: Japan (JP)
+
+[22] Center of Excellence for Innovation in Chemistry (PERCH-CIC), Faculty of Science, Mahidol University, Bangkok, Thailand
+assigned country: Thailand (TH)
+
+[23] Electronic and Telecommunications Program, Universidad Autonoma Del Caribe, Barranquilla, Colombia
+assigned country: Colombia (CO)
+
+[24] Department of Computer Science, University of Massachusetts Lowell, Lowell, MA, United States
+assigned country: United States (US)
+
+[25] Department of Biochemistry, Faculty of Medicine, Kocaeli University, Kocaeli, Turkey
+assigned country: Türkiye (TR)

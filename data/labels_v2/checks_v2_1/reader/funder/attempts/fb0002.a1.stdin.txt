@@ -1,0 +1,110 @@
+Check these 25 funding categories. Each block: [item id] the grants PubMed records for one publication, one per line, then the assigned category.
+
+[1] R01 DK090372/DK/NIDDK NIH HHS/United States
+    T15 LM007079/LM/NLM NIH HHS/United States
+assigned category: US federal
+
+[2] MR/P027881/1/MRC_/Medical Research Council/United Kingdom
+assigned category: non-US or international
+
+[3] No. 62371303/National Natural Science Foundation of China/
+    Grant Number: 2024SHIBS0003/Shenzhen-Hong Kong Institute of Brain Science-Shenzhen Fundamental Research Institutions of China/
+    Award Number: A2024660/Guangdong Medical Research Foundation/
+    No.JCYJ20230807094602006/Science and Technology Planning Project of Shenzhen Municipality,China/
+assigned category: non-US or international
+
+[4] P01 HL047540/HL/NHLBI NIH HHS/United States
+assigned category: US federal
+
+[5] 2017/26/D/ST7/00355/Narodowym Centrum Nauki/
+assigned category: non-US or international
+
+[6] 82171808, 82200369/National Natural Science Foundation of China/
+    2024-1-2051/Capital's Funds for Health Improvement and Research/
+    7232022/Beijing Natural Science Foundation/
+    Leading Talent-03-02/Beijing High-Level Public Health Technical Talent Program-Leading Talent/
+assigned category: non-US or international
+
+[7] P30 DK116074/DK/NIDDK NIH HHS/United States
+    P30 EY026877/EY/NEI NIH HHS/United States
+assigned category: US federal
+
+[8] 20241321/Project of Administration of Traditional Chinese Medicine of Guangdong Province of Chin/
+assigned category: non-US or international
+
+[9] R18DK122422/Foundation for the National Institutes of Health (Foundation for the National Institutes of Health, Inc.)/
+    T32 DK007217/DK/NIDDK NIH HHS/United States
+    K23 DK131342/DK/NIDDK NIH HHS/United States
+    P30 DK116074/DK/NIDDK NIH HHS/United States
+    P30 CA124435/CA/NCI NIH HHS/United States
+    2205084/National Science Foundation (NSF)/
+    UL1 TR003142/TR/NCATS NIH HHS/United States
+    G-2002-04251-2/Leona M. and Harry B. Helmsley Charitable Trust (Helmsley Charitable Trust)/
+    R18 DK122422/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[10] R01 DK120367/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[11] 2P30AG015272-11/AG/NIA NIH HHS/United States
+    P60MD000206/MD/NIMHD NIH HHS/United States
+assigned category: US federal
+
+[12] 290-97-0018/PHS HHS/United States
+assigned category: US federal
+
+[13] 5U01HL138635/HL/NHLBI NIH HHS/United States
+assigned category: US federal
+
+[14] WY22B07/Wuhan Municipal Health Commission/
+    WZ24B11/Wuhan Municipal Health Commission/
+assigned category: non-US or international
+
+[15] 2015/03333-6/Fundacao de Amparo a Pesquisa do Estado de Sao Paulo/
+    2023/07936-3/Fundacao de Amparo a Pesquisa do Estado de Sao Paulo/
+assigned category: non-US or international
+
+[16] No. (YDZJ202401205ZYTS)./Natural Science Foundation of Jilin Province Project/
+assigned category: non-US or international
+
+[17] T32 HG008341/HG/NHGRI NIH HHS/United States
+    P30 DK058404/DK/NIDDK NIH HHS/United States
+    R01 DK106348/DK/NIDDK NIH HHS/United States
+    R01 DK132259/DK/NIDDK NIH HHS/United States
+    R01 GM132592/GM/NIGMS NIH HHS/United States
+    T32 DK007563/DK/NIDDK NIH HHS/United States
+    U01 CA235508/CA/NCI NIH HHS/United States
+assigned category: US federal
+
+[18] R01 CA256969/CA/NCI NIH HHS/United States
+    R01 CA272628/CA/NCI NIH HHS/United States
+    U01 CA210138/CA/NCI NIH HHS/United States
+assigned category: US federal
+
+[19] [2016]50/National Health and Family Planning Commission of the People's Republic of China (CN)/
+assigned category: non-US or international
+
+[20] YKK21230/Nanjing Health Science and Technology Development Special Fund Project/
+    NDYG2023057/Project of Chinese Hospital Reform and Development Institute, Nanjing University/
+assigned category: non-US or international
+
+[21] La Trobe University Industry Scholarship - Defeat Diabetes/La Trobe University/
+assigned category: non-US or international
+
+[22] 2017.30.005/Diabetes Fonds/
+    628.011.021/Nederlandse Organisatie voor Wetenschappelijk Onderzoek/
+assigned category: non-US or international
+
+[23] WT_/Wellcome Trust/United Kingdom
+    G0600717/MRC_/Medical Research Council/United Kingdom
+    R01 DK085621/DK/NIDDK NIH HHS/United States
+    100574/Z/12/Z/WT_/Wellcome Trust/United Kingdom
+assigned category: US federal
+
+[24] MR/S036695/1/MRC_/Medical Research Council/United Kingdom
+assigned category: non-US or international
+
+[25] SLT002/16/00497/Pla Estrategic de Recerca i Innovacio en Salut (PERIS)/
+    PI18/00964/Instituto de Salud Carlos III/
+    Menarini (Spain)/
+assigned category: non-US or international

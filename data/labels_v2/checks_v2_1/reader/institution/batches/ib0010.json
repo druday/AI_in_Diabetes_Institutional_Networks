@@ -1,0 +1,770 @@
+{
+ "batch_id": "ib0010",
+ "set": "institution",
+ "seed": 20261246,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "v167",
+   "text": "Graduate School of Nursing, University of Massachusetts Worcester, Worcester, Massachusetts",
+   "institution_name": "University of Massachusetts",
+   "country_code": "US",
+   "city": "Worcester",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Department of Interventional Cardiology, University of Massachusetts, Worcester, MA, USA"
+   ],
+   "similar": [
+    {
+     "name": "University of Massachusetts Amherst",
+     "city": "Amherst Center"
+    },
+    {
+     "name": "University of Massachusetts Boston",
+     "city": "Boston"
+    },
+    {
+     "name": "University of Massachusetts Dartmouth",
+     "city": "North Dartmouth"
+    },
+    {
+     "name": "University of Massachusetts Lowell",
+     "city": "Lowell"
+    },
+    {
+     "name": "University of Massachusetts Chan Medical School",
+     "city": "Worcester"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "unit_id": "v025",
+   "text": "Health Promotion Research, Steno Diabetes Center Copenhagen, Niels Steensens Vej 6, Copenhagen, 2820, Gentofte, Denmark",
+   "institution_name": "Steno Diabetes Center Copenhagen",
+   "country_code": "DK",
+   "city": "Herlev",
+   "types": "funder|healthcare",
+   "parent_names": "Steno Diabetes Centers",
+   "others": [
+    "Department of Clinical Research, Steno Diabetes Center Copenhagen, Gentofte, Denmark",
+    "Steno Diabetes Center, Copenhagen, Denmark",
+    "Health Promotion, Steno Diabetes Center Copenhagen, Niels Steensens Vej 6, 2820, Gentofte, Denmark",
+    "Clinical Epidemiological Research, Steno Diabetes Center Copenhagen, Herlev, Denmark",
+    "Steno Diabetes Center Copenhagen, Borgmester Ib Juuls Vej 83, 2730, Herlev, Denmark"
+   ],
+   "similar": [
+    {
+     "name": "Steno Diabetes Center Aarhus",
+     "city": "Aarhus"
+    },
+    {
+     "name": "Steno Diabetes Center North Denmark",
+     "city": "Aalborg"
+    },
+    {
+     "name": "Steno Diabetes Center North Jutland",
+     "city": "Aalborg"
+    },
+    {
+     "name": "Steno Diabetes Centers",
+     "city": "Charlottenlund"
+    },
+    {
+     "name": "Copenhagen Municipality",
+     "city": "Copenhagen"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "unit_id": "v038",
+   "text": "Alejandro Otero Research Foundation (FIBAO), Hospital Universitario Torrecardenas, 04009 Almeria, Spain",
+   "institution_name": "Alejandro Otero Research Foundation",
+   "country_code": "ES",
+   "city": "Almeria",
+   "types": "nonprofit",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "4",
+   "unit_id": "v104",
+   "text": "Department of Cardiology, First Affiliated Hospital of Xinjiang Medical University, Urumqi, China",
+   "institution_name": "First Affiliated Hospital of Xinjiang Medical University",
+   "country_code": "CN",
+   "city": "Ürümqi",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Heart Center, The First Affiliated Hospital of Xinjiang Medical University, Urumqi, 830013, China",
+    "Department of Respiratory Medicine, The First Affiliated Hospital of Xinjiang Medical University, China",
+    "Department of Endocrinology, Changji Branch, First Affiliated Hospital of Xinjiang Medical University, Xinjiang, 831100, China",
+    "Xinjiang Key Laboratory of Cardiovascular Disease Research, Clinical Medical Research Institute of The First Affiliated Hospital of Xinjiang Medical University, Urumqi, China",
+    "Department of Gastroenterology, the First Affiliated Hospital of Xinjiang Medical University, Urumqi, Xinjiang, 830000, People's Republic of China"
+   ],
+   "similar": [
+    {
+     "name": "Fifth Affiliated Hospital of Xinjiang Medical University",
+     "city": "Ürümqi"
+    },
+    {
+     "name": "Second Affiliated Hospital of Xinjiang Medical University",
+     "city": "Ürümqi"
+    },
+    {
+     "name": "The Xinjiang Medical University Affiliated Hospital of Traditional Chinese Medicine",
+     "city": "Urumqi"
+    },
+    {
+     "name": "The Affiliated Hospital of Xinjiang University of Traditional Chinese Medicine",
+     "city": "Urumqi"
+    },
+    {
+     "name": "Xinjiang Medical University",
+     "city": "Ürümqi"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "unit_id": "v108",
+   "text": "Department of Public Health, University of Otago, Wellington, New Zealand",
+   "institution_name": "University of Otago",
+   "country_code": "NZ",
+   "city": "Dunedin",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Medicine, University of Otago, Christchurch, New Zealand",
+    "Department of Human Nutrition, University of Otago, Dunedin, New Zealand",
+    "Department of Medicine, University of Otago, Dunedin, New Zealand",
+    "Department of Primary Health Care and General Practice, University of Otago Wellington, Wellington, New Zealand",
+    "Department of Medicine, University of Otago Christchurch, 8140, New Zealand"
+   ],
+   "similar": []
+  },
+  {
+   "id": "6",
+   "unit_id": "v220",
+   "text": "UniCamillus-Saint Camillus International University of Health Sciences, 00131 Rome, Italy",
+   "institution_name": "Saint Camillus International University of Health Sciences",
+   "country_code": "IT",
+   "city": "Rome",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Faculty of Medicine, Saint Camillus International University of Health Sciences, 00131 Rome, Italy",
+    "Saint Camillus International University of Health Sciences, Faculty of Medicine, Rome, Italy"
+   ],
+   "similar": [
+    {
+     "name": "International Medical University Unicamillus",
+     "city": "Rome"
+    },
+    {
+     "name": "UNINT University for International Studies",
+     "city": "Rome"
+    },
+    {
+     "name": "Azienda Socio Sanitaria Territoriale Santi Paolo e Carlo",
+     "city": "Milan"
+    },
+    {
+     "name": "Sovereign Military Order of Malta",
+     "city": "Rome"
+    },
+    {
+     "name": "Biochemical System International",
+     "city": "Arezzo"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "unit_id": "v042",
+   "text": "Faculty of Behavioral Sciences, Department of Psychology and Communication of Health and Risk, University of Twente, Enschede, The Netherlands",
+   "institution_name": "University of Twente",
+   "country_code": "NL",
+   "city": "Enschede",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "University of Twente, 7500 AE, Enschede, The Netherlands",
+    "Department of Magnetic Detection & Imaging, Technical Medical Centre, Faculty of Science and Technology, University of Twente, 7522 NH Enschede, The Netherlands",
+    "University of Twente, Enschede, the Netherlands",
+    "BIOS Lab on a Chip Group, University of Twente, Enschede, the Netherlands",
+    "Industrial Engineering & Business Information Systems, University of Twente, Enschede, The Netherlands"
+   ],
+   "similar": [
+    {
+     "name": "Regional Community College of Twente",
+     "city": "Hengelo"
+    },
+    {
+     "name": "Ziekenhuisgroep Twente",
+     "city": "Almelo"
+    },
+    {
+     "name": "Hospital Group Twente",
+     "city": "Almelo"
+    },
+    {
+     "name": "Medisch Spectrum Twente",
+     "city": "Enschede"
+    },
+    {
+     "name": "Ziekenhuis Groep Twente",
+     "city": "Almelo"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "unit_id": "v149",
+   "text": "Ann Arbor Department of Veterans Affairs Center for Clinical Management Research, Ann Arbor, Michigan",
+   "institution_name": "VA Ann Arbor Healthcare System",
+   "country_code": "US",
+   "city": "Ann Arbor",
+   "types": "healthcare",
+   "parent_names": "VA Healthcare System Serving Ohio, Indiana and Michigan",
+   "others": [
+    "Ann Arbor Veterans Affairs Healthcare System, Ann Arbor, MI, United States",
+    "VA Ann Arbor Healthcare System, Ann Arbor, MI, United States",
+    "Healthcare System Center for Clinical Management Research, VA Ann Arbor, Ann Arbor, MI, United States",
+    "Ann Arbor Veterans' Affairs Healthcare System, Ann Arbor, MI, USA",
+    "Veterans Affairs Ann Arbor Healthcare System Center for Clinical Management Research, Ann Arbor, MI, United States"
+   ],
+   "similar": [
+    {
+     "name": "Veterans Affairs Ann Arbor Healthcare System",
+     "city": "Ann Arbor"
+    },
+    {
+     "name": "John D. Dingell VA Medical Center",
+     "city": "Detroit"
+    },
+    {
+     "name": "Miami VA Healthcare System",
+     "city": "Miami"
+    },
+    {
+     "name": "VA Boston Healthcare System",
+     "city": "Boston"
+    },
+    {
+     "name": "VA Connecticut Healthcare System",
+     "city": "West Haven"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "unit_id": "v107",
+   "text": "School of Medicine, Oregon Health & Science University, Portland, OR, USA",
+   "institution_name": "Oregon Health & Science University",
+   "country_code": "US",
+   "city": "Portland",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Division of Endocrinology, Diabetes and Metabolism, Department of Medicine, Oregon Health & Science University, Portland, OR, USA",
+    "Department of Biomedical Engineering, Oregon Health & Science University, CHH 13B, 3303 SW Bond Avenue, Portland OR",
+    "Artificial Intelligence for Medical Systems (AIMS) Lab, Department of Biomedical Engineering, Oregon Health & Science University, Portland, OR 97239, United States",
+    "Division of Pediatric Endocrinology, Department of Pediatrics, Oregon Health and Science University, Portland, Oregon, USA",
+    "Casey Eye Institute, Oregon Health and Science University, Portland, Oregon"
+   ],
+   "similar": [
+    {
+     "name": "University of Oregon",
+     "city": "Eugene"
+    },
+    {
+     "name": "Eastern Oregon University",
+     "city": "La Grande"
+    },
+    {
+     "name": "Oregon State University",
+     "city": "Corvallis"
+    },
+    {
+     "name": "Pacific University Oregon",
+     "city": "Hillsboro"
+    },
+    {
+     "name": "Ochin",
+     "city": "Portland"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "unit_id": "v094",
+   "text": "Clinic for Cardiology, 256420Clinical Center Nis, Nis, Serbia",
+   "institution_name": "Clinical Center Nis",
+   "country_code": "RS",
+   "city": "Nis",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Clinic for Endocrine Surgery, Clinical Center Nis, Nis, Serbia",
+    "Department for Pediatric Surgery, Clinic for Anaesthesiology and Intensive Therapy, Clinical Center Nis, Nis, Serbia",
+    "Clinic of Cardiovascular and Transplant Surgery, 256420Clinical Center Nis, Nis, Serbia",
+    "Department for Cardiac Surgery, Clinic for Anaesthesiology and Intensive Therapy, 256420Clinical Center Nis, Nis, Serbia"
+   ],
+   "similar": [
+    {
+     "name": "University of Nis",
+     "city": "Niš"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "unit_id": "v044",
+   "text": "Center for Neuropsychiatric Schizophrenia Research and Center for Clinical Intervention and Neuropsychiatric Schizophrenia Research, Psychiatric Center Glostrup, Glostrup Hospital, University of Copenhagen, Glostrup, Denmark",
+   "institution_name": "Glostrup Hospital",
+   "country_code": "DK",
+   "city": "Glostrup Municipality",
+   "types": "healthcare",
+   "parent_names": "Rigshospitalet",
+   "others": [],
+   "similar": [
+    {
+     "name": "Glostrup University Hospital",
+     "city": "Glostrup"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "unit_id": "v047",
+   "text": "Center of Excellence in Asthma and Allergy, Medica Sur Clinical Foundation and Hospital, Mexico City, Mexico",
+   "institution_name": "Medica Sur Clinical Foundation and Hospital",
+   "country_code": "MX",
+   "city": "Mexico City",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Medica Sur",
+     "city": "Mexico City"
+    },
+    {
+     "name": "Fundacion Clinica Medica Sur",
+     "city": "Mexico City"
+    },
+    {
+     "name": "El Colegio de la Frontera Sur",
+     "city": "Campeche"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "unit_id": "v123",
+   "text": "Department of Nephrology, Hadassah-Hebrew University Medical Center, Jerusalem 91120, Israel",
+   "institution_name": "Hadassah-Hebrew University Medical Center",
+   "country_code": "IL",
+   "city": "Jerusalem",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Hadassah-Hebrew University Medical Center, Jerusalem, Israel"
+   ],
+   "similar": [
+    {
+     "name": "Hadassah Medical Center",
+     "city": "Jerusalem"
+    },
+    {
+     "name": "Hebrew University of Jerusalem",
+     "city": "Jerusalem"
+    },
+    {
+     "name": "Hadassah University Hospital",
+     "city": "Jerusalem"
+    },
+    {
+     "name": "Jerusalem Multidisciplinary College",
+     "city": "Jerusalem"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "unit_id": "v191",
+   "text": "Health Informatics Research Group, School of Computer & Information Science, University of South Australia, Mawson Lakes, Australia",
+   "institution_name": "Adelaide University",
+   "country_code": "AU",
+   "city": "Adelaide",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "UniSA Allied Health and Human Performance, University of South Australia, Adelaide, SA, 5000, Australia",
+    "Adelaide Medical School, Faculty of Health and Medical Sciences, The University of Adelaide, Adelaide, Australia",
+    "Discipline of Obstetrics & Gynecology and Robinson Research Institute, University of Adelaide, Adelaide, South Australia, Australia",
+    "Faculty of Health and Medical Sciences, The University of Adelaide, Adelaide, SA 5005, Australia",
+    "University of Adelaide, Discipline of Medicine, Adelaide, South Australia, Australia"
+   ],
+   "similar": [
+    {
+     "name": "Royal Adelaide Hospital",
+     "city": "Adelaide"
+    },
+    {
+     "name": "Northern Adelaide Health Service",
+     "city": "Adelaide"
+    },
+    {
+     "name": "Central Adelaide Local Health Network",
+     "city": "Adelaide"
+    },
+    {
+     "name": "Northern Adelaide Local Health Network",
+     "city": "Adelaide"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "unit_id": "v210",
+   "text": "Department of Statistics, National Cheng Kung University, Tainan, Taiwan",
+   "institution_name": "National Cheng Kung University",
+   "country_code": "TW",
+   "city": "Tainan",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "MOST AI Biomedical Research Center, National Cheng Kung University, Tainan, Taiwan",
+    "Institute of Gerontology, College of Medicine, National Cheng Kung University, Tainan City, Taiwan",
+    "Population Health Data Center, National Cheng Kung University, Tainan, Taiwan",
+    "Institute of Clinical Pharmacy and Pharmaceutical Sciences, National Cheng Kung University, Tainan, Taiwan",
+    "Department of Industrial and Information Management, National Cheng Kung University, Tainan, Taiwan, ROC"
+   ],
+   "similar": [
+    {
+     "name": "National Cheng Kung University Hospital",
+     "city": "Tainan City"
+    },
+    {
+     "name": "National Chung Cheng University",
+     "city": "Minxiong"
+    },
+    {
+     "name": "Cheng Hsin General Hospital",
+     "city": "Taipei"
+    },
+    {
+     "name": "Cheng Hsin Rehabilitation and Medical Center",
+     "city": "Taipei"
+    },
+    {
+     "name": "New Taipei Municipal Tu Cheng Hospital",
+     "city": "New Taipei"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "unit_id": "v130",
+   "text": "Scientific Department, Medical Laboratory CSD, Kyiv, Ukraine",
+   "institution_name": "Medical Laboratory CSD",
+   "country_code": "UA",
+   "city": "Kyiv",
+   "types": "facility",
+   "parent_names": "",
+   "others": [
+    "Medical Laboratory CSD, Kyiv 02000, Ukraine",
+    "Medical Laboratory CSD, Kyiv, Ukraine"
+   ],
+   "similar": []
+  },
+  {
+   "id": "17",
+   "unit_id": "v132",
+   "text": "Environmental Health Services, British Columbia Centre for Disease Control, 655 West 12th Ave, Vancouver, BC, V5Z 4R4, Canada",
+   "institution_name": "British Columbia Centre for Disease Control",
+   "country_code": "CA",
+   "city": "Vancouver",
+   "types": "facility",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "University of British Columbia",
+     "city": "Vancouver"
+    },
+    {
+     "name": "BC Children's Hospital",
+     "city": "Vancouver"
+    },
+    {
+     "name": "British Columbia Institute of Technology",
+     "city": "Burnaby"
+    },
+    {
+     "name": "University of British Columbia, Okanagan Campus",
+     "city": "Kelowna"
+    },
+    {
+     "name": "University of Northern British Columbia",
+     "city": "Prince George"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "unit_id": "v281",
+   "text": "Charite University Hospital, Berlin, Germany",
+   "institution_name": "Charité – Universitätsmedizin Berlin",
+   "country_code": "DE",
+   "city": "Berlin",
+   "types": "funder|healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of Cardiology, German Center for Cardiovascular Research, Partner Site Berlin, Charite Universitatsmedizin Berlin, Berlin, Germany",
+    "Center for Cardiovascular Research, Charite - Universitatsmedizin Berlin and Berlin Institute of Health, Berlin, Germany",
+    "Department of Pediatric Endocrinology and Diabetes, Charite - Universitatsmedizin Berlin, Berlin, Germany",
+    "Charite Universitatsmedizin Berlin, Department of Endocrinology and Metabolic Diseases, Chariteplatz 1, 10117 Berlin, Germany",
+    "Department of Paediatric Endocrinology and Diabetes, Charite - Universitatsmedizin Berlin, Berlin, Germany"
+   ],
+   "similar": [
+    {
+     "name": "Berlin Institute of Health at Charité - Universitätsmedizin Berlin",
+     "city": "Berlin"
+    },
+    {
+     "name": "Humboldt-Universität zu Berlin",
+     "city": "Berlin"
+    },
+    {
+     "name": "Alice-Salomon-Hochschule Berlin",
+     "city": "Berlin"
+    },
+    {
+     "name": "Berlin Institute for the Foundations of Learning and Data",
+     "city": "Berlin"
+    },
+    {
+     "name": "Freie Universität Berlin",
+     "city": "Berlin"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "unit_id": "v215",
+   "text": "Emmes, Vaccine and Infectious Diseases, Rockville, Maryland",
+   "institution_name": "Emmes (United States)",
+   "country_code": "US",
+   "city": "Rockville",
+   "types": "company",
+   "parent_names": "",
+   "others": [
+    "Emmes, Vaccine and Infectious Diseases, USA",
+    "Collaborative Islet Transplant Registry, The EMMES Company, Rockville, MD, USA",
+    "The Emmes Corporation, 401 North Washington Street, Suite 700, Rockville, MD 20850 USA"
+   ],
+   "similar": []
+  },
+  {
+   "id": "20",
+   "unit_id": "v284",
+   "text": "College of Computer Science and Technology, Guizhou University, Guiyang, China",
+   "institution_name": "Guizhou University",
+   "country_code": "CN",
+   "city": "Guiyang",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Guizhou University Medical College, Guiyang, 550002, China",
+    "Institute for Artificial Intelligence, Guizhou University, Guiyang, China",
+    "Guizhou Provincial People's Hospital, Guizhou University, Guiyang 550002, China",
+    "Guizhou University Medical College, Guiyang 550025, Guizhou Province, China",
+    "School of Medicine, Guizhou University, Guiyang, China"
+   ],
+   "similar": [
+    {
+     "name": "Guiyang Medical University",
+     "city": "Guiyang"
+    },
+    {
+     "name": "Affiliated Hospital of Guizhou Medical University",
+     "city": "Guiyang"
+    },
+    {
+     "name": "Anhui University",
+     "city": "Hefei"
+    },
+    {
+     "name": "Beihua University",
+     "city": "Jilin"
+    },
+    {
+     "name": "Chongqing University",
+     "city": "Chongqing"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "unit_id": "v285",
+   "text": "Division of Adolescent Medicine, Department of Pediatrics, The Hospital for Sick Children, Toronto, ON, Canada",
+   "institution_name": "The Hospital for Sick Children",
+   "country_code": "CA",
+   "city": "Toronto",
+   "types": "funder|healthcare",
+   "parent_names": "",
+   "others": [
+    "Peter Gilgan Centre for Research and Learning, The Hospital for Sick Children, Toronto, ON, Canada",
+    "Research Institute, The Hospital for Sick Children, Toronto, ON, Canada",
+    "Emergency Department, Hospital for Sick Children, Toronto, ON, M5G 1X8, Canada",
+    "Department of Bioethics, The Hospital for Sick Children, Toronto, ON, Canada",
+    "Genetics and Genome Biology Program, The Hospital for Sick Children, Toronto, ON, Canada, M5G 1X8"
+   ],
+   "similar": [
+    {
+     "name": "Sickkids Research Institute",
+     "city": "Toronto"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "unit_id": "v003",
+   "text": "ISEP, Polytechnic of Porto, Porto, Portugal",
+   "institution_name": "Universidade Técnica do Porto",
+   "country_code": "PT",
+   "city": "Porto",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Escola Superior de Tecnologia da Saude, Instituto Politecnico do Porto, 4400-330 Vila Nova de Gaia, Portugal",
+    "Centro de Investigacao em Saude e Ambiente, Instituto Politecnico do Porto, Vila Nova de Gaia, 4400-330 Vila Nova de Gaia, Portugal",
+    "Escola Superior de Tecnologia da Saude do Porto, Instituto Politecnico do Porto, Vila Nova de Gaia, 4400-330 Vila Nova de Gaia, Portugal",
+    "Escola Superior de Tecnologia da Saude, Instituto Politecnico do Porto, Vila Nova de Gaia, 4400-330 Vila Nova de Gaia Portugal",
+    "Escola Superior de Tecnologia da Saude do Porto, Instituto Politecnico do Porto, Vila Nova de Gaia, 4400-330 Vila Nova de Gaia Portugal"
+   ],
+   "similar": [
+    {
+     "name": "Universidade do Porto",
+     "city": "Porto"
+    },
+    {
+     "name": "Portuguese Institute of Oncology of Porto",
+     "city": "Oporto"
+    },
+    {
+     "name": "Institute of Public Health, University of Porto",
+     "city": "Porto"
+    },
+    {
+     "name": "Instituto Superior de Engenharia do Porto",
+     "city": "Paranhos"
+    },
+    {
+     "name": "IPO Porto",
+     "city": "Porto"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "unit_id": "v018",
+   "text": "Department of Internal Medicine, China Medical University, Shenyang, China",
+   "institution_name": "China Medical University",
+   "country_code": "CN",
+   "city": "Shenyang",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Social Medicine, China Medical University, P.R. China",
+    "Department of Stem Cells and Regenerative Medicine, Key Laboratory of Cell Biology of Ministry of Public Health, China Medical University, No.77 Puhe Road, Shenyang North New Area, Shenyang, Liaoning Province, 110013, China",
+    "Graduate School of China Medical University, Shenyang110122, China",
+    "Department of Mathematics, School of Fundamental Sciences, China Medical University, Shenyang 110122, People's Republic of China",
+    "The First Clinical Medical School, China Medical University, Shenyang, China"
+   ],
+   "similar": [
+    {
+     "name": "China Agricultural University",
+     "city": "Beijing"
+    },
+    {
+     "name": "China Jiliang University",
+     "city": "Hangzhou"
+    },
+    {
+     "name": "China Pharmaceutical University",
+     "city": "Nanjing"
+    },
+    {
+     "name": "First Hospital of China Medical University",
+     "city": "Shenyang"
+    },
+    {
+     "name": "Shengjing Hospital of China Medical University",
+     "city": "Shenyang"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "unit_id": "v236",
+   "text": "Institute of Epidemiology, Kiel University, Kiel, Germany",
+   "institution_name": "Christian-Albrechts-Universität zu Kiel",
+   "country_code": "DE",
+   "city": "Kiel",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Institute of Clinical Molecular Biology, Christian-Albrechts-University of Kiel, Rosalind-Franklin-Strasse 12, 24105 Kiel, Germany",
+    "Institute for Medical Informatics and Statistics, Christian-Albrechts-University Kiel, D-24105, Kiel, Germany",
+    "Institute of Medical Informatics and Statistics, Kiel University, Kiel, Germany",
+    "Division of Endocrinology, Diabetes and Clinical Nutrition, Department of Medicine, University of Kiel, 24105 Kiel, Germany",
+    "Institute of Clinical Molecular Biology, Kiel University, Kiel, Germany"
+   ],
+   "similar": [
+    {
+     "name": "Humboldt-Universität zu Berlin",
+     "city": "Berlin"
+    },
+    {
+     "name": "University of Cologne",
+     "city": "Cologne"
+    },
+    {
+     "name": "University of Lübeck",
+     "city": "Lübeck"
+    },
+    {
+     "name": "General Hospital Kiel",
+     "city": "Kiel"
+    },
+    {
+     "name": "Charité – Universitätsmedizin Berlin",
+     "city": "Berlin"
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "unit_id": "v199",
+   "text": "Department of Health Informatics, School of Public Health, College of Medicine and Health Science, Wollo University, Dessie, Ethiopia",
+   "institution_name": "Wollo University",
+   "country_code": "ET",
+   "city": "Dessie",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Computer Science, College of Informatics, Wollo University, Dessie, Ethiopia",
+    "Department of Electrical and Computer Engineering, Wollo University, Ethiopia",
+    "Information System, College of Informatics, Wollo University, Dessie, Ethiopia"
+   ],
+   "similar": []
+  }
+ ]
+}

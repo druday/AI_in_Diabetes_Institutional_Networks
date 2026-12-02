@@ -1,0 +1,778 @@
+{
+ "batch_id": "ib0007",
+ "set": "institution",
+ "seed": 20261246,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "v233",
+   "text": "Laboratory of Data Discovery for Health (D24H), Hong Kong Science Park, Hong Kong SAR, China",
+   "institution_name": "Laboratory of Data Discovery for Health",
+   "country_code": "HK",
+   "city": "Hong Kong",
+   "types": "company",
+   "parent_names": "",
+   "others": [
+    "Laboratory of Data Discovery for Health (D24H), Hong Kong Science Park, Sha Tin, Hong Kong",
+    "Laboratory of Data Discovery for Health (D24H), Hong Kong Science and Technology Park, Sha Tin, Hong Kong"
+   ],
+   "similar": [
+    {
+     "name": "Laboratory for Artificial Intelligence in Design",
+     "city": "New Territories"
+    },
+    {
+     "name": "Advanced Data Analytics for Medical Science (ADAMS) Limited",
+     "city": ""
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "unit_id": "v182",
+   "text": "Noida Institute of Engineering and Technology (Pharmacy Institute), 19, Knowledge Park-II, Greater Noida, India",
+   "institution_name": "Noida Institute of Engineering and Technology",
+   "country_code": "IN",
+   "city": "Greater Noida",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Department of Biotechnology, Noida Institute of Engineering and Technology, 19, Knowledge Park-II, Greater Noida, 201306, U.P, India",
+    "Department of Biotechnology, Noida Institute of Engineering and Technology, Greater Noida, India",
+    "Noida Institute of Engineering and Technology (Pharmacy Institute) [initials], Greater Noida, Uttar Pradesh, India"
+   ],
+   "similar": [
+    {
+     "name": "G.L. Bajaj Institute of Technology and Management Greater Noida",
+     "city": "Greater Noida"
+    },
+    {
+     "name": "Amity University",
+     "city": "Noida"
+    },
+    {
+     "name": "Noida International University",
+     "city": "Greater Noida"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "unit_id": "v120",
+   "text": "Research Institute Diabetes Academy Mergentheim (FIDAM), Bad Mergentheim, Germany",
+   "institution_name": "Research Institute Diabetes Academy Mergentheim",
+   "country_code": "DE",
+   "city": "Bad Mergentheim",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Research Institute of the Diabetes Academy Mergentheim, Diabetes Center Mergentheim (DZM), Bad Mergentheim, Germany",
+    "Research Institute Diabetes Academy Mergentheim, Bad Mergentheim, Germany",
+    "Research Institute of the Diabetes Academy Mergentheim (FIDAM), Johann-Hammer-Str. 24, Bad Mergentheim 97980, Germany",
+    "Research Institute Diabetes-Academy Mergentheim (FIDAM), Johann-Hammer-Str. 24, 97980, Bad Mergentheim, Germany"
+   ],
+   "similar": [
+    {
+     "name": "Diabetes Center Mergentheim",
+     "city": "Bad Mergentheim"
+    },
+    {
+     "name": "Diabetes Clinic Mergentheim",
+     "city": "Bad Mergentheim"
+    },
+    {
+     "name": "German Diabetes Center Mergentheim",
+     "city": "Bad Mergentheim"
+    },
+    {
+     "name": "Forschungsinstitut der Diabetes Akademie Mergentheim",
+     "city": "Bad Mergentheim"
+    }
+   ]
+  },
+  {
+   "id": "4",
+   "unit_id": "v016",
+   "text": "Department of HealthIT, Tufts Medicine, Boston, Massachusetts, USA",
+   "institution_name": "Tufts Medicine",
+   "country_code": "US",
+   "city": "Boston",
+   "types": "",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Tufts Clinical and Translational Science Institute",
+     "city": "Boston"
+    },
+    {
+     "name": "Tufts University",
+     "city": "Medford"
+    },
+    {
+     "name": "Tufts Medical Center",
+     "city": "Boston"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "unit_id": "v197",
+   "text": "KFH Nephrology Center, Aachen, Germany",
+   "institution_name": "KFH Nephrology Center",
+   "country_code": "DE",
+   "city": "Aachen",
+   "types": "facility",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Center of Nephrology Goettingen",
+     "city": "Goettingen"
+    },
+    {
+     "name": "Nephrology, Endocrinology, Diabetology and Dialysis (NEDD*Grunstadt)",
+     "city": "Grunstadt"
+    },
+    {
+     "name": "University Clinic for Nephrology and Hypertension, Diabetology and Endocrinology",
+     "city": "Magdeburg"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "unit_id": "v142",
+   "text": "Department for Scientific Work, West Kazakhstan Marat Ospanov Medical University, Aktobe 030019, Kazakhstan",
+   "institution_name": "West Kazakhstan Marat Ospanov Medical University",
+   "country_code": "KZ",
+   "city": "Aktobe",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Department of Oncology, West Kazakhstan Marat Ospanov Medical University, Aktobe 030019, Kazakhstan",
+    "Clinical Laboratory at University Medical Center, West Kazakhstan Marat Ospanov Medical University, Aktobe 030017, Kazakhstan",
+    "Department of Internal Diseases-2, West Kazakhstan Marat Ospanov Medical University, Aktobe 030019, Kazakhstan",
+    "Chemotherapy Division at University Medical Center, West Kazakhstan Marat Ospanov Medical University, Aktobe 030019, Kazakhstan"
+   ],
+   "similar": [
+    {
+     "name": "Kazakhstan-Russian Medical University",
+     "city": "Almaty"
+    },
+    {
+     "name": "Kazakhstan Medical University \"Higher School of Public Health\"",
+     "city": "Almaty"
+    },
+    {
+     "name": "South Kazakhstan Medical Academy",
+     "city": "Shymkent"
+    },
+    {
+     "name": "National Academy of Sciences Under the President of the Republic of Kazakhstan",
+     "city": "Almaty"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "unit_id": "v068",
+   "text": "Think-i, Noida, Uttar Pradesh, India",
+   "institution_name": "Think-i",
+   "country_code": "IN",
+   "city": "Noida",
+   "types": "",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "C.S.I. Institute of Technology",
+     "city": "Thovalai"
+    },
+    {
+     "name": "Punjab Technical University",
+     "city": "Kapurthala Town"
+    },
+    {
+     "name": "Abhishek I Mishra Memorial Medical College and Research",
+     "city": "Bhilai"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "unit_id": "v059",
+   "text": "Department of Othopaedics, Huashan Hospital, Fudan University, Shanghai, China",
+   "institution_name": "Fudan University",
+   "country_code": "CN",
+   "city": "Shanghai",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Shanghai Public Health Clinical Center, Fudan University, Shanghai 201508, PR China",
+    "Department of Geriatrics, Minhang Hospital, Fudan University, 170 Xin-Song Road, Shanghai 201199, China",
+    "Wound Diagnosis and Treatment Center, Jin Shan Hospital Affiliated to Fudan University, Shanghai, China",
+    "Department of Liver Disease, Shanghai Public Health Clinical Center, Fudan University, Shanghai, China",
+    "Huadong Hospital Affiliated to Fudan University, Shanghai, Shanghai, China"
+   ],
+   "similar": [
+    {
+     "name": "Zhongshan Hospital, Fudan University",
+     "city": "Shanghai"
+    },
+    {
+     "name": "Fudan University Shanghai Cancer Center",
+     "city": "Shanghai"
+    },
+    {
+     "name": "Jinshan Hospital of Fudan University",
+     "city": "Shanghai"
+    },
+    {
+     "name": "Shanghai Medical College of Fudan University",
+     "city": "Shanghai"
+    },
+    {
+     "name": "Children's Hospital of Fudan University",
+     "city": "Shanghai"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "unit_id": "v232",
+   "text": "Department of Ophthalmology, Taipei City Hospital, Zhongxiao Branch, No. 87, Tonde Road, Nankang District, Taipei, Taiwan",
+   "institution_name": "Taipei City Hospital, ZhongXiao Branch",
+   "country_code": "TW",
+   "city": "Taipei",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Division of Endocrinology and Metabolism, Department of Internal Medicine, ZhongXiao Branch, Taipei City Hospital, Taipei, Taiwan"
+   ],
+   "similar": [
+    {
+     "name": "Taipei City Hospital",
+     "city": "Taipei"
+    },
+    {
+     "name": "Taipei City Hospital Ren-Ai Branch",
+     "city": "Taipei"
+    },
+    {
+     "name": "Taipei City Hospital, Heping Fuyou Branch",
+     "city": "Taipei"
+    },
+    {
+     "name": "Taipei City Government",
+     "city": "Taipei"
+    },
+    {
+     "name": "Taipei Medical University Hospital",
+     "city": "Taipei"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "unit_id": "v122",
+   "text": "Department of Medicine, The University of Toledo College of Medicine and Life Sciences, Toledo, OH, 43614, USA",
+   "institution_name": "University of Toledo",
+   "country_code": "US",
+   "city": "Toledo",
+   "types": "education|funder",
+   "parent_names": "University System of Ohio",
+   "others": [
+    "Division of Endocrinology, Diabetes, and Metabolism, Department of Medicine, University of Toledo, College of Medicine and Life Sciences, Toledo, Ohio",
+    "Department of Surgery, College of Medicine and Life Sciences, 89021University of Toledo, Toledo, OH, USA",
+    "Department of Surgery, The University of Toledo College of Medicine and Life Sciences, Toledo, OH, USA",
+    "Department of Anesthesiology, The University of Toledo College of Medicine and Life Sciences, 3000 Arlington Avenue, Toledo, OH, 43614, USA",
+    "Department of Electrical Engineering and Computer Science, University of Toledo, College of Engineering, Toledo, Ohio"
+   ],
+   "similar": [
+    {
+     "name": "University of Toledo Medical Center",
+     "city": "Toledo"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "unit_id": "v230",
+   "text": "Medical Laboratory CSD, Kyiv 02000, Ukraine",
+   "institution_name": "Medical Laboratory CSD",
+   "country_code": "UA",
+   "city": "Kyiv",
+   "types": "facility",
+   "parent_names": "",
+   "others": [
+    "Scientific Department, Medical Laboratory CSD, Kyiv, Ukraine",
+    "Medical Laboratory CSD, Kyiv, Ukraine"
+   ],
+   "similar": []
+  },
+  {
+   "id": "12",
+   "unit_id": "v159",
+   "text": "\"Odesa Polytechnic\" National University, Odesa, Ukraine",
+   "institution_name": "\"Odesa Polytechnic\" National University",
+   "country_code": "UA",
+   "city": "Odesa",
+   "types": "education",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "13",
+   "unit_id": "v119",
+   "text": "Department of Pharmacy, Beijing Ditan Hospital, Capital Medical University, Beijing, China",
+   "institution_name": "Capital Medical University",
+   "country_code": "CN",
+   "city": "Beijing",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Beijing Tongren Hospital, Capital Medical University, Beijing, China",
+    "Beijing Chao-Yang Hospital, Capital Medical University, No.8 Gongti South Road, Chaoyang District, Beijing 100020, PR China",
+    "Department of Obstetrics, Beijing Obstetrics and Gynecology Hospital Capital Medical University, Beijing, China",
+    "Department of Ophthalmology, Xuanwu Hospital, Capital Medical University, Beijing, China",
+    "Department of Ophthalmology, Beijing Chao-Yang Hospital, Capital Medical University, Beijing 100020, China"
+   ],
+   "similar": [
+    {
+     "name": "Xuanwu Hospital Capital Medical University",
+     "city": "Beijing"
+    },
+    {
+     "name": "Capital Normal University",
+     "city": "Beijing"
+    },
+    {
+     "name": "Beijing Chao-Yang Hospital, Capital Medical University",
+     "city": "Beijing"
+    },
+    {
+     "name": "Beijing Institute for Brain Disorders",
+     "city": "Beijing"
+    },
+    {
+     "name": "Capital University of Physical Education and Sports",
+     "city": "Beijing"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "unit_id": "v276",
+   "text": "Cardiovascular Research Center Kermanshah University of Medical Sciences Kermanshah Iran",
+   "institution_name": "Kermanshah University of Medical Sciences",
+   "country_code": "IR",
+   "city": "Kermanshah",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Students Research Committee, Kermanshah University of Medical Sciences, Kermanshah, Iran",
+    "Sleep Disorders Research Center, Kermanshah University of Medical Sciences, Kermanshah, Iran",
+    "Social Development and Health Promotion Research Center Kermanshah University of Medical Sciences Kermanshah Iran",
+    "Student Research Committee, Kermanshah University of Medical Sciences, Kermanshah, Iran",
+    "Taleghani Hospital Kermanshah University of Medical Sciences Kermanshah Iran"
+   ],
+   "similar": [
+    {
+     "name": "Kermanshah University of Technology",
+     "city": "Kermanshah"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "unit_id": "v128",
+   "text": "Faculty of Biology, Ludwig-Maximilians University Munich, 82152, Martinsried, Germany",
+   "institution_name": "Ludwig-Maximilians-Universität München",
+   "country_code": "DE",
+   "city": "Munich",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Chair of Genetic Epidemiology, Institute of Medical Informatics, Biometry and Epidemiology, Ludwig-Maximilians-Universitat, Munich, Germany",
+    "Chair of Epidemiology, Faculty of Medicine, Ludwig-Maximilians-University Munchen, 81377, Munich, Germany",
+    "Center for International Health (CIH), Ludwig-Maximilians-Universitat (LMU), Leopoldstrasse 7, 80802, Munich, Germany",
+    "Neurologische Klinik und Poliklinik, Ludwig-Maximilians-University, Munich, Germany",
+    "Diabetes Center, Diabetes Research Group, Medizinische Klinik und Poliklinik IV, Ludwig-Maximilians-Universitat, Ziemssenstr. 1, 80336, Munich, Germany"
+   ],
+   "similar": [
+    {
+     "name": "Technical University of Munich",
+     "city": "Munich"
+    },
+    {
+     "name": "Universität der Bundeswehr München",
+     "city": "Munich"
+    },
+    {
+     "name": "University of Freiburg",
+     "city": "Freiburg im Breisgau"
+    },
+    {
+     "name": "University of Würzburg",
+     "city": "Würzburg"
+    },
+    {
+     "name": "TUM Klinikum",
+     "city": "Munich"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "unit_id": "v248",
+   "text": "Department of Preventive Medicine, Gachon University College of Medicine, Incheon, Republic of Korea",
+   "institution_name": "Gachon University",
+   "country_code": "KR",
+   "city": "Seongnam-si",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Internal Medicine, Gachon University College of Medicine, Incheon, Republic of Korea",
+    "Department of Computer Engineering, Gachon University, 1342 Sengnamdaero, Sujeong-gu, Seongnam-si, Gyeonggi-do, South Korea",
+    "Department of Computer Engineering, Gachon University, Sujeong-Gu, Seongnam-Si 461-701, Republic of Korea",
+    "Department of BioNano Technology, Gachon University, 1342 Seongnam-Daero, Sujeong-Gu, Seongnam-Si, Gyeonggi-do 13120, Korea",
+    "Author Affiliation: College of Nursing, Gachon University, Incheon, Korea"
+   ],
+   "similar": [
+    {
+     "name": "Gachon University Gil Medical Center",
+     "city": "Incheon"
+    },
+    {
+     "name": "Gachon Advanced Institute for Health Sciences & Technology",
+     "city": "Incheon"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "unit_id": "v124",
+   "text": "Faculty of Health and Social Development/Nursing, University of British Columbia Okanagan, Kelowna, BC, Canada",
+   "institution_name": "University of British Columbia, Okanagan Campus",
+   "country_code": "CA",
+   "city": "Kelowna",
+   "types": "education",
+   "parent_names": "University of British Columbia",
+   "others": [
+    "Faculty of Medicine, Southern Medical Program, University of British Columbia Okanagan Campus, Kelowna, BC, Canada",
+    "Faculty of Health and Social Development/Nursing, University of British Columbia Okanagan, Okanagan, British Columbia, Canada"
+   ],
+   "similar": [
+    {
+     "name": "University of British Columbia",
+     "city": "Vancouver"
+    },
+    {
+     "name": "University of Northern British Columbia",
+     "city": "Prince George"
+    },
+    {
+     "name": "British Columbia Institute of Technology",
+     "city": "Burnaby"
+    },
+    {
+     "name": "University of Toronto Mississauga",
+     "city": "Mississauga"
+    },
+    {
+     "name": "University of Regina",
+     "city": "Regina"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "unit_id": "v235",
+   "text": "Department of Public Health, Division of Health Sciences, Universidad del Norte, Km 5 via Puerto Colombia, Barranquilla, Colombia",
+   "institution_name": "Universidad del Norte",
+   "country_code": "CO",
+   "city": "Barranquilla",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Grupo de Investigaciones en Quimica y Biologia, Departamento de Quimica y Biologia, Facultad de Ciencias Basicas, Universidad del Norte, Carrera 51B, Km 5, via Puerto Colombia, Barranquilla 081007, Colombia",
+    "Grupo de Investigaciones en Quimica y Biologia, Departamento de Quimica y Biologia, Facultad de Ciencias Exactas, Universidad del Norte, Carrera 51B, Km 5, via Puerto Colombia, Barranquilla 081007, Colombia",
+    "Public Health, Universidad del Norte, Barranquilla 080001, Colombia",
+    "Systems Engineering Department, Universidad del Norte, Barranquilla 080001, Colombia",
+    "Division of Health Sciences, Department of Medicine, Universidad del Norte, Barranquilla, Colombia"
+   ],
+   "similar": []
+  },
+  {
+   "id": "19",
+   "unit_id": "v049",
+   "text": "Jiangsu Key Laboratory of Brain Disease and Bioinformation, Research Center for Biochemistry and Molecular Biology, Xuzhou Medical University, Xuzhou, China",
+   "institution_name": "Xuzhou Medical University",
+   "country_code": "CN",
+   "city": "Xuzhou",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Graduate School, Xuzhou Medical University, Xuzhou 221006, Jiangsu Province, China",
+    "The Yangzhou Clinical Medical College of Xuzhou Medical University, Yangzhou, 225001, People's Republic of China",
+    "Jiangsu Key Laboratory of New Drug Research and Clinical Pharmacy, College of Pharmacy, Xuzhou Medical University, Xuzhou, China",
+    "School of Medical Information and Engineering, Xuzhou Medical University, Xuzhou, Jiangsu, People's Republic of China",
+    "Department of Clinical Medicine, School of The First Clinical Medicine, Xuzhou Medical University, Xuzhou, Jiangsu Province, China"
+   ],
+   "similar": [
+    {
+     "name": "Hospital of Xuzhou Medical University",
+     "city": "Xuzhou"
+    },
+    {
+     "name": "The Affiliated Hospital of Xuzhou Medical University",
+     "city": "Xuzhou"
+    },
+    {
+     "name": "Xuzhou Medical College",
+     "city": "Tongshan"
+    },
+    {
+     "name": "Affiliated Lianyungang Hospital of Xuzhou Medical University",
+     "city": "Lianyungang"
+    },
+    {
+     "name": "Huaian Hospital Affiliated to Xuzhou Medical University",
+     "city": "Huaian"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "unit_id": "v127",
+   "text": "Department of Pharmacy Practice and Translational Research, University of Houston College of Pharmacy, Houston, TX, USA",
+   "institution_name": "University of Houston",
+   "country_code": "US",
+   "city": "Houston",
+   "types": "education|funder",
+   "parent_names": "University of Houston System",
+   "others": [
+    "University of Houston College of Optometry, Houston, TX, USA",
+    "Biology and Biochemistry, University of Houston, Houston, USA",
+    "Department of Health and Human Performance, University of Houston, Houston, Texas, United States",
+    "Department of Health Systems and Population Health Sciences, Tilman J Fertitta Family College of Medicine, University of Houston, Houston, TX, United States",
+    "Department of Mathematics, University of Houston, Houston, TX 77204, USA"
+   ],
+   "similar": [
+    {
+     "name": "University of Houston - Downtown",
+     "city": "Houston"
+    },
+    {
+     "name": "Retina Consultants of Texas",
+     "city": "Houston"
+    },
+    {
+     "name": "Sam Houston State University",
+     "city": "Huntsville"
+    },
+    {
+     "name": "The University of Texas Health Science Center at Houston",
+     "city": "Houston"
+    },
+    {
+     "name": "The University of Texas School of Biomedical Informatics at Houston",
+     "city": "Houston"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "unit_id": "v045",
+   "text": "Department of Health Promotion Sciences, Maternal and Infant Care, Internal Medicine and Medical Specialties [PROMISE], University of Palermo, Palermo, Italy",
+   "institution_name": "University of Palermo",
+   "country_code": "IT",
+   "city": "Palermo",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Health Promotion Sciences Maternal and Infantile Care, Internal Medicine and Medical Specialties (PROMISE), School of Medicine, University of Palermo, 90100 Palermo, Italy",
+    "School of Medicine, PROMISE Department of Health Promotion Sciences Maternal and Infantile Care, Internal Medicine and Medicinal Specialties, University of Palermo, Palermo, Italy",
+    "School of Medicine, Promise Department of Health Promotion Sciences Maternal and Infantile Care, Internal Medicine and Medical Specialties, University of Palermo, Palermo, Italy",
+    "Department of Health Promotion, Mother and Child Care, Internal Medicine and Medical Specialties (Promise), School of Medicine, University of Palermo, Palermo, Italy",
+    "Department of Health Promotion, Mother and Child Care, Internal Medicine and Medical Specialties, Division of Cardiology, University of Palermo, 90133 Palermo, Italy"
+   ],
+   "similar": [
+    {
+     "name": "University Hospital of Palermo",
+     "city": "Palermo"
+    },
+    {
+     "name": "University of Bergamo",
+     "city": "Bergamo"
+    },
+    {
+     "name": "University of Brescia",
+     "city": "Brescia"
+    },
+    {
+     "name": "University of Cagliari",
+     "city": "Cagliari"
+    },
+    {
+     "name": "University of Catania",
+     "city": "Catania"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "unit_id": "v113",
+   "text": "Pediatric Department, University Hospital Sant Joan, Institute of Health Research Pere Virgili (IISPV), Universitat Rovira & Virgili, Tarragona, Spain",
+   "institution_name": "Hospital Universitari Sant Joan de Reus",
+   "country_code": "ES",
+   "city": "Reus",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Hospital Universtario Sant Joan, Avenida. Doctor. Josep Laporte 2, 43204, Reus, Spain",
+    "Ophthalmology Service, Universitari Hospital Sant Joan, Institut de Investigacio Sanitaria Pere Virgili [IISPV], Reus, Spain",
+    "Ophthalmology Service, University Hospital Sant Joan, Reus, Spain",
+    "Servei de Cirurgia, Departament de Medicina i Cirurgia, Hospital Sant Joan de Reus, URV, IISPV, Reus, Spain",
+    "Ophthalmology Service, Hospital Universitario Sant Joan, Universitat Rovira & Virgili, Institut de Investigacio Sanitaria Pere Virgili (IISPV), 43204 Reus, Spain"
+   ],
+   "similar": [
+    {
+     "name": "University Hospital Sant Joan",
+     "city": "Tarragona"
+    },
+    {
+     "name": "Hospital Sant Joan de Déu Barcelona",
+     "city": "Barcelona"
+    },
+    {
+     "name": "Hospital Universitari de Tarragona Joan XXIII",
+     "city": "Tarragona"
+    },
+    {
+     "name": "Hospital Universitari Joan XXIII de Tarragona",
+     "city": "Tarragona"
+    },
+    {
+     "name": "Hospital Universitari Sant Joan D'Alacant",
+     "city": "Alicante"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "unit_id": "v166",
+   "text": "Department of Nephrology-Dialysis-Transplantation, University Hospital Centre of Saint Louis, Paris, France",
+   "institution_name": "Hôpital Saint-Louis",
+   "country_code": "FR",
+   "city": "Paris",
+   "types": "healthcare",
+   "parent_names": "Assistance Publique – Hôpitaux de Paris",
+   "others": [
+    "APHP, Service de Maladies Infectieuses et Tropicales, Hopital Saint Louis, Paris, France",
+    "AP-HP Hopitaux Saint Louis and Lariboisiere, Paris, France",
+    "Department of Immunology and Inserm U396, Hospital Saint-Louis, Paris, France",
+    "Hopital Saint-Louis, Paris, France",
+    "Polyclinique de medecine interne, hopital Saint-Louis, groupe hospitalier, Lariboisiere Saint-Louis, AP-HP, Paris"
+   ],
+   "similar": [
+    {
+     "name": "Hopital Louis Pasteur",
+     "city": "Chartres"
+    },
+    {
+     "name": "Hôpital Louis-Mourier",
+     "city": "Colombes"
+    },
+    {
+     "name": "Hôpital Saint Joseph",
+     "city": "Marseille"
+    },
+    {
+     "name": "Hôpital Saint-Antoine",
+     "city": "Paris"
+    },
+    {
+     "name": "Hopital Saint Vincent de Paul",
+     "city": "Lille"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "unit_id": "v029",
+   "text": "Yale Aortic Institute Yale School of Medicine New Haven CT",
+   "institution_name": "Yale University",
+   "country_code": "US",
+   "city": "New Haven",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Ophthalmology and Visual Science, Yale School of Medicine, New Haven, CT, United States",
+    "Department of Political Science, Yale University, New Haven, Connecticut CT 06520-8301",
+    "[name] is an internal medicine house officer, Yale School of Medicine, New Haven, Connecticut",
+    "Medical Informatics Program, Yale University School of Medicine, New Haven, Connecticut 06510",
+    "Department of Psychiatry, Yale School of Medicine, New Haven, Connecticut, United States of America"
+   ],
+   "similar": [
+    {
+     "name": "Yale Cancer Center",
+     "city": "New Haven"
+    },
+    {
+     "name": "Yale New Haven Hospital",
+     "city": "New Haven"
+    },
+    {
+     "name": "Yale School of Nursing",
+     "city": "West Haven"
+    },
+    {
+     "name": "Yale New Haven Health System",
+     "city": "New Haven"
+    },
+    {
+     "name": "Yale School of Public Health",
+     "city": "New Haven"
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "unit_id": "v007",
+   "text": "School of Pharmacy, Southwest Medical University, Luzhou, China",
+   "institution_name": "Southwest Medical University",
+   "country_code": "CN",
+   "city": "Luzhou",
+   "types": "funder|healthcare",
+   "parent_names": "",
+   "others": [
+    "Southwest Medical University Affiliated Hospital, Luzhou, Sichuan, China",
+    "School of Basic Medical Sciences, Southwest Medical University, Luzhou, 646000, China",
+    "Department of Oncology, The Affiliated Hospital, Southwest Medical University, Luzhou, Sichuan, China",
+    "Department of Anesthesiology, Hospital (T.C.M) Affiliated to Southwest Medical University, Luzhou, 646000, Sichuan, China",
+    "School of Medical Informatics and Engineering, Southwest Medical University, Luzhou, Sichuan Province, China"
+   ],
+   "similar": [
+    {
+     "name": "Southwest University",
+     "city": "Chongqing"
+    },
+    {
+     "name": "Affiliated Hospital of Southwest Medical University",
+     "city": "Luzhou"
+    },
+    {
+     "name": "Southwest Jiaotong University",
+     "city": "Chengdu"
+    },
+    {
+     "name": "Southwest Hospital",
+     "city": "Chongqing"
+    }
+   ]
+  }
+ ]
+}

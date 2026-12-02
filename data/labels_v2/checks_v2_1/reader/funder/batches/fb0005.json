@@ -1,0 +1,273 @@
+{
+ "batch_id": "fb0005",
+ "set": "funder",
+ "seed": 20261248,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "f121",
+   "text": "MR/R02040X/2/MRC_/Medical Research Council/United Kingdom",
+   "grants": [
+    "MR/R02040X/2/MRC_/Medical Research Council/United Kingdom"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "2",
+   "unit_id": "f026",
+   "text": "P30 DK020572/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "P30 DK020572/DK/NIDDK NIH HHS/United States",
+    "P30 DK092926/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "3",
+   "unit_id": "f058",
+   "text": "82471095/National Natural Science Foundation of China/",
+   "grants": [
+    "82471095/National Natural Science Foundation of China/",
+    "82371076/National Natural Science Foundation of China/",
+    "BE2021744/the Social Development Program of Jiangsu Province/",
+    "QG202405/Scientific Research Project Support Program of the First Affiliated Hospital of Nanjing Medical University - Medicine-Engineering Integration Translational Fund/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "4",
+   "unit_id": "f047",
+   "text": "R01 LM013362/LM/NLM NIH HHS/United States",
+   "grants": [
+    "R01 LM013362/LM/NLM NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "5",
+   "unit_id": "f018",
+   "text": "Vice Chancellors Research Scholarship/Ulster University Magee Campus/",
+   "grants": [
+    "Vice Chancellors Research Scholarship/Ulster University Magee Campus/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "6",
+   "unit_id": "f073",
+   "text": "R01 DK096028/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "R01 DK096028/DK/NIDDK NIH HHS/United States",
+    "UL1 TR000005/TR/NCATS NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "7",
+   "unit_id": "f195",
+   "text": "2017YFC0113400/national key research and development program of china/",
+   "grants": [
+    "2017YFC0113400/national key research and development program of china/",
+    "2020M673677/general project of chinese postdoctoral science foundation/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "8",
+   "unit_id": "f021",
+   "text": "WT_/Wellcome Trust/United Kingdom",
+   "grants": [
+    "WT_/Wellcome Trust/United Kingdom",
+    "CS-2014-14-023/DH_/Department of Health/United Kingdom",
+    "MR/T019050/1/MRC_/Medical Research Council/United Kingdom",
+    "213632/Z/18/Z/WT_/Wellcome Trust/United Kingdom"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "9",
+   "unit_id": "f130",
+   "text": "R01 DK091331/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "R01 DK091331/DK/NIDDK NIH HHS/United States",
+    "U01 DK133709/DK/NIDDK NIH HHS/United States",
+    "UC4 DK098086/DK/NIDDK NIH HHS/United States",
+    "UC4 DK114839/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "10",
+   "unit_id": "f004",
+   "text": "I01 BX004730/BX/BLRD VA/United States",
+   "grants": [
+    "I01 BX004730/BX/BLRD VA/United States",
+    "R01 AG063913/AG/NIA NIH HHS/United States",
+    "R01 AG072654/AG/NIA NIH HHS/United States",
+    "RF1 AG063913/AG/NIA NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "11",
+   "unit_id": "f142",
+   "text": "P20RR016456/RR/NCRR NIH HHS/United States",
+   "grants": [
+    "P20RR016456/RR/NCRR NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "12",
+   "unit_id": "f184",
+   "text": "RG-1435-066/Deanship of Scientific Research at King Saud University/",
+   "grants": [
+    "RG-1435-066/Deanship of Scientific Research at King Saud University/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "13",
+   "unit_id": "f200",
+   "text": "P30 DK092924/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "P30 DK092924/DK/NIDDK NIH HHS/United States",
+    "R01 HS025429/HS/AHRQ HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "14",
+   "unit_id": "f051",
+   "text": "2019/02522-0/Sao Paulo Research Foundation - FAPESP/",
+   "grants": [
+    "2019/02522-0/Sao Paulo Research Foundation - FAPESP/",
+    "2021/00807-8/Sao Paulo Research Foundation - FAPESP/",
+    "2017/17848-3/Sao Paulo Research Foundation - FAPESP/",
+    "001/Agency Coordination of Improvement of Higher Education Personnel - CAPES/",
+    "302558/2022-5/National Council for Scientific and Technological Development -CNPq/",
+    "407252/2018-5/Conselho Nacional de Desenvolvimento Cientifico e Tecnologico/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "15",
+   "unit_id": "f074",
+   "text": "P30 DK111022/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "P30 DK111022/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "16",
+   "unit_id": "f007",
+   "text": "K23 HL141640/HL/NHLBI NIH HHS/United States",
+   "grants": [
+    "K23 HL141640/HL/NHLBI NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "17",
+   "unit_id": "f052",
+   "text": "R01 DK134326/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "R01 DK134326/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "18",
+   "unit_id": "f103",
+   "text": "the Commonwealth's Cooperative Research Centres (CRC) Programme/",
+   "grants": [
+    "the Commonwealth's Cooperative Research Centres (CRC) Programme/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "19",
+   "unit_id": "f029",
+   "text": "U01 DK127505/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "U01 DK127505/DK/NIDDK NIH HHS/United States",
+    "U01 DK127786/DK/NIDDK NIH HHS/United States",
+    "U54 DK127823/DK/NIDDK NIH HHS/United States",
+    "R01 DK122160/DK/NIDDK NIH HHS/United States",
+    "U01 DK137113/DK/NIDDK NIH HHS/United States",
+    "R01 DK138335/DK/NIDDK NIH HHS/United States",
+    "R01 DK135081/DK/NIDDK NIH HHS/United States",
+    "U24 DK104162/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "20",
+   "unit_id": "f161",
+   "text": "FS/PHD/21/29110/BHF_/British Heart Foundation/United Kingdom",
+   "grants": [
+    "FS/PHD/21/29110/BHF_/British Heart Foundation/United Kingdom",
+    "PG/18/65/33872/BHF_/British Heart Foundation/United Kingdom",
+    "FS/19/36/34346/BHF_/British Heart Foundation/United Kingdom",
+    "DH_/Department of Health/United Kingdom"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "21",
+   "unit_id": "f008",
+   "text": "T15 LM011271/LM/NLM NIH HHS/United States",
+   "grants": [
+    "T15 LM011271/LM/NLM NIH HHS/United States",
+    "T15LM011271/U.S. Department of Health & Human Services | NIH | U.S. National Library of Medicine (NLM)/"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "22",
+   "unit_id": "f164",
+   "text": "202403021221210/Shanxi Province Basic Research Program under Grant/",
+   "grants": [
+    "202403021221210/Shanxi Province Basic Research Program under Grant/",
+    "JC202415/Changzhi City Basic Research Program under Grant/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "23",
+   "unit_id": "f131",
+   "text": "T32 NR014205/NR/NINR NIH HHS/United States",
+   "grants": [
+    "T32 NR014205/NR/NINR NIH HHS/United States",
+    "Intramural Pilot Grant from Columbia University School of Nursing/",
+    "Eugenie and Joseph Doyle Research Partnership Fund from Visiting Nurses Service of New York/"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "24",
+   "unit_id": "f028",
+   "text": "HEALTH-2013-602904/HEALTH-2013-602904/",
+   "grants": [
+    "HEALTH-2013-602904/HEALTH-2013-602904/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "25",
+   "unit_id": "f016",
+   "text": "R01 AG082721/AG/NIA NIH HHS/United States",
+   "grants": [
+    "R01 AG082721/AG/NIA NIH HHS/United States",
+    "U01 AG079847/AG/NIA NIH HHS/United States",
+    "U01 CA274576/CA/NCI NIH HHS/United States",
+    "R35 GM134927/GM/NIGMS NIH HHS/United States",
+    "R01 AG066749/AG/NIA NIH HHS/United States",
+    "R01 LM013712/LM/NLM NIH HHS/United States",
+    "R01 LM014520/LM/NLM NIH HHS/United States"
+   ],
+   "category": "US federal"
+  }
+ ]
+}

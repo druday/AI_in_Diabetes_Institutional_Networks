@@ -1,0 +1,318 @@
+Check these 25 institution assignments. Each block: [item id] the unit text, the assigned institution, other units under the same institution ID, and similar names in the same country.
+
+[1] Faculty of Medicine, Tel Aviv University, Ramat Aviv, Tel Aviv 6997801, Israel
+assigned institution: Tel Aviv University | country: IL | city: Tel Aviv | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Clinical Microbiology and Immunology, Sackler Faculty of Medicine, Tel Aviv University, Tel Aviv, Israel
+  (2) Nursing Department, School of Health Professions, Faculty of Medicine, Tel Aviv University, Tel Aviv, Israel
+  (3) Gray Faculty of Medicine, Tel Aviv University, Tel Aviv, Israel
+  (4) The Faculty of Health Science and Medicine, Tel-Aviv University, Tel-Aviv, Israel
+  (5) Department of Biomedical Engineering, Faculty of Engineering, Tel-Aviv University, Tel-Aviv, Israel
+similar names in the same country (other institution IDs):
+  (a) Tel Aviv Sourasky Medical Center | city: Tel Aviv
+  (b) Tel Hai Academic College | city: Kiryat Shmona
+
+[2] Clinical Medical Department, Faculty of Medicine and Pharmacy, "Dunarea de Jos" University, 800008 Galati, Romania
+assigned institution: "Dunarea de Jos" University of Galati | country: RO | city: Galati | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Research Centre in the Medical-Pharmaceutical Field, Faculty of Medicine and Pharmacy, "Dunarea de Jos" University, 800008 Galati, Romania
+  (2) Department of Computer Science and Information Technology, Faculty of Automation, Computers, Electrical Engineering and Electronics, "Dunarea de Jos" University of Galati, 800146 Galati, Romania
+  (3) Department of Pharmaceutical Sciences, Faculty of Medicine and Pharmacy, "Dunarea de Jos" University, 800008 Galati, Romania
+  (4) Clinical and Surgical Department, Faculty of Medicine and Pharmacy, 'Dunarea de Jos' University, 800216 Galati, Romania
+  (5) Department of Morphological and Functional Sciences, Faculty of Medicine, and Pharmacy, "Dunarea de Jos" University, 800008 Galati, Romania
+similar names in the same country (other institution IDs):
+  (a) University of Medicine and Pharmacy of Craiova | city: Craiova
+  (b) Vasile Goldis Western University of Arad | city: Arad
+  (c) University of Bucharest | city: Bucharest
+  (d) University of Craiova | city: Craiova
+  (e) University of Oradea | city: Oradea
+
+[3] Department of Health Management, The Third Xiangya Hospital, Central South University, Changsha, Hunan, China (mainland)
+assigned institution: Third Xiangya Hospital | country: CN | city: Changsha | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Department of Pediatrics, The Third Xiangya Hospital, Central South University, Changsha, China
+  (2) Center of Clinical Pharmacology, The Third Xiangya Hospital, Central South University, Changsha, Hunan, China (mainland)
+  (3) Health Management Center, Third Xiangya Hospital, Changsha, China
+  (4) Department of Gastrointestinal Surgery, Third Xiangya Hospital, Central South University, Changsha, China
+  (5) Department of Cardiology, The Third Xiangya Hospital, Central South University, No. 138, Tongzi, Changsha, 410013, Hunan, People's Republic of China
+similar names in the same country (other institution IDs):
+  (a) Second Xiangya Hospital of Central South University | city: Changsha
+  (b) Xiangya Hospital Central South University | city: Changsha
+  (c) Central South University | city: Changsha
+  (d) Central South University of Forestry and Technology | city: Changsha
+  (e) First Affiliated Hospital of University of South China | city: Hengyang
+
+[4] School of Traditional Chinese Medicine, Hunan University of Chinese Medicine, Changsha, Hunan, China
+assigned institution: Hunan University of Chinese Medicine | country: CN | city: Changsha | types: education | parents: (none)
+other units under the same institution ID:
+  (1) College of Chinese Medicine, Hunan University of Chinese Medicine, Changsha, Hunan, China
+  (2) School of Informatics, Hunan University of Chinese Medicine, Changsha, 410208, Hunan, China
+  (3) Hunan University of Chinese Medicine, Hunan Key Laboratory of Chinese MateriaMedica Powder and Innovative Drugs Established by Provincial and Ministry, Changsha 410208
+  (4) Hunan Provincial Engineering and Technological Research Center for Prevention and Treatment of Ophthalmology and Otolaryngology Diseases with Chinese Medicine and Protecting Visual Function, Hunan University of Chinese Medicine, Changsha 410208, Hunan Province, China
+  (5) Graduate School, Hunan University of Chinese Medicine, Changsha, Hunan, China
+similar names in the same country (other institution IDs):
+  (a) Hunan University of Traditional Chinese Medicine | city: Changsha
+  (b) The First Hospital of Hunan University of Chinese Medicine | city: Changsha
+  (c) Hunan Academy of Chinese Medicine | city: Changsha
+  (d) The Second Affiliated Hospital of Hunan University of Chinese Medicine | city: Changsha
+  (e) First Affiliated Hospital of Hunan University of Traditional Chinese Medicine | city: Changsha
+
+[5] Oxford NIHR Biomedical Research Centre, Churchill Hospital, Oxford OX3 7LE, UK
+assigned institution: Churchill Hospital | country: GB | city: Oxford | types: healthcare | parents: Oxford University Hospitals NHS Trust
+other units under the same institution ID:
+  (1) Department of Haematology and BRC Haematology Theme, Churchill Hospital, Headington, Oxford, UK
+  (2) Department of Oncology, Churchill Hospital, Oxford University Hospital Foundation Trust, Oxford OX3 7LE, UK
+  (3) Oxford Centre for Diabetes, Endocrinology and Metabolism (OCDEM), Churchill Hospital, Oxford OX3 7LJ, UK
+  (4) Oxford Regional Genetics Laboratory, Oxford University Hospitals NHS Foundation Trust, The Churchill Hospital, Oxford OX3 7LE, UK
+  (5) Oxford NIHR Biomedical Centre, Churchill Hospital, Oxford, United Kingdom
+similar names in the same country (other institution IDs): (none)
+
+[6] Department of Surgery, George Washington University, Washington, DC, USA
+assigned institution: George Washington University | country: US | city: Washington | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Biomedical Informatics Center, Department of Clinical Research & Leadership, George Washington University, Washington, DC
+  (2) Department of Emergency Medicine George Washington University Washington District of Columbia USA
+  (3) Milken Institute School of Public Health, George Washington University, 950 New Hampshire Ave NW, Washington, D.C. 20052, USA
+  (4) Biomedical Informatics Center, George Washington University School of Medicine and Health Sciences, 800 22nd St NW, Washington, DC, 20052, USA
+  (5) Division of Kidney Disease & Hypertension, Department of Medicine, George Washington University, DC, USA
+similar names in the same country (other institution IDs):
+  (a) Washington University in St. Louis | city: St Louis
+  (b) Central Washington University | city: Ellensburg
+  (c) George Mason University | city: Fairfax
+  (d) University of Washington | city: Seattle
+  (e) Washington State University | city: Pullman
+
+[7] Department of Computer Science, Faculty of Computers and Information, South Valley University, Qena, Egypt
+assigned institution: South Valley University | country: EG | city: Qina | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Faculty of Computers and Artificial Intelligence, South Valley University, Hurghada 84511, Egypt
+  (2) Department of Computer Science, Faculty of Computers and Information, South Valley University, Qena 83523, Egypt
+  (3) Department of Computer Science, Faculty of Computer Science and Information, South Valley University, Qena 83523, Egypt
+  (4) Faculty of Computers and Informations, South Valley University, Qena 83523, Egypt
+similar names in the same country (other institution IDs):
+  (a) New Valley University | city: Al Khārjah
+  (b) South Egypt Cancer Institute | city: Assiut
+
+[8] Manaaki Manawa-The Centre for Heart Research, Department of Physiology, Faculty of Medical & Health Sciences, University of Auckland, Auckland, New Zealand
+assigned institution: University of Auckland | country: NZ | city: Auckland | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) School of Biological Sciences, University of Auckland, Aukland, New Zealand
+  (2) Department of Medicine, University of Auckland, Auckland, New Zealand
+  (3) The Maurice Wilkins Centre, The University of Auckland, Auckland, New Zealand
+  (4) School of Medicine, University of Auckland, Auckland, New Zealand
+  (5) Associate Professor, Te Kupenga Hauora Maori, University of Auckland and Clinical Lead National Hauora Coalition PHO
+similar names in the same country (other institution IDs):
+  (a) Auckland University of Technology | city: Auckland
+  (b) Auckland City Hospital | city: Auckland
+  (c) Auckland Heart Group | city: Auckland
+  (d) Auckland District Health Board | city: Auckland
+
+[9] School of Psychology, Cognition Institute, Plymouth University, UK
+assigned institution: University of Plymouth | country: GB | city: Plymouth | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) The University of Plymouth Centre for Innovations in Health and Social Care: A JBI Centre of Excellence, Plymouth, Devon, UK
+  (2) School of Nursing & Midwifery, Plymouth University, UK
+  (3) School of Psychology, Faculty of Health, University of Plymouth, Plymouth, UK
+  (4) Centre for Mathematical Sciences, School of Engineering, Computing and Mathematics, University of Plymouth, Kirkby Place, Drake Circus, Plymouth, PL4 8AA, United Kingdom
+  (5) Institute of Translational and Stratified Medicine, University of Plymouth, Plymouth, UK
+similar names in the same country (other institution IDs):
+  (a) Plymouth Marjon University | city: Plymouth
+  (b) Aberystwyth University | city: Aberystwyth
+  (c) Aston University | city: Birmingham
+  (d) Bangor University | city: Bangor
+  (e) Cardiff University | city: Cardiff
+
+[10] Department of General Practice, School of Primary and Allied Health Care, Faculty of Medicine, Nursing, and Health Sciences, Monash University, Notting Hill, Australia
+assigned institution: Monash University | country: AU | city: Melbourne | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) SPHERE, NHMRC Centre of Research Excellence, Department of General Practice, Monash University, Notting Hill, Victoria, Australia
+  (2) Monash Centre for Health Research and Implementation, School of Public Health and Preventive Medicine, Faculty of Medicine, Nursing, and Health Sciences, Monash University, Clayton, Victoria, Australia
+  (3) Central Clinical School, Faculty of Medicine, Nursing and Health Sciences, Monash University, Melbourne, VIC, Australia
+  (4) School of Public Health and Preventive Medicine, Monash University, Alfred Hospital, Melbourne, Australia
+  (5) Department of Epidemiology and Preventive Medicine, Monash University, Melbourne, VIC, Australia
+similar names in the same country (other institution IDs):
+  (a) Monash Health | city: Melbourne
+  (b) Monash Medical Centre | city: Clayton
+
+[11] Department of Preventive Medicine, Northwestern University, Chicago, IL, USA
+assigned institution: Northwestern University | country: US | city: Evanston | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Northwestern University
+  (2) Center for Prevention Implementation Methodology, Northwestern University, Chicago, IL 60611 USA
+  (3) Department of Medicine, Division of Endocrinology, Metabolism and Molecular Medicine, Northwestern University, Feinberg School of Medicine, Chicago, IL 60611, USA
+  (4) Department of Learning Sciences, Northwestern University School of Education and Social Policy, Evanston, IL 60208, USA
+  (5) Segal Design Institute, Northwestern University, Evanston, IL, United States
+similar names in the same country (other institution IDs):
+  (a) Northwestern University Medical Center | city: Chicago
+  (b) Northwestern Medicine | city: Chicago
+  (c) Abbott Northwestern Hospital | city: Minneapolis
+
+[12] MAP Centre for Urban Health Solutions, Li Ka Shing Knowledge Institute, Unity Health Toronto, Toronto, ON, Canada
+assigned institution: Li Ka Shing Knowledge Institute | country: CA | city: Toronto | types: facility | parents: Unity Health Toronto
+other units under the same institution ID:
+  (1) Li Ka Shing Knowledge Institute, St Michael's Hospital, Toronto, ON, Canada
+  (2) Division of Nephrology, St Michael's Hospital, University of Toronto, Toronto, Canada Li Ka Shing Knowledge Institute of St Michael's Hospital, Toronto, ON, M5C 2T2, Canada
+  (3) Upstream Lab, MAP Centre for Urban Health Solutions, Li Ka Shing Knowledge Institute, Unity Health Toronto, 30 Bond Street, Toronto, ON, M5B 1W8, Canada
+  (4) Centre for Research on Inner City Health, Keenan Research Centre, Li Ka Shing Knowledge Institute, St Michael's Hospital, 30 Bond Street, Toronto, ON, Canada M5B 1W8
+  (5) Keenan Research Centre, Li Ka Shing Knowledge Institute of St, Michael's Hospital, Toronto, Canada
+similar names in the same country (other institution IDs): (none)
+
+[13] Departement de medecine de famille et de medecine d'urgence, Universte de Montreal, Montreal, QC, Canada
+assigned institution: Université de Montréal | country: CA | city: Montreal | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Medicine, Faculty of Medicine, Universite de Montreal, Montreal, QC, Canada
+  (2) Department of Social and Preventive Medicine, Ecole de Sante Publique, Universite de Montreal, Canada
+  (3) Departement d'administration de la sant&-IRSPUM, Universite de Montreal - C.P. 6128 - Succ. Centre-ville, Montreal, QC H3C 3J7, Canada
+  (4) Department of Social and Preventive Medicine, School of Public Health, Universite de Montreal, Montreal, QC, Canada
+  (5) Faculte des sciences infirmieres, l'Universite de Montreal, Montreal, QC, Canada
+similar names in the same country (other institution IDs):
+  (a) Centre Hospitalier de l’Université de Montréal | city: Montreal
+  (b) Montreal Heart Institute | city: Montreal
+  (c) Polytechnique Montréal | city: Montreal
+  (d) Hôpital du Sacré-Cœur de Montréal | city: Montreal
+  (e) Montreal Children's Hospital | city: Montreal
+
+[14] Skin Research Institute of Singapore, Agency for Science, Technology and Research, Singapore
+assigned institution: Agency for Science, Technology and Research | country: SG | city: Singapore | types: funder, government | parents: (none)
+other units under the same institution ID:
+  (1) Institute of High-Performance Computing, Agency for Science, Technology and Research, Singapore, 138632, Singapore
+  (2) Singapore Institute for Clinical Sciences, Agency for Science Technology and Research, Singapore
+  (3) Singapore Institute for Clinical Sciences, Agency for Science Technology and Research, Singapore, Republic of Singapore
+  (4) Bioinformatics Institute, Agency for Science Technology and Research, Singapore, Singapore
+  (5) Institute for Infocomm Research, Agency for Science Technology and Research, Singapore
+similar names in the same country (other institution IDs): (none)
+
+[15] Faculdade de Medicina, Univerdidade Federal da Bahia, Salvador, Brazil
+assigned institution: Universidade Federal da Bahia | country: BR | city: Salvador | types: education | parents: (none)
+other units under the same institution ID:
+  (1) Federal University of Bahia, Salvador, Brazil
+  (2) Postgraduate Program in Genetics and Biodiversity, Federal University of Bahia (UFBA), Salvador, Bahia, Brazil
+  (3) Instituto de Saude Coletiva, Federal University of Bahia, Rua Basilio da Gama, Campus Universitario Canela, Cep: 40.110-040 Salvador, BA, Brazil
+  (4) Fundacao ProAR, Federal University of Bahia and GARD/WHO Planning Group, Salvador, Brazil
+  (5) Universidade Federal da Bahia, Salvador da Bahia, 0170-115 Brazil
+similar names in the same country (other institution IDs):
+  (a) Instituto Federal da Bahia | city: Salvador
+  (b) Southwest Bahia State University | city: Vitória da Conquista
+  (c) Hospital Portugues da Bahia | city: Salvador
+  (d) Secretaria da Saúde do Estado da Bahia | city: Salvador
+  (e) Centro de Endocrinologia e Diabetes do Estado da Bahia | city: Salvador
+
+[16] Companion SaMD Solutions, Novo Nordisk A/S, Denmark
+assigned institution: Novo Nordisk (Denmark) | country: DK | city: Copenhagen | types: company, funder | parents: Novo Holdings (Denmark)
+other units under the same institution ID:
+  (1) Department of Data Science, Novo Nordisk A/S, Aalborg, Denmark
+  (2) Integrated Omics, AI and Analytics, Development, Novo Nordisk A/S, 2860 Soborg, Denmark
+  (3) Biostatistics, Novo Nordisk A/S, Aalborg East, Denmark
+  (4) Bioinformatics and Data Mining, Global Research Technologies, Novo Nordisk A/S, Malov, Denmark
+  (5) Novo Nordisk A/S, Novo Alle 1, 2880, Bagsvaerd, Denmark
+similar names in the same country (other institution IDs):
+  (a) Novo Nordisk Foundation | city: Copenhagen
+
+[17] Department of Obstetrics and Gynecology, Shengjing Hospital of China Medical University, Shenyang, China
+assigned institution: Shengjing Hospital of China Medical University | country: CN | city: Shenyang | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Department of radiology, Shengjing Hospital, China Medical University, Shenyang, Liaoning, China
+  (2) Department of Gastroenterology, Endoscopic Center, Shengjing Hospital of China Medical University, Shenyang, 110004, People's Republic of China
+  (3) Department of Radiology, Shengjing Hospital of China Medical University, Shenyang, Liaoning 110004, PR China
+  (4) Department of Pediatrics, Shengjing Hospital of China Medical University, Shenyang, 110000, China
+  (5) Department of Health Management, Shengjing Hospital of China Medical University, Shenyang, People's Republic of China
+similar names in the same country (other institution IDs):
+  (a) First Hospital of China Medical University | city: Shenyang
+  (b) Fourth Affiliated Hospital of China Medical University | city: Shenyang
+  (c) China Medical University | city: Shenyang
+  (d) West China Hospital of Sichuan University | city: Chengdu
+  (e) First Affiliated Hospital of University of South China | city: Hengyang
+
+[18] Dean, Dr. Vasantrao Pawar Medical College, Hospital and Research Centre, Nashik, Maharashtra, India
+assigned institution: Dr. Vasantrao Pawar Medical College, Hospital and Research Centre | country: IN | city: Nashik | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Associate Professor, Department of Community Medicine, Dr. Vasantrao Pawar Medical College, Hospital and Research Centre, Nashik, Maharashtra, India
+  (2) Assistant Professor, Department of Community Medicine, Dr. Vasantrao Pawar Medical College, Hospital and Research Centre, Nashik, Maharashtra, India
+  (3) Professor and Head, Department of Community Medicine, Dr. Vasantrao Pawar Medical College, Hospital and Research Centre, Nashik, Maharashtra, India
+similar names in the same country (other institution IDs):
+  (a) Dr. DY Patil Medical College, Hospital and Research Centre | city: Pune
+  (b) Dr. D. Y. Patil Medical College, Hospital and Research Centre | city: Pune
+  (c) Dr. Baba Saheb Ambedkar Medical College and Hospital | city: Delhi
+  (d) Dr. D.Y Patil Hospital & Research Centre | city: Mumbai
+  (e) KLES Dr. Prabhakar Kore Hospital & Research Centre | city: Belgavi
+
+[19] inZights Consulting, LLC, Seattle, WA, United States
+assigned institution: inZights Consulting, LLC | country: US | city: Seattle | types: company | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Taan Consulting LLC | city: Charlottesville
+  (b) All Voices Consulting, LLC | city: Phoenix
+  (c) Premier Strategy Consulting LLC | city: St. Louis
+  (d) Accenture (United States) | city: New York
+  (e) FS Consulting | city: Salem
+
+[20] Department of Neurosurgery, Fengtai District, Beijing Tiantan Hospital and Beijing Neurosurgical Institute, Capital Medical University, Nansihuanxi Road, Beijing, 100071, China
+assigned institution: Beijing Tian Tan Hospital | country: CN | city: Beijing | types: funder, healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Department of Interventional Neuroradiology, Beijing Neurosurgical Institute, Beijing Tiantan Hospital, Capital Medical University, Beijing, 100070, China
+similar names in the same country (other institution IDs):
+  (a) Beijing Hospital | city: Beijing
+  (b) Beijing Airport Hospital | city: Beijing
+  (c) Beijing Anzhen Hospital | city: Beijing
+  (d) Beijing Chaoyang Hospital | city: Beijing
+  (e) Beijing Chest Hospital | city: Beijing
+
+[21] Department of Mechanical Engineering, University of California Berkeley, Berkeley, CA, USA
+assigned institution: University of California, Berkeley | country: US | city: Berkeley | types: education, funder | parents: University of California System
+other units under the same institution ID:
+  (1) School of Social Welfare, University of California, Berkeley, Berkeley, California, USA
+  (2) Miller Institute for Basic Research in Science, University of California Berkeley, Berkeley, CA 94720, USA
+  (3) School of Optometry, University of California, Berkeley, 360 Minor Hall, Berkeley, CA, 94720-2020, USA
+  (4) University of California Berkeley School of Optometry, Berkeley, California, USA
+  (5) Division of Biostatistics, University of California, Berkeley, California
+similar names in the same country (other institution IDs):
+  (a) University of California System | city: Oakland
+  (b) University of California, Davis | city: Davis
+  (c) University of California, Irvine | city: Irvine
+  (d) University of California, Merced | city: Merced
+  (e) University of California, Riverside | city: Riverside
+
+[22] Genetics, Genomics and Bioinformatics Department, National Biotechnology Research and Development Agency, Abuja, Nigeria
+assigned institution: National Biotechnology Research and Development Agency | country: NG | city: Abuja | types: government | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Foundation for Healthcare Innovation and Development | city: Calabar
+
+[23] Beijing Tong Ren Tang Co., Ltd, Beijing, 100079, China
+assigned institution: Beijing Tong Ren Tang Co., Ltd | country: CN | city: Beijing | types: company | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Beijing Tong Ren Tang Technology Development Co., Ltd | city: Beijing
+  (b) Genies Beijing Co., Ltd. | city: Beijing
+  (c) Beijing AegleStem Therapeutics Co., Ltd | city: Beijing
+  (d) Beijing Airdoc Technology Co, Ltd | city: Beijing
+  (e) Beijing Certificate Authority Co., Ltd. | city: Beijing
+
+[24] Department of Dermatology, The First Affiliated Hospital of Nanjing Medical University, Nanjing, 210000, People's Republic of China
+assigned institution: Jiangsu Province Hospital | country: CN | city: Nanjing | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Department of Pediatrics, The First Affiliated Hospital of Nanjing Medical University, Nanjing, 21000, People's Republic of China
+  (2) Department of Geriatric Endocrinology, The First Affiliated Hospital of Nanjing Medical University, Nanjing, China
+  (3) Department of Critical Care Medicine, the First Affiliated Hospital of Nanjing Medical University, Nanjing 210029, Jiangsu, China. [name] is working on the Department of Critical Care Medicine, Yangzhou Friendliness Hospital, Yangzhou 225002, Jiangsu, China. Corresponding author: [name]
+  (4) Jiangsu Province Hospital of Chinese Medicine, Nanjing, China
+  (5) Department of Breast Surgery, The First Affiliated Hospital of Nanjing Medical University, Nanjing, Jiangsu Province, China
+similar names in the same country (other institution IDs):
+  (a) Nanjing Drum Tower Hospital | city: Nanjing
+  (b) Nanjing Traditional Chinese Medicine Hospital | city: Nanjing
+  (c) Second Affiliated Hospital of Nanjing Medical University | city: Nanjing
+  (d) Suzhou Hospital, Affiliated Hospital of Medical School, Nanjing University | city: Suzhou
+  (e) Affiliated Hangzhou First People's Hospital, Westlake University, School of Medicine | city: Hangzhou
+
+[25] Graduate Institute of Chinese Medicine, China Medical University, Taichung, Taiwan
+assigned institution: China Medical University | country: TW | city: Taichung | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Health Services Administration, College of Public Health, China Medical University, Taichung, Taiwan
+  (2) China Medical University and Beigang Hospital, Taichung, Taiwan
+  (3) Graduate Institute of Biomedical Sciences, China Medical University, Taichung 40402, Taiwan
+  (4) West China Medical College of Sichuan University, Chengdu, China
+  (5) School of Post-Baccalaureate Chinese Medicine, China Medical University, Taichung, Taiwan
+similar names in the same country (other institution IDs):
+  (a) China Medical University Hospital | city: Taichung
+  (b) China Medical University Beigang Hospital | city: Chiayi City
+  (c) China Medical University Children's Hospital | city: Taichung
+  (d) Chung Hwa University of Medical Technology | city: Tainan City

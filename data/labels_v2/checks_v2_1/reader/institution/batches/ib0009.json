@@ -1,0 +1,863 @@
+{
+ "batch_id": "ib0009",
+ "set": "institution",
+ "seed": 20261246,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "v040",
+   "text": "Department of International Health, Johns Hopkins Bloomberg School of Public Health, Baltimore, MD, United States",
+   "institution_name": "Johns Hopkins University",
+   "country_code": "US",
+   "city": "Baltimore",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Division of Vascular Surgery and Endovascular Therapy, Johns Hopkins University, Baltimore, MD",
+    "Division of Endocrinology, Diabetes, & Metabolism, Johns Hopkins University School of Medicine, Baltimore, MD 21211, USA",
+    "Center for Data Science in Emergency Medicine, Johns Hopkins School of Medicine, Baltimore, MD, United States",
+    "Johns Hopkins University School of Nursing Baltimore MD USA",
+    "From the aDepartment of Radiation Oncology & Molecular Radiation Sciences, Sidney Kimmel Comprehensive Cancer Center, Johns Hopkins University School of Medicine, Baltimore, Maryland"
+   ],
+   "similar": [
+    {
+     "name": "Johns Hopkins",
+     "city": "Baltimore"
+    },
+    {
+     "name": "Johns Hopkins Hospital",
+     "city": "Baltimore"
+    },
+    {
+     "name": "Johns Hopkins Medicine",
+     "city": "Baltimore"
+    },
+    {
+     "name": "Johns Hopkins University Applied Physics Laboratory",
+     "city": "North Laurel"
+    },
+    {
+     "name": "Johns Hopkins Community Physicians",
+     "city": "Odenton"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "unit_id": "v129",
+   "text": "Department of Cardiology, The Affiliated Hospital of Xuzhou Medical University, Xuzhou, China",
+   "institution_name": "The Affiliated Hospital of Xuzhou Medical University",
+   "country_code": "CN",
+   "city": "Xuzhou",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of Infectious Diseases, The Affiliated Hospital of Xuzhou Medical University, Xuzhou 221132, Jiangsu Province, China",
+    "Department of Gynecology, The Affiliated Hospital of Xuzhou Medical University, Xuzhou, 221000 Jiangsu, China",
+    "Hospital Affiliated to Xuzhou Medical University, Xuzhou, 221006, China",
+    "Department of Cardiology, Affiliated Hospital of Xuzhou Medical University, Xuzhou, Jiangsu, People's Republic of China",
+    "Department of Pediatrics, The Affiliated Hospital of Xuzhou Medical University, Xuzhou 221006, Jiangsu Province, China"
+   ],
+   "similar": [
+    {
+     "name": "Affiliated Lianyungang Hospital of Xuzhou Medical University",
+     "city": "Lianyungang"
+    },
+    {
+     "name": "The Affiliated Suqian Hospital of Xuzhou Medical University",
+     "city": "Xuzhou"
+    },
+    {
+     "name": "The Affiliated Xuzhou Municipal Hospital of Xuzhou Medical University",
+     "city": "Xuzhou"
+    },
+    {
+     "name": "The Second Affiliated Hospital of Xuzhou Medical University",
+     "city": "Xuzhou"
+    },
+    {
+     "name": "Hospital of Xuzhou Medical University",
+     "city": "Xuzhou"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "unit_id": "v138",
+   "text": "National Institute of Statistical Sciences, Research Triangle Park, NC 27709, USA",
+   "institution_name": "National Institute of Statistical Sciences",
+   "country_code": "US",
+   "city": "Washington",
+   "types": "facility",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "4",
+   "unit_id": "v267",
+   "text": "Comvee Research Institute, Fuzhou Comvee Network & Technology Co., Ltd, Fuzhou, China",
+   "institution_name": "Fuzhou Comvee Network & Technology Co., Ltd",
+   "country_code": "CN",
+   "city": "Fuzhou",
+   "types": "company",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "ArteryFlow Technology Co., Ltd.",
+     "city": "Hangzhou"
+    },
+    {
+     "name": "Bioyong (Beijing) Technology Co., Ltd.",
+     "city": "Beijing"
+    },
+    {
+     "name": "EVision Technology (Beijing) Co. LTD",
+     "city": "Beijing"
+    },
+    {
+     "name": "PingAn Technology (Shenzhen) Co., Ltd.",
+     "city": "Shenzhen"
+    },
+    {
+     "name": "IFlyTek (China)",
+     "city": "Hefei"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "unit_id": "v031",
+   "text": "Royal United Hospital, Bath, UK",
+   "institution_name": "Royal United Hospital",
+   "country_code": "GB",
+   "city": "Bath",
+   "types": "healthcare",
+   "parent_names": "Royal United Hospitals Bath NHS Foundation Trust",
+   "others": [],
+   "similar": [
+    {
+     "name": "Royal Berkshire Hospital",
+     "city": "Reading"
+    },
+    {
+     "name": "Royal Blackburn Hospital",
+     "city": "Blackburn"
+    },
+    {
+     "name": "Royal Brompton Hospital",
+     "city": "London"
+    },
+    {
+     "name": "Royal Derby Hospital",
+     "city": "Derby"
+    },
+    {
+     "name": "Royal Exeter Hospital",
+     "city": "Exeter"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "unit_id": "v054",
+   "text": "Operating Room, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, 100730, China",
+   "institution_name": "Chinese Academy of Medical Sciences & Peking Union Medical College",
+   "country_code": "CN",
+   "city": "Beijing",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Cardiology, Fuwai Hospital Chinese Academy of Medical Sciences Shenzhen, Shenzhen, China",
+    "Research Units of Diagnosis and Treatment of Immune-Mediated Kidney Diseases, Chinese Academy of Medical Sciences, Beijing, China",
+    "Research Units of Embryo Original Diseases, Chinese Academy of Medical Sciences, Shanghai, China",
+    "National Clinical Research Center for Obstetric & Gynecologic Diseases, Department of Obstetrics and Gynecology, Peking Union Medical College Hospital, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, China",
+    "Department of Pathophysiology, Peking Union Medical College, China Academy of Medical Sciences, Beijing, China"
+   ],
+   "similar": [
+    {
+     "name": "Peking Union Medical College Hospital",
+     "city": "Beijing"
+    },
+    {
+     "name": "Union Hospital",
+     "city": "Fuzhou"
+    },
+    {
+     "name": "Peking University School and Hospital of Stomatology",
+     "city": "Beijing"
+    },
+    {
+     "name": "Peking University",
+     "city": "Beijing"
+    },
+    {
+     "name": "Peking Haidian Hospital",
+     "city": "Beijing"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "unit_id": "v067",
+   "text": "'Sir John Charnley' Hip Surgery Unit, Institute of Orthopaedics 'Carlos E. Ottolenghi', Italian Hospital of Buenos Aires, Buenos Aires, Argentina",
+   "institution_name": "Hospital Italiano de Buenos Aires",
+   "country_code": "AR",
+   "city": "Buenos Aires",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Hospital Italiano de Buenos Aires",
+    "Area de Investigacion en Medicina Interna.Hospital Italiano de Buenos Aires",
+    "Servicio de Clinica Medica, Hospital Italiano de Buenos Aires, Buenos Aires, Argentina",
+    "Hospital Italiano de Buenos Aires, Servicio de Oftalmologia, Buenos Aires, Argentina",
+    "Family and Community Division, Hospital Italiano de Buenos Aires, Buenos Aires, Argentina"
+   ],
+   "similar": [
+    {
+     "name": "Universidad de Buenos Aires",
+     "city": "Buenos Aires"
+    },
+    {
+     "name": "Instituto Tecnológico de Buenos Aires (ITBA)",
+     "city": "Buenos Aires"
+    },
+    {
+     "name": "Universidad Hospital Italiano",
+     "city": "Buenos Aires"
+    },
+    {
+     "name": "Universidad Nacional del Centro de la Provincia de Buenos Aires",
+     "city": "Tandil"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "unit_id": "v078",
+   "text": "Cardiovascular Rehabilitation Unit, Le Terrazze Clinic, Italy",
+   "institution_name": "Le Terrazze Clinic",
+   "country_code": "IT",
+   "city": "Cunardo",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Cardiovascular Rehabilitation Unit, Le Terrazze Clinic, Cunardo, Italy"
+   ],
+   "similar": []
+  },
+  {
+   "id": "9",
+   "unit_id": "v072",
+   "text": "Department of Endocrinology, Fu Jen Catholic University Hospital, New Taipei City 243, Taiwan",
+   "institution_name": "Fu Jen Catholic University",
+   "country_code": "TW",
+   "city": "Taipei",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Division of Endocrinology and Metabolism, Department of Internal Medicine, Department of Medical Education, Fu Jen Catholic University Hospital, School of Medicine, College of Medicine, Fu Jen Catholic University, New Taipei City, Taiwan, R.O.C",
+    "Department and Institute of Life-Science, Fu Jen Catholic University, New Taipei, Taiwan, ROC",
+    "Artificial Intelligence Development Center, Fu Jen Catholic University, No.510, Zhongzheng Rd., Xinzhuang Dist., New Taipei City 242062, Taiwan",
+    "Division of Endocrinology and Metabolism, Department of Internal Medicine, Fu Jen Catholic University Hospital, School of Medicine, College of Medicine, Fu Jen Catholic University, New Taipei, Taiwan, ROC",
+    "School of Medicine, Fu Jen Catholic University, New Taipei City, Taiwan"
+   ],
+   "similar": [
+    {
+     "name": "Fu Jen Catholic University Hospital",
+     "city": "New Taipei City"
+    },
+    {
+     "name": "Asia University",
+     "city": "Taichung"
+    },
+    {
+     "name": "Chang Jung Christian University",
+     "city": "Tainan"
+    },
+    {
+     "name": "Feng Chia University",
+     "city": "Taichung"
+    },
+    {
+     "name": "Providence University",
+     "city": "Taichung"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "unit_id": "v254",
+   "text": "Department of Computer Science & Engineering, University of Engineering & Technology, Lahore, Pakistan",
+   "institution_name": "University of Engineering and Technology Lahore",
+   "country_code": "PK",
+   "city": "Lahore",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Institute of Data Sciences, University of Engineering and Technology, Lahore, Pakistan",
+    "Department of Computer Science, University of Engineering and Technology Lahore, (Faisalabad Campus) Pakistan",
+    "Department of Computer Science, University of Engineering and Technology, KSK, Lahore, Punjab, Pakistan",
+    "Department of Computer Science (RCET), University of Engineering and Technology, Lahore, Pakistan",
+    "Department of Computer Science, University of Engineering and Technology Lahore, 54890, Pakistan"
+   ],
+   "similar": [
+    {
+     "name": "University of Engineering and Technology, Lahore, Faisalabad Campus",
+     "city": "Faisalabad"
+    },
+    {
+     "name": "University of Lahore",
+     "city": "Lahore"
+    },
+    {
+     "name": "University of Okara",
+     "city": "Okara"
+    },
+    {
+     "name": "Lahore University of Management Sciences",
+     "city": "Lahore"
+    },
+    {
+     "name": "COMSATS University Islamabad, Lahore Campus",
+     "city": "Lahore"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "unit_id": "v140",
+   "text": "Department of Cardiology, Dr.Siyami Ersek Thoracic and Cardiovascular Surgery Training and Research Hospital, Istanbul, Turkey",
+   "institution_name": "Dr. Siyami Ersek Thoracic and Cardiovascular Surgery Training and Research Hospital",
+   "country_code": "TR",
+   "city": "Istanbul",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of Cardiology, Dr. Siyami Ersek Thoracic and Cardiovascular Surgery Training and Research Hospital, Istanbul 34668, Turkey",
+    "Department of Internal Medicine, Dr. Siyami Ersek Thoracic and Cardiovascular Surgery Training and Research Hospital, Istanbul 34668, Turkey",
+    "Department of Cardiology, 111319Dr Siyami Ersek Thoracic and Cardiovascular Surgery Training and Research Hospital, Istanbul, Turkey",
+    "Department of Anesthesiology, Dr. Siyami Ersek Thoracic and Cardiovascular Surgery Training and Research Hospital, Istanbul 34668, Turkey"
+   ],
+   "similar": [
+    {
+     "name": "Sureyyapasa Chest Diseases and Thoracic Surgery Training and Research Hospital",
+     "city": "Istanbul"
+    },
+    {
+     "name": "Bakirkoy Dr.Sadi Konuk Training and Research Hospital",
+     "city": "Istanbul"
+    },
+    {
+     "name": "Ankara Eğitim ve Araştırma Hastanesi",
+     "city": "Ankara"
+    },
+    {
+     "name": "Ankara Research and Training Hospital",
+     "city": "Ankara"
+    },
+    {
+     "name": "Antalya Training and Research Hospital",
+     "city": "Antalya"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "unit_id": "v250",
+   "text": "Department of Emergency, Hebei Traditional Chinese Medicine Hospital, Hebei University of Chinese Medicine, Shijiazhuang 050011, Hebei, China. Corresponding author: [name]",
+   "institution_name": "Hebei University of Chinese Medicine",
+   "country_code": "CN",
+   "city": "Shijiazhuang",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Hebei University of Chinese Medicine",
+    "Graduate School, Hebei University of Chinese Medicine, 050091, China",
+    "Hebei University of Chinese Medicine, Shijiazhuang, China",
+    "College of Integrated Chinese and Western Medicine, Hebei University of Chinese Medicine Shijiazhuang, Hebei, China",
+    "College of Pharmacy, Hebei University of Chinese Medicine Shijiazhuang, Hebei, China"
+   ],
+   "similar": [
+    {
+     "name": "The First Affiliated Hospital of Hebei University of Chinese Medicine",
+     "city": ""
+    },
+    {
+     "name": "Hebei Provincial Hospital of Chinese Medicine",
+     "city": "Shijiazhuang"
+    },
+    {
+     "name": "Hebei University of Engineering",
+     "city": "Handan"
+    },
+    {
+     "name": "Hebei University of Technology",
+     "city": "Tianjin"
+    },
+    {
+     "name": "Affiliated Hospital of Hebei University",
+     "city": "Baoding"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "unit_id": "v151",
+   "text": "Nuffield Department of Women's and Reproductive Health, University of Oxford, Oxford, United Kingdom",
+   "institution_name": "University of Oxford",
+   "country_code": "GB",
+   "city": "Oxford",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Engineering Science, Institute of Biomedical Engineering, University of Oxford, Oxford OX3 7DQ, UK",
+    "Department of Chemistry, Chemistry Research Laboratory, University of Oxford, Mansfield Road, Oxford, OX1 3TA, UK",
+    "Wellcome Centre for Human Genetics, University of Oxford, Oxford, United Kingdom",
+    "Nuffield Department of Women's Reproductive Health, University of Oxford, Oxford, United Kingdom",
+    "Jenner Institute, University of Oxford, Oxford, United Kingdom"
+   ],
+   "similar": [
+    {
+     "name": "Oxford Brookes University",
+     "city": "Oxford"
+    },
+    {
+     "name": "Oxford University Hospitals NHS Trust",
+     "city": "Oxford"
+    },
+    {
+     "name": "Aberystwyth University",
+     "city": "Aberystwyth"
+    },
+    {
+     "name": "Aston University",
+     "city": "Birmingham"
+    },
+    {
+     "name": "Bangor University",
+     "city": "Bangor"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "unit_id": "v275",
+   "text": "DTU Healthtech, Center for Intestinal Absorption and Transport of Biopharmaceuticals, Technical University of Denmark, 2800, Kongens Lyngby, Denmark",
+   "institution_name": "Technical University of Denmark",
+   "country_code": "DK",
+   "city": "Kongens Lyngby",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Center for Biological Sequence Analysis, BioCentrum-DTU, Technical University of Denmark, Building 208, DK-2800 Lyngby, Denmark",
+    "Novo Nordisk Foundation Center for Biosustainability, Technical University of Denmark, Vej Building 220, Lyngby DK-2800, Denmark",
+    "c c Department of Chemistry, Technical University of Denmark, Denmark",
+    "Department of Health Technology, Technical University of Denmark, Kgs. Lyngby, Denmark",
+    "Novo Nordisk Center for Biosustainability, Technical University of Denmark, Copenhagen, Denmark"
+   ],
+   "similar": [
+    {
+     "name": "University of Southern Denmark",
+     "city": "Odense"
+    },
+    {
+     "name": "University College of Northern Denmark",
+     "city": "Aalborg"
+    },
+    {
+     "name": "University Hospital of Southern Denmark",
+     "city": "Aabenraa"
+    },
+    {
+     "name": "Sygehus Sønderjylland",
+     "city": "Soenderborg"
+    },
+    {
+     "name": "Capital Region of Denmark",
+     "city": "Hillerød"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "unit_id": "v278",
+   "text": "West China School of Medicine, Sichuan University, Chengdu, China",
+   "institution_name": "Sichuan University",
+   "country_code": "CN",
+   "city": "Chengdu",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "West China School of Public Health and West China Fourth Hospital, Sichuan University, Chengdu, Sichuan, China",
+    "Department of Biomedical Polymer and Artificial Organs, College of Polymer Science and Engineering, Sichuan University, Chengdu, China",
+    "College of Computer Science, Sichuan University, Chengdu 610065, People's Republic of China",
+    "Institute of Disaster Medicine, Sichuan University, Chengdu, China",
+    "Department of Obstetrics and Gynaecology, West China Second University Hospital, Sichuan University, Chengdu, China"
+   ],
+   "similar": [
+    {
+     "name": "Sichuan Agricultural University",
+     "city": "Ya'an"
+    },
+    {
+     "name": "North Sichuan Medical University",
+     "city": "Nanchong"
+    },
+    {
+     "name": "Anhui University",
+     "city": "Hefei"
+    },
+    {
+     "name": "Beihua University",
+     "city": "Jilin"
+    },
+    {
+     "name": "Chongqing University",
+     "city": "Chongqing"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "unit_id": "v260",
+   "text": "University of California San Diego Altman Clinical and Translational Research Institute Dissemination and Implementation Science Center, La Jolla",
+   "institution_name": "University of California San Diego",
+   "country_code": "US",
+   "city": "San Diego",
+   "types": "education|funder",
+   "parent_names": "University of California System",
+   "others": [
+    "Herbert Wertheim School of Public Health & Human Longevity Science, UC San Diego, La Jolla, CA, USA",
+    "Halicioglu Data Science Institute, University of California, San Diego, La Jolla, CA 92093, USA",
+    "Department of Medicine, Division of Biomedical Informatics, University of California, San Diego, La Jolla, CA, United States",
+    "University of California San Diego Veterans Affairs Medical Center, San Diego, California",
+    "Department of Medicine, Division of Biomedical Informatics, University of California San Diego, La Jolla, CA"
+   ],
+   "similar": [
+    {
+     "name": "University of San Diego",
+     "city": "San Diego"
+    },
+    {
+     "name": "UC San Diego Health System",
+     "city": "San Diego"
+    },
+    {
+     "name": "University of California San Diego Medical Center",
+     "city": "San Diego"
+    },
+    {
+     "name": "University of California, San Francisco",
+     "city": "San Francisco"
+    },
+    {
+     "name": "University of California System",
+     "city": "Oakland"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "unit_id": "v048",
+   "text": "Department of Nephrology, Tai'an Maternal and Child Health Hospital, Tai'an, China",
+   "institution_name": "Tai'an Maternal and Child Health Hospital",
+   "country_code": "CN",
+   "city": "Tai'an",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of Neonatology, Tai'an Maternal and Child Health Hospital, Tai'an, China",
+    "Department of Obstetrics, Tai'an Maternal and Child Health Hospital, Tai'an, China",
+    "Department of Color Ultrasound, Tai'an Maternal and Child Health Hospital, Tai'an, China",
+    "Reproductive Medicine Department, Tai'an Maternal and Child Health Hospital, 271000 Tai'an, Shandong, China"
+   ],
+   "similar": [
+    {
+     "name": "Huai'an Hospital of Huai'an City",
+     "city": "Huai'an"
+    },
+    {
+     "name": "Xi'an Central Hospital",
+     "city": "Xi'an"
+    },
+    {
+     "name": "Xi'an Daxing Hospital",
+     "city": "Xian"
+    },
+    {
+     "name": "Xi'an NO.3 Hospital",
+     "city": "Xi'an"
+    },
+    {
+     "name": "Xi'an No.9 Hospital",
+     "city": "Xi'an"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "unit_id": "v168",
+   "text": "Ministry of Health, Santiago, Chile",
+   "institution_name": "Ministry of Health",
+   "country_code": "CL",
+   "city": "Santiago",
+   "types": "government",
+   "parent_names": "Gobierno de Chile",
+   "others": [],
+   "similar": [
+    {
+     "name": "Ministerio de Salud",
+     "city": "Santiago"
+    },
+    {
+     "name": "Instituto de Salud Pública de Chile",
+     "city": "Santiago"
+    },
+    {
+     "name": "Universidad de Chile",
+     "city": "Santiago"
+    },
+    {
+     "name": "Universidad Autónoma de Chile",
+     "city": "Temuco"
+    },
+    {
+     "name": "Universidad de Santiago de Chile",
+     "city": "Santiago"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "unit_id": "v205",
+   "text": "Department of Ophthalmology, Semmelweis University, Maria 39, Budapest, 1085, Hungary",
+   "institution_name": "Semmelweis University",
+   "country_code": "HU",
+   "city": "Budapest",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Alkalmazott Egeszsegtudomanyi Intezet, Dietetikai es Taplalkozastudomanyi Tanszek, Semmelweis Egyetem, Egeszsegtudomanyi Kar Budapest",
+    "Department of Otorhinolaryngology, Head and Neck Surgery, Semmelweis University, Budapest, Hungary",
+    "School of PhD Studies, Semmelweis University, Budapest, Hungary",
+    "Centre of Information Technology, Semmelweis University of Medicine, Budapest, Hungary",
+    "HCEMM-SU Cardiometabolic Immunology Research Group, Department of Pharmacology and Pharmacotherapy, Semmelweis University, H-1089 Budapest, Hungary"
+   ],
+   "similar": [
+    {
+     "name": "Obuda University",
+     "city": "Budapest"
+    },
+    {
+     "name": "University of Debrecen",
+     "city": "Debrecen"
+    },
+    {
+     "name": "University of Pannonia",
+     "city": "Veszprém"
+    },
+    {
+     "name": "Corvinus University of Budapest",
+     "city": "Budapest"
+    },
+    {
+     "name": "Széchenyi István University",
+     "city": "Győr"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "unit_id": "v077",
+   "text": "Department of Electrical EngineeringPontificia Universidad Catolica de Chile Santiago 7820436 Chile",
+   "institution_name": "Pontificia Universidad Católica de Chile",
+   "country_code": "CL",
+   "city": "Santiago",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Escuela de Gobierno, Pontificia Universidad Catolica de Chile, Santiago, Chile",
+    "Institute for Biological and Medical Engineering, Schools of Engineering, Medicine and Biological SciencesPontificia Universidad Catolica de Chile Santiago 7820436 Chile",
+    "Departamento de Obstetricia, Division de Obstetricia y Ginecologia, Escuela de Medicina, Facultad de Medicina, Pontificia Universidad Catolica de Chile, Santiago, 8330024, Chile",
+    "Department of Family Medicine, School of Medicine, Pontificia Universidad Catolica de Chile, Santiago, Chile",
+    "Departamento de Obstetricia, Facultad de Medicina, Pontificia Universidad Catolica de Chile, Chile"
+   ],
+   "similar": [
+    {
+     "name": "Pontificia Universidad Católica de Valparaíso",
+     "city": "Valparaíso"
+    },
+    {
+     "name": "Universidad de Chile",
+     "city": "Santiago"
+    },
+    {
+     "name": "Universidad Autónoma de Chile",
+     "city": "Temuco"
+    },
+    {
+     "name": "Universidad Católica de Temuco",
+     "city": "Temuco"
+    },
+    {
+     "name": "Universidad Católica del Maule",
+     "city": "Talca"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "unit_id": "v103",
+   "text": "Alexandra Instituttet A/S, Abogade 34, 8200 Arhus N",
+   "institution_name": "Alexandra Instituttet A/S",
+   "country_code": "DK",
+   "city": "Arhus",
+   "types": "facility",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "22",
+   "unit_id": "v097",
+   "text": "Nephrological Center, Medical Clinic and Policlinic IV, University Hospital of Munich, Munich, Germany",
+   "institution_name": "LMU Klinikum",
+   "country_code": "DE",
+   "city": "Munich",
+   "types": "healthcare",
+   "parent_names": "Ludwig-Maximilians-Universität München",
+   "others": [
+    "Medizinische Klinik und Poliklinik II, Klinikum der LMU, Munich, Germany",
+    "Department of Radiology, Clinical Data Science, LMU University Hospital, LMU Munich, Munich, Germany",
+    "Department of Neurology, LMU University Hospital, Ludwig-Maximilians-Universitat (LMU) Munchen, Munich, Germany",
+    "Department of Radiology, LMU University Hospital, LMU Munich, Munich, Germany",
+    "Department of Medicine IV, LMU University Hospital, LMU Munich, Munich, Germany"
+   ],
+   "similar": [
+    {
+     "name": "Ludwig-Maximilians-Universität München",
+     "city": "Munich"
+    },
+    {
+     "name": "Institut für Laboratoriumsmedizin",
+     "city": "Munich"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "unit_id": "v224",
+   "text": "Division of Endocrinology and Diabetes, Department of Pediatrics, Children's Mercy Kansas City, Kansas City, Missouri",
+   "institution_name": "Children's Mercy Kansas City",
+   "country_code": "US",
+   "city": "Kansas City",
+   "types": "",
+   "parent_names": "",
+   "others": [
+    "Children's Mercy Kansas City, Missouri, MO",
+    "Center for Children's Healthy Lifestyles and Nutrition, Children's Mercy Kansas City, Kansas City, MO, USA",
+    "Division of Pediatric Endocrinology and Diabetes, Children's Mercy Kansas City, Kansas City, MO, USA",
+    "Children's Mercy-Kansas City, 2401 Gillham Road, Kansas City, MO 64108, United States of America",
+    "Center for Children's Healthy Lifestyles and Nutrition, Children's Mercy Kansas City, Kansas City, Missouri"
+   ],
+   "similar": [
+    {
+     "name": "Children's Mercy Hospital",
+     "city": "Kansas City"
+    },
+    {
+     "name": "University of Missouri–Kansas City",
+     "city": "Kansas City"
+    },
+    {
+     "name": "Kansas City Veterans Affairs Medical Center",
+     "city": "Kansas City"
+    },
+    {
+     "name": "Mercy Clinic",
+     "city": "St. Louis"
+    },
+    {
+     "name": "Mercy Health",
+     "city": "Cincinnati"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "unit_id": "v105",
+   "text": "School of Medicine, Lille University, F-59000 Lille, France",
+   "institution_name": "Université de Lille",
+   "country_code": "FR",
+   "city": "Lille",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "CNRS UMR8576 - UGSF - Unite de Glycobiologie Structurale et Fonctionnelle, Universite de Lille, Lille, France",
+    "Department of Public Health, CHU Lille; EA 2694, University of Lille; Lille, France",
+    "Laboratoire de sciences cognitives et sciences affectives (SCALab-PsyCHIC), universite de Lille, CNRS UMR 9193, CHU de Lille, Lille, France",
+    "Universite de Lille, CHU de Lille, UMR-S1172, Center for Pharmacovigilance, Lille, France CHU Lille, Institut de Pharmacie, F-59000 Lille, France",
+    "Lille University, France"
+   ],
+   "similar": [
+    {
+     "name": "Centre Hospitalier Universitaire de Lille",
+     "city": "Lille"
+    },
+    {
+     "name": "Institut Pasteur de Lille",
+     "city": "Lille"
+    },
+    {
+     "name": "Lille Catholic Hospitals",
+     "city": "Lille"
+    },
+    {
+     "name": "Lille’s Cardiology Hospital",
+     "city": "Lille"
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "unit_id": "v157",
+   "text": "Departments of Psychology, Family Medicine, & Paediatrics, The University of Western Ontario, Westminster Hall, Room 319E, London, Ontario N6A 3K7 Canada",
+   "institution_name": "Western University",
+   "country_code": "CA",
+   "city": "London",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Medicine, University of Western Ontario, London, ON, Canada",
+    "Department of Medicine, Schulich School of Medicine & Dentistry, Western University, London, ON, Canada",
+    "Clinical Neurological Sciences, Western University, London, ON, Canada, N6A 3K7",
+    "Don Rix Protein Identification Facility, Department of Biochemistry, Schulich School of Medicine and Dentistry, Western University, London, ON, Canada",
+    "Pediatrics, Western University, London, ON, Canada, N6A 3K7"
+   ],
+   "similar": [
+    {
+     "name": "Ontario Tech University",
+     "city": "Oshawa"
+    },
+    {
+     "name": "NOSM University",
+     "city": "Greater Sudbury"
+    },
+    {
+     "name": "Children's Hospital of Eastern Ontario",
+     "city": "Ottawa"
+    },
+    {
+     "name": "Toronto Western Hospital",
+     "city": "Toronto"
+    },
+    {
+     "name": "Cancer Care Ontario",
+     "city": "Toronto"
+    }
+   ]
+  }
+ ]
+}

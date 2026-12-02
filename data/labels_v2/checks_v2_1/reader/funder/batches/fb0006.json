@@ -1,0 +1,274 @@
+{
+ "batch_id": "fb0006",
+ "set": "funder",
+ "seed": 20261248,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "f101",
+   "text": "DPI-2016-78831-C2-1-R/Ministerio de Economia, Industria y Competitividad, Gobierno de Espana/",
+   "grants": [
+    "DPI-2016-78831-C2-1-R/Ministerio de Economia, Industria y Competitividad, Gobierno de Espana/",
+    "DPI-2016-78831-C2-2-R/Ministerio de Economia, Industria y Competitividad, Gobierno de Espana/",
+    "EU FEDER funds/EU FEDER funds/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "2",
+   "unit_id": "f132",
+   "text": "19/0005984/DUK_/Diabetes UK/United Kingdom",
+   "grants": [
+    "19/0005984/DUK_/Diabetes UK/United Kingdom",
+    "MR/W002388/1/MRC_/Medical Research Council/United Kingdom",
+    "P30 DK020572/DK/NIDDK NIH HHS/United States",
+    "P30 DK092926/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "3",
+   "unit_id": "f128",
+   "text": "P30 DK042086/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "P30 DK042086/DK/NIDDK NIH HHS/United States",
+    "T32 DK007074/DK/NIDDK NIH HHS/United States",
+    "F31 DK122714/DK/NIDDK NIH HHS/United States",
+    "R01 DK115221/DK/NIDDK NIH HHS/United States",
+    "K01 DK111785/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "4",
+   "unit_id": "f159",
+   "text": "NO. ZRJY2023-QM07/the National High-Level Hospital Clinical Research Funding, Elite Medical Professionals Project of China-Japan Friendship Hospital/",
+   "grants": [
+    "NO. ZRJY2023-QM07/the National High-Level Hospital Clinical Research Funding, Elite Medical Professionals Project of China-Japan Friendship Hospital/",
+    "No. 82200074/National Natural Science Foundation of China/",
+    "Nos. 2021YFC2500700 and 2016YFC0901101/National Key R & D Program of China/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "5",
+   "unit_id": "f157",
+   "text": "RP-PG-0609-10135/DH_/Department of Health/United Kingdom",
+   "grants": [
+    "RP-PG-0609-10135/DH_/Department of Health/United Kingdom"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "6",
+   "unit_id": "f112",
+   "text": "T35 AG026758/AG/NIA NIH HHS/United States",
+   "grants": [
+    "T35 AG026758/AG/NIA NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "7",
+   "unit_id": "f010",
+   "text": "2021YFE0204800/National Key R&D program of China/",
+   "grants": [
+    "2021YFE0204800/National Key R&D program of China/",
+    "ZDYF2021SHFZ236/Key R&D Program of Hainan Province/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "8",
+   "unit_id": "f115",
+   "text": "U01 DP006620/DP/NCCDPHP CDC HHS/United States",
+   "grants": [
+    "U01 DP006620/DP/NCCDPHP CDC HHS/United States",
+    "NU58DP006620/Centers for Disease Control and Prevention Foundation/"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "9",
+   "unit_id": "f116",
+   "text": "K24 DK093699/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "K24 DK093699/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "10",
+   "unit_id": "f065",
+   "text": "R56 AG061911/AG/NIA NIH HHS/United States",
+   "grants": [
+    "R56 AG061911/AG/NIA NIH HHS/United States",
+    "BHF Senior Fellowship/Queen Mary University London/",
+    "RGPIN-2020/Natural Sciences and Engineering Research Council of Canada/",
+    "R56AG061911/AG/NIA NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "11",
+   "unit_id": "f025",
+   "text": "P30 DK034933/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "P30 DK034933/DK/NIDDK NIH HHS/United States",
+    "R01 CA215574/CA/NCI NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "12",
+   "unit_id": "f144",
+   "text": "R01 CA076404/CA/NCI NIH HHS/United States",
+   "grants": [
+    "R01 CA076404/CA/NCI NIH HHS/United States",
+    "R35 CA197449/CA/NCI NIH HHS/United States",
+    "T32 ES007142/ES/NIEHS NIH HHS/United States",
+    "CA-76404/CA/NCI NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "13",
+   "unit_id": "f054",
+   "text": "TCRD-TPE-114-56/Taipei Tzu Chi Hospital, Buddhist Tzu Chi Medical Foundation/",
+   "grants": [
+    "TCRD-TPE-114-56/Taipei Tzu Chi Hospital, Buddhist Tzu Chi Medical Foundation/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "14",
+   "unit_id": "f088",
+   "text": "LHJJ24HL08/Research Project of the \"Clinical Medicine + X\" Research Center of the Air Force Military Medical University/",
+   "grants": [
+    "LHJJ24HL08/Research Project of the \"Clinical Medicine + X\" Research Center of the Air Force Military Medical University/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "15",
+   "unit_id": "f062",
+   "text": "K12 HL137943/HL/NHLBI NIH HHS/United States",
+   "grants": [
+    "K12 HL137943/HL/NHLBI NIH HHS/United States",
+    "K23 DK106511/DK/NIDDK NIH HHS/United States",
+    "R18 DK123373/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "16",
+   "unit_id": "f118",
+   "text": "P30 DK092950/DK/NIDDK NIH HHS/United States",
+   "grants": [
+    "P30 DK092950/DK/NIDDK NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "17",
+   "unit_id": "f107",
+   "text": "R01 HL087679/HL/NHLBI NIH HHS/United States",
+   "grants": [
+    "R01 HL087679/HL/NHLBI NIH HHS/United States",
+    "1RL1MH083268-01/MH/NIMH NIH HHS/United States",
+    "076113/WT_/Wellcome Trust/United Kingdom",
+    "WT_/Wellcome Trust/United Kingdom",
+    "G0300766/MRC_/Medical Research Council/United Kingdom",
+    "5R01HL087679-02/HL/NHLBI NIH HHS/United States",
+    "RL1 MH083268/MH/NIMH NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "18",
+   "unit_id": "f081",
+   "text": "KL2 TR000370/TR/NCATS NIH HHS/United States",
+   "grants": [
+    "KL2 TR000370/TR/NCATS NIH HHS/United States",
+    "P50 HL083794/HL/NHLBI NIH HHS/United States",
+    "R01 HL062594/HL/NHLBI NIH HHS/United States",
+    "UL1 TR000457/TR/NCATS NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "19",
+   "unit_id": "f032",
+   "text": "MR/T019050/1/MRC_/Medical Research Council/United Kingdom",
+   "grants": [
+    "MR/T019050/1/MRC_/Medical Research Council/United Kingdom"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "20",
+   "unit_id": "f119",
+   "text": "HSRU1/CSO_/Chief Scientist Office/United Kingdom",
+   "grants": [
+    "HSRU1/CSO_/Chief Scientist Office/United Kingdom",
+    "HSRU2/CSO_/Chief Scientist Office/United Kingdom"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "21",
+   "unit_id": "f012",
+   "text": "01ZX1904D/German ministry for research and education (BMBF)/",
+   "grants": [
+    "01ZX1904D/German ministry for research and education (BMBF)/",
+    "01ZX2204C/German ministry for research and education (BMBF)/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "22",
+   "unit_id": "f138",
+   "text": "U54 MD007598/MD/NIMHD NIH HHS/United States",
+   "grants": [
+    "U54 MD007598/MD/NIMHD NIH HHS/United States",
+    "U54 MD007598-01S2/MD/NIMHD NIH HHS/United States",
+    "U54 CA153499/CA/NCI NIH HHS/United States",
+    "S21 MD000103/MD/NIMHD NIH HHS/United States",
+    "U54 RR026138/RR/NCRR NIH HHS/United States"
+   ],
+   "category": "US federal"
+  },
+  {
+   "id": "23",
+   "unit_id": "f135",
+   "text": "202310660076/The 2023 National Undergraduate Innovation and Entrepreneurship Training Program of China/",
+   "grants": [
+    "202310660076/The 2023 National Undergraduate Innovation and Entrepreneurship Training Program of China/",
+    "S2024106601329/The 2024 National Undergraduate Innovation and Entrepreneurship Training Program of China/",
+    "82260829/National Natural Science Foundation of China/"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "24",
+   "unit_id": "f023",
+   "text": "169650/CIHR/Canada",
+   "grants": [
+    "169650/CIHR/Canada"
+   ],
+   "category": "non-US or international"
+  },
+  {
+   "id": "25",
+   "unit_id": "f090",
+   "text": "82260106/National Natural Science Foundation of China/",
+   "grants": [
+    "82260106/National Natural Science Foundation of China/",
+    "2020-024/The Special Project of Innovation and Exploration in Zunyi Medical University/",
+    "HZ-2021- No. 218/the Technological Project of Zunyi Science and Technology Bureau/",
+    "gzwkj2021-138/The Project of Guizhou Provincial Health Commission/"
+   ],
+   "category": "non-US or international"
+  }
+ ]
+}

@@ -1,0 +1,298 @@
+{
+ "batch_id": "cb0002",
+ "reading": "check_country",
+ "attempt": 1,
+ "model_requested": "claude-opus-5-5",
+ "models_used": [
+  "claude-haiku-5-5",
+  "claude-opus-5-5"
+ ],
+ "answered_at": "2026-11-28T15:59:44+00:00",
+ "elapsed_s": 14.3,
+ "duration_ms": 13105,
+ "cost_usd": 0.06591940000000002,
+ "usage": {
+  "duration_api_ms": 14542,
+  "num_turns": 2,
+  "input_tokens": 2,
+  "output_tokens": 1608,
+  "cache_creation_input_tokens": 4185,
+  "cache_read_input_tokens": 0,
+  "web_search_requests": 0,
+  "web_fetch_requests": 0,
+  "web_search_requests_by_model": 0,
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 2624,
+    "outputTokens": 18,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "webSearchRequests": 0,
+    "costUSD": 0.00027140000000000004
+   },
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 1608,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 4185,
+    "webSearchRequests": 0,
+    "costUSD": 0.06564800000000001
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "subtype": "success"
+ },
+ "records": [
+  {
+   "id": "1",
+   "text_start": "MedStar Health Research Institute, Hyatt",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Hyattsville, MD, United States.",
+   "email_scrubbed": 0,
+   "unit_id": "c028",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "2",
+   "text_start": "Department of Computer Science, Aalto Uni",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is Finland.",
+   "email_scrubbed": 0,
+   "unit_id": "c179",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "3",
+   "text_start": "Center for Health Behavior and Health Edu",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Nashville, Tennessee is in the US.",
+   "email_scrubbed": 0,
+   "unit_id": "c025",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "4",
+   "text_start": "School of Medicine, University CEU San Pa",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Madrid, Spain.",
+   "email_scrubbed": 0,
+   "unit_id": "c116",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "5",
+   "text_start": "Department of Endocrinology and Metabolis",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Shenyang, P.R. China.",
+   "email_scrubbed": 0,
+   "unit_id": "c193",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "6",
+   "text_start": "School of Computer Science and Technology",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Jinzhong, Shanxi, China.",
+   "email_scrubbed": 0,
+   "unit_id": "c197",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "7",
+   "text_start": "National Center of Technology Innovation",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Beijing, P.R. China.",
+   "email_scrubbed": 0,
+   "unit_id": "c086",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "8",
+   "text_start": "College of Medical Instruments, Shanghai",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Shanghai, China.",
+   "email_scrubbed": 0,
+   "unit_id": "c180",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "9",
+   "text_start": "Department of Statistics, Faculty of Scie",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Jeddah, Saudi Arabia.",
+   "email_scrubbed": 0,
+   "unit_id": "c050",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "10",
+   "text_start": "Yenepoya Pharmacy College & Research Cent",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Mangaluru, India.",
+   "email_scrubbed": 0,
+   "unit_id": "c080",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "11",
+   "text_start": "Applied Biomedical Research Center, Mashh",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Mashhad, Iran.",
+   "email_scrubbed": 0,
+   "unit_id": "c059",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "12",
+   "text_start": "Guy's & St. Thomas's Hospitals, Universit",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Last place named is United Kingdom.",
+   "email_scrubbed": 0,
+   "unit_id": "c026",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "13",
+   "text_start": "Division of Systems Engineering, Departme",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Boston, MA 02215 is in the US.",
+   "email_scrubbed": 0,
+   "unit_id": "c101",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "14",
+   "text_start": "National Cancer Institute, Rockville, USA",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Rockville, USA.",
+   "email_scrubbed": 0,
+   "unit_id": "c153",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "15",
+   "text_start": "Mohammed Bin Rashid University for Medici",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Dubai, United Arab Emirates.",
+   "email_scrubbed": 0,
+   "unit_id": "c058",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "16",
+   "text_start": "Department of Ophthalmology and Visual Sc",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "University of Alberta, Edmonton is in Canada.",
+   "email_scrubbed": 0,
+   "unit_id": "c048",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "17",
+   "text_start": "Department of Chemistry & Biochemistry, U",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Newark, DE, USA.",
+   "email_scrubbed": 0,
+   "unit_id": "c024",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "18",
+   "text_start": "Faculty of Health Sciences, University of",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Msida, Malta.",
+   "email_scrubbed": 0,
+   "unit_id": "c044",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "19",
+   "text_start": "School of Information and Control Enginee",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Xuzhou, China.",
+   "email_scrubbed": 0,
+   "unit_id": "c149",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "20",
+   "text_start": "Department of General Practice, The Affil",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Qingdao, China.",
+   "email_scrubbed": 0,
+   "unit_id": "c029",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "21",
+   "text_start": "Centre for Population Health Research and",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Singapore.",
+   "email_scrubbed": 0,
+   "unit_id": "c085",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "22",
+   "text_start": "University of California, Davis, Departme",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Sacramento, CA 95817 is in the US.",
+   "email_scrubbed": 0,
+   "unit_id": "c021",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "23",
+   "text_start": "School of Health Sciences, University of",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Aveiro, Portugal.",
+   "email_scrubbed": 0,
+   "unit_id": "c159",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "24",
+   "text_start": "Department of Diabetes and Endocrinology,",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Yeovil, UK.",
+   "email_scrubbed": 0,
+   "unit_id": "c127",
+   "batch_id": "cb0002"
+  },
+  {
+   "id": "25",
+   "text_start": "Department of Electrical and Computer Eng",
+   "verdict": "correct",
+   "reader_label": "",
+   "reason": "Bangkok, Thailand.",
+   "email_scrubbed": 0,
+   "unit_id": "c187",
+   "batch_id": "cb0002"
+  }
+ ]
+}

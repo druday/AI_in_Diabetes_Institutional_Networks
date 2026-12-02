@@ -1,0 +1,852 @@
+{
+ "batch_id": "ib0006",
+ "set": "institution",
+ "seed": 20261246,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "v287",
+   "text": "University of Ibadan, Nigeria (O.J.A., A.P.O., O.M.A, A.G.F., J.O.A., O.S.A, G.I.O., O.S.O., R.O.A., M.O.O.)",
+   "institution_name": "University of Ibadan",
+   "country_code": "NG",
+   "city": "Ibadan",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "University of Ibadan, Ibadan, Nigeria"
+   ],
+   "similar": [
+    {
+     "name": "University College Hospital, Ibadan",
+     "city": "Ibadan"
+    },
+    {
+     "name": "University of Benin",
+     "city": "Benin City"
+    },
+    {
+     "name": "University of Calabar",
+     "city": "Calabar"
+    },
+    {
+     "name": "University of Ilorin",
+     "city": "Ilorin"
+    },
+    {
+     "name": "University of Lagos",
+     "city": "Lagos"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "unit_id": "v092",
+   "text": "Infectious Diseases Unit, Department of Clinical Medicine, Health Sciences Center, State University of Londrina, Londrina, Parana, Brazil",
+   "institution_name": "Universidade Estadual de Londrina",
+   "country_code": "BR",
+   "city": "Londrina",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Pathology, Clinical Analysis and Toxicology, Health Sciences Center, University of Londrina, Londrina, Parana, Brazil",
+    "Department of Pathology, Clinical Analysis, and Toxicology, Health Sciences Center, State University of Londrina, Av. Robert Koch, 60, Parana, CEP 86.038-440, Brazil",
+    "Department of Clinical Surgery, Health Sciences Center, Neurosurgery Service of the University Hospital, State University of Londrina, Parana, Brazil",
+    "Laboratory of Studies and Applications of DNA Polymorphisms, Biological Sciences Center, Londrina State University, Londrina, Brazil",
+    "Postgraduate Program in Public Health, Universidade Estadual de Londrina, Londrina, Parana, Brazil"
+   ],
+   "similar": [
+    {
+     "name": "Universidade Estadual de Campinas (UNICAMP)",
+     "city": "Campinas"
+    },
+    {
+     "name": "Universidade Estadual de Maringá",
+     "city": "Maringá"
+    },
+    {
+     "name": "University Hospital of State University of Londrina",
+     "city": "Londrina"
+    },
+    {
+     "name": "Universidade Estadual de Feira de Santana",
+     "city": "Feira de Santana"
+    },
+    {
+     "name": "Universidade Estadual de Santa Cruz",
+     "city": "Ilhéus"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "unit_id": "v024",
+   "text": "School of Medicine, Faculty of Health and Medical Sciences, Taylor's University, 47500, Subang Jaya, Malaysia",
+   "institution_name": "Taylor's University",
+   "country_code": "MY",
+   "city": "Subang Jaya",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Pharmacology & Therapeutics, School of Medicine, Faculty of Health and Medical Sciences, Taylor's University, Subang Jaya, Malaysia",
+    "School of Pharmacy, Faculty of Health and Medical Sciences, Taylor's University, 1, Jln Taylors, Subang Jaya, Selangor, Selangor, Malaysia",
+    "School of Computer Sciences, Taylor's University, Subang Jaya, Malaysia",
+    "School of Pharmacy, Faculty of Health and Medical Sciences, Taylor's University Lakeside Campus, No. 1 Jalan Taylor's, 47500, Subang Jaya, Selangor, Malaysia",
+    "School of Pharmacy, Faculty of Health and Medical Sciences, Taylor's University, Subang Jaya, Malaysia"
+   ],
+   "similar": []
+  },
+  {
+   "id": "4",
+   "unit_id": "v175",
+   "text": "School of Medicine and Public Health, Faculty of Health and Medicine, University of Newcastle, Callaghan, NSW 2308, Australia",
+   "institution_name": "University of Newcastle",
+   "country_code": "AU",
+   "city": "Newcastle",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "School of Medicine and Public Health, College of Health Medicine and Wellbeing, University of Newcastle, University Drive, Callaghan, Newcastle, 2308, Australia, 61409916949",
+    "School of Health Sciences, Faculty of Health and Medicine, The University of Newcastle, Callaghan, Australia",
+    "Priority Research Centre for Cancer Research, Innovation and Translation, University of Newcastle, Callaghan, NSW, Australia",
+    "Faculty of Health and Medicine, School of Health Sciences, University of Newcastle, Newcastle, New South Wales, Australia",
+    "School of Medicine and Public Health, University of Newcastle, Callaghan, Australia"
+   ],
+   "similar": [
+    {
+     "name": "University of Newcastle Australia",
+     "city": "Newcastle"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "unit_id": "v134",
+   "text": "Los Angeles County Department of Health Services, Los Angeles, CA, United States",
+   "institution_name": "Los Angeles County Department of Health Services",
+   "country_code": "US",
+   "city": "Los Angeles",
+   "types": "healthcare",
+   "parent_names": "Los Angeles County",
+   "others": [
+    "Ophthalmic Services and Eye Health Programs, Los Angeles County Department of Health Services, Los Angeles, CA, USA; Department of Ophthalmology, University of Southern California Keck School of Medicine/Roski Eye Institute, Los Angeles, CA USA",
+    "Los Angeles County Department of Health Services, Ophthalmology and Eye Health Programs, Los Angeles, CA, USA",
+    "Los Angeles County Department of Health Services, Los Angeles, CA, USA",
+    "Los Angeles County Department of Health Services, Los Angeles, CA"
+   ],
+   "similar": [
+    {
+     "name": "Los Angeles County Department of Public Health",
+     "city": "Los Angeles"
+    },
+    {
+     "name": "Durham County Department of Public Health",
+     "city": "Durham"
+    },
+    {
+     "name": "University of California Los Angeles Health Systems",
+     "city": "Los Angeles"
+    },
+    {
+     "name": "Arkansas Department of Health",
+     "city": "Little Rock"
+    },
+    {
+     "name": "LAC+USC Medical Center",
+     "city": "Los Angeles"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "unit_id": "v162",
+   "text": "Department of Internal Medicine-Nephrology, Wake Forest School of Medicine, Winston-Salem, NC, 27157, USA",
+   "institution_name": "Wake Forest School of Medicine",
+   "country_code": "US",
+   "city": "Winston-Salem",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Department of Internal Medicine, Section on Endocrinology and Metabolism, Wake Forest School of Medicine, Winston-Salem, NC, USA",
+    "Sticht Centre on Health Aging and Alzheimer's Prevention, Section on Gerontology and Geriatric Medicine, Department of Internal Medicine, Wake Forest School of Medicine, Winston-Salem, NC, USA",
+    "Department of Biomedical Engineering, Wake Forest School of Medicine, Winston-Salem, North Carolina",
+    "Sections on Cardiovascular Medicine and Geriatrics, Department of Internal Medicine, Wake Forest School of Medicine, 475 Vine Street, Winston-Salem, NC 27101, USA",
+    "Department of Biostatistical Sciences, Wake Forest School of Medicine, Winston Salem, NC, USA"
+   ],
+   "similar": [
+    {
+     "name": "Wake Forest University",
+     "city": "Winston-Salem"
+    },
+    {
+     "name": "Wake Forest Baptist Health",
+     "city": "Winston Salem"
+    },
+    {
+     "name": "Atrium Health Wake Forest Baptist",
+     "city": "Winston-Salem"
+    },
+    {
+     "name": "Wake Forest University Health Sciences",
+     "city": "Winston-Salem"
+    },
+    {
+     "name": "Wake County Human Services",
+     "city": "Raleigh"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "unit_id": "v213",
+   "text": "Third Year Medical Student, Dow Medical College, DUHS, Karachi, Pakistan",
+   "institution_name": "Dow University of Health Sciences",
+   "country_code": "PK",
+   "city": "Karachi",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Pathology and Laboratory Medicine, Dow University of Health Sciences, Karachi, PAK",
+    "Department of Medicine, Dow University of Health Sciences, Karachi, Pakistan",
+    "Medicine and Surgery, Dow University of Health Sciences, Karachi, Karachi, PAK",
+    "Department of Gastroenterology, Dow University of Health Sciences, Karachi, Pakistan",
+    "Internal Medicine, Dow University of Health Sciences, Karachi, PAK"
+   ],
+   "similar": [
+    {
+     "name": "Dow International Medical College",
+     "city": "Karachi"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "unit_id": "v118",
+   "text": "Division of Diabetes, Endocrinology and Metabolism, University of Minnesota, Minneapolis, MN, USA",
+   "institution_name": "University of Minnesota",
+   "country_code": "US",
+   "city": "Minneapolis",
+   "types": "education|funder",
+   "parent_names": "University of Minnesota System",
+   "others": [
+    "University of Minnesota, Minneapolis, Minnesota, USA",
+    "Institute for Health Informatics and College of Pharmacy, University of Minnesota, Minneapolis, Minnesota, United States of America",
+    "Department of Laboratory Medicine and Pathology, University of Minnesota, Minneapolis, MN, USA",
+    "Department of Genetics, Cell Biology and Development, University of Minnesota, Minneapolis, MN 55455, USA",
+    "Center for Aging Science and Care Innovation, School of Nursing, University of Minnesota, Minneapolis, Minnesota, USA"
+   ],
+   "similar": [
+    {
+     "name": "University of Minnesota, Duluth",
+     "city": "Duluth"
+    },
+    {
+     "name": "Minnesota Department of Health",
+     "city": "Saint Paul"
+    },
+    {
+     "name": "Retina Consultants of Minnesota",
+     "city": "Edina"
+    },
+    {
+     "name": "Twin Cities Spine Center",
+     "city": "Minneapolis"
+    },
+    {
+     "name": "Children's Minnesota",
+     "city": "Minneapolis"
+    }
+   ]
+  },
+  {
+   "id": "9",
+   "unit_id": "v102",
+   "text": "Social and Behavioral Interventions Program, Department of International Health, Johns Hopkins Bloomberg School of Public Health, Baltimore, MD, United States",
+   "institution_name": "Johns Hopkins Bloomberg School of Public Health",
+   "country_code": "US",
+   "city": "Baltimore",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Johns Hopkins Bloomberg School of Public Health, Baltimore, MD, USA",
+    "Department of Epidemiology, Johns Hopkins Bloomberg School of Public Health, 615 N. Wolfe Street, Baltimore, MD, 21205, USA",
+    "Johns Hopkins Bloomberg School of Public Health, Baltimore, MD, United States",
+    "Center for Drug Safety and Effectiveness, Johns Hopkins Bloomberg School of Public Health, Baltimore, Maryland",
+    "Department of Epidemiology, Johns Hopkins School of Public Health, Baltimore, MD, United States"
+   ],
+   "similar": [
+    {
+     "name": "Johns Hopkins School of Medicine",
+     "city": "Baltimore"
+    },
+    {
+     "name": "Johns Hopkins School of Nursing",
+     "city": "Baltimore"
+    },
+    {
+     "name": "Johns Hopkins Health System",
+     "city": "Baltimore"
+    },
+    {
+     "name": "Johns Hopkins",
+     "city": "Baltimore"
+    },
+    {
+     "name": "Johns Hopkins Hospital",
+     "city": "Baltimore"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "unit_id": "v244",
+   "text": "Department of Ophthalmology, Poznan City Hospital, Szwajcarska 3, 60-285 Poznan, Poland",
+   "institution_name": "Poznan City Hospital",
+   "country_code": "PL",
+   "city": "Poznan",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of Ophthalmology, Poznan City Hospital, Poznan, Poland",
+    "Department of Ophthalmology, Poznan City Hospital, Szwajcarska 3, 60-285, Poznan, Poland"
+   ],
+   "similar": [
+    {
+     "name": "Poznań University of Technology",
+     "city": "Poznan"
+    },
+    {
+     "name": "Adam Mickiewicz University in Poznań",
+     "city": "Poznan"
+    },
+    {
+     "name": "Poznan University of Medical Sciences",
+     "city": "Poznan"
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "unit_id": "v294",
+   "text": "Radiodiagnosis, Dr. DY Patil Medical College, Hospital and Research Centre, Pune, IND",
+   "institution_name": "Dr. DY Patil Medical College, Hospital and Research Centre",
+   "country_code": "IN",
+   "city": "Pune",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Musculoskeletal Radiology, Dr. DY Patil Medical College, Hospital and Research Centre, Pune, IND",
+    "Radiology, Dr. DY Patil Medical College, Hospital and Research Centre, Pune, IND"
+   ],
+   "similar": [
+    {
+     "name": "Dr. D. Y. Patil Medical College, Hospital and Research Centre",
+     "city": "Pune"
+    },
+    {
+     "name": "Dr. Vasantrao Pawar Medical College, Hospital and Research Centre",
+     "city": "Nashik"
+    },
+    {
+     "name": "Shri BM Patil Medical College",
+     "city": "Bijapur"
+    },
+    {
+     "name": "Dr. D.Y Patil Hospital & Research Centre",
+     "city": "Mumbai"
+    },
+    {
+     "name": "Dr. Baba Saheb Ambedkar Medical College and Hospital",
+     "city": "Delhi"
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "unit_id": "v163",
+   "text": "Sichuan Clinical Medical Research Center for Mental Disorders, Chengdu, Sichuan, China",
+   "institution_name": "Sichuan Clinical Medical Research Center for Mental Disorders",
+   "country_code": "CN",
+   "city": "Chengdu",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Hubei Provincial Clinical Research Center for Diabetes and Metabolic Disorders",
+     "city": "Wuhan"
+    },
+    {
+     "name": "National Center for Neurological Disorders",
+     "city": "Shanghai"
+    },
+    {
+     "name": "Beijing Institute for Brain Disorders",
+     "city": "Beijing"
+    },
+    {
+     "name": "North Sichuan Medical University",
+     "city": "Nanchong"
+    },
+    {
+     "name": "Wuhan Mental Health Center",
+     "city": "Wuhan"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "unit_id": "v161",
+   "text": "Division of Pulmonary and Critical Care Medicine, Department of Internal Medicine, Ilsan Paik Hospital, Inje University College of Medicine, Goyang, Republic of Korea",
+   "institution_name": "Inje University Ilsan Paik Hospital",
+   "country_code": "KR",
+   "city": "Goyang-si",
+   "types": "healthcare",
+   "parent_names": "Inje University Paik Hospital",
+   "others": [
+    "Division of Cardiology, Inje University Ilsan Paik Hospital, Goyang, South Korea",
+    "Division of Infectious Diseases, Department of Internal Medicine, Ilsan Paik Hospital, Inje University College of Medicine, Goyang, Republic of Korea",
+    "Department of Medicine, Inje University Ilsan Paik Hospital, Goyang, South Korea"
+   ],
+   "similar": [
+    {
+     "name": "Inje University Sanggye Paik Hospital",
+     "city": "Seoul"
+    },
+    {
+     "name": "Dongguk University Ilsan Hospital",
+     "city": "Goyang-si"
+    },
+    {
+     "name": "Inje University",
+     "city": "Gimhae"
+    },
+    {
+     "name": "National Health Insurance Service Ilsan Hospital",
+     "city": "Goyang-si"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "unit_id": "v001",
+   "text": "Departamento de Estadistica, Universidad Publica de Navarra, Pamplona, Spain",
+   "institution_name": "Universidad Pública de Navarra (UPNA)",
+   "country_code": "ES",
+   "city": "Pamplona",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Navarrabiomed, Complejo Hospitalario de Navarra (CHN), Universidad Publica de Navarra (UPNA), IdiSNA, Pamplona, Spain",
+    "Institute of Smart Cities (ISC), Public University of Navarre (UPNA), Pamplona, Spain",
+    "Navarrabiomed-Hospital Universitario de Navarra (HUN)-Universidad Publica de Navarra (UPNA), Pamplona, Spain",
+    "Navarrabiomed, Hospital Universitario de Navarra (UHN), Universidad Publica de Navarra (UPNA), IdiSNA, Pamplona, Navarra, Spain",
+    "Navarrabiomed, Hospital Universitario de Navarra (HUN), Universidad Publica de Navarra (UPNA), IdiSNA, Pamplona, Spain"
+   ],
+   "similar": [
+    {
+     "name": "Universidad de Navarra",
+     "city": "Pamplona"
+    },
+    {
+     "name": "Clinica Universidad de Navarra",
+     "city": "Pamplona"
+    },
+    {
+     "name": "University Hospital of Navarre",
+     "city": "Pamplona"
+    },
+    {
+     "name": "Instituto de Salud Pública y Laboral de Navarra",
+     "city": "Pamplona"
+    },
+    {
+     "name": "Complejo Hospitalario de Navarra",
+     "city": "Pamplona"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "unit_id": "v288",
+   "text": "Nephrology Department, Hospital de Bellvitge, Hospitalet de Llobregat, Spain",
+   "institution_name": "Bellvitge University Hospital",
+   "country_code": "ES",
+   "city": "Barcelona",
+   "types": "healthcare",
+   "parent_names": "Institut Català de la Salut",
+   "others": [
+    "Servicio de Cardiologia, Hospital Universitario de Bellvitge, L'Hospitalet de Llobregat, Barcelona, Spain",
+    "Servei de Cardiologia, Hospital Universitari de Bellvitge, L'Hospitalet de Llobregat, Barcelona, Spain",
+    "Unitat de Medicina Geriatrica, Servei de medicina Interna, Hospital Universitari de Bellvitge, L'Hospitalet de Llobregat, Barcelona, Spain",
+    "Department of Nephrology and Kidney Transplantation Nephrology department, Bellvitge University Hospital, Vall d'Hebron University Hospital, Barcelona, Spain",
+    "Bellvitge Hospital-IDIBELL, Barcelona, Spain"
+   ],
+   "similar": [
+    {
+     "name": "Hospital General Universitari de Castelló",
+     "city": "Castellon"
+    },
+    {
+     "name": "Hospital Universitari Arnau de Vilanova",
+     "city": "Lleida"
+    },
+    {
+     "name": "Hospital Universitari Mutua de Terrassa",
+     "city": "Terrassa"
+    },
+    {
+     "name": "Corporació Sanitària Parc Taulí",
+     "city": "Barcelona"
+    },
+    {
+     "name": "Hospital Universitari de Tarragona Joan XXIII",
+     "city": "Tarragona"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "unit_id": "v088",
+   "text": "Department of Physical Therapy, College of Applied Health Sciences, University of Illinois, Chicago, USA",
+   "institution_name": "University of Illinois Chicago",
+   "country_code": "US",
+   "city": "Chicago",
+   "types": "education|funder",
+   "parent_names": "University of Illinois System",
+   "others": [
+    "Department of Emergency Medicine, College of Medicine, The University of Illinois Chicago, Chicago, Illinois, USA",
+    "Richard and Loan Hill Department of Biomedical Engineering, University of Illinois at Chicago, Chicago, IL, USA",
+    "Department of Dermatology, University of Illinois at Chicago, Chicago, IL, USA",
+    "Department of Ophthalmology, Illinois Eye and Ear Infirmary, University of Illinois University of Illinois at Chicago, Chicago, Illinois",
+    "Department of Family Medicine, University of Illinois Chicago, Chicago, IL"
+   ],
+   "similar": [
+    {
+     "name": "University of Chicago",
+     "city": "Chicago"
+    },
+    {
+     "name": "University of Illinois Urbana-Champaign",
+     "city": "Urbana"
+    },
+    {
+     "name": "Southern Illinois University Carbondale",
+     "city": "Carbondale"
+    },
+    {
+     "name": "Indiana University Bloomington",
+     "city": "Bloomington"
+    },
+    {
+     "name": "University of Chicago Medical Center",
+     "city": "Chicago"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "unit_id": "v022",
+   "text": "School of Software, Shandong University, Jinan, 250101, China",
+   "institution_name": "Shandong University",
+   "country_code": "CN",
+   "city": "Jinan",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "School of Software, Shandong University, Jinan 250101, China",
+    "Department of Rheumatology and Immunology, Qilu Hospital (Qingdao), Cheeloo College of Medicine, Shandong University, Qingdao 266035, Shandong, PR China",
+    "Healthcare Big Data Research Institute, Cheeloo College of Medicine, Shandong University, Jinan, Shandong, China",
+    "State Key Laboratory of Discovery and Utilization of Functional Components in Traditional Chinese Medicine, School of Pharmaceutical Sciences, Cheeloo College of Medicine, Shandong University, Jinan, Shandong, China",
+    "Center for Optics Research and Engineering, Shandong University, Qingdao, China"
+   ],
+   "similar": [
+    {
+     "name": "Shandong Jianzhu University",
+     "city": "Jinan"
+    },
+    {
+     "name": "Shandong Management University",
+     "city": "Jinan"
+    },
+    {
+     "name": "Shandong Normal University",
+     "city": "Jinan"
+    },
+    {
+     "name": "Shandong University of Science and Technology",
+     "city": "Qingdao"
+    },
+    {
+     "name": "Shandong First Medical University",
+     "city": "Jinan"
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "unit_id": "v184",
+   "text": "Google, Mountain View, California, USA",
+   "institution_name": "Google (United States)",
+   "country_code": "US",
+   "city": "Mountain View",
+   "types": "company|funder",
+   "parent_names": "Alphabet (United States)",
+   "others": [
+    "Google Research, Mountain View, California",
+    "Google Inc, Mountain View, California2Department of Computer Science, University of Texas, Austin",
+    "Google Health, Google LLC, Mountain View, California",
+    "Google AI Healthcare, Mountain View, CA, USA",
+    "Google Research, Google LLC, Mountain View, California, USA"
+   ],
+   "similar": [
+    {
+     "name": "Google Cloud",
+     "city": ""
+    },
+    {
+     "name": "Google DeepMind",
+     "city": "Cambridge"
+    },
+    {
+     "name": "Google Health",
+     "city": "Palo Alto"
+    },
+    {
+     "name": "Verily Life Sciences LLC (United States)",
+     "city": "Coppell"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "unit_id": "v106",
+   "text": "Div. of Nephrology, Dept. of Medicine, Washington Univ. School of Medicine, St. Louis, MO",
+   "institution_name": "Washington University in St. Louis",
+   "country_code": "US",
+   "city": "St Louis",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Department of Medicine, Washington University School of Medicine in St. Louis, St. Louis, MO, USA",
+    "Department of Biomedical Engineering, Washington University School of Medicine, St. Louis, Missouri",
+    "Department of Anesthesiology, Washington University in St. Louis, St. Louis, MO, USA",
+    "Division of Infectious Diseases, Department of Medicine, Washington University School of Medicine, Saint Louis, Missouri",
+    "Department of Neurology, Washington University School of Medicine and Barnes-Jewish Hospital, St. Louis, MO, United States"
+   ],
+   "similar": [
+    {
+     "name": "Central Washington University",
+     "city": "Ellensburg"
+    },
+    {
+     "name": "George Washington University",
+     "city": "Washington"
+    },
+    {
+     "name": "University of Washington",
+     "city": "Seattle"
+    },
+    {
+     "name": "Washington State University",
+     "city": "Pullman"
+    },
+    {
+     "name": "Saint Louis University",
+     "city": "St Louis"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "unit_id": "v015",
+   "text": "Flow Cytometry Core Facility, Faculty of Medical Sciences, Newcastle University, Newcastle upon Tyne, UK",
+   "institution_name": "Newcastle University",
+   "country_code": "GB",
+   "city": "Newcastle upon Tyne",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Translational and Clinical Research Institute, Faculty of Medical Sciences, Newcastle University, 4th Floor William Leech Building, Newcastle-upon-Tyne NE2 4HH, United Kingdom",
+    "Population Health Sciences Institute, Newcastle University, Newcastle upon Tyne, United Kingdom",
+    "School of Mathematics, Statistics and Physics, Newcastle University, Newcastle upon Tyne, United Kingdom",
+    "Population Health Sciences Institute, University of Newcastle, Newcastle, United Kingdom [initials]",
+    "Institute of Cellular Medicine, Newcastle University, Newcastle, UK"
+   ],
+   "similar": [
+    {
+     "name": "Newcastle upon Tyne Hospital",
+     "city": "Newcastle upon Tyne"
+    },
+    {
+     "name": "Northumbria University",
+     "city": "Newcastle upon Tyne"
+    },
+    {
+     "name": "Newcastle upon Tyne Hospitals NHS Foundation Trust",
+     "city": "Newcastle upon Tyne"
+    },
+    {
+     "name": "Newcastle GP Services",
+     "city": "Newcastle-Upon-Tyne"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "unit_id": "v219",
+   "text": "Department of Ophthalmology, Retina Unit, University Hospital \"Principe de Asturias\", 28805, Madrid, Spain",
+   "institution_name": "Hospital Universitario Príncipe de Asturias",
+   "country_code": "ES",
+   "city": "Alcalá de Henares",
+   "types": "healthcare",
+   "parent_names": "Comunidad de Madrid",
+   "others": [
+    "Servicio de Oftalmologia, Hospital Universitario Principe de Asturias, Alcala de Henares, Madrid, Spain",
+    "Department of Ophthalmology, University Hospital \"Principe de Asturias\", Alcala de Henares, Madrid, Spain",
+    "Hospital Universitario Principe de Asturias, Alcala de Henares, Spain",
+    "Respiratory Medicine, University Hospital Principe de Asturias, Alcala de Henares, Madrid, Spain",
+    "Servicio de Endocrinologia y Nutricion, Hospital Universitario Principe de Asturias, Alcala de Henares, Madrid, Spain"
+   ],
+   "similar": [
+    {
+     "name": "Hospital Universitario Central de Asturias",
+     "city": "Oviedo"
+    },
+    {
+     "name": "Centro de Investigacion Principe Felipe",
+     "city": "Valencia"
+    },
+    {
+     "name": "Instituto de Investigación Sanitaria del Principado de Asturias",
+     "city": "Oviedo"
+    },
+    {
+     "name": "Blood and Tissue Community Center of Asturias",
+     "city": "Oviedo"
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "unit_id": "v207",
+   "text": "Engineering Research Center of Western Resource Innovation Medicine Green Manufacturing, Ministry of Education, School of Chemical Engineering, Northwest University, Xi'an 710069, China",
+   "institution_name": "Northwest University",
+   "country_code": "CN",
+   "city": "Xi'an",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Institute of Photonics and Photon-Technology, Northwest University, Xi'an, Shaanxi 710127, China",
+    "Biotech. & Biomed. Research Institute, Northwest University, Xi'an 710069, China",
+    "Shaanxi Green Bio-Manufacturing Future Industry Research Institute, Northwest University, Xi'an 710127, China",
+    "Shaanxi R&D Center of Biomaterials and Fermentation Engineering, School of Chemical Engineering, Northwest University, Xi'an 710069, China",
+    "Laboratory for Functional Glycomics, College of Life Sciences, Northwest University, Xi'an, China"
+   ],
+   "similar": [
+    {
+     "name": "Northwest Minzu University",
+     "city": "Lanzhou"
+    },
+    {
+     "name": "Northwest Normal University",
+     "city": "Lanzhou"
+    },
+    {
+     "name": "Northwestern Polytechnical University",
+     "city": "Xi'an"
+    },
+    {
+     "name": "Northwest A&F University",
+     "city": "Yangling"
+    },
+    {
+     "name": "Anhui University",
+     "city": "Hefei"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "unit_id": "v011",
+   "text": "Department of Stomatology, Ningbo No.2 Hospital, Ningbo, China",
+   "institution_name": "Ningbo No. 2 Hospital",
+   "country_code": "CN",
+   "city": "Ningbo",
+   "types": "funder|healthcare",
+   "parent_names": "University of Chinese Academy of Sciences",
+   "others": [
+    "Department of Endocrinology and Metabolism, Ningbo No.2 Hospital, Ningbo, Zhejiang Province, 315010, China"
+   ],
+   "similar": [
+    {
+     "name": "Changshu No. 2 People's Hospital",
+     "city": "Suzhou"
+    },
+    {
+     "name": "Wuxi No.2 People's Hospital",
+     "city": "Wuxi"
+    },
+    {
+     "name": "Ningbo Eye Hospital",
+     "city": "Ningbo"
+    },
+    {
+     "name": "Ningbo First Hospital",
+     "city": "Ningbo"
+    },
+    {
+     "name": "Ningbo Fourth Hospital",
+     "city": "Ningbo"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "unit_id": "v012",
+   "text": "Molecular Engineering Laboratory, IMCB, A*STAR, Singapore, Republic of Singapore",
+   "institution_name": "Institute of Molecular and Cell Biology",
+   "country_code": "SG",
+   "city": "Singapore",
+   "types": "facility|funder",
+   "parent_names": "Biomedical Research Council",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "25",
+   "unit_id": "v206",
+   "text": "Epic Corporation, Madison, WI (Keane, Keogh, Alban, and Haddock)",
+   "institution_name": "Epic Systems (United States)",
+   "country_code": "US",
+   "city": "Verona",
+   "types": "company",
+   "parent_names": "",
+   "others": [
+    "Epic, Verona, Wisconsin",
+    "Population Health, Epic Systems, Verona, WI 53593, USA"
+   ],
+   "similar": [
+    {
+     "name": "Vishnu Systems",
+     "city": "Atlanta"
+    },
+    {
+     "name": "Medficient Health Systems",
+     "city": "Laurel"
+    },
+    {
+     "name": "EDCO Health Information Systems",
+     "city": "Sioux Falls"
+    },
+    {
+     "name": "Informed Data Systems Inc",
+     "city": "New York"
+    },
+    {
+     "name": "Institute for Systems Biology",
+     "city": "Seattle"
+    }
+   ]
+  }
+ ]
+}

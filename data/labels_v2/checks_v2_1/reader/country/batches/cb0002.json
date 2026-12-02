@@ -1,0 +1,182 @@
+{
+ "batch_id": "cb0002",
+ "set": "country",
+ "seed": 20261247,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "c028",
+   "text": "MedStar Health Research Institute, Hyattsville, MD, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "2",
+   "unit_id": "c179",
+   "text": "Department of Computer Science, Aalto University, Aalto, Finland",
+   "label": "FI",
+   "label_shown": "Finland (FI)"
+  },
+  {
+   "id": "3",
+   "unit_id": "c025",
+   "text": "Center for Health Behavior and Health Education, Vanderbilt University Medical Center, Nashville, Tennessee",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "4",
+   "unit_id": "c116",
+   "text": "School of Medicine, University CEU San Pablo, Madrid, Spain",
+   "label": "ES",
+   "label_shown": "Spain (ES)"
+  },
+  {
+   "id": "5",
+   "unit_id": "c193",
+   "text": "Department of Endocrinology and Metabolism, The Institute of Endocrinology, NHC Key Laboratory of Diagnosis and Treatment of Thyroid Disease, The First Hospital of China Medical University, Shenyang, P.R. China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "6",
+   "unit_id": "c197",
+   "text": "School of Computer Science and Technology, Taiyuan Normal University, Jinzhong, Shanxi, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "7",
+   "unit_id": "c086",
+   "text": "National Center of Technology Innovation (Deep Processing of Highland Barley) in Food Industry, China Agricultural University, Haidian District, Beijing 100083, P.R. China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "8",
+   "unit_id": "c180",
+   "text": "College of Medical Instruments, Shanghai University of Medicine and Health Sciences, Shanghai, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "9",
+   "unit_id": "c050",
+   "text": "Department of Statistics, Faculty of Science, King Abdulaziz University, Jeddah, 21551, Saudi Arabia",
+   "label": "SA",
+   "label_shown": "Saudi Arabia (SA)"
+  },
+  {
+   "id": "10",
+   "unit_id": "c080",
+   "text": "Yenepoya Pharmacy College & Research Centre, Naringana, Mangaluru, India",
+   "label": "IN",
+   "label_shown": "India (IN)"
+  },
+  {
+   "id": "11",
+   "unit_id": "c059",
+   "text": "Applied Biomedical Research Center, Mashhad University of Medical Sciences, Mashhad, Iran",
+   "label": "IR",
+   "label_shown": "Iran (IR)"
+  },
+  {
+   "id": "12",
+   "unit_id": "c026",
+   "text": "Guy's & St. Thomas's Hospitals, University of London--King's College London, Dept of Endocrinology, Diabetes and Metabolic Medicine, United Kingdom",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "id": "13",
+   "unit_id": "c101",
+   "text": "Division of Systems Engineering, Department of Electrical and Computer Engineering, Department of Biomedical Engineering, Boston University, Boston, MA 02215",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "14",
+   "unit_id": "c153",
+   "text": "National Cancer Institute, Rockville, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "15",
+   "unit_id": "c058",
+   "text": "Mohammed Bin Rashid University for Medicine and Health Science, Dubai, United Arab Emirates",
+   "label": "AE",
+   "label_shown": "United Arab Emirates (AE)"
+  },
+  {
+   "id": "16",
+   "unit_id": "c048",
+   "text": "Department of Ophthalmology and Visual Sciences, University of Alberta, Edmonton",
+   "label": "CA",
+   "label_shown": "Canada (CA)"
+  },
+  {
+   "id": "17",
+   "unit_id": "c024",
+   "text": "Department of Chemistry & Biochemistry, University of Delaware, Newark, DE, USA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "18",
+   "unit_id": "c044",
+   "text": "Faculty of Health Sciences, University of Malta, Msida, Malta",
+   "label": "MT",
+   "label_shown": "Malta (MT)"
+  },
+  {
+   "id": "19",
+   "unit_id": "c149",
+   "text": "School of Information and Control Engineering, China University of Mining and Technology, Xuzhou, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "20",
+   "unit_id": "c029",
+   "text": "Department of General Practice, The Affiliated Hospital of Qingdao University, Qingdao, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "21",
+   "unit_id": "c085",
+   "text": "Centre for Population Health Research and Implementation, SingHealth Regional Health System, Singapore, Singapore",
+   "label": "SG",
+   "label_shown": "Singapore (SG)"
+  },
+  {
+   "id": "22",
+   "unit_id": "c021",
+   "text": "University of California, Davis, Department of Family and Community Medicine, 4860 Y Street, Suite 2300, Sacramento, CA 95817",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "23",
+   "unit_id": "c159",
+   "text": "School of Health Sciences, University of Aveiro, Aveiro, 3810-193 Aveiro, Portugal",
+   "label": "PT",
+   "label_shown": "Portugal (PT)"
+  },
+  {
+   "id": "24",
+   "unit_id": "c127",
+   "text": "Department of Diabetes and Endocrinology, Yeovil District Hospital NHS Foundation Trust, Yeovil, UK",
+   "label": "GB",
+   "label_shown": "United Kingdom (GB)"
+  },
+  {
+   "id": "25",
+   "unit_id": "c187",
+   "text": "Department of Electrical and Computer Engineering, Faculty of Engineering, King Mongkut's University of Technology North Bangkok, 1518 Pracharat Sai 1 Road, Bangsue, Bangkok 10800, Thailand",
+   "label": "TH",
+   "label_shown": "Thailand (TH)"
+  }
+ ]
+}

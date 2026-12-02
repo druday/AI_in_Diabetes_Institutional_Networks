@@ -1,0 +1,291 @@
+Check these 25 institution assignments. Each block: [item id] the unit text, the assigned institution, other units under the same institution ID, and similar names in the same country.
+
+[1] Centre for Evidence-based Healthcare, University Hospital Carl Gustav Carus, Technical University Dresden, Dresden, Germany
+assigned institution: University Hospital Carl Gustav Carus | country: DE | city: Dresden | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) National Center for Tumor Diseases, University Hospital "Carl Gustav Carus," Technische Universitat (TU) Dresden, Dresden, Germany
+  (2) Department of Medicine III, Carl Gustav Carus University Hospital, Dresden, Germany
+  (3) Department of Paediatrics, University Hospital Carl Gustav Carus, Dresden, Germany
+similar names in the same country (other institution IDs):
+  (a) Children's Hospital Carl Gustav Carus | city: Dresden
+  (b) Klinik und Poliklinik für Augenheilkunde | city: Dresden
+  (c) Carl von Ossietzky Universität Oldenburg | city: Oldenburg
+  (d) Herzzentrum Dresden Universitätsklinik | city: Dresden
+  (e) Technische Universität Dresden | city: Dresden
+
+[2] Department of Neurology, West China Hospital, Sichuan University, Chengdu, 610000, China
+assigned institution: West China Hospital of Sichuan University | country: CN | city: Chengdu | types: funder, healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Department of Nephrology, Institute of Nephrology, West China Hospital of Sichuan University, Chengdu, China
+  (2) Department of Respiratory and Critical Care Medicine, West China Hospital of Sichuan University, Chengdu, China
+  (3) Department of Endocrinology and Metabolism, Adrenal Center, West China Hospital of Sichuan University, Number 37 Guoxue Alley, Wuhou District, Chengdu, 610041, China, 86 18227387870
+  (4) Nephrology Department of West China Hospital, School of Nursing, Sichuan University, Chengdu, China
+  (5) Department of Nuclear Medicine, West China Hospital, Sichuan University, No 37. Guoxue Alley, 610041, Chengdu, China
+similar names in the same country (other institution IDs):
+  (a) West China Second University Hospital of Sichuan University | city: Chengdu
+  (b) Xizang Hospital of West China Hospital, Sichuan University | city: LaSa
+  (c) The First People's Hospital of Shuangliu District | city: Chengdu
+  (d) West China Hospital Sichuan University Jintang Hospital | city: Chengdu
+  (e) West China Second Hospital, Sichuan University | city: Chengdu
+
+[3] Society for Health Allied Research & Education, India (SHARE INDIA), Hyderabad, Telangana, India
+assigned institution: Society for Health Allied Research & Education, India (SHARE INDIA) | country: IN | city: Hyderabad | types: nonprofit | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) India Health Action Trust | city: Bengaluru
+  (b) World Health Organization - India | city: New Delhi
+  (c) Dr. B. C. Roy College of Pharmacy & Allied Health Sciences | city: Durgapur
+  (d) Indian Council of Medical Research | city: New Delhi
+  (e) Public Health Foundation of India | city: New Delhi
+
+[4] Department of Cell Biology, Physiology and Immunology, University of Cordoba, Cordoba, Cordoba, 14071, Spain
+assigned institution: University of Córdoba | country: ES | city: Córdoba | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Medicine, University of Cordoba, Cordoba, 14004, Spain
+  (2) Dep. Bioquimica y Biologia Molecular, Campus de Rabanales C6-1-E17, Campus de Excelencia Internacional Agroalimentario (ceiA3), Universidad de Cordoba, Cordoba, Spain
+  (3) Department of Cell Biology, Physiology and Immunology, University of Cordoba / Maimonides Biomedical Research Institute of Cordoba (IMIBIC), Cordoba, Spain
+  (4) Department of Psychology, University of Cordoba, Cordoba, Spain
+  (5) Dep. Genetica, Universidad de Cordoba, Cordoba, Spain
+similar names in the same country (other institution IDs):
+  (a) Instituto Maimónides de Investigación Biomédica de Córdoba | city: Córdoba
+  (b) Maimonides Biomedical Research Institute of Cordoba | city: Cordoba
+  (c) Sur de Cordoba Health Management Area | city: Cordoba
+
+[5] Hellenic Society of Hematology, Athens, Greece
+assigned institution: Hellenic Society of Hematology | country: GR | city: Athens | types: nonprofit | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Hellenic Mediterranean University | city: Heraklion
+  (b) Hellenic Naval Academy | city: Piraeus
+  (c) Hellenic Open University | city: Pátrai
+  (d) Hellenic Red Cross | city: Athens
+  (e) International Hellenic University | city: Thessaloniki
+
+[6] Far EasTone Telecommunications Co., Ltd., Taipei City, Taiwan
+assigned institution: Far EasTone Telecommunications Co., Ltd. | country: TW | city: Taipei City | types: company | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) iXensor Co. Ltd. | city: Taipei
+  (b) ACT Genomics Co., Ltd. | city: Taipei
+  (c) Xantho Biotechnology Co., Ltd. | city: Taipei
+  (d) Far Eastern Memorial Hospital | city: Taipei
+
+[7] Clin Medical Instrument Co, Ltd, Shanghai, China
+assigned institution: Clin Medical Instrument Co, Ltd | country: CN | city: Shanghai | types: company | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Huiying Medical Technology (Beijing) Co. Ltd | city: Beijing
+  (b) Shanghai Phoebus Medical Co. Ltd. | city: Shanghai
+  (c) YIWEI Medical Technology Co., Ltd | city: ShenZhen
+  (d) Beijing Shanggong Medical Technology Co., Ltd. | city: Beijing
+  (e) Beijing Wuji Medical Technology Co., Ltd | city: Beijing
+
+[8] Department of Biomedical Engineering, National Defense Medical Center, Taipei, 114, Taiwan, ROC
+assigned institution: National Defense Medical Center | country: TW | city: Taipei | types: funder, healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Department of Ophthalmology, Tri-Service General Hospital, National Defense Medical Center, Taipei, Taiwan
+  (2) Division of Endocrinology and Metabolism, Department of Internal Medicine, Tri-Service General Hospital, National Defense Medical Center, Taipei, Taiwan
+  (3) School of Medicine, National Defense Medical Center, Taipei 11490, Taiwan
+  (4) School of Public Health, National Defense Medical Center, Taipei, Taiwan
+  (5) Department and Graduate Institute of Biochemistry, National Defense Medical Center, Taipei, Taiwan, ROC
+similar names in the same country (other institution IDs):
+  (a) National Defense Medical University | city: Taipei
+
+[9] Jothydev's Diabetes Research Centre, Trivandrum, Kerala India
+assigned institution: Jothydev's Diabetes and Research Center | country: IN | city: Thiruvananthapuram | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Jothydev's Diabetes Research Centre, Konkalam Road, Mudavanmugal, Trivandrum, Kerala 695032, India
+  (2) Department of Diabetology, Jothydev's Diabetes and Research Centre, Mudavanmugal, Thiruvananthapuram, Kerala, India
+  (3) Jothydev's Diabetes and Research Center, Kerala, India
+  (4) Jothydev's Diabetes Research Center, Kochi, Kerala, India
+  (5) Department of Diabetes, Jothydev's Diabetes Research Centre, Trivandrum, Kerala, India
+similar names in the same country (other institution IDs):
+  (a) Jothydev's Diabetes Research Centers | city: (none)
+
+[10] Department of Internal Medicine (I), Osaka Medical College, Takatsuki, Japan
+assigned institution: Osaka Medical College | country: JP | city: Takatsuki | types: education | parents: (none)
+other units under the same institution ID:
+  (1) Department of Cardiology, Osaka Medical College, Takatsuki, Japan
+  (2) Department of Microbiology and Infection Control, Osaka Medical College, Takatsuki, Japan
+  (3) Department of Dentistry and Oral Surgery, Osaka Medical College, 2-7 Daigaku-machi. Takatsuki City, Osaka, 569-8686, Japan
+  (4) Department of Hygiene and Public Health, Osaka Medical College, Takatsuki, Japan
+similar names in the same country (other institution IDs):
+  (a) Osaka National Hospital | city: Osaka
+  (b) The University of Osaka | city: Osaka
+  (c) Osaka Metropolitan University | city: Osaka
+  (d) Osaka Police Hospital | city: Osaka
+  (e) Osaka University Hospital | city: Suita
+
+[11] Antaros Medical AB, Molndal, Sweden [initials]
+assigned institution: Antaros Medical (Sweden) | country: SE | city: Mölndal | types: company | parents: (none)
+other units under the same institution ID:
+  (1) Antaros Medical, BioVenture Hub, Molndal, Sweden
+  (2) Antaros Medical, Molndal, Sweden
+  (3) Antaros Medical AB, BioVenture Hub, Sweden
+similar names in the same country (other institution IDs): (none)
+
+[12] CH Cotentin, Cherbourg, France
+assigned institution: Centre Hospitalier Public du Cotentin | country: FR | city: Cherbourg-en-Cotentin | types: healthcare | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs): (none)
+
+[13] Department of Pathology, Wroclaw Medical University, 50-368 Wroclaw, Poland
+assigned institution: Wroclaw Medical University | country: PL | city: Wroclaw | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Neonatology, Wroclaw Medical University, Wroclaw, Poland
+  (2) Second Department and Clinic of General and Oncological Surgery, Wroclaw Medical University, 50-556 Wroclaw, Poland
+  (3) Department of Family Medicine, Wroclaw Medical University, Poland
+  (4) Department of Clinical Immunology, Wroclaw Medical University, Wroclaw, Poland
+  (5) Department of Angiology, Hypertension and Diabetology, Wroclaw Medical University, Wroclaw, Poland
+similar names in the same country (other institution IDs):
+  (a) Gdańsk Medical University | city: Gdansk
+  (b) Medical University of Silesia | city: Katowice
+  (c) Medical University of Warsaw | city: Warsaw
+  (d) Pomeranian Medical University | city: Szczecin
+  (e) Medical University of Białystok | city: Bialystok
+
+[14] College of Health and Human Services, School of Nursing, George Mason University, Fairfax, Virginia
+assigned institution: George Mason University | country: US | city: Fairfax | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Microbiome Analysis Center, George Mason University, Manassas, Virginia
+  (2) Department of Nutrition and Food Studies, George Mason University, Fairfax, VA, United States
+  (3) Health Informatics Program, George Mason University, Fairfax, VA, USA
+  (4) School of Nursing, George Mason University, Fairfax, Virginia
+  (5) School of Systems Biology, George Mason University (GMU), Fairfax, VA 22030, USA
+similar names in the same country (other institution IDs):
+  (a) George Washington University | city: Washington
+  (b) Virginia Mason Medical Center | city: Seattle
+  (c) Benaroya Research Institute | city: Seattle
+  (d) Community Ministry of Prince George’s County | city: Upper Marlboro
+
+[15] Department of Ophthalmology, Faculty of Medicine, Graduate School of Medicine, Hokkaido University, N-15, W-7, Kita-ku, Sapporo, 060-8638, Japan
+assigned institution: Hokkaido University | country: JP | city: Sapporo | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Division of Preventive Dentistry, Department of Oral Health Science, Graduate School of Dental Medicine, Hokkaido University, Sapporo, Japan
+  (2) Department of Obstetrics and Gynecology, Hokkaido University Graduate School of Medicine, Hokkaido, Japan
+  (3) Department of Ophthalmology, Faculty of Medicine and Graduate School of Medicine, Hokkaido University, N-15, W-7, Kita-ku, Sapporo 060-8638, Japan
+  (4) Faculty of Health Sciences, Hokkaido University, Sapporo, Japan
+  (5) Department of Biostatistics, Graduate School of Medicine, Hokkaido University, Kita 8, Nishi 5, Kita-ku, Sapporo, Hokkaido 060-0808, Japan
+similar names in the same country (other institution IDs):
+  (a) Hokkaido University Hospital | city: Sapporo
+  (b) Hokkaido University of Education | city: Sapporo
+  (c) Akita University | city: Akita
+  (d) Chiba University | city: Chiba
+  (e) Chuo University | city: Hachiōji
+
+[16] Department of Clinical Biochemistry, School of Medicine, Ilam University of Medical Sciences, Ilam, Iran
+assigned institution: Medical University of Ilam | country: IR | city: Īlām | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Psychosocial Injuries Researches Centre, Ilam University of Medical Sciences, Ilam, Iran
+  (2) Department of Anatomy, Faculty of Medicine, Ilam University of Medical Sciences, Ilam, Iran
+  (3) Department of Microbiology, Faculty of Medicine, Ilam University of Medical Sciences, Ilam, Iran
+  (4) Department of Gastroenterology, Faculty of Medicine, Ilam University of Medical Sciences, Ilam, Iran
+  (5) Department of Social Medicine, Faculty of Medicine, Ilam University of Medical Sciences, Ilam, Iran
+similar names in the same country (other institution IDs): (none)
+
+[17] Division of Endocrinology, Diabetes and Hypertension, Department of Medicine, David Geffen School of Medicine at UCLA, 900 Veteran Avenue, 24-130 Warren Hall, Los Angeles, CA, 90095, USA
+assigned institution: University of California, Los Angeles | country: US | city: Los Angeles | types: education, funder | parents: University of California System
+other units under the same institution ID:
+  (1) Div. of Interventional Neuroradiology, Dept. of Radiological Sciences, David Geffen School of Medicine at UCLA, Los Angeles, CA 90095, USA
+  (2) Department of Orthopaedic Surgery, David Geffen School of Medicine at UCLA, Los Angeles, California, USA
+  (3) Department of Ophthalmology and Jules Stein Eye Institute, David Geffen School of Medicine at UCLA, University of California, Los Angeles, CA, USA
+  (4) Anderson School of Management, University of California Los Angeles, Los Angeles, CA, USA
+  (5) David Geffen School of Medicine, University of California Los Angeles, Los Angeles, CA, USA
+similar names in the same country (other institution IDs):
+  (a) University of Southern California | city: Los Angeles
+  (b) California State University Los Angeles | city: Los Angeles
+  (c) University of California Los Angeles Health Systems | city: Los Angeles
+  (d) University of California System | city: Oakland
+  (e) University of California, Berkeley | city: Berkeley
+
+[18] CHU Nantes, Nantes Universite, Service de Nephrologique, Institut de Transplantation Uro-Nephrologique, Nantes, France
+assigned institution: Nantes Université | country: FR | city: Nantes | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) L'institut du thorax, CNRS, INSERM, Nantes Universite, Nantes, France
+similar names in the same country (other institution IDs):
+  (a) Centre Hospitalier Universitaire de Nantes | city: Nantes
+  (b) CHU Laennec de Nantes | city: Nantes
+  (c) CHU Hotel Dieu de Nantes | city: Nantes
+
+[19] Cliniques St Luc, Universite catholique de Louvain, Brussels, Belgium
+assigned institution: UCLouvain | country: BE | city: Louvain-la-Neuve | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Clinical Pharmacy and Pharmacoepidemiology Research Group, Louvain Drug Research Institute (LDRI), Universite Catholique de Louvain, 1200, Brussels, Belgium
+  (2) Faculty of Economics School of Management, University of Louvain, Louvain, Belgium
+  (3) Universite Catholique de Louvain, Louvain, Belgium
+  (4) Research Institute for Health and Society (IRSS), UCL, Belgium
+  (5) Louvain School of Statistics, Biostatistics and Actuarial Sciences, UCLouvain, Louvain-la-Neuve, Belgium
+similar names in the same country (other institution IDs):
+  (a) KU Leuven | city: Leuven
+  (b) UCLouvain Saint-Louis Brussels | city: Brussels
+
+[20] Swiss TPH, University of Basel, Basel, Switzerland
+assigned institution: University of Basel | country: CH | city: Basel | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) University of Basel, Basel, Switzerland
+  (2) Department of Clinical Research, University of Basel, Basel, Switzerland
+  (3) Department of Ophthalmology, University of Basel, 4031, Basel, Switzerland
+  (4) Department of Sport, Exercise and Health, University of Basel, Basel, Switzerland
+  (5) University of Basle, Basle, Switzerland
+similar names in the same country (other institution IDs):
+  (a) University Hospital of Basel | city: Basel
+  (b) University Children’s Hospital Basel | city: Basel
+  (c) Institute of Molecular and Clinical Ophthalmology Basel | city: Basel
+  (d) University Digestive Health Care Centre Basel-Clarunis | city: Basel
+  (e) Roche Innovation Center Basel | city: Basel
+
+[21] Department of Clinical Medical Research, Binhai County People's Hospital, Binhai Clinical College, Yangzhou University Medical College, Yancheng, Jiangsu, China
+assigned institution: Binhai County People's Hospital | country: CN | city: Yancheng | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Department of Gastroenterology and Hepatology, Binhai County People's Hospital, Yancheng, China
+similar names in the same country (other institution IDs): (none)
+
+[22] Immunidex Ltd., London, United Kingdom
+assigned institution: Immunidex Ltd. | country: GB | city: London | types: company | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs): (none)
+
+[23] South Texas Diabetes and Obesity Institute, School of Medicine, University of Texas Rio-Grande Valley, Brownsville, TX USA
+assigned institution: The University of Texas Rio Grande Valley | country: US | city: Edinburg | types: education, funder | parents: The University of Texas System
+other units under the same institution ID:
+  (1) Department of Human Genetics, School of Medicine, South Texas Diabetes and Obesity Institute, The University of Texas Rio Grande Valley, Brownsville, TX, United States
+  (2) Department of Family and Community Medicine, Department of Human Genetics, School of Medicine, University of Texas Rio Grande Valley, Harlingen, TX, United States
+  (3) School of Podiatric Medicine, The University of Texas Rio Grande Valley, Harlingen, TX 78550, USA
+  (4) Department of Human Genetics, School of Medicine, South Texas Diabetes and Obesity Institute, University of Texas Rio Grande Valley, Brownsville, TX, United States
+  (5) Department of Human Genetics, Genomics Computing Center, School of Medicine, South Texas Diabetes and Obesity Institute, University of Texas Rio Grande Valley, Brownsville, TX, United States
+similar names in the same country (other institution IDs):
+  (a) University of Texas | city: Dallas
+  (b) University of Texas | city: Houston
+  (c) University of Texas | city: (none)
+  (d) The University of Texas System | city: Austin
+  (e) Texas Christian University | city: Fort Worth
+
+[24] Duke Global Health Institute, Duke Clinical Research Institute, and Duke University School of Medicine, Durham, NC, USA
+assigned institution: Duke University | country: US | city: Durham | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Division of Endocrinology, Diabetes and Metabolism, Duke University School of Medicine, Durham, NC, USA
+  (2) Department of Medicine, Duke University, Durham, NC, USA
+  (3) Duke Clinical Research Institute, Duke University, Durham, NC [initials]
+  (4) Department of Biology & L. E. Anderson Bryophyte Herbarium, Duke University, Durham, NC, USA
+  (5) Duke School of Nursing, Duke University, Durham, NC
+similar names in the same country (other institution IDs):
+  (a) Duke University Hospital | city: Durham
+  (b) Duke | city: Durham
+  (c) Duke Medical Center | city: Durham
+  (d) Duke University Health System | city: Durham
+  (e) Duke Health | city: Durham
+
+[25] Atlanta VA Medical Center, Atlanta, Georgia, USA
+assigned institution: Atlanta VA Medical Center | country: US | city: Decatur | types: healthcare | parents: Atlanta VA Health Care System
+other units under the same institution ID:
+  (1) US Department of Veterans Affairs, Atlanta VA Medical Center, Rehabilitation Research & Development Center of Excellence, Atlanta, Georgia
+  (2) Ophthalmology Division, Atlanta VA Medical Center, Decatur, Georgia
+  (3) Atlanta VA Medical Center, Decatur, GA, USA Nutrition and Health Sciences, Graduate Division of Biological and Biomedical Sciences, Emory University, Atlanta, GA, USA
+  (4) Division of Mental Health, Atlanta VA Medical Center, GA, USA
+  (5) Atlanta VA Medical Center, 1670 Clairmont Rd, 151CSC, Decatur, GA, 30033, USA
+similar names in the same country (other institution IDs):
+  (a) Atlanta Veterans Administration Medical Center | city: Atlanta
+  (b) Atlanta Veterans Affairs Medical Center | city: Atlanta
+  (c) Durham VAMC | city: Durham
+  (d) Edith Nourse Rogers Memorial Veterans Hospital | city: Bedford
+  (e) Hunter Holmes McGuire VA Medical Center | city: Richmond

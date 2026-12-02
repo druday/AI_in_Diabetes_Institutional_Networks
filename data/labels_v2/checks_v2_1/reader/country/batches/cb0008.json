@@ -1,0 +1,182 @@
+{
+ "batch_id": "cb0008",
+ "set": "country",
+ "seed": 20261247,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "c032",
+   "text": "Department of Clinical Sciences Malmo, Lund University & Department of Internal Medicine, Skane, Sweden",
+   "label": "SE",
+   "label_shown": "Sweden (SE)"
+  },
+  {
+   "id": "2",
+   "unit_id": "c083",
+   "text": "Centre Medico Chirurgical du Mans, Le Mans, France",
+   "label": "FR",
+   "label_shown": "France (FR)"
+  },
+  {
+   "id": "3",
+   "unit_id": "c156",
+   "text": "Center for Geriatrics & Gerontology, Taichung Veterans General Hospital, Taichung, Taiwan",
+   "label": "TW",
+   "label_shown": "Taiwan (TW)"
+  },
+  {
+   "id": "4",
+   "unit_id": "c189",
+   "text": "Qingdao Blood Center, Qingdao, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "5",
+   "unit_id": "c046",
+   "text": "Department of Family Medicine, Seoul National University Bundang Hospital, Seoul, South Korea",
+   "label": "KR",
+   "label_shown": "South Korea (KR)"
+  },
+  {
+   "id": "6",
+   "unit_id": "c047",
+   "text": "Institute of Computational Biology, Helmholtz Munich, 85764, Neuherberg, Germany",
+   "label": "DE",
+   "label_shown": "Germany (DE)"
+  },
+  {
+   "id": "7",
+   "unit_id": "c041",
+   "text": "CIMAINA and Dipartimento di Fisica, Universita degli Studi di Milano, via Celoria 16, 20133, Milan, Italy",
+   "label": "IT",
+   "label_shown": "Italy (IT)"
+  },
+  {
+   "id": "8",
+   "unit_id": "c125",
+   "text": "Department of Clinical Therapeutics, School of Medicine, National and Kapodistrian University of Athens, Athens, Greece",
+   "label": "GR",
+   "label_shown": "Greece (GR)"
+  },
+  {
+   "id": "9",
+   "unit_id": "c134",
+   "text": "Department of Nursing, Chinese PLA General Hospital, Beijing 100853, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "10",
+   "unit_id": "c155",
+   "text": "Department of Ophthalmology, The Quzhou Affiliated Hospital of Wenzhou Medical University, Quzhou People's Hospital, Quzhou, China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "11",
+   "unit_id": "c056",
+   "text": "Division of General Internal Medicine, Massachusetts General Hospital, Boston, MA",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "12",
+   "unit_id": "c186",
+   "text": "Department and Clinic of Internal Diseases and Metabolic Disorders, Poznan University of Medical Sciences, Poznan, Poland",
+   "label": "PL",
+   "label_shown": "Poland (PL)"
+  },
+  {
+   "id": "13",
+   "unit_id": "c052",
+   "text": "Service d'ophtalmologique, hopital Gui De Chauliac, 80, avenue Augustin Fliche, 34295 Montpellier, France",
+   "label": "FR",
+   "label_shown": "France (FR)"
+  },
+  {
+   "id": "14",
+   "unit_id": "c192",
+   "text": "Duke University School of Medicine, Durham, NC",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "15",
+   "unit_id": "c105",
+   "text": "Library Services, Unity Health Toronto, St. Michael's Hospital, Toronto, ON, Canada",
+   "label": "CA",
+   "label_shown": "Canada (CA)"
+  },
+  {
+   "id": "16",
+   "unit_id": "c093",
+   "text": "Department of Biomedical Engineering, Faculty of Engineering, Tel Aviv University, Tel Aviv 69978, Israel",
+   "label": "IL",
+   "label_shown": "Israel (IL)"
+  },
+  {
+   "id": "17",
+   "unit_id": "c030",
+   "text": "Department of Cancer and Inflammation Research, Institute of Molecular Medicine, University of Southern Denmark, Odense, Denmark",
+   "label": "DK",
+   "label_shown": "Denmark (DK)"
+  },
+  {
+   "id": "18",
+   "unit_id": "c182",
+   "text": "Department of Pharmacology, Yonsei University College of Medicine, Seoul, Korea",
+   "label": "KR",
+   "label_shown": "South Korea (KR)"
+  },
+  {
+   "id": "19",
+   "unit_id": "c090",
+   "text": "Department of Cardiology, University of Bergan, Stavanger University Hospital, Stavanger, Norway",
+   "label": "NO",
+   "label_shown": "Norway (NO)"
+  },
+  {
+   "id": "20",
+   "unit_id": "c131",
+   "text": "Rose Research Center, Raleigh, NC 27617, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "21",
+   "unit_id": "c173",
+   "text": "Iterative Consulting, Albuquerque, New Mexico",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "22",
+   "unit_id": "c051",
+   "text": "Flinders Health Economics Group, Flinders University, Adelaide, 5001 Australia",
+   "label": "AU",
+   "label_shown": "Australia (AU)"
+  },
+  {
+   "id": "23",
+   "unit_id": "c140",
+   "text": "General Surgery Department; Guangdong Provincial Key Laboratory of Major Obstetric Diseases; Guangdong Provincial Clinical Research Center for Obstetrics and Gynecology; The Third Affiliated Hospital of Guangzhou Medical University, Guangzhou, People's Republic of China",
+   "label": "CN",
+   "label_shown": "China (CN)"
+  },
+  {
+   "id": "24",
+   "unit_id": "c185",
+   "text": "Department of Surgery, New York University Grossman School of Medicine, New York, NY, United States",
+   "label": "US",
+   "label_shown": "United States (US)"
+  },
+  {
+   "id": "25",
+   "unit_id": "c069",
+   "text": "Department of Psychiatry, School of Medicine, University of Colorado, Aurora, Colorado",
+   "label": "US",
+   "label_shown": "United States (US)"
+  }
+ ]
+}

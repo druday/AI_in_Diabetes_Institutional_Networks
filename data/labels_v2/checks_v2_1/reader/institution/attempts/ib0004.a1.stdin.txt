@@ -1,0 +1,323 @@
+Check these 25 institution assignments. Each block: [item id] the unit text, the assigned institution, other units under the same institution ID, and similar names in the same country.
+
+[1] Division of Internal Medicine, Asthma and Allergy, Barlicki University Hospital, Medical University of Lodz, Lodz, Poland
+assigned institution: Medical University of Lodz | country: PL | city: Lodz | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Clinical Trials' Unit, Medical University of Lodz, Lodz, Poland
+  (2) Department of Internal Medicine and Diabetology, Medical University of Lodz, Lodz, Poland
+  (3) Department of Preventive Cardiology and Lipidology, Medical University of Lodz (MUL), Lodz, Poland
+  (4) Department of Biostatistics and Translational Medicine, Diabetology, Endocrinology and Nephrology, Medical University of Lodz, Lodz, Poland
+  (5) Department of Pediatrics, Oncology, Hematology and Diabetology, Medical University of Lodz, Lodz, Poland
+similar names in the same country (other institution IDs):
+  (a) Lodz University of Technology | city: Lodz
+  (b) Medical University of Białystok | city: Bialystok
+  (c) Medical University of Lublin | city: Lublin
+  (d) Medical University of Silesia | city: Katowice
+  (e) Pomeranian Medical University | city: Szczecin
+
+[2] Boehringer Ingelheim International GmbH, Ingelheim am Rhein, Germany
+assigned institution: Boehringer Ingelheim International GmbH | country: DE | city: Ingelheim am Rhein | types: company | parents: (none)
+other units under the same institution ID:
+  (1) Boehringer Ingelheim International GmbH, Binger Strasse 173, Ingelheim am Rhein, 55216, Germany
+  (2) TA Cardiometabolism & Respiratory Medicine [initials], Boehringer Ingelheim International GmbH, Ingelheim am Rhein, Germany
+  (3) Clinical Development Cardiometabolism [initials], Boehringer Ingelheim International GmbH, Ingelheim am Rhein, Germany
+similar names in the same country (other institution IDs):
+  (a) Boehringer Ingelheim (Germany) | city: Ingelheim
+  (b) Boehringer Ingelheim Pharma GmbH & Co KG | city: Biberach an der Riss
+  (c) Carl Zeiss Vision International GmbH | city: Aalen
+  (d) Dresden International University | city: Dresden
+
+[3] Christine E. Lynn College of Nursing, Florida Atlantic University, Boca Raton, FL, United States
+assigned institution: Florida Atlantic University | country: US | city: Boca Raton | types: education, funder | parents: State University System of Florida
+other units under the same institution ID:
+  (1) Department of Medicine, Florida Atlantic University Charles E. Schmidt College of Medicine, Boca Raton, USA
+  (2) Charles E. Schmidt College of Medicine, Florida Atlantic University, FL, USA
+  (3) College of Engineering & Computer Science, Florida Atlantic University, Boca Raton, FL, United States
+  (4) Christine E. Lynn College of Nursing, Florida Atlantic University, Boca Raton, FL 33431, USA
+  (5) College of Engineering & Computer Science, Florida Atlantic University, Boca Raton, FL 33431, USA
+similar names in the same country (other institution IDs):
+  (a) Florida International University | city: Miami
+  (b) Florida Polytechnic University | city: Lakeland
+  (c) Florida State University | city: Tallahassee
+  (d) University of Florida | city: Gainesville
+  (e) Florida Gulf Coast University | city: Fort Myers
+
+[4] Bone Biology and Mineral Metabolism Laboratory, National Scientific and Technical Research Council (CONICET) School of Medicine, Rosario National University, Rosario, Santa Fe, Argentina
+assigned institution: Consejo Nacional de Investigaciones Científicas y Técnicas | country: AR | city: Buenos Aires | types: funder, government | parents: Ministerio de Ciencia, Tecnología e Innovación; Argentine-German Geodetic Observatory
+other units under the same institution ID:
+  (1) Consejo Nacional de Investigaciones Cientificas y Tecnicas, CONICET, Argentina
+  (2) Consejo Nacional de Investigaciones Cientificas y Tecnicas, Argentina
+  (3) Systems Biology of Complex Diseases, Centro de Altos Estudios En Ciencias Humanas Y de la Salud (CAECIHS), Universidad Abierta Interamericana, Consejo Nacional de Investigaciones Cientificas Y Tecnicas (CONICET), Buenos Aires, Argentina
+  (4) National Scientific and Technical Research Council, Buenos Aires, Argentina
+  (5) Consejo Nacional de Investigaciones Cientificas y Tecnicas, CONICET, La Plata, Argentina
+similar names in the same country (other institution IDs):
+  (a) Comisión de Investigaciones Científicas | city: La Plata
+  (b) Comisión Nacional de Energía Atómica | city: Buenos Aires
+  (c) Universidad Nacional de Entre Ríos | city: Concepción del Uruguay
+  (d) Universidad Nacional de La Plata | city: La Plata
+  (e) National University of Mar del Plata | city: Mar del Plata
+
+[5] Facultad de Medicina, Catedra Universidad de de Santiago de Compostela-SEMERGEN, Santiago de Compostela, Espana
+assigned institution: Universidade de Santiago de Compostela | country: ES | city: Santiago de Compostela | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Departamento de Farmacologia, Farmacia y Tecnologia Farmaceutica, I+D Farma (GI-1645), Facultad de Farmacia and Health Research Institute of Santiago de Compostela (IDIS), Universidade de Santiago de Compostela, 15782 Santiago de Compostela, Spain
+  (2) CiTIUS (Centro Singular de Investigacion en Tecnoloxias Intelixentes), Universidade de Santiago de Compostela, Santiago de Compostela 15782, Spain
+  (3) University of Santiago de Compostela, Santiago de Compostela, Spain
+  (4) Department of Psychiatry, Radiology, Public Health, Nursing and Medicine, University of Santiago de Compostela, Santiago de Compostela, Spain
+  (5) Department of Physiology, CIMUS, University of Santiago de Compostela-Instituto de Investigacion Sanitaria, Santiago de Compostela 15782, Spain
+similar names in the same country (other institution IDs):
+  (a) Complexo Hospitalario Universidade de Santiago | city: Santiago de Compostela
+  (b) Complejo Hospitalario de la Universidad de Santiago | city: Santiago de Compostela
+  (c) Complexo Hospitalario Universitario de Santiago de Compostela | city: Santiago de Compostela
+  (d) Hospital Clinico Universitario de Santiago de Compostela | city: Santiago de Compostela
+  (e) University Clinical Hospital of Santiago | city: Santiago de Compostela
+
+[6] Research Division, Instituto Nacional de Geriatria, Mexico City, Mexico
+assigned institution: Instituto Nacional de Geriatria | country: MX | city: Mexico City | types: facility | parents: (none)
+other units under the same institution ID:
+  (1) Instituto Nacional de Geriatria, Mexico City, Mexico
+  (2) Instituto Nacional de Geriatria, 10200, Mexico City, Mexico
+  (3) Division of Research, Instituto Nacional de Geriatria, Mexico City, Mexico
+  (4) Direccion de Investigacion, Instituto Nacional de Geriatria, Mexico City, Mexico
+similar names in the same country (other institution IDs):
+  (a) Instituto Nacional de Cancerología | city: Tlalpan
+  (b) Instituto Nacional de Cardiología | city: Mexico City
+  (c) Instituto Nacional de Perinatología | city: Mexico City
+  (d) Instituto Nacional de Psiquiatría Ramón de la Fuente Muñiz | city: Mexico City
+  (e) Instituto Nacional de Rehabilitación | city: Mexico City
+
+[7] Department of Infectious Diseases, St Vincent's Hospital, Darlinghurst, NSW, Australia
+assigned institution: St Vincent's Hospital Melbourne | country: AU | city: Melbourne | types: funder, healthcare | parents: St Vincent's Health
+other units under the same institution ID:
+  (1) Department of Endocrinology & Diabetes, St Vincent's Hospital, Melbourne, Australia
+  (2) St Vincent's Hospital, University of NSW, Australia
+  (3) Department of Endocrinology & Diabetes, St Vincent's Hosptial Melbourne, Fitzroy, Victoria, Australia
+  (4) Department of Endocrinology and Diabetes, St. Vincent's Hospital, Melbourne, Victoria, Australia
+  (5) Department of Endocrinology and Diabetes and Department of Medicine, St Vincent's Hospital Melbourne, Fitzroy, Australia
+similar names in the same country (other institution IDs):
+  (a) St Vincent's Hospital Sydney | city: Darlinghurst
+  (b) St Vincent’s Private Hospital Sydney | city: Sydney
+  (c) St George Hospital | city: Sydney
+  (d) The Royal Melbourne Hospital | city: Melbourne
+  (e) Melbourne Polytechnic | city: Melbourne
+
+[8] Hubert Department of Global Health, Rollins School of Public Health, Emory University, Atlanta, Georgia
+assigned institution: Emory University | country: US | city: Atlanta | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Nutrition and Health Sciences PhD Program, Laney Graduate School, Emory University, Atlanta, GA
+  (2) Department of Biology, College of Arts and Sciences, Emory University, Atlanta, GA, USA
+  (3) Department of Computer Science, College of Arts and Sciences, Emory University, Atlanta, GA, USA
+  (4) Department of Family and Preventive Medicine, School of Medicine, Emory University, Atlanta, Georgia, USA
+  (5) Rollins School of Public Health, Emory University, USA
+similar names in the same country (other institution IDs):
+  (a) Emory University Hospital | city: Atlanta
+  (b) Emory and Henry College | city: Emory
+  (c) Emory University Hospital Midtown | city: Atlanta
+  (d) Emory Healthcare | city: Atlanta
+  (e) Emory National Primate Research Center | city: Atlanta
+
+[9] Retina Foundation of the Southwest, 9600 N. Central Expressway, Suite 200, Dallas, TX, 75321, USA
+assigned institution: Retina Foundation of the Southwest | country: US | city: Dallas | types: nonprofit | parents: (none)
+other units under the same institution ID:
+  (1) Retina Foundation of the Southwest, 9600 North Central Expressway, Suite 200, Dallas, TX 75231, USA
+  (2) Retina Foundation of the Southwest, Dallas, TX, USA
+similar names in the same country (other institution IDs):
+  (a) Retina Consultants of America | city: Houston
+  (b) Retina Consultants of Minnesota | city: Edina
+  (c) Retina Consultants of Texas | city: Houston
+  (d) Retina Specialists of Michigan | city: Grand Rapids
+  (e) University of the Pacific | city: Stockton
+
+[10] Graduate School of Applied Informatics, University of Hyogo, Japan
+assigned institution: University of Hyogo | country: JP | city: Kobe | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Graduate School of Engineering, University of Hyogo, Hyogo, Japan
+  (2) Graduate School of Applied Informatics, University of Hyogo, Kobe, Japan
+  (3) Graduate School of Engineering, University of Hyogo, Kobe 657-0013, Japan
+  (4) Graduate School of Engineering, University of Hyogo, Himeji 678-1297, Hyogo, Japan
+similar names in the same country (other institution IDs):
+  (a) Hyogo Medical University | city: Nishinomiya
+  (b) University of Shiga Prefecture | city: Hikone
+  (c) Aomori University of Health and Welfare | city: Aomori
+  (d) Fukushima Medical University | city: Fukushima
+  (e) Hyogo Prefectural Nishinomiya Hospital | city: Nishinomiya
+
+[11] School of Business and Law, CQUniversity, Melbourne, VIC, Australia
+assigned institution: Central Queensland University | country: AU | city: Rockhampton | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Physical Activity Research Group, School of Human, Health and Social Sciences, Central Queensland University, Building 77, Bruce Highway, Rockhampton, QLD 4702, Australia
+  (2) Institute for Health and Social Science Research, Central Queensland University, North Rockhampton, Australia
+  (3) College of Information and Communications Technology, School of Engineering and Technology, Central Queensland University, Melbourne 3000, Australia
+  (4) Faculty of Health, Medical and Applied Sciences, Central Queensland University, Mackay, Australia
+  (5) School of Engineering and Technology, CQUniversity, Sydney, NSW, Australia
+similar names in the same country (other institution IDs):
+  (a) The University of Queensland | city: Brisbane
+  (b) Queensland University of Technology | city: Brisbane
+  (c) University of Southern Queensland | city: Toowoomba
+  (d) Central Queensland Hospital and Health Service | city: Rockhampton
+  (e) Diabetes Queensland | city: Brisbane
+
+[12] Department of Maths, School of SASH, SASTRA Deemed University, Thanjavur 613401, India
+assigned institution: SASTRA Deemed University | country: IN | city: Thanjavur | types: education | parents: (none)
+other units under the same institution ID:
+  (1) School of Computing, SASTRA Deemed to be University, Thanjavur, India
+  (2) SASTRA Deemed University, Chennai, India
+  (3) SASTRA Deemed to be University, Thanjavur, Tamil Nadu, India
+  (4) School of Computing, SASTRA Deemed University, Thanjavur 613401, India
+  (5) Department of Computer Science with specialization in Artificial Intelligence and Data Science, School of Computing, SASTRA Deemed University, Thanjavur, Tamilnadu, India
+similar names in the same country (other institution IDs):
+  (a) SASTRA University | city: Thanjavur
+  (b) SASTRA Deemed University, SRC Kumbakonam | city: Thanjavur
+  (c) Saveetha University | city: Chennai
+  (d) Bharati Vidyapeeth (Deemed to be University) | city: Pune
+  (e) Koneru Lakshmaiah Education Foundation | city: Vijayawada
+
+[13] BGI-Research, Hangzhou 310030, China
+assigned institution: BGI-Research | country: CN | city: Hangzhou | types: (none) | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) BGI Research | city: Shenzhen
+  (b) BGI Research, Wuhan | city: Wuhan
+  (c) BGI | city: Shenzhen
+  (d) BGI Genomics | city: Shenzhen
+  (e) BGI-Shenzhen | city: Shenzhen
+
+[14] Department of Biomedical Informatics, School of Medicine, University of Utah, SLC, UT, USA
+assigned institution: University of Utah | country: US | city: Salt Lake City | types: education, funder | parents: Utah System of Higher Education
+other units under the same institution ID:
+  (1) Department of Population Health Sciences, Spencer Fox Eccles School of Medicine, University of Utah, Salt Lake City, Utah, USA
+  (2) Division of Nephrology and Hypertension, University of Utah School of Medicine, Salt Lake City, UT 84112, USA
+  (3) Department of Medicinal Chemistry, College of Pharmacy, University of Utah, Salt Lake City, UT, United States
+  (4) Department of Obstetrics and Gynecology, Division of Maternal-Fetal Medicine, University of Utah Health, 30 N. Mario Capecchi Dr., Level 5 South, Salt Lake City, UT, 84132, USA
+  (5) Department of Surgery, George E Whalen Salt Lake City VA Health Care System, University of Utah, Salt Lake City, UT 84132, USA
+similar names in the same country (other institution IDs):
+  (a) Utah State University | city: Logan
+  (b) Huntsman Cancer Institute | city: Salt Lake City
+  (c) LDS Hospital | city: Salt Lake City
+  (d) Utah Diabetes and Endocrinology Center | city: Salt Lake City
+
+[15] Department of Children and Adolescents, Oulu University Hospital, Oulu, Finland
+assigned institution: Oulu University Hospital | country: FI | city: Oulu | types: funder, healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Department of Ophthalmology, Oulu University Hospital, Oulu, Finland
+  (2) Research Unit of Biomedicine and Internal Medicine, Medical Research Center Oulu, Oulu University Hospital, University of Oulu, Oulu, Finland
+  (3) Department of Diagnostic Radiology, Oulu University Hospital, Oulu, Finland
+  (4) Department of Pediatrics, PEDEGO Research Unit and Medical Research Center, University of Oulu and Oulu University Hospital, PO Box 23, 90029 OYS, Oulu, Finland
+  (5) The Research Unit of Surgery, Anesthesia and Intensive Care, Oulu University Hospital and University of Oulu, Oulu, Finland
+similar names in the same country (other institution IDs):
+  (a) Kuopio University Hospital | city: Kuopio
+  (b) Turku University Hospital | city: Turku
+  (c) University of Oulu | city: Oulu
+  (d) Helsinki University Hospital | city: Helsinki
+  (e) Oulu University of Applied Sciences | city: Oulu
+
+[16] Bankstown Hospital, Sydney, New South Wales, Australia
+assigned institution: Bankstown Hospital | country: AU | city: Sydney | types: healthcare | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Bankstown Lidcombe Hospital | city: Sydney
+
+[17] Department of Library and Information Science, Rutgers School of Communication and Information, New Brunswick, New Jersey, USA
+assigned institution: Rutgers, The State University of New Jersey | country: US | city: New Brunswick | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Biostatistics and Epidemiology, Rutgers University, Piscataway, New Jersey
+  (2) Department of Psychology, Rutgers, The State University of New Jersey, 152 Frelinghuysen Road, Piscataway, NJ 08854 USA
+  (3) Associate professor, Department of Restorative Dentistry, Rutgers School of Dental Medicine, Newark, New Jersey
+  (4) Professor and Associate Dean for Clinical Affairs, Rutgers School of Dental Medicine, Newark, New Jersey
+  (5) Center for Health Policy and Research, Rutgers University, New Brunswick, New Jersey
+similar names in the same country (other institution IDs):
+  (a) Rutgers Health | city: Newark
+  (b) Rutgers Cancer Institute | city: New Brunswick
+  (c) Rutgers New Jersey Medical School | city: Newark
+  (d) State University of New York | city: Albany
+  (e) University of Florida | city: Gainesville
+
+[18] Department of Ophthalmology, The First Affiliated Hospital of Hainan Medical University, Haikou, Hainan, China
+assigned institution: The First Affiliated Hospital of Hainan Medical University | country: CN | city: Haikou | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) The First Affiliated Hospital of Hainan Medical University, Haikou, China
+  (2) The First Affiliated Hospital of Hainan Medical University, Hainan Clinical Research Center for Metabolic Disease, Haikou, China
+  (3) Department of Urology, The First Affiliated Hospital of Hainan Medical University, Haikou, Hainan, China
+  (4) Department of Endocrinology, The First Affiliated Hospital of Hainan Medical University, Haikou, Hainan, China
+  (5) Department of Endocrinology, The First Affiliated Hospital of Hainan Medical University, Haikou, China
+similar names in the same country (other institution IDs):
+  (a) The Second Affiliated Hospital of Hainan Medical University | city: Haikou
+  (b) Affiliated Hospital of Hainan Medical College | city: Haikou
+  (c) Hainan Medical University | city: Haikou
+  (d) Hainan Hospital of PLA General Hospital | city: Sanya
+  (e) Hainan University | city: Haikou
+
+[19] PDPM Indian Institute of Information Technology, Design and Manufacturing, Jabalpur 482005, India
+assigned institution: PDPM Indian Institute of Information Technology, Design & Manufacturing | country: IN | city: Jabalpur | types: facility | parents: (none)
+other units under the same institution ID:
+  (1) PDPM Indian Institute of Information Technology, Design & Manufacturing (IIITDM), Jabalpur, India
+similar names in the same country (other institution IDs):
+  (a) Indian Institute of Information Technology Allahabad | city: Prayagraj
+  (b) Indian Institute of Information Technology Bhagalpur | city: Bhagalpur
+  (c) Indian Institute of Information Technology Ranchi | city: Ranchi
+  (d) MIT Art, Design and Technology University | city: Pune
+  (e) Indian Institute of Technology Bombay | city: Mumbai
+
+[20] Ulster University, Centre for Stratified Medicine, Faculty of Life and Health Sciences, Magee Campus, Londonderry, Northern Ireland, United Kingdom
+assigned institution: Ulster University | country: GB | city: Jordanstown | types: education | parents: (none)
+other units under the same institution ID:
+  (1) Faculty of Computing and Engineering, Ulster University, Northern Ireland, United Kingdom
+  (2) School of Biomedical Sciences, Ulster University, York St, Belfast BT15 1ED, United Kingdom
+  (3) School of Computing, Ulster University, Jordanstown, UK
+  (4) Faculty of Life and Health Sciences, School of Nursing, Ulster University, Magee, Northland Road, Derry, BT48 7JL UK
+  (5) Integrated Diagnostics Laboratory, Ulster University, 3-5a Frederick St, Belfast, Northern Ireland, United Kingdom
+similar names in the same country (other institution IDs):
+  (a) University of Ulster | city: Coleraine
+  (b) Ulster University, Derry-Londonderry Campus | city: County Londonderry
+  (c) Ulster University, Jordanstown Campus | city: Jordanstown
+
+[21] Institute of Health Sciences, Faculty of Medical and Health Sciences, University of Siedlce, Siedlce, Poland
+assigned institution: University of Siedlce | country: PL | city: Siedlce | types: education, funder | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) SWPS University of Social Sciences and Humanities | city: Warsaw
+  (b) Jagiellonian University | city: Krakow
+  (c) Medical University of Białystok | city: Bialystok
+  (d) Medical University of Lodz | city: Lodz
+  (e) Medical University of Lublin | city: Lublin
+
+[22] Steno Diabetes Center North Denmark, Molleparkvej 4, 9000, Aalborg, Denmark
+assigned institution: Steno Diabetes Centers | country: DK | city: Charlottenlund | types: healthcare | parents: Capital Region of Denmark; Copenhagen University Hospital
+other units under the same institution ID:
+  (1) Steno Diabetes Center Zealand, Holdbaek, Denmark
+  (2) Steno Diabetes Centers, Aarhus, Denmark
+  (3) Steno Diabetes Center North Denmark
+  (4) Steno Diabetes Center Zealand, Holbaek, Denmark
+  (5) Steno Diabetes Center Odense, 5000 Odense, Denmark
+similar names in the same country (other institution IDs):
+  (a) Steno Diabetes Center Aarhus | city: Aarhus
+  (b) Steno Diabetes Center Copenhagen | city: Herlev
+  (c) Steno Diabetes Center North Denmark | city: Aalborg
+  (d) Steno Diabetes Center North Jutland | city: Aalborg
+
+[23] School of Electronics Engineering, Vellore Institute of Technology, Chennai, India
+assigned institution: Vellore Institute of Technology, Chennai | country: IN | city: Chennai | types: facility | parents: (none)
+other units under the same institution ID:
+  (1) Centre for Healthcare Advancements, Innovation and Research, Vellore Institute of Technology, Chennai, India
+  (2) Centre for Healthcare Advancements, Innovation and Research, Vellore Institute of Technology, Chennai, Tamil Nadu, India
+  (3) School of Electronics and Engineering, Vellore Institute of Technology, Chennai, India
+  (4) Professor & Deputy Director, Centre for Healthcare Advancement, Innovation & Research, Vellore Institute of Technology, Chennai, Tamil Nadu, India
+  (5) Centre for Cyber Physical Systems, Vellore Institute of Technology, Chennai, India
+similar names in the same country (other institution IDs):
+  (a) Chennai Institute of Technology | city: Chennai
+  (b) Vellore Institute of Technology | city: Vellore
+  (c) Vellore Institute of Technology University | city: Vellore
+  (d) Christian Medical College, Vellore | city: Vellore
+  (e) Ragas Dental College & Hospital | city: Chennai
+
+[24] Cigna Health and Life Insurance Company and Lundy-FettermanSchool of Business, Campbell University, Buies Creek, North Carolina
+assigned institution: Campbell University | country: US | city: Buies Creek | types: education | parents: (none)
+other units under the same institution ID:
+  (1) Campbell University School of Osteopathic Medicine, Lillington, NC, USA
+similar names in the same country (other institution IDs):
+  (a) Goodman Campbell Brain and Spine | city: Carmel
+
+[25] International Organization for Migration, Beirut, Lebanon
+assigned institution: International Organization for Migration | country: LB | city: Beirut | types: (none) | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs): (none)

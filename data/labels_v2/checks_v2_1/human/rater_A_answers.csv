@@ -1,0 +1,51 @@
+item,set,verdict,merge_verdict,merge_items,split_verdict,split_items,note,at
+I01,institution,correct,none_listed,,none_listed,,,2026-11-28T16:35:20.008Z
+I02,institution,correct,none_listed,,none_listed,,,2026-11-28T16:35:39.609Z
+I03,institution,correct,none_listed,,none_listed,,,2026-11-28T16:40:07.112Z
+I04,institution,wrong_level,none_listed,,none_listed,,Reviewed after the disagreements with the AI reader were shown (28 Nov 2026); blind verdict: correct.,2026-11-28T17:01:53.000Z
+I05,institution,correct,none_listed,,none_listed,,,2026-11-28T16:40:44.800Z
+I06,institution,correct,none_listed,,none_listed,,,2026-11-28T16:41:09.187Z
+I07,institution,correct,none_listed,,none_listed,,,2026-11-28T16:41:15.705Z
+I08,institution,correct,none_listed,,none_listed,,,2026-11-28T16:41:29.892Z
+I09,institution,correct,none_listed,,none_listed,,,2026-11-28T16:41:52.105Z
+I10,institution,correct,none_listed,,none_listed,,,2026-11-28T16:42:36.338Z
+I11,institution,correct,none_listed,,none_listed,,,2026-11-28T16:42:30.555Z
+I12,institution,correct,none_listed,,none_listed,,,2026-11-28T16:50:48.909Z
+I13,institution,wrong_level,none_listed,,none_listed,,Reviewed after the disagreements with the AI reader were shown (28 Nov 2026); blind verdict: correct.,2026-11-28T17:01:53.000Z
+I14,institution,correct,none_listed,,none_listed,,,2026-11-28T16:50:59.603Z
+I15,institution,correct,none_listed,,none_listed,,,2026-11-28T16:51:05.617Z
+I16,institution,correct,none_listed,,none_listed,,,2026-11-28T16:51:07.447Z
+I17,institution,correct,none_listed,,none_listed,,,2026-11-28T16:51:20.116Z
+I18,institution,correct,none_listed,,none_listed,,,2026-11-28T16:51:24.114Z
+I19,institution,correct,none_listed,,none_listed,,,2026-11-28T16:51:32.989Z
+I20,institution,correct,none_listed,,none_listed,,,2026-11-28T16:51:37.968Z
+I21,institution,wrong_institution,none_listed,,none_listed,,rater A: it should be IIT Jabalpur. Reviewed after the disagreements with the AI reader were shown (28 Nov 2026); blind verdict: wrong_institution.,2026-11-28T17:01:53.000Z
+I22,institution,correct,none_listed,,none_listed,,,2026-11-28T16:52:06.142Z
+I23,institution,correct,none_listed,,none_listed,,,2026-11-28T16:52:08.930Z
+I24,institution,correct,none_listed,,none_listed,,,2026-11-28T16:52:16.755Z
+I25,institution,correct,none_listed,,none_listed,,,2026-11-28T16:52:22.062Z
+I26,institution,correct,none_listed,,none_listed,,,2026-11-28T16:52:26.376Z
+I27,institution,correct,none_listed,,none_listed,,,2026-11-28T16:52:30.588Z
+I28,institution,correct,none_listed,,none_listed,,,2026-11-28T16:52:35.522Z
+I29,institution,correct,none_listed,,none_listed,,,2026-11-28T16:52:37.973Z
+I30,institution,correct,none_listed,,none_listed,,,2026-11-28T16:52:42.793Z
+I31,institution,correct,none_listed,,none_listed,,,2026-11-28T16:52:45.551Z
+I32,institution,correct,none_listed,,none_listed,,,2026-11-28T16:53:04.031Z
+I33,institution,correct,none_listed,,none_listed,,,2026-11-28T16:53:07.539Z
+I34,institution,correct,none_listed,,none_listed,,Reviewed after the disagreements with the AI reader were shown (28 Nov 2026); blind verdict: wrong_level.,2026-11-28T17:01:53.000Z
+I35,institution,correct,none_listed,,none_listed,,Reviewed after the disagreements with the AI reader were shown (28 Nov 2026); blind verdict: wrong_level.,2026-11-28T17:01:53.000Z
+I36,institution,correct,none_listed,,none_listed,,,2026-11-28T16:53:48.646Z
+I37,institution,correct,none_listed,,none_listed,,,2026-11-28T16:53:51.390Z
+I38,institution,correct,none_listed,,none_listed,,,2026-11-28T16:53:52.606Z
+I39,institution,correct,none_listed,,none_listed,,,2026-11-28T16:53:54.742Z
+I40,institution,correct,none_listed,,none_listed,,,2026-11-28T16:53:57.504Z
+I41,institution,correct,none_listed,,none_listed,,,2026-11-28T16:53:59.551Z
+I42,institution,correct,none_listed,,none_listed,,,2026-11-28T16:54:01.602Z
+I43,institution,correct,none_listed,,none_listed,,,2026-11-28T16:54:04.682Z
+I44,institution,correct,none_listed,,none_listed,,,2026-11-28T16:54:08.897Z
+I45,institution,correct,none_listed,,none_listed,,,2026-11-28T16:54:11.860Z
+I46,institution,correct,none_listed,,none_listed,,,2026-11-28T16:54:14.335Z
+I47,institution,correct,none_listed,,none_listed,,,2026-11-28T16:54:20.930Z
+I48,institution,correct,none_listed,,none_listed,,,2026-11-28T16:54:27.018Z
+I49,institution,correct,none_listed,,none_listed,,,2026-11-28T16:54:29.818Z
+I50,institution,correct,none_listed,,none_listed,,Reviewed after the disagreements with the AI reader were shown (28 Nov 2026); blind verdict: unsure.,2026-11-28T17:01:53.000Z

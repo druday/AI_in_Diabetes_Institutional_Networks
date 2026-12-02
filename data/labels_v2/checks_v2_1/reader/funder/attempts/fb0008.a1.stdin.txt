@@ -1,0 +1,122 @@
+Check these 25 funding categories. Each block: [item id] the grants PubMed records for one publication, one per line, then the assigned category.
+
+[1] 2023-YBSF-046/Key Research and Development Projects of Shaanxi Province/
+assigned category: non-US or international
+
+[2] KL2 TR000131/TR/NCATS NIH HHS/United States
+    UL1 TR001855/TR/NCATS NIH HHS/United States
+    K23 DK106538/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[3] Contract no: A150091/Sanofi-aventis Netherlands B.V./
+assigned category: non-US or international
+
+[4] K23 DK107914/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[5] R01 HL147662/HL/NHLBI NIH HHS/United States
+    R25 AI179582/AI/NIAID NIH HHS/United States
+assigned category: US federal
+
+[6] P30 DK092926/DK/NIDDK NIH HHS/United States
+    P30DK092926/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[7] DH_/Department of Health/United Kingdom
+assigned category: non-US or international
+
+[8] R01 DK134955/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[9] FS/IPBSRF/22/27060/BHF_/British Heart Foundation/United Kingdom
+    FS/19/36/34346/BHF_/British Heart Foundation/United Kingdom
+    DH_/Department of Health/United Kingdom
+    PG/18/65/33872/BHF_/British Heart Foundation/United Kingdom
+    FS/PHD/21/29110/BHF_/British Heart Foundation/United Kingdom
+assigned category: non-US or international
+
+[10] JPMJCR2123/MEXT | Japan Science and Technology Agency (JST)/
+assigned category: non-US or international
+
+[11] R01 HL109501/HL/NHLBI NIH HHS/United States
+    R01 AG053999/AG/NIA NIH HHS/United States
+    R56 HL131782/HL/NHLBI NIH HHS/United States
+    R35 GM124977/GM/NIGMS NIH HHS/United States
+    R01 HL118474/HL/NHLBI NIH HHS/United States
+    P20 GM103527/GM/NIGMS NIH HHS/United States
+assigned category: US federal
+
+[12] CIHR/Canada
+assigned category: non-US or international
+
+[13] BHTPP2022034/Beijing Health Science and Technology Achievement and Suitable Technology Promotion Project/
+    2020-4-7031/Capital's Funds for Health Improvement and Research(CFH)/
+assigned category: non-US or international
+
+[14] PROMETEO/2019/109/Generalitat Valenciana/
+    DPI2016-77869/Ministerio de Economia y Competitividad/
+assigned category: non-US or international
+
+[15] MR/P017568/1/MRC_/Medical Research Council/United Kingdom
+assigned category: non-US or international
+
+[16] TL1 TR003106/TR/NCATS NIH HHS/United States
+assigned category: US federal
+
+[17] R56 AI155505/AI/NIAID NIH HHS/United States
+assigned category: US federal
+
+[18] HHSN268201500003C/HL/NHLBI NIH HHS/United States
+    N01 HC095161/HL/NHLBI NIH HHS/United States
+    N01 HC095168/HL/NHLBI NIH HHS/United States
+    N01 HC095159/HL/NHLBI NIH HHS/United States
+    P30 DK111022/DK/NIDDK NIH HHS/United States
+    UL1 TR001420/TR/NCATS NIH HHS/United States
+    N01 HC095163/HL/NHLBI NIH HHS/United States
+    HHSN268201500003I/HL/NHLBI NIH HHS/United States
+    R01 AG017644/AG/NIA NIH HHS/United States
+    UL1 TR000040/TR/NCATS NIH HHS/United States
+    N01 HC095166/HL/NHLBI NIH HHS/United States
+    N01 HC095162/HL/NHLBI NIH HHS/United States
+    N01 HC095160/HL/NHLBI NIH HHS/United States
+    UL1 TR001079/TR/NCATS NIH HHS/United States
+    N01 HC095169/HL/NHLBI NIH HHS/United States
+    N01 HC095167/HL/NHLBI NIH HHS/United States
+    N01HC95162/HL/NHLBI NIH HHS/United States
+    N01 HC095165/HL/NHLBI NIH HHS/United States
+    N01 HC095164/HL/NHLBI NIH HHS/United States
+assigned category: US federal
+
+[19] R21 AG057382/AG/NIA NIH HHS/United States
+    R33 AG057382/AG/NIA NIH HHS/United States
+    TL1 TR001447/TR/NCATS NIH HHS/United States
+    5TL1 TR001447/NH/NIH HHS/United States
+assigned category: US federal
+
+[20] P30 EY011373/EY/NEI NIH HHS/United States
+    UM1 TR004528/TR/NCATS NIH HHS/United States
+assigned category: US federal
+
+[21] NSTC112-2314-B-039-041-MY2/National Science and Technology Council/
+    DMR-111-137 and DMR-113-092/China Medical University/
+    CMUH110-MF-71/China Medical University Hospital/
+assigned category: non-US or international
+
+[22] TDZKSS20241/President's Fund of Tarim University/
+    2022DB005/South Xinjiang Key Industry Innovation and Development Support Plan of Xinjiang Production and Construction Corps/
+    2022D01A311/Natural Science Foundation of Xinjiang Uygur Autonomous Region/
+assigned category: non-US or international
+
+[23] P30 DK116074/DK/NIDDK NIH HHS/United States
+    R18 DK122422/DK/NIDDK NIH HHS/United States
+    T32 DK007217/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[24] D43 TW008332/TW/FIC NIH HHS/United States
+    HHSN268200900026C/HL/NHLBI NIH HHS/United States
+    P30 DK111024/DK/NIDDK NIH HHS/United States
+    R24 TW007988/TW/FIC NIH HHS/United States
+assigned category: US federal
+
+[25] DPI2017-88438-R/Ministerio de Economia, Industria y Competitividad, Gobierno de Espana/
+assigned category: non-US or international

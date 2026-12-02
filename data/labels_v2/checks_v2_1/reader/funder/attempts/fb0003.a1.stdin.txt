@@ -1,0 +1,105 @@
+Check these 25 funding categories. Each block: [item id] the grants PubMed records for one publication, one per line, then the assigned category.
+
+[1] P30 AG044281/AG/NIA NIH HHS/United States
+    R01 DA047315/DA/NIDA NIH HHS/United States
+    R33 AG061699/AG/NIA NIH HHS/United States
+    UL1 TR002373/TR/NCATS NIH HHS/United States
+assigned category: US federal
+
+[2] K01 DK120807/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[3] P30 AG010124/AG/NIA NIH HHS/United States
+    R01 AG014971/AG/NIA NIH HHS/United States
+    P50 NS053488/NS/NINDS NIH HHS/United States
+    P01 AG017586/AG/NIA NIH HHS/United States
+    P01 AG032953/AG/NIA NIH HHS/United States
+assigned category: US federal
+
+[4] 801790/ERC_/European Research Council/International
+assigned category: non-US or international
+
+[5] HHSN268200900027C/HL/NHLBI NIH HHS/United States
+    R01 AG023627/AG/NIA NIH HHS/United States
+    R01 R01AG023627/AG/NIA NIH HHS/United States
+assigned category: US federal
+
+[6] HRBI_/Health Research Board/Ireland
+assigned category: non-US or international
+
+[7] 5 R01 NS35610-05/NS/NINDS NIH HHS/United States
+assigned category: US federal
+
+[8] P50 MD017351/MD/NIMHD NIH HHS/United States
+    R35 ES031702/ES/NIEHS NIH HHS/United States
+assigned category: US federal
+
+[9] WT_/Wellcome Trust/United Kingdom
+    MC_PC_19005/MRC_/Medical Research Council/United Kingdom
+assigned category: non-US or international
+
+[10] ST 01-10024/0006018/01/156/156/0/2024/statutory work number/
+assigned category: non-US or international
+
+[11] K12 DK094712/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[12] R01 GM115833/GM/NIGMS NIH HHS/United States
+    T32 EB016640/EB/NIBIB NIH HHS/United States
+assigned category: US federal
+
+[13] 20012531/Ministry of Trade, Industry and Energy/
+    24BR1500/Electronics and Telecommunications Research Institute/
+assigned category: non-US or international
+
+[14] I1200/224/2021/Consejo Nacional de Ciencia y Tecnologia/
+assigned category: non-US or international
+
+[15] K23 DK114497/DK/NIDDK NIH HHS/United States
+    P41 EB015909/EB/NIBIB NIH HHS/United States
+    R01 NS060910/NS/NINDS NIH HHS/United States
+assigned category: US federal
+
+[16] R01 DK032493/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[17] P30 AR48311/AR/NIAMS NIH HHS/United States
+    P30 AR048311/AR/NIAMS NIH HHS/United States
+    P60 DK079626/DK/NIDDK NIH HHS/United States
+    G20 RR025858/RR/NCRR NIH HHS/United States
+    G20RR025858/RR/NCRR NIH HHS/United States
+    T32 AI007051/AI/NIAID NIH HHS/United States
+assigned category: US federal
+
+[18] LGF22H050005,LGF20G010006/Zhejiang Public Welfare Technology Research Program/
+    2019A610258/the Natural Science Foundation of Ningbo/
+    2024ZL968/Zhejiang Provincial Traditional Chinese Medicine Science and Technology Program/
+    2024BLWSZD002/Beilun District Health Science and Technology Project of Ningbo/
+assigned category: non-US or international
+
+[19] MR/S019669/1/MRC_/Medical Research Council/United Kingdom
+assigned category: non-US or international
+
+[20] R01 HD097778/HD/NICHD NIH HHS/United States
+    T32 HD040128/HD/NICHD NIH HHS/United States
+assigned category: US federal
+
+[21] R01 AG089193/AG/NIA NIH HHS/United States
+    R01 LM012974/LM/NLM NIH HHS/United States
+assigned category: US federal
+
+[22] AC22080002/Specific Research Project of Guangxi for Research Bases and Talents/
+    AB22035080/Key Research and Development Program Project in Guangxi/
+assigned category: non-US or international
+
+[23] 001/WHO_/World Health Organization/International
+    Government of Russian Federation/Government of Russian Federation/
+    World Health Organization/WHO_/World Health Organization/International
+    Centers for Disease Control and Prevention/CC/CDC HHS/United States
+assigned category: US federal
+
+[24] 82072024/National Natural Science Foundation of China/
+assigned category: non-US or international
+
+[25] U54 MD007597/MD/NIMHD NIH HHS/United States
+assigned category: US federal

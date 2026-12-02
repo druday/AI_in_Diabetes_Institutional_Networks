@@ -1,0 +1,746 @@
+{
+ "batch_id": "ib0001",
+ "set": "institution",
+ "seed": 20261246,
+ "items": [
+  {
+   "id": "1",
+   "unit_id": "v177",
+   "text": "Department of Biochemistry and Molecular Biology, University of Wurzburg, Wurzburg, Germany",
+   "institution_name": "University of Würzburg",
+   "country_code": "DE",
+   "city": "Würzburg",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Institute of Clinical Epidemiology and Biometry, University of Wurzburg, Josef-Schneider-Str. 2/ D7, 97080, Wurzburg, Germany",
+    "Department of Bioinformatics, Biocenter, University of Wurzburg Am Hubland 97074 Wurzburg Germany",
+    "Institute of Clinical Epidemiology and Biometry, University of Wurzburg, Wurzburg, Germany",
+    "Department of Ansethesiologie, University of Wurzburg Medical School, Wurzburg, Germany",
+    "Wurzburg University Clinic, Wurzburg, Germany"
+   ],
+   "similar": [
+    {
+     "name": "Universitätsklinikum Würzburg",
+     "city": "Würzburg"
+    },
+    {
+     "name": "Ludwig-Maximilians-Universität München",
+     "city": "Munich"
+    },
+    {
+     "name": "Clinical Centre Wurzburg Mitte",
+     "city": "Wurzburg"
+    }
+   ]
+  },
+  {
+   "id": "2",
+   "unit_id": "v265",
+   "text": "Key Laboratory for Molecular Enzymology and Engineering of Ministry of Education, Edmond Fischer Cell Signaling Laboratory, College of Life Sciences, Jilin University, Changchun, China",
+   "institution_name": "Jilin University",
+   "country_code": "CN",
+   "city": "Changchun",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Jilin University, Key Laboratory of Symbolic Computation and Knowledge Engineering of Ministry of Education, No. 2699 Qianjin Street, Changchun, Jilin province, 130012, China",
+    "School of Mechanical Science and Engineering, Jilin University, Changchun 130025, China",
+    "Medical Service Dimension, China-Japan Union Hospital of Jilin University, Changchun, China",
+    "Ophthalmologic Center of the Second Hospital, Jilin University, Changchun, P.R. China",
+    "Jilin University, College of Computer Science and Technology, No. 2699 Qianjin Street, Changchun, Jilin province, 130012, China"
+   ],
+   "similar": [
+    {
+     "name": "Jilin Normal University",
+     "city": "Siping"
+    },
+    {
+     "name": "Jilin Sport University",
+     "city": "Changchun"
+    },
+    {
+     "name": "Jilin Engineering Normal University",
+     "city": "Changchun"
+    },
+    {
+     "name": "First Hospital of Jilin University",
+     "city": "Changchun"
+    },
+    {
+     "name": "Anhui University",
+     "city": "Hefei"
+    }
+   ]
+  },
+  {
+   "id": "3",
+   "unit_id": "v258",
+   "text": "LSEA Research Laboratory in Advanced Electronics Systems, University Yahia Fares of Medea, Medea 26000, Algeria",
+   "institution_name": "University Yahia Fares of Medea",
+   "country_code": "DZ",
+   "city": "Médéa",
+   "types": "education",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "4",
+   "unit_id": "v034",
+   "text": "School of Computing, Newcastle University, Newcastle upon Tyne, United Kingdom",
+   "institution_name": "Newcastle University",
+   "country_code": "GB",
+   "city": "Newcastle upon Tyne",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Biosciences Institute, Faculty of Medical Sciences, Newcastle University, Newcastle, UK",
+    "NIHR Innovation Observatory, Newcastle University, Newcastle Upon Tyne, UK",
+    "Newcastle University Institute for Ageing, Newcastle upon Tyne, NE4 5PL United Kingdom",
+    "Image Analysis Unit, Faculty of Medical Sciences, Newcastle University, Newcastle upon Tyne, UK",
+    "Flow Cytometry Core Facility, Faculty of Medical Sciences, Newcastle University, Newcastle upon Tyne, UK"
+   ],
+   "similar": [
+    {
+     "name": "Newcastle upon Tyne Hospital",
+     "city": "Newcastle upon Tyne"
+    },
+    {
+     "name": "Northumbria University",
+     "city": "Newcastle upon Tyne"
+    },
+    {
+     "name": "Newcastle upon Tyne Hospitals NHS Foundation Trust",
+     "city": "Newcastle upon Tyne"
+    },
+    {
+     "name": "Newcastle GP Services",
+     "city": "Newcastle-Upon-Tyne"
+    }
+   ]
+  },
+  {
+   "id": "5",
+   "unit_id": "v223",
+   "text": "Division of Internal Medicine, Mercy Clinic, St. Louis, MO, United States",
+   "institution_name": "Mercy Clinic",
+   "country_code": "US",
+   "city": "St. Louis",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "Mercy Health",
+     "city": "Cincinnati"
+    },
+    {
+     "name": "Mercy Health System",
+     "city": "Janesville"
+    },
+    {
+     "name": "Children's Mercy Hospital",
+     "city": "Kansas City"
+    },
+    {
+     "name": "Mercy Virtual Care Center",
+     "city": "Chesterfield"
+    },
+    {
+     "name": "Children's Mercy Kansas City",
+     "city": "Kansas City"
+    }
+   ]
+  },
+  {
+   "id": "6",
+   "unit_id": "v255",
+   "text": "Ophthalmology, Yerevan State Medical University, Armenia",
+   "institution_name": "Yerevan State Medical University",
+   "country_code": "AM",
+   "city": "Yerevan",
+   "types": "education",
+   "parent_names": "",
+   "others": [
+    "Yerevan State Medical University after M. Heratsi, Yerevan, Armenia"
+   ],
+   "similar": [
+    {
+     "name": "Yerevan State University",
+     "city": "Yerevan"
+    }
+   ]
+  },
+  {
+   "id": "7",
+   "unit_id": "v112",
+   "text": "Nephrology Department, Hospital Vall d'Hebron, Barcelona, Spain",
+   "institution_name": "Hospital Vall d'Hebron",
+   "country_code": "ES",
+   "city": "Barcelona",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Servicio de Nefrologia. Hospital Universitari Vall d'Hebron. Barcelona (Spain)",
+    "Serivicio de Nefrologia, Hospital Universitario Vall d'Hebron, Barcelona, Spain",
+    "Vall D'Hebron University Hospital, Barcelona, Spain",
+    "Endocrinology and Nutrition Department, Hospital Universitari Vall d'Hebron, 08035 Barcelona, Spain",
+    "Hematology Department, Hospital Universitari Vall d'Hebron, Pg de la vall d'Hebron 199, 08035 Barcelona, Spain"
+   ],
+   "similar": [
+    {
+     "name": "Vall d'Hebron Hospital Campus",
+     "city": "Barcelona"
+    },
+    {
+     "name": "Vall d'Hebron Hospital Universitari",
+     "city": "Barcelona"
+    },
+    {
+     "name": "Vall d'Hebron Institut de Recerca",
+     "city": "Barcelona"
+    },
+    {
+     "name": "Hospital Universitari Sant Joan D'Alacant",
+     "city": "Alicante"
+    },
+    {
+     "name": "Hospital del Mar Research Institute",
+     "city": "Barcelona"
+    }
+   ]
+  },
+  {
+   "id": "8",
+   "unit_id": "v256",
+   "text": "Negentropic Systems, Ruzomberok, Slovakia",
+   "institution_name": "Negentropic Systems",
+   "country_code": "SK",
+   "city": "Ruzomberok",
+   "types": "",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "9",
+   "unit_id": "v010",
+   "text": "Unit of Diabetology and Metabolism, ASL 4, Chiavari, GE, Italy",
+   "institution_name": "ASL 4 Liguria",
+   "country_code": "IT",
+   "city": "Chiavari",
+   "types": "",
+   "parent_names": "",
+   "others": [
+    "Diabetes and Metabolic Disease Unit ASL 4 Liguria, Chiavari (GE), Italy",
+    "Diabetes and Metabolic Disease Unit, ASL 4 Liguria, 16043 Chiavari, Italy",
+    "Diabetes and Metabolic Disease Unit ASL 4 Liguria, Chiavari, GE, Italy",
+    "Metabolism and Diabetes Unit, ASL4, Chiavari, Italy"
+   ],
+   "similar": [
+    {
+     "name": "ASL FG",
+     "city": "San Severo"
+    },
+    {
+     "name": "ASL Hospital",
+     "city": "Brindisi"
+    },
+    {
+     "name": "ASL Roma",
+     "city": "Rome"
+    },
+    {
+     "name": "ASL Sulcis",
+     "city": "Carbonia-Iglesias"
+    },
+    {
+     "name": "ASL TO5",
+     "city": "Turin"
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "unit_id": "v143",
+   "text": "DreaMed Diabetes Ltd, Petah Tiqva, Israel",
+   "institution_name": "DreaMed Diabetes Ltd",
+   "country_code": "IL",
+   "city": "Petah Tikva",
+   "types": "company",
+   "parent_names": "",
+   "others": [
+    "DreaMed Diabetes Ltd., Petah Tikva, Israel",
+    "DreaMed Diabetes Ltd, Petah Tikva, Israel",
+    "DreaMed Diabetes Ltd, Petah Tikvah, Israel"
+   ],
+   "similar": []
+  },
+  {
+   "id": "11",
+   "unit_id": "v152",
+   "text": "Gansu Province Hospital Rehabilitation Center, Lanzhou, 730000, China",
+   "institution_name": "Gansu Provincial Hospital",
+   "country_code": "CN",
+   "city": "Lanzhou",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Gansu Provincial Hospital, 204 West Donggang R.D, Lanzhou, 730000, China",
+    "Department of Nursing, Gansu Provincial Hospital, Lanzhou, China",
+    "Department of Endocrinology, Gansu Provincial Hospital, Lanzhou, Gansu, China"
+   ],
+   "similar": [
+    {
+     "name": "Gansu Provincial Hospital of TCM",
+     "city": "Lanzhou"
+    },
+    {
+     "name": "Gansu Provincial People's Hospital",
+     "city": "Lanzhou"
+    },
+    {
+     "name": "Gansu Provincial Maternal and Child Health Hospital",
+     "city": "Lanzhou"
+    },
+    {
+     "name": "Gansu Provincial Maternity and Child-Care Hospital",
+     "city": "Lanzhou"
+    },
+    {
+     "name": "People's Hospital of Gansu",
+     "city": ""
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "unit_id": "v165",
+   "text": "Department of Pharmacy, Detroit Receiving Hospital, Detroit Medical Center, 4201 St Antoine St., Detroit, MI, 48201",
+   "institution_name": "Detroit Medical Center",
+   "country_code": "US",
+   "city": "Detroit",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Division of Geriatric Medicine and The Geriatric Center of Excellence, Wayne State University, School of Medicine and The Detroit Medical Center, Detroit, Michigan, USA",
+    "Detroit Medical Center, Detroit, MI, USA",
+    "Department of Pharmacy Services, Detroit Medical Center, Detroit, MI, USA"
+   ],
+   "similar": [
+    {
+     "name": "John D. Dingell VA Medical Center",
+     "city": "Detroit"
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "unit_id": "v200",
+   "text": "Department of Social Epidemiology, Graduate School of Medicine, Kyoto University, Floor 2, Science Frontier Laboratory, Yoshida-konoe-cho, Sakyo-ku, Kyoto, 604-8146, Japan",
+   "institution_name": "Kyoto University",
+   "country_code": "JP",
+   "city": "Kyoto",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Center for Innovative Research and Education in Data Science, Institute for Liberal Arts and Sciences, Kyoto University, Kyoto, Japan",
+    "Department of Pathology and Tumor Biology, Kyoto University, Kyoto, Japan",
+    "Institute for Frontier Life and Medical Sciences, Kyoto University, Sakyo, Kyoto, Japan",
+    "Department of Ophthalmology and Visual Sciences, Kyoto University Graduate School of Medicine, 54 Kawahara-cho Syogoin Sakyo-ku, Kyoto, 606-8507, Japan",
+    "Kyoto University, Kyoto, Japan"
+   ],
+   "similar": [
+    {
+     "name": "Kyoto Sangyo University",
+     "city": "Kyoto"
+    },
+    {
+     "name": "Kyoto University Hospital",
+     "city": "Kyoto"
+    },
+    {
+     "name": "Kyoto University of Advanced Science",
+     "city": "Kameoka"
+    },
+    {
+     "name": "Kyoto Prefectural University of Medicine",
+     "city": "Kyoto"
+    },
+    {
+     "name": "Akita University",
+     "city": "Akita"
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "unit_id": "v204",
+   "text": "Boehringer Ingelheim International GmbH, Binger Strasse 173, Ingelheim am Rhein, 55216, Germany",
+   "institution_name": "Boehringer Ingelheim International GmbH",
+   "country_code": "DE",
+   "city": "Ingelheim am Rhein",
+   "types": "company",
+   "parent_names": "",
+   "others": [
+    "Boehringer Ingelheim International GmbH, Ingelheim am Rhein, Germany",
+    "TA Cardiometabolism & Respiratory Medicine [initials], Boehringer Ingelheim International GmbH, Ingelheim am Rhein, Germany",
+    "Clinical Development Cardiometabolism [initials], Boehringer Ingelheim International GmbH, Ingelheim am Rhein, Germany"
+   ],
+   "similar": [
+    {
+     "name": "Boehringer Ingelheim (Germany)",
+     "city": "Ingelheim"
+    },
+    {
+     "name": "Boehringer Ingelheim Pharma GmbH & Co KG",
+     "city": "Biberach an der Riss"
+    },
+    {
+     "name": "Carl Zeiss Vision International GmbH",
+     "city": "Aalen"
+    },
+    {
+     "name": "Dresden International University",
+     "city": "Dresden"
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "unit_id": "v228",
+   "text": "Flinders Medical Centre, Adelaide, South Australia, Australia",
+   "institution_name": "Flinders Medical Centre",
+   "country_code": "AU",
+   "city": "Bedford Park",
+   "types": "funder|healthcare",
+   "parent_names": "",
+   "others": [
+    "Director, Diabetes and Endocrinology, Flinders Medical Centre, Bedford Park, South Australia, Australia"
+   ],
+   "similar": [
+    {
+     "name": "Caring Futures Institute",
+     "city": "Adelaide"
+    },
+    {
+     "name": "Flinders University",
+     "city": "Adelaide"
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "unit_id": "v212",
+   "text": "Division of Rheumatology, Hospital Doctor Negrin, Las Palmas de Gran Canaria, Spain",
+   "institution_name": "Hospital Universitario de Gran Canaria Doctor Negrín",
+   "country_code": "ES",
+   "city": "Las Palmas de Gran Canaria",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [
+    "Research Unit, Hospital Universitario de Gran Canaria Dr. Negrin, Las Palmas de Gran Canaria, Spain",
+    "Hospital Dr Negrin, Las Palmas de GC, Spain",
+    "Neurology, Hospital Universitario de Gran Canaria Doctor Negrin, Fernando Pessoa University, Las Palmas de Gran Canaria, Spain",
+    "Department of Endocrinology and Nutrition, Doctor Negrin University Hospital, Las Palmas de Gran Canaria, Spain",
+    "Research Unit, Hospital Universitario de Gran Canaria Doctor Negrin, 35019 Las Palmas, Spain"
+   ],
+   "similar": [
+    {
+     "name": "Hospital Universitario de Gran Canaria Dr. Negrin",
+     "city": "Las Palmas"
+    },
+    {
+     "name": "Hospital Universitario Insular de Gran Canaria",
+     "city": "Las Palmas de Gran Canaria"
+    },
+    {
+     "name": "Hospital Insular de Gran Canaria",
+     "city": "Las Palmas"
+    },
+    {
+     "name": "Hospital General Universitario de Alicante Doctor Balmis",
+     "city": "Alicante"
+    },
+    {
+     "name": "Universidad de Las Palmas de Gran Canaria",
+     "city": "Las Palmas de Gran Canaria"
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "unit_id": "v099",
+   "text": "DNA Chip Research Inc, Tokyo, 105-0022, Japan",
+   "institution_name": "DNA Chip Research (Japan)",
+   "country_code": "JP",
+   "city": "Yokohama",
+   "types": "company",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "18",
+   "unit_id": "v174",
+   "text": "Yale Center for Clinical Investigation, 2 Church Street South, New Haven, 06519 CT, USA",
+   "institution_name": "Yale University",
+   "country_code": "US",
+   "city": "New Haven",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Yale University, New Haven, Connecticut [name]",
+    "Yale School of Medicine, New Haven, CT, United States",
+    "Department of Pediatrics (Endocrinology), Yale School of Medicine, Yale University, New Haven, CT, USA",
+    "Section of Cardiology, Department of Medicine, Yale School of Medicine, Yale University, New Haven, CO, USA",
+    "Section of Digestive Diseases, Department of Internal Medicine, Yale University, New Haven, Connecticut"
+   ],
+   "similar": [
+    {
+     "name": "Yale Cancer Center",
+     "city": "New Haven"
+    },
+    {
+     "name": "Yale New Haven Hospital",
+     "city": "New Haven"
+    },
+    {
+     "name": "Yale School of Nursing",
+     "city": "West Haven"
+    },
+    {
+     "name": "Yale New Haven Health System",
+     "city": "New Haven"
+    },
+    {
+     "name": "Yale School of Public Health",
+     "city": "New Haven"
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "unit_id": "v183",
+   "text": "Department of Morphological and Functional Sciences, Faculty of Medicine, and Pharmacy, \"Dunarea de Jos\" University, 800008 Galati, Romania",
+   "institution_name": "\"Dunarea de Jos\" University of Galati",
+   "country_code": "RO",
+   "city": "Galati",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Clinical Medical Department, Faculty of Medicine and Pharmacy, \"Dunarea de Jos\" University, 800008 Galati, Romania",
+    "Department of Automatic Control and Electrical Engineering, Faculty of Automation, Computers, Electrical, Engineering and Electronics, \"Dunarea de Jos\" University of Galati, 800008 Galati, Romania",
+    "Research Centre in the Medical-Pharmaceutical Field, Faculty of Medicine and Pharmacy, \"Dunarea de Jos\" University of Galati, 800201 Galati, Romania",
+    "Department of Pharmaceutical Sciences, Faculty of Medicine and Pharmacy, \"Dunarea de Jos\" University, 800008 Galati, Romania",
+    "Clinical and Surgical Department, Faculty of Medicine and Pharmacy, 'Dunarea de Jos' University, 800216 Galati, Romania"
+   ],
+   "similar": [
+    {
+     "name": "University of Medicine and Pharmacy of Craiova",
+     "city": "Craiova"
+    },
+    {
+     "name": "Vasile Goldis Western University of Arad",
+     "city": "Arad"
+    },
+    {
+     "name": "University of Bucharest",
+     "city": "Bucharest"
+    },
+    {
+     "name": "University of Craiova",
+     "city": "Craiova"
+    },
+    {
+     "name": "University of Oradea",
+     "city": "Oradea"
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "unit_id": "v292",
+   "text": "Wilmer Eye Institute, Johns Hopkins University, Baltimore, MD, USA",
+   "institution_name": "Johns Hopkins University",
+   "country_code": "US",
+   "city": "Baltimore",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Division of Endocrinology, Diabetes & Metabolism Johns Hopkins University School of Medicine, Baltimore, MD, United States",
+    "Departments of Medicine and Biomedical Engineering, Johns Hopkins University, School of Medicine, Baltimore, MD, USA",
+    "Division of Endocrinology, Diabetes, and Metabolism, Johns Hopkins University, Baltimore, MD, USA",
+    "Department of Neurosurgery, Johns Hopkins University School of Medicine, Baltimore, MD, USA",
+    "Department of Epidemiology, Johns Hopkins University, Baltimore, MD"
+   ],
+   "similar": [
+    {
+     "name": "Johns Hopkins",
+     "city": "Baltimore"
+    },
+    {
+     "name": "Johns Hopkins Hospital",
+     "city": "Baltimore"
+    },
+    {
+     "name": "Johns Hopkins Medicine",
+     "city": "Baltimore"
+    },
+    {
+     "name": "Johns Hopkins University Applied Physics Laboratory",
+     "city": "North Laurel"
+    },
+    {
+     "name": "Johns Hopkins Community Physicians",
+     "city": "Odenton"
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "unit_id": "v245",
+   "text": "Virgin Pulse, New York, NY, United States",
+   "institution_name": "Virgin Pulse",
+   "country_code": "US",
+   "city": "",
+   "types": "",
+   "parent_names": "",
+   "others": [],
+   "similar": []
+  },
+  {
+   "id": "22",
+   "unit_id": "v242",
+   "text": "Laboratory of Medical Informatics and BioInformatics (EA3969), University Paris 13, Bobigny, France",
+   "institution_name": "Université Sorbonne Paris Nord",
+   "country_code": "FR",
+   "city": "Villetaneuse",
+   "types": "education|funder",
+   "parent_names": "",
+   "others": [
+    "Universite Paris Cite and Universite Sorbonne Paris Nord, INSERM, INRAE, Center for Research in Epidemiology and Statistics (CRESS), Paris, France",
+    "Universite Paris 13, LEPS, Sorbonne Paris Cite, Bobigny, France",
+    "Laboratoire d'Informatique Medicale et de Bio-informatique (LIM&BIO), UFR SMBH, Universite Paris 13, Bobigny, France",
+    "UMR_S942 MASCOT, INSERM, Universite Sorbonne Paris Nord, Bobigny, France",
+    "Graduate School of Nursing Sciences in Health Promotion, Sorbonne North Paris University, Villetaneuse, Ile-de-France, France"
+   ],
+   "similar": [
+    {
+     "name": "Université Paris Cité",
+     "city": "Paris"
+    },
+    {
+     "name": "Paris-Est Sup",
+     "city": "Champs-sur-Marne"
+    },
+    {
+     "name": "Université Paris 8",
+     "city": "Paris"
+    },
+    {
+     "name": "Université Paris-Saclay",
+     "city": "Gif-sur-Yvette"
+    },
+    {
+     "name": "Sorbonne Université",
+     "city": "Paris"
+    }
+   ]
+  },
+  {
+   "id": "23",
+   "unit_id": "v262",
+   "text": "Business Management, Terry White Chemmart Group, Brisbane, Queensland, Australia",
+   "institution_name": "Terry White Chemmart Group",
+   "country_code": "AU",
+   "city": "Brisbane",
+   "types": "",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "East Bentleigh Medical Group",
+     "city": "Bentleigh East"
+    },
+    {
+     "name": "Australia and New Zealand Banking Group",
+     "city": "Melbourne"
+    }
+   ]
+  },
+  {
+   "id": "24",
+   "unit_id": "v030",
+   "text": "General Internal Medicine, Mayo Clinic, Rochester, Minnesota",
+   "institution_name": "Mayo Clinic",
+   "country_code": "US",
+   "city": "Rochester",
+   "types": "funder|healthcare",
+   "parent_names": "",
+   "others": [
+    "Department of Biochemistry and Molecular Biology, Mayo Clinic, Rochester, MN",
+    "Division of Endocrinology, Mayo Clinic, Rochester, USA",
+    "Department of Cardiovascular Diseases, Mayo Clinic College of Medicine and Science, Rochester Minnesota",
+    "Department of Biomedical Statistics and Informatics, Mayo Clinic, Rochester, MN, USA",
+    "Knowledge and Evaluation Research Unit, Mayo Clinic, Rochester, MN"
+   ],
+   "similar": [
+    {
+     "name": "Mayo Clinic Hospital",
+     "city": "Phoenix"
+    },
+    {
+     "name": "Mayo Clinic in Arizona",
+     "city": "Scottsdale"
+    },
+    {
+     "name": "Mayo Clinic in Florida",
+     "city": "Jacksonville"
+    },
+    {
+     "name": "Mayo Clinic Health System",
+     "city": "Eau Claire"
+    },
+    {
+     "name": "Children's Minnesota",
+     "city": "Minneapolis"
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "unit_id": "v144",
+   "text": "Department of Clinical Laboratory, Children's Hospital of Zhengzhou, Zhengzhou, Henan, China",
+   "institution_name": "Children's Hospital of Zhengzhou",
+   "country_code": "CN",
+   "city": "Zhengzhou",
+   "types": "healthcare",
+   "parent_names": "",
+   "others": [],
+   "similar": [
+    {
+     "name": "People's Hospital of Zhengzhou",
+     "city": "Zhengzhou"
+    },
+    {
+     "name": "The First People's Hospital of Zhengzhou",
+     "city": "Zhengzhou"
+    },
+    {
+     "name": "Fifth Affiliated Hospital of Zhengzhou University",
+     "city": "Zhengzhou"
+    },
+    {
+     "name": "First Affiliated Hospital of Zhengzhou University",
+     "city": "Zhengzhou"
+    },
+    {
+     "name": "Second Affiliated Hospital of Zhengzhou University",
+     "city": "Zhengzhou"
+    }
+   ]
+  }
+ ]
+}

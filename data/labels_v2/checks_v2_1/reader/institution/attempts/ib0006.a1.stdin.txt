@@ -1,0 +1,322 @@
+Check these 25 institution assignments. Each block: [item id] the unit text, the assigned institution, other units under the same institution ID, and similar names in the same country.
+
+[1] University of Ibadan, Nigeria (O.J.A., A.P.O., O.M.A, A.G.F., J.O.A., O.S.A, G.I.O., O.S.O., R.O.A., M.O.O.)
+assigned institution: University of Ibadan | country: NG | city: Ibadan | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) University of Ibadan, Ibadan, Nigeria
+similar names in the same country (other institution IDs):
+  (a) University College Hospital, Ibadan | city: Ibadan
+  (b) University of Benin | city: Benin City
+  (c) University of Calabar | city: Calabar
+  (d) University of Ilorin | city: Ilorin
+  (e) University of Lagos | city: Lagos
+
+[2] Infectious Diseases Unit, Department of Clinical Medicine, Health Sciences Center, State University of Londrina, Londrina, Parana, Brazil
+assigned institution: Universidade Estadual de Londrina | country: BR | city: Londrina | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Pathology, Clinical Analysis and Toxicology, Health Sciences Center, University of Londrina, Londrina, Parana, Brazil
+  (2) Department of Pathology, Clinical Analysis, and Toxicology, Health Sciences Center, State University of Londrina, Av. Robert Koch, 60, Parana, CEP 86.038-440, Brazil
+  (3) Department of Clinical Surgery, Health Sciences Center, Neurosurgery Service of the University Hospital, State University of Londrina, Parana, Brazil
+  (4) Laboratory of Studies and Applications of DNA Polymorphisms, Biological Sciences Center, Londrina State University, Londrina, Brazil
+  (5) Postgraduate Program in Public Health, Universidade Estadual de Londrina, Londrina, Parana, Brazil
+similar names in the same country (other institution IDs):
+  (a) Universidade Estadual de Campinas (UNICAMP) | city: Campinas
+  (b) Universidade Estadual de Maringá | city: Maringá
+  (c) University Hospital of State University of Londrina | city: Londrina
+  (d) Universidade Estadual de Feira de Santana | city: Feira de Santana
+  (e) Universidade Estadual de Santa Cruz | city: Ilhéus
+
+[3] School of Medicine, Faculty of Health and Medical Sciences, Taylor's University, 47500, Subang Jaya, Malaysia
+assigned institution: Taylor's University | country: MY | city: Subang Jaya | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Pharmacology & Therapeutics, School of Medicine, Faculty of Health and Medical Sciences, Taylor's University, Subang Jaya, Malaysia
+  (2) School of Pharmacy, Faculty of Health and Medical Sciences, Taylor's University, 1, Jln Taylors, Subang Jaya, Selangor, Selangor, Malaysia
+  (3) School of Computer Sciences, Taylor's University, Subang Jaya, Malaysia
+  (4) School of Pharmacy, Faculty of Health and Medical Sciences, Taylor's University Lakeside Campus, No. 1 Jalan Taylor's, 47500, Subang Jaya, Selangor, Malaysia
+  (5) School of Pharmacy, Faculty of Health and Medical Sciences, Taylor's University, Subang Jaya, Malaysia
+similar names in the same country (other institution IDs): (none)
+
+[4] School of Medicine and Public Health, Faculty of Health and Medicine, University of Newcastle, Callaghan, NSW 2308, Australia
+assigned institution: University of Newcastle | country: AU | city: Newcastle | types: education | parents: (none)
+other units under the same institution ID:
+  (1) School of Medicine and Public Health, College of Health Medicine and Wellbeing, University of Newcastle, University Drive, Callaghan, Newcastle, 2308, Australia, 61409916949
+  (2) School of Health Sciences, Faculty of Health and Medicine, The University of Newcastle, Callaghan, Australia
+  (3) Priority Research Centre for Cancer Research, Innovation and Translation, University of Newcastle, Callaghan, NSW, Australia
+  (4) Faculty of Health and Medicine, School of Health Sciences, University of Newcastle, Newcastle, New South Wales, Australia
+  (5) School of Medicine and Public Health, University of Newcastle, Callaghan, Australia
+similar names in the same country (other institution IDs):
+  (a) University of Newcastle Australia | city: Newcastle
+
+[5] Los Angeles County Department of Health Services, Los Angeles, CA, United States
+assigned institution: Los Angeles County Department of Health Services | country: US | city: Los Angeles | types: healthcare | parents: Los Angeles County
+other units under the same institution ID:
+  (1) Ophthalmic Services and Eye Health Programs, Los Angeles County Department of Health Services, Los Angeles, CA, USA; Department of Ophthalmology, University of Southern California Keck School of Medicine/Roski Eye Institute, Los Angeles, CA USA
+  (2) Los Angeles County Department of Health Services, Ophthalmology and Eye Health Programs, Los Angeles, CA, USA
+  (3) Los Angeles County Department of Health Services, Los Angeles, CA, USA
+  (4) Los Angeles County Department of Health Services, Los Angeles, CA
+similar names in the same country (other institution IDs):
+  (a) Los Angeles County Department of Public Health | city: Los Angeles
+  (b) Durham County Department of Public Health | city: Durham
+  (c) University of California Los Angeles Health Systems | city: Los Angeles
+  (d) Arkansas Department of Health | city: Little Rock
+  (e) LAC+USC Medical Center | city: Los Angeles
+
+[6] Department of Internal Medicine-Nephrology, Wake Forest School of Medicine, Winston-Salem, NC, 27157, USA
+assigned institution: Wake Forest School of Medicine | country: US | city: Winston-Salem | types: education | parents: (none)
+other units under the same institution ID:
+  (1) Department of Internal Medicine, Section on Endocrinology and Metabolism, Wake Forest School of Medicine, Winston-Salem, NC, USA
+  (2) Sticht Centre on Health Aging and Alzheimer's Prevention, Section on Gerontology and Geriatric Medicine, Department of Internal Medicine, Wake Forest School of Medicine, Winston-Salem, NC, USA
+  (3) Department of Biomedical Engineering, Wake Forest School of Medicine, Winston-Salem, North Carolina
+  (4) Sections on Cardiovascular Medicine and Geriatrics, Department of Internal Medicine, Wake Forest School of Medicine, 475 Vine Street, Winston-Salem, NC 27101, USA
+  (5) Department of Biostatistical Sciences, Wake Forest School of Medicine, Winston Salem, NC, USA
+similar names in the same country (other institution IDs):
+  (a) Wake Forest University | city: Winston-Salem
+  (b) Wake Forest Baptist Health | city: Winston Salem
+  (c) Atrium Health Wake Forest Baptist | city: Winston-Salem
+  (d) Wake Forest University Health Sciences | city: Winston-Salem
+  (e) Wake County Human Services | city: Raleigh
+
+[7] Third Year Medical Student, Dow Medical College, DUHS, Karachi, Pakistan
+assigned institution: Dow University of Health Sciences | country: PK | city: Karachi | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Pathology and Laboratory Medicine, Dow University of Health Sciences, Karachi, PAK
+  (2) Department of Medicine, Dow University of Health Sciences, Karachi, Pakistan
+  (3) Medicine and Surgery, Dow University of Health Sciences, Karachi, Karachi, PAK
+  (4) Department of Gastroenterology, Dow University of Health Sciences, Karachi, Pakistan
+  (5) Internal Medicine, Dow University of Health Sciences, Karachi, PAK
+similar names in the same country (other institution IDs):
+  (a) Dow International Medical College | city: Karachi
+
+[8] Division of Diabetes, Endocrinology and Metabolism, University of Minnesota, Minneapolis, MN, USA
+assigned institution: University of Minnesota | country: US | city: Minneapolis | types: education, funder | parents: University of Minnesota System
+other units under the same institution ID:
+  (1) University of Minnesota, Minneapolis, Minnesota, USA
+  (2) Institute for Health Informatics and College of Pharmacy, University of Minnesota, Minneapolis, Minnesota, United States of America
+  (3) Department of Laboratory Medicine and Pathology, University of Minnesota, Minneapolis, MN, USA
+  (4) Department of Genetics, Cell Biology and Development, University of Minnesota, Minneapolis, MN 55455, USA
+  (5) Center for Aging Science and Care Innovation, School of Nursing, University of Minnesota, Minneapolis, Minnesota, USA
+similar names in the same country (other institution IDs):
+  (a) University of Minnesota, Duluth | city: Duluth
+  (b) Minnesota Department of Health | city: Saint Paul
+  (c) Retina Consultants of Minnesota | city: Edina
+  (d) Twin Cities Spine Center | city: Minneapolis
+  (e) Children's Minnesota | city: Minneapolis
+
+[9] Social and Behavioral Interventions Program, Department of International Health, Johns Hopkins Bloomberg School of Public Health, Baltimore, MD, United States
+assigned institution: Johns Hopkins Bloomberg School of Public Health | country: US | city: Baltimore | types: education | parents: (none)
+other units under the same institution ID:
+  (1) Johns Hopkins Bloomberg School of Public Health, Baltimore, MD, USA
+  (2) Department of Epidemiology, Johns Hopkins Bloomberg School of Public Health, 615 N. Wolfe Street, Baltimore, MD, 21205, USA
+  (3) Johns Hopkins Bloomberg School of Public Health, Baltimore, MD, United States
+  (4) Center for Drug Safety and Effectiveness, Johns Hopkins Bloomberg School of Public Health, Baltimore, Maryland
+  (5) Department of Epidemiology, Johns Hopkins School of Public Health, Baltimore, MD, United States
+similar names in the same country (other institution IDs):
+  (a) Johns Hopkins School of Medicine | city: Baltimore
+  (b) Johns Hopkins School of Nursing | city: Baltimore
+  (c) Johns Hopkins Health System | city: Baltimore
+  (d) Johns Hopkins | city: Baltimore
+  (e) Johns Hopkins Hospital | city: Baltimore
+
+[10] Department of Ophthalmology, Poznan City Hospital, Szwajcarska 3, 60-285 Poznan, Poland
+assigned institution: Poznan City Hospital | country: PL | city: Poznan | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Department of Ophthalmology, Poznan City Hospital, Poznan, Poland
+  (2) Department of Ophthalmology, Poznan City Hospital, Szwajcarska 3, 60-285, Poznan, Poland
+similar names in the same country (other institution IDs):
+  (a) Poznań University of Technology | city: Poznan
+  (b) Adam Mickiewicz University in Poznań | city: Poznan
+  (c) Poznan University of Medical Sciences | city: Poznan
+
+[11] Radiodiagnosis, Dr. DY Patil Medical College, Hospital and Research Centre, Pune, IND
+assigned institution: Dr. DY Patil Medical College, Hospital and Research Centre | country: IN | city: Pune | types: healthcare | parents: (none)
+other units under the same institution ID:
+  (1) Musculoskeletal Radiology, Dr. DY Patil Medical College, Hospital and Research Centre, Pune, IND
+  (2) Radiology, Dr. DY Patil Medical College, Hospital and Research Centre, Pune, IND
+similar names in the same country (other institution IDs):
+  (a) Dr. D. Y. Patil Medical College, Hospital and Research Centre | city: Pune
+  (b) Dr. Vasantrao Pawar Medical College, Hospital and Research Centre | city: Nashik
+  (c) Shri BM Patil Medical College | city: Bijapur
+  (d) Dr. D.Y Patil Hospital & Research Centre | city: Mumbai
+  (e) Dr. Baba Saheb Ambedkar Medical College and Hospital | city: Delhi
+
+[12] Sichuan Clinical Medical Research Center for Mental Disorders, Chengdu, Sichuan, China
+assigned institution: Sichuan Clinical Medical Research Center for Mental Disorders | country: CN | city: Chengdu | types: healthcare | parents: (none)
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs):
+  (a) Hubei Provincial Clinical Research Center for Diabetes and Metabolic Disorders | city: Wuhan
+  (b) National Center for Neurological Disorders | city: Shanghai
+  (c) Beijing Institute for Brain Disorders | city: Beijing
+  (d) North Sichuan Medical University | city: Nanchong
+  (e) Wuhan Mental Health Center | city: Wuhan
+
+[13] Division of Pulmonary and Critical Care Medicine, Department of Internal Medicine, Ilsan Paik Hospital, Inje University College of Medicine, Goyang, Republic of Korea
+assigned institution: Inje University Ilsan Paik Hospital | country: KR | city: Goyang-si | types: healthcare | parents: Inje University Paik Hospital
+other units under the same institution ID:
+  (1) Division of Cardiology, Inje University Ilsan Paik Hospital, Goyang, South Korea
+  (2) Division of Infectious Diseases, Department of Internal Medicine, Ilsan Paik Hospital, Inje University College of Medicine, Goyang, Republic of Korea
+  (3) Department of Medicine, Inje University Ilsan Paik Hospital, Goyang, South Korea
+similar names in the same country (other institution IDs):
+  (a) Inje University Sanggye Paik Hospital | city: Seoul
+  (b) Dongguk University Ilsan Hospital | city: Goyang-si
+  (c) Inje University | city: Gimhae
+  (d) National Health Insurance Service Ilsan Hospital | city: Goyang-si
+
+[14] Departamento de Estadistica, Universidad Publica de Navarra, Pamplona, Spain
+assigned institution: Universidad Pública de Navarra (UPNA) | country: ES | city: Pamplona | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Navarrabiomed, Complejo Hospitalario de Navarra (CHN), Universidad Publica de Navarra (UPNA), IdiSNA, Pamplona, Spain
+  (2) Institute of Smart Cities (ISC), Public University of Navarre (UPNA), Pamplona, Spain
+  (3) Navarrabiomed-Hospital Universitario de Navarra (HUN)-Universidad Publica de Navarra (UPNA), Pamplona, Spain
+  (4) Navarrabiomed, Hospital Universitario de Navarra (UHN), Universidad Publica de Navarra (UPNA), IdiSNA, Pamplona, Navarra, Spain
+  (5) Navarrabiomed, Hospital Universitario de Navarra (HUN), Universidad Publica de Navarra (UPNA), IdiSNA, Pamplona, Spain
+similar names in the same country (other institution IDs):
+  (a) Universidad de Navarra | city: Pamplona
+  (b) Clinica Universidad de Navarra | city: Pamplona
+  (c) University Hospital of Navarre | city: Pamplona
+  (d) Instituto de Salud Pública y Laboral de Navarra | city: Pamplona
+  (e) Complejo Hospitalario de Navarra | city: Pamplona
+
+[15] Nephrology Department, Hospital de Bellvitge, Hospitalet de Llobregat, Spain
+assigned institution: Bellvitge University Hospital | country: ES | city: Barcelona | types: healthcare | parents: Institut Català de la Salut
+other units under the same institution ID:
+  (1) Servicio de Cardiologia, Hospital Universitario de Bellvitge, L'Hospitalet de Llobregat, Barcelona, Spain
+  (2) Servei de Cardiologia, Hospital Universitari de Bellvitge, L'Hospitalet de Llobregat, Barcelona, Spain
+  (3) Unitat de Medicina Geriatrica, Servei de medicina Interna, Hospital Universitari de Bellvitge, L'Hospitalet de Llobregat, Barcelona, Spain
+  (4) Department of Nephrology and Kidney Transplantation Nephrology department, Bellvitge University Hospital, Vall d'Hebron University Hospital, Barcelona, Spain
+  (5) Bellvitge Hospital-IDIBELL, Barcelona, Spain
+similar names in the same country (other institution IDs):
+  (a) Hospital General Universitari de Castelló | city: Castellon
+  (b) Hospital Universitari Arnau de Vilanova | city: Lleida
+  (c) Hospital Universitari Mutua de Terrassa | city: Terrassa
+  (d) Corporació Sanitària Parc Taulí | city: Barcelona
+  (e) Hospital Universitari de Tarragona Joan XXIII | city: Tarragona
+
+[16] Department of Physical Therapy, College of Applied Health Sciences, University of Illinois, Chicago, USA
+assigned institution: University of Illinois Chicago | country: US | city: Chicago | types: education, funder | parents: University of Illinois System
+other units under the same institution ID:
+  (1) Department of Emergency Medicine, College of Medicine, The University of Illinois Chicago, Chicago, Illinois, USA
+  (2) Richard and Loan Hill Department of Biomedical Engineering, University of Illinois at Chicago, Chicago, IL, USA
+  (3) Department of Dermatology, University of Illinois at Chicago, Chicago, IL, USA
+  (4) Department of Ophthalmology, Illinois Eye and Ear Infirmary, University of Illinois University of Illinois at Chicago, Chicago, Illinois
+  (5) Department of Family Medicine, University of Illinois Chicago, Chicago, IL
+similar names in the same country (other institution IDs):
+  (a) University of Chicago | city: Chicago
+  (b) University of Illinois Urbana-Champaign | city: Urbana
+  (c) Southern Illinois University Carbondale | city: Carbondale
+  (d) Indiana University Bloomington | city: Bloomington
+  (e) University of Chicago Medical Center | city: Chicago
+
+[17] School of Software, Shandong University, Jinan, 250101, China
+assigned institution: Shandong University | country: CN | city: Jinan | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) School of Software, Shandong University, Jinan 250101, China
+  (2) Department of Rheumatology and Immunology, Qilu Hospital (Qingdao), Cheeloo College of Medicine, Shandong University, Qingdao 266035, Shandong, PR China
+  (3) Healthcare Big Data Research Institute, Cheeloo College of Medicine, Shandong University, Jinan, Shandong, China
+  (4) State Key Laboratory of Discovery and Utilization of Functional Components in Traditional Chinese Medicine, School of Pharmaceutical Sciences, Cheeloo College of Medicine, Shandong University, Jinan, Shandong, China
+  (5) Center for Optics Research and Engineering, Shandong University, Qingdao, China
+similar names in the same country (other institution IDs):
+  (a) Shandong Jianzhu University | city: Jinan
+  (b) Shandong Management University | city: Jinan
+  (c) Shandong Normal University | city: Jinan
+  (d) Shandong University of Science and Technology | city: Qingdao
+  (e) Shandong First Medical University | city: Jinan
+
+[18] Google, Mountain View, California, USA
+assigned institution: Google (United States) | country: US | city: Mountain View | types: company, funder | parents: Alphabet (United States)
+other units under the same institution ID:
+  (1) Google Research, Mountain View, California
+  (2) Google Inc, Mountain View, California2Department of Computer Science, University of Texas, Austin
+  (3) Google Health, Google LLC, Mountain View, California
+  (4) Google AI Healthcare, Mountain View, CA, USA
+  (5) Google Research, Google LLC, Mountain View, California, USA
+similar names in the same country (other institution IDs):
+  (a) Google Cloud | city: (none)
+  (b) Google DeepMind | city: Cambridge
+  (c) Google Health | city: Palo Alto
+  (d) Verily Life Sciences LLC (United States) | city: Coppell
+
+[19] Div. of Nephrology, Dept. of Medicine, Washington Univ. School of Medicine, St. Louis, MO
+assigned institution: Washington University in St. Louis | country: US | city: St Louis | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Department of Medicine, Washington University School of Medicine in St. Louis, St. Louis, MO, USA
+  (2) Department of Biomedical Engineering, Washington University School of Medicine, St. Louis, Missouri
+  (3) Department of Anesthesiology, Washington University in St. Louis, St. Louis, MO, USA
+  (4) Division of Infectious Diseases, Department of Medicine, Washington University School of Medicine, Saint Louis, Missouri
+  (5) Department of Neurology, Washington University School of Medicine and Barnes-Jewish Hospital, St. Louis, MO, United States
+similar names in the same country (other institution IDs):
+  (a) Central Washington University | city: Ellensburg
+  (b) George Washington University | city: Washington
+  (c) University of Washington | city: Seattle
+  (d) Washington State University | city: Pullman
+  (e) Saint Louis University | city: St Louis
+
+[20] Flow Cytometry Core Facility, Faculty of Medical Sciences, Newcastle University, Newcastle upon Tyne, UK
+assigned institution: Newcastle University | country: GB | city: Newcastle upon Tyne | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Translational and Clinical Research Institute, Faculty of Medical Sciences, Newcastle University, 4th Floor William Leech Building, Newcastle-upon-Tyne NE2 4HH, United Kingdom
+  (2) Population Health Sciences Institute, Newcastle University, Newcastle upon Tyne, United Kingdom
+  (3) School of Mathematics, Statistics and Physics, Newcastle University, Newcastle upon Tyne, United Kingdom
+  (4) Population Health Sciences Institute, University of Newcastle, Newcastle, United Kingdom [initials]
+  (5) Institute of Cellular Medicine, Newcastle University, Newcastle, UK
+similar names in the same country (other institution IDs):
+  (a) Newcastle upon Tyne Hospital | city: Newcastle upon Tyne
+  (b) Northumbria University | city: Newcastle upon Tyne
+  (c) Newcastle upon Tyne Hospitals NHS Foundation Trust | city: Newcastle upon Tyne
+  (d) Newcastle GP Services | city: Newcastle-Upon-Tyne
+
+[21] Department of Ophthalmology, Retina Unit, University Hospital "Principe de Asturias", 28805, Madrid, Spain
+assigned institution: Hospital Universitario Príncipe de Asturias | country: ES | city: Alcalá de Henares | types: healthcare | parents: Comunidad de Madrid
+other units under the same institution ID:
+  (1) Servicio de Oftalmologia, Hospital Universitario Principe de Asturias, Alcala de Henares, Madrid, Spain
+  (2) Department of Ophthalmology, University Hospital "Principe de Asturias", Alcala de Henares, Madrid, Spain
+  (3) Hospital Universitario Principe de Asturias, Alcala de Henares, Spain
+  (4) Respiratory Medicine, University Hospital Principe de Asturias, Alcala de Henares, Madrid, Spain
+  (5) Servicio de Endocrinologia y Nutricion, Hospital Universitario Principe de Asturias, Alcala de Henares, Madrid, Spain
+similar names in the same country (other institution IDs):
+  (a) Hospital Universitario Central de Asturias | city: Oviedo
+  (b) Centro de Investigacion Principe Felipe | city: Valencia
+  (c) Instituto de Investigación Sanitaria del Principado de Asturias | city: Oviedo
+  (d) Blood and Tissue Community Center of Asturias | city: Oviedo
+
+[22] Engineering Research Center of Western Resource Innovation Medicine Green Manufacturing, Ministry of Education, School of Chemical Engineering, Northwest University, Xi'an 710069, China
+assigned institution: Northwest University | country: CN | city: Xi'an | types: education, funder | parents: (none)
+other units under the same institution ID:
+  (1) Institute of Photonics and Photon-Technology, Northwest University, Xi'an, Shaanxi 710127, China
+  (2) Biotech. & Biomed. Research Institute, Northwest University, Xi'an 710069, China
+  (3) Shaanxi Green Bio-Manufacturing Future Industry Research Institute, Northwest University, Xi'an 710127, China
+  (4) Shaanxi R&D Center of Biomaterials and Fermentation Engineering, School of Chemical Engineering, Northwest University, Xi'an 710069, China
+  (5) Laboratory for Functional Glycomics, College of Life Sciences, Northwest University, Xi'an, China
+similar names in the same country (other institution IDs):
+  (a) Northwest Minzu University | city: Lanzhou
+  (b) Northwest Normal University | city: Lanzhou
+  (c) Northwestern Polytechnical University | city: Xi'an
+  (d) Northwest A&F University | city: Yangling
+  (e) Anhui University | city: Hefei
+
+[23] Department of Stomatology, Ningbo No.2 Hospital, Ningbo, China
+assigned institution: Ningbo No. 2 Hospital | country: CN | city: Ningbo | types: funder, healthcare | parents: University of Chinese Academy of Sciences
+other units under the same institution ID:
+  (1) Department of Endocrinology and Metabolism, Ningbo No.2 Hospital, Ningbo, Zhejiang Province, 315010, China
+similar names in the same country (other institution IDs):
+  (a) Changshu No. 2 People's Hospital | city: Suzhou
+  (b) Wuxi No.2 People's Hospital | city: Wuxi
+  (c) Ningbo Eye Hospital | city: Ningbo
+  (d) Ningbo First Hospital | city: Ningbo
+  (e) Ningbo Fourth Hospital | city: Ningbo
+
+[24] Molecular Engineering Laboratory, IMCB, A*STAR, Singapore, Republic of Singapore
+assigned institution: Institute of Molecular and Cell Biology | country: SG | city: Singapore | types: facility, funder | parents: Biomedical Research Council
+other units under the same institution ID: (none)
+similar names in the same country (other institution IDs): (none)
+
+[25] Epic Corporation, Madison, WI (Keane, Keogh, Alban, and Haddock)
+assigned institution: Epic Systems (United States) | country: US | city: Verona | types: company | parents: (none)
+other units under the same institution ID:
+  (1) Epic, Verona, Wisconsin
+  (2) Population Health, Epic Systems, Verona, WI 53593, USA
+similar names in the same country (other institution IDs):
+  (a) Vishnu Systems | city: Atlanta
+  (b) Medficient Health Systems | city: Laurel
+  (c) EDCO Health Information Systems | city: Sioux Falls
+  (d) Informed Data Systems Inc | city: New York
+  (e) Institute for Systems Biology | city: Seattle

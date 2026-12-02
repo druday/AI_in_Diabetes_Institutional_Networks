@@ -1,0 +1,19 @@
+{
+  "at": "2026-11-26T17:22:18.231Z",
+  "by": "rater A",
+  "code": "V04",
+  "history": [
+    {
+      "at": "2026-11-26T17:21:56.893Z",
+      "by": "rater A",
+      "code": "V19",
+      "reason": "",
+      "rule": "",
+      "unresolved": false
+    }
+  ],
+  "item": 14,
+  "reason": "",
+  "rule": "",
+  "unresolved": false
+}

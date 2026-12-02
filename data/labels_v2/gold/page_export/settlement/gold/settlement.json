@@ -1,0 +1,1163 @@
+{
+  "built_from": {
+    "a_csv_sha256": "b3319b8643b32c111acb16915f8d88dc0c177e303226d1630281a48fb0a15ade",
+    "a_items_sha256": "a185cc2514d9578dd1e2fca1518a61e4d3d80f7cd3f40e4d1d0c2cf54acf1896",
+    "b_csv_sha256": "742b6755f2d8b46fe66fa135707d6652a20a76f63ddd2e7146d5af318284e600"
+  },
+  "counts": {
+    "disagree": 32,
+    "flagged": 8,
+    "resaved": 24
+  },
+  "items": [
+    {
+      "a": {
+        "code": "V18",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V19",
+        "note": "",
+        "unresolved": true
+      },
+      "item": 1,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [
+        "resaved"
+      ],
+      "text": "Centro de Investigacao em Saude e Ambiente, Instituto Politecnico do Porto, Vila Nova de Gaia, 4400-330 Vila Nova de Gaia, Portugal"
+    },
+    {
+      "a": {
+        "code": "V01",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V20",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 2,
+      "reviewer_order": "ab",
+      "section": "disagree",
+      "tags": [],
+      "text": "Phystech School of Biological and Medical Physics, Moscow Institute of Physics and Technology, Moscow, Russia"
+    },
+    {
+      "a": {
+        "code": "V04",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V06",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 3,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [],
+      "text": "Division of Diabetes, Endocrinology and Gastroenterology, The University of Manchester, Manchester, UK"
+    },
+    {
+      "a": {
+        "code": "V20",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V10",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 4,
+      "reviewer_order": "ab",
+      "section": "disagree",
+      "tags": [],
+      "text": "Centre for Host Microbiome Interactions, Faculty of Dentistry, Oral & Craniofacial Sciences, King's College, London, UK"
+    },
+    {
+      "a": {
+        "code": "V08",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V23",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 5,
+      "reviewer_order": "ab",
+      "section": "disagree",
+      "tags": [],
+      "text": "SingHealth Regional Health System, Singapore Health Services, Singapore"
+    },
+    {
+      "a": {
+        "code": "V18",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V22",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 6,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [],
+      "text": "Department of Management, Technology and Economics, ETH Zurich, Zurich, Switzerland"
+    },
+    {
+      "a": {
+        "code": "V05",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V11",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 7,
+      "reviewer_order": "ab",
+      "section": "disagree",
+      "tags": [],
+      "text": "Doheny Image Analysis Laboratory, Doheny Eye Institute, 150 N. Orange Grove Blvd., Pasadena, CA 91103, USA"
+    },
+    {
+      "a": {
+        "code": "V11",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V21",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 8,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [],
+      "text": "Biomedical Beamline ID17, European Synchrotron Radiation Facility, Grenoble Cedex, France"
+    },
+    {
+      "a": {
+        "code": "V11",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V19",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 9,
+      "reviewer_order": "ab",
+      "section": "disagree",
+      "tags": [],
+      "text": "Yale Center for Clinical Investigation, 2 Church Street South, New Haven, 06519 CT, USA"
+    },
+    {
+      "a": {
+        "code": "V17",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V21",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 10,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [],
+      "text": "Department of Pharmaceutical Technology, Bharat Technology, Uluberia, 711316, India"
+    },
+    {
+      "a": {
+        "code": "V23",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V21",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 11,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [],
+      "text": "Aboriginal Medical Services Alliance Northern Territory, Darwin, NT, Australia"
+    },
+    {
+      "a": {
+        "code": "V10",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V15",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 12,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [],
+      "text": "Respiratory Medicine, Department of Translational Medicine, University of Ferrara, Ferrara, Italy"
+    },
+    {
+      "a": {
+        "code": "V12",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V23",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 13,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [],
+      "text": "Institute of Materia Medica, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, China"
+    },
+    {
+      "a": {
+        "code": "V04",
+        "note": "",
+        "unresolved": true
+      },
+      "b": {
+        "code": "V19",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 14,
+      "reviewer_order": "ab",
+      "section": "disagree",
+      "tags": [],
+      "text": "Centro de Investigacion Biomedica en Red de Diabetes y Enfermedades Metabolicas Asociadas (CIBERDEM), Instituto de Salud Carlos III, 28029 Madrid, Spain"
+    },
+    {
+      "a": {
+        "code": "V23",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V05",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 15,
+      "reviewer_order": "ab",
+      "section": "disagree",
+      "tags": [],
+      "text": "Augenarztpraxis Dres. Kortum, MVZ GmbH, Solitudestr. 24, 71638, Ludwigsburg, Deutschland"
+    },
+    {
+      "a": {
+        "code": "V08",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V16",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 16,
+      "reviewer_order": "ab",
+      "section": "disagree",
+      "tags": [],
+      "text": "Shandong Mental Health Center, Shandong University, Jinan 250012, Shandong Province, China"
+    },
+    {
+      "a": {
+        "code": "V20",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V19",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 17,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [],
+      "text": "Centro Ricerche Oncologiche Mercogliano, 'Fiorentino Lo Vuolo', via Ammiraglio Bianco, 83013 Mercogliano, Avellino, Italy"
+    },
+    {
+      "a": {
+        "code": "V18",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V22",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 18,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [],
+      "text": "Faculty of Arts and Social Science, Universiti Tunku Abdul Rahman, Kampar, Perak, Malaysia"
+    },
+    {
+      "a": {
+        "code": "V18",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V19",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 19,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [],
+      "text": "Global Health Research Center, Duke Kunshan University, No. 8 Duke Avenue, Kunshan, Jiangsu Province, 215316, China"
+    },
+    {
+      "a": {
+        "code": "V22",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V14",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 20,
+      "reviewer_order": "ab",
+      "section": "disagree",
+      "tags": [],
+      "text": "College of Food Engineering and Nutrition Sciences, Shanxi Normal University, Xi'an 710119, China"
+    },
+    {
+      "a": {
+        "code": "V02",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V01",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 21,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [
+        "resaved"
+      ],
+      "text": "IT Management, Helsinki University Hospital, Helsinki, Finland"
+    },
+    {
+      "a": {
+        "code": "V05",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V09",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 22,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [
+        "resaved"
+      ],
+      "text": "Department of Surgery, Division of Ophthalmology, Children's Hospital Los Angeles, Keck School of Medicine, University of Southern California, Los Angeles, California"
+    },
+    {
+      "a": {
+        "code": "V06",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V11",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 23,
+      "reviewer_order": "ab",
+      "section": "disagree",
+      "tags": [
+        "resaved"
+      ],
+      "text": "State Key Laboratory of Cardiovascular Disease, Fuwai Hospital, Beijing, China"
+    },
+    {
+      "a": {
+        "code": "V08",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V23",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 24,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [],
+      "text": "I.R.C.C.S. Policlinico San Matteo, Pavia, Italy"
+    },
+    {
+      "a": {
+        "code": "V11",
+        "note": "",
+        "unresolved": true
+      },
+      "b": {
+        "code": "V15",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 25,
+      "reviewer_order": "ab",
+      "section": "disagree",
+      "tags": [],
+      "text": "Key Laboratory of Acupuncture and Neurology of Zhejiang Province, The Third School of Clinical Medicine, Zhejiang Chinese Medical University, Hangzhou, 310053, China"
+    },
+    {
+      "a": {
+        "code": "V10",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V08",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 26,
+      "reviewer_order": "ab",
+      "section": "disagree",
+      "tags": [],
+      "text": "Division of Respiratory Medicine, Department of Internal Medicine, Nihon University School of Medicine, Itabashi-ku, Tokyo 173-8610, Japan"
+    },
+    {
+      "a": {
+        "code": "V04",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V08",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 27,
+      "reviewer_order": "ab",
+      "section": "disagree",
+      "tags": [],
+      "text": "Department of Chronic Diseases, Metabolism and Ageing, Translational Research Center for Gastrointestinal Disorders (TARGID), KU Leuven, Leuven, Belgium"
+    },
+    {
+      "a": {
+        "code": "V18",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V22",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 28,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [
+        "resaved"
+      ],
+      "text": "Lyle S Hallman Faculty of Social Work, Wilfrid Laurier University, Brantford, ON, Canada"
+    },
+    {
+      "a": {
+        "code": "V08",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V23",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 29,
+      "reviewer_order": "ab",
+      "section": "disagree",
+      "tags": [],
+      "text": "Christian Hospital Melle, Niels-Stensen-Kliniken GmbH, Osnabruck, Germany"
+    },
+    {
+      "a": {
+        "code": "V11",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V12",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 30,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [
+        "resaved"
+      ],
+      "text": "Hebei Key Laboratory of Integrative Medicine on Liver-Kidney Patterns, Hebei University of Chinese Medicine Shijiazhuang, Hebei, China"
+    },
+    {
+      "a": {
+        "code": "V22",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V10",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 31,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [],
+      "text": "Nuffield Department of Women's and Reproductive Health, University of Oxford, Oxford, UK"
+    },
+    {
+      "a": {
+        "code": "V18",
+        "note": "",
+        "unresolved": true
+      },
+      "b": {
+        "code": "V22",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 32,
+      "reviewer_order": "ba",
+      "section": "disagree",
+      "tags": [
+        "resaved"
+      ],
+      "text": "Department of Economics, Unit of Statistical and Mathematical Sciences, University of Messina, Messina, Italy"
+    },
+    {
+      "a": {
+        "code": "V08",
+        "note": "",
+        "unresolved": true
+      },
+      "b": {
+        "code": "V08",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 33,
+      "reviewer_order": "ab",
+      "section": "flagged",
+      "tags": [],
+      "text": "Section of Internal Medicine, Endocrinology, Andrology and Metabolic Diseases, Department of Precision and Regenerative Medicine and Ionian Area, University of Bari Aldo Moro, Bari, Italy"
+    },
+    {
+      "a": {
+        "code": "V16",
+        "note": "",
+        "unresolved": true
+      },
+      "b": {
+        "code": "V16",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 34,
+      "reviewer_order": "ba",
+      "section": "flagged",
+      "tags": [],
+      "text": "Faculty of Health, Medicine and Behavioural Sciences, The University of Queensland, Herston, Qld, Australia"
+    },
+    {
+      "a": {
+        "code": "V15",
+        "note": "",
+        "unresolved": true
+      },
+      "b": {
+        "code": "V15",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 35,
+      "reviewer_order": "ab",
+      "section": "flagged",
+      "tags": [
+        "resaved"
+      ],
+      "text": "Dr MORGANT Romain, Cabinet de traumatologie du TER, Clinique du TER, 56270, Ploemeur, France"
+    },
+    {
+      "a": {
+        "code": "V21",
+        "note": "",
+        "unresolved": true
+      },
+      "b": {
+        "code": "V21",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 36,
+      "reviewer_order": "ab",
+      "section": "flagged",
+      "tags": [],
+      "text": "Life Supporting Technologies (LifeSTech) Group, Universidad Politecnica de Madrid (UPM), 28040, Madrid, Spain"
+    },
+    {
+      "a": {
+        "code": "V08",
+        "note": "",
+        "unresolved": true
+      },
+      "b": {
+        "code": "V08",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 37,
+      "reviewer_order": "ab",
+      "section": "flagged",
+      "tags": [],
+      "text": "Department of Post-Baccalaureate Medicine, College of Medicine, National Chung Hsing University, Taichung, Taiwan"
+    },
+    {
+      "a": {
+        "code": "V14",
+        "note": "",
+        "unresolved": true
+      },
+      "b": {
+        "code": "V14",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 38,
+      "reviewer_order": "ab",
+      "section": "flagged",
+      "tags": [],
+      "text": "Nutrition, Faculty of Science and Engineering, Universidad Peruana Cayetano Heredia, Lima, Peru"
+    },
+    {
+      "a": {
+        "code": "V11",
+        "note": "",
+        "unresolved": true
+      },
+      "b": {
+        "code": "V11",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 39,
+      "reviewer_order": "ba",
+      "section": "flagged",
+      "tags": [],
+      "text": "Key Laboratory of Precision and Intelligent Chemistry, School of Chemistry and Materials Science, University of Science and Technology of China, Hefei, Anhui 230026, China"
+    },
+    {
+      "a": {
+        "code": "V08",
+        "note": "",
+        "unresolved": true
+      },
+      "b": {
+        "code": "V08",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 40,
+      "reviewer_order": "ab",
+      "section": "flagged",
+      "tags": [],
+      "text": "The First Clinical Medical College, Lanzhou University, Lanzhou, China"
+    },
+    {
+      "a": {
+        "code": "V22",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V22",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 41,
+      "reviewer_order": "ab",
+      "section": "resaved",
+      "tags": [],
+      "text": "Graduate School of Education, Graduate Faculty, State University of Milagro, Milagro EC091050, Ecuador"
+    },
+    {
+      "a": {
+        "code": "V02",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V02",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 42,
+      "reviewer_order": "ab",
+      "section": "resaved",
+      "tags": [],
+      "text": "Department of Telemedicine and Integrated Care, University Hospital North Norway, Tromso, Norway"
+    },
+    {
+      "a": {
+        "code": "V16",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V16",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 43,
+      "reviewer_order": "ab",
+      "section": "resaved",
+      "tags": [],
+      "text": "Department of Health Behavior, Gillings School of Global Public Health, University of North Carolina at Chapel Hill, Chapel Hill, NC, United States"
+    },
+    {
+      "a": {
+        "code": "V19",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V19",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 44,
+      "reviewer_order": "ab",
+      "section": "resaved",
+      "tags": [],
+      "text": "Group Health Research Institute, Group Health, Seattle, WA 98101 USA"
+    },
+    {
+      "a": {
+        "code": "V21",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V21",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 45,
+      "reviewer_order": "ab",
+      "section": "resaved",
+      "tags": [],
+      "text": "Respiratory Motion Inc., Waltham, USA"
+    },
+    {
+      "a": {
+        "code": "V21",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V21",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 46,
+      "reviewer_order": "ab",
+      "section": "resaved",
+      "tags": [],
+      "text": "Ping An Technology (Shenzhen) Co., Ltd., Shanghai, China"
+    },
+    {
+      "a": {
+        "code": "V04",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V04",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 47,
+      "reviewer_order": "ba",
+      "section": "resaved",
+      "tags": [],
+      "text": "Department of Pediatrics, Division of Pediatric Endocrinology, University of Virginia, Charlottesville, Virginia"
+    },
+    {
+      "a": {
+        "code": "V06",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V06",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 48,
+      "reviewer_order": "ba",
+      "section": "resaved",
+      "tags": [],
+      "text": "Cardiovascular Research Center (CSIC-ICCC), Biomedical Research Institute Sant Pau (IIB-Sant Pau), Barcelona, Spain Cardiovascular Research Chair, Universitat Autonoma de Barcelona, Barcelona, Spain"
+    },
+    {
+      "a": {
+        "code": "V04",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V04",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 49,
+      "reviewer_order": "ba",
+      "section": "resaved",
+      "tags": [],
+      "text": "DZD (German Centre for Diabetes Research), Neuherberg"
+    },
+    {
+      "a": {
+        "code": "V06",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V06",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 50,
+      "reviewer_order": "ba",
+      "section": "resaved",
+      "tags": [],
+      "text": "Master's Degree in Health Technology Assessment, National Institute of Cardiology, Rio de Janeiro, Brazil and Ministry of Health, Brasilia, Federal District, Brazil"
+    },
+    {
+      "a": {
+        "code": "V06",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V06",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 51,
+      "reviewer_order": "ba",
+      "section": "resaved",
+      "tags": [],
+      "text": "Department of Medicine, Division of Cardiology, University of Pittsburgh, Pittsburgh, Pennsylvania, USA"
+    },
+    {
+      "a": {
+        "code": "V06",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V06",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 52,
+      "reviewer_order": "ab",
+      "section": "resaved",
+      "tags": [],
+      "text": "Postgraduate Program in Cardiovascular Sciences, Fluminense Federal University (UFF), Niteroi, RJ, Brazil"
+    },
+    {
+      "a": {
+        "code": "V08",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V08",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 53,
+      "reviewer_order": "ab",
+      "section": "resaved",
+      "tags": [],
+      "text": "Medical School of Anhui University of Science and Technology, Huainan, Anhui 232001, China"
+    },
+    {
+      "a": {
+        "code": "V19",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V19",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 54,
+      "reviewer_order": "ab",
+      "section": "resaved",
+      "tags": [],
+      "text": "Clinical Research Centre, Women and Children's Hospital of Chongqing Medical University, Chongqing 401147, China"
+    },
+    {
+      "a": {
+        "code": "V22",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V22",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 55,
+      "reviewer_order": "ba",
+      "section": "resaved",
+      "tags": [],
+      "text": "University of Georgia, College of Education, Athens, GA, USA"
+    },
+    {
+      "a": {
+        "code": "V02",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V02",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 56,
+      "reviewer_order": "ab",
+      "section": "resaved",
+      "tags": [],
+      "text": "Biostatistics and Bioinformatics, Chanabasava Nilaya, Bharthinagar, Dharwad, Karnataka, 580001, India"
+    },
+    {
+      "a": {
+        "code": "V06",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V06",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 57,
+      "reviewer_order": "ab",
+      "section": "resaved",
+      "tags": [],
+      "text": "Department of Cardiovascular Medicine, Faculty of Medical Sciences, Kyushu University, Fukuoka, Japan"
+    },
+    {
+      "a": {
+        "code": "V15",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V15",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 58,
+      "reviewer_order": "ba",
+      "section": "resaved",
+      "tags": [],
+      "text": "University of Sao Paulo, School of Medicine, Physical Therapy, Speech and Occupational Therapy Dept., Sao Paulo, SP, Brazil"
+    },
+    {
+      "a": {
+        "code": "V06",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V06",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 59,
+      "reviewer_order": "ba",
+      "section": "resaved",
+      "tags": [],
+      "text": "Department of Cardiology (CVK); and Berlin Institute of Health Center for Regenerative Therapies (BCRT); German Centre for Cardiovascular Research (DZHK) partner site Berlin; Charite Universitatsmedizin Berlin, Germany"
+    },
+    {
+      "a": {
+        "code": "V13",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V13",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 60,
+      "reviewer_order": "ab",
+      "section": "resaved",
+      "tags": [],
+      "text": "Institute of Nursing Research, Ulster University, Londonderry, UK"
+    },
+    {
+      "a": {
+        "code": "V21",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V21",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 61,
+      "reviewer_order": "ab",
+      "section": "resaved",
+      "tags": [],
+      "text": "Asken Medical Division, WIT Co., Ltd., Tokyo, Japan"
+    },
+    {
+      "a": {
+        "code": "V02",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V02",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 62,
+      "reviewer_order": "ba",
+      "section": "resaved",
+      "tags": [],
+      "text": "Institute of Biomedical Engineering, Department of Engineering Science, University of Oxford, Oxford, UK"
+    },
+    {
+      "a": {
+        "code": "V22",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V22",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 63,
+      "reviewer_order": "ab",
+      "section": "resaved",
+      "tags": [],
+      "text": "School of International Studies, Sun Yat-sen University, Guangzhou, China"
+    },
+    {
+      "a": {
+        "code": "V02",
+        "note": "",
+        "unresolved": false
+      },
+      "b": {
+        "code": "V02",
+        "note": "",
+        "unresolved": false
+      },
+      "item": 64,
+      "reviewer_order": "ba",
+      "section": "resaved",
+      "tags": [],
+      "text": "Department of Telehealth MacKay Memorial Hospital Taipei Taiwan"
+    }
+  ],
+  "items_sha256": "06ad4ebc6fd5cbec3e38b132b71ccfbe2764127218e379e6136fbba776174d88",
+  "kind": "settlement",
+  "n": 64,
+  "rule_choices": [
+    {
+      "id": "R1",
+      "label": "1. Company first"
+    },
+    {
+      "id": "R2",
+      "label": "2. One affiliation"
+    },
+    {
+      "id": "R3",
+      "label": "3. Most specific unit"
+    },
+    {
+      "id": "R4",
+      "label": "4. First-named field"
+    },
+    {
+      "id": "R5",
+      "label": "5. Organization only"
+    },
+    {
+      "id": "R6",
+      "label": "6. Named boundaries"
+    },
+    {
+      "id": "R7",
+      "label": "7. No information"
+    },
+    {
+      "id": "READ",
+      "label": "Reading the text"
+    },
+    {
+      "id": "GAP",
+      "label": "No rule decides (codebook gap)"
+    },
+    {
+      "id": "SLIP",
+      "label": "A rater's slip (the rules were clear)"
+    }
+  ]
+}

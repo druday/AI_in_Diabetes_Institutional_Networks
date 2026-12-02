@@ -1,0 +1,118 @@
+Check these 25 funding categories. Each block: [item id] the grants PubMed records for one publication, one per line, then the assigned category.
+
+[1] DPI-2016-78831-C2-1-R/Ministerio de Economia, Industria y Competitividad, Gobierno de Espana/
+    DPI-2016-78831-C2-2-R/Ministerio de Economia, Industria y Competitividad, Gobierno de Espana/
+    EU FEDER funds/EU FEDER funds/
+assigned category: non-US or international
+
+[2] 19/0005984/DUK_/Diabetes UK/United Kingdom
+    MR/W002388/1/MRC_/Medical Research Council/United Kingdom
+    P30 DK020572/DK/NIDDK NIH HHS/United States
+    P30 DK092926/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[3] P30 DK042086/DK/NIDDK NIH HHS/United States
+    T32 DK007074/DK/NIDDK NIH HHS/United States
+    F31 DK122714/DK/NIDDK NIH HHS/United States
+    R01 DK115221/DK/NIDDK NIH HHS/United States
+    K01 DK111785/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[4] NO. ZRJY2023-QM07/the National High-Level Hospital Clinical Research Funding, Elite Medical Professionals Project of China-Japan Friendship Hospital/
+    No. 82200074/National Natural Science Foundation of China/
+    Nos. 2021YFC2500700 and 2016YFC0901101/National Key R & D Program of China/
+assigned category: non-US or international
+
+[5] RP-PG-0609-10135/DH_/Department of Health/United Kingdom
+assigned category: non-US or international
+
+[6] T35 AG026758/AG/NIA NIH HHS/United States
+assigned category: US federal
+
+[7] 2021YFE0204800/National Key R&D program of China/
+    ZDYF2021SHFZ236/Key R&D Program of Hainan Province/
+assigned category: non-US or international
+
+[8] U01 DP006620/DP/NCCDPHP CDC HHS/United States
+    NU58DP006620/Centers for Disease Control and Prevention Foundation/
+assigned category: US federal
+
+[9] K24 DK093699/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[10] R56 AG061911/AG/NIA NIH HHS/United States
+    BHF Senior Fellowship/Queen Mary University London/
+    RGPIN-2020/Natural Sciences and Engineering Research Council of Canada/
+    R56AG061911/AG/NIA NIH HHS/United States
+assigned category: US federal
+
+[11] P30 DK034933/DK/NIDDK NIH HHS/United States
+    R01 CA215574/CA/NCI NIH HHS/United States
+assigned category: US federal
+
+[12] R01 CA076404/CA/NCI NIH HHS/United States
+    R35 CA197449/CA/NCI NIH HHS/United States
+    T32 ES007142/ES/NIEHS NIH HHS/United States
+    CA-76404/CA/NCI NIH HHS/United States
+assigned category: US federal
+
+[13] TCRD-TPE-114-56/Taipei Tzu Chi Hospital, Buddhist Tzu Chi Medical Foundation/
+assigned category: non-US or international
+
+[14] LHJJ24HL08/Research Project of the "Clinical Medicine + X" Research Center of the Air Force Military Medical University/
+assigned category: non-US or international
+
+[15] K12 HL137943/HL/NHLBI NIH HHS/United States
+    K23 DK106511/DK/NIDDK NIH HHS/United States
+    R18 DK123373/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[16] P30 DK092950/DK/NIDDK NIH HHS/United States
+assigned category: US federal
+
+[17] R01 HL087679/HL/NHLBI NIH HHS/United States
+    1RL1MH083268-01/MH/NIMH NIH HHS/United States
+    076113/WT_/Wellcome Trust/United Kingdom
+    WT_/Wellcome Trust/United Kingdom
+    G0300766/MRC_/Medical Research Council/United Kingdom
+    5R01HL087679-02/HL/NHLBI NIH HHS/United States
+    RL1 MH083268/MH/NIMH NIH HHS/United States
+assigned category: US federal
+
+[18] KL2 TR000370/TR/NCATS NIH HHS/United States
+    P50 HL083794/HL/NHLBI NIH HHS/United States
+    R01 HL062594/HL/NHLBI NIH HHS/United States
+    UL1 TR000457/TR/NCATS NIH HHS/United States
+assigned category: US federal
+
+[19] MR/T019050/1/MRC_/Medical Research Council/United Kingdom
+assigned category: non-US or international
+
+[20] HSRU1/CSO_/Chief Scientist Office/United Kingdom
+    HSRU2/CSO_/Chief Scientist Office/United Kingdom
+assigned category: non-US or international
+
+[21] 01ZX1904D/German ministry for research and education (BMBF)/
+    01ZX2204C/German ministry for research and education (BMBF)/
+assigned category: non-US or international
+
+[22] U54 MD007598/MD/NIMHD NIH HHS/United States
+    U54 MD007598-01S2/MD/NIMHD NIH HHS/United States
+    U54 CA153499/CA/NCI NIH HHS/United States
+    S21 MD000103/MD/NIMHD NIH HHS/United States
+    U54 RR026138/RR/NCRR NIH HHS/United States
+assigned category: US federal
+
+[23] 202310660076/The 2023 National Undergraduate Innovation and Entrepreneurship Training Program of China/
+    S2024106601329/The 2024 National Undergraduate Innovation and Entrepreneurship Training Program of China/
+    82260829/National Natural Science Foundation of China/
+assigned category: non-US or international
+
+[24] 169650/CIHR/Canada
+assigned category: non-US or international
+
+[25] 82260106/National Natural Science Foundation of China/
+    2020-024/The Special Project of Innovation and Exploration in Zunyi Medical University/
+    HZ-2021- No. 218/the Technological Project of Zunyi Science and Technology Bureau/
+    gzwkj2021-138/The Project of Guizhou Provincial Health Commission/
+assigned category: non-US or international

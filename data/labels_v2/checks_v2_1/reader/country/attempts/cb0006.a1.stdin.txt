@@ -1,0 +1,76 @@
+Check these 25 country labels. Each block: [item id] the unit text, then the assigned country.
+
+[1] Department of Therapy and Rehabilitation, National University of Ukraine on Physical Education and Sport, Kyiv, Ukraine
+assigned country: Ukraine (UA)
+
+[2] Department of Medicine, All India Institute of Medical Sciences, New Delhi, Delhi, India
+assigned country: India (IN)
+
+[3] Diabetic Association of Bangladesh, Dhaka, Bangladesh
+assigned country: Bangladesh (BD)
+
+[4] Department of Clinical Medicine, Faculty of Health and Medical Sciences, University of Copenhagen, 2200 Copenhagen, Denmark
+assigned country: Denmark (DK)
+
+[5] Department of Urinary Surgery, Hanzhong Central Hospital Hanzhong 723000, Shaanxi, China
+assigned country: China (CN)
+
+[6] Department of Medicine, Vanderbilt University Medical Center, United States
+assigned country: United States (US)
+
+[7] Department of Biostatistics, Yale School of Public Health, Yale University, New Haven, CT, United States
+assigned country: United States (US)
+
+[8] Vision Sciences Department, UCL Institute of Ophthalmology, 11-43 Bath St, London, UK
+assigned country: United Kingdom (GB)
+
+[9] Department of Biostatistics, La Paz University Hospital, Madrid, Spain
+assigned country: Spain (ES)
+
+[10] Big Data Analytics Center, United Arab Emirates University, 15551, Al Ain, United Arab Emirates
+assigned country: United Arab Emirates (AE)
+
+[11] Yale Cancer Center, Yale School of Medicine, New Haven, Connecticut, United States of America
+assigned country: United States (US)
+
+[12] Clinical Institute of Urology and Renal Transplantation, Cluj-Napoca, Romania
+assigned country: Romania (RO)
+
+[13] Oxford Suzhou Centre for Advanced Research, Suzhou 215123, China
+assigned country: China (CN)
+
+[14] Departamento de Medicina Interna, Facultad de Medicina, Universidad de La Frontera, Temuco 4811230, Chile
+assigned country: Chile (CL)
+
+[15] Research Division, Institute of Mental Health, Singapore, Singapore
+assigned country: Singapore (SG)
+
+[16] Department of Engineering and Geology, University "G. d'Annunzio" of Chieti-Pescara, Pescara, Italy
+assigned country: Italy (IT)
+
+[17] Department of Endocrinology, Diabetology, Nutrition, Hospices Civils de Lyon, Lyon, France
+assigned country: France (FR)
+
+[18] Pediatrics-Oncology, Baylor College of Medicine, Houston, TX USA
+assigned country: United States (US)
+
+[19] Department of Public Health and Community Medicine, Sahlgrenska University Hospital, Gothenburg, Sweden
+assigned country: Sweden (SE)
+
+[20] Centro Interdisciplinar de Ciencias Sociais, Universidade dos Acores, Sao Miguel, 9501-855 Ponta Delgada, Regiao Autonoma dos Acores Portugal
+assigned country: Portugal (PT)
+
+[21] Biomedical Centre, Faculty of Medicine in Pilsen, Charles University in Prague, Pilsen, Czech Republic
+assigned country: Czechia (CZ)
+
+[22] Warwickshire InStitute for Diabetes, Endocrinology & Metabolism, University Hospitals Coventry & Warwickshire NHS Trust, Coventry, United Kingdom
+assigned country: United Kingdom (GB)
+
+[23] College of Biomedical Engineering and Instrument Science, Ministry of Education Key Laboratory of Biomedical Engineering, Zhejiang University, Hangzhou, China
+assigned country: China (CN)
+
+[24] Virta Health, Denver, Colorado, USA
+assigned country: United States (US)
+
+[25] Chongqing Municipal Health Commission Key Laboratory of Oral Biomedical Engineering, Chongqing, China
+assigned country: China (CN)

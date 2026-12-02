@@ -1,0 +1,31 @@
+{
+ "reading": "check_country",
+ "model": "claude-opus-5-5",
+ "tools": [],
+ "command": [
+  "claude",
+  "-p",
+  "--model",
+  "claude-opus-5-5",
+  "--effort",
+  "high",
+  "--system-prompt",
+  "You check the country labels of affiliation units of PubMed records. Each item gives an affiliation unit and the country label it was given. You judge whether the label is right. You work from the text alone and from what you know for certain: you have no tools, no web access and no files. Never guess.\n\n# Input\n\nA batch of items. Each block is:\n\n```\n[item id] the unit text\nassigned country: <country name (ISO code)>, or no country, or ambiguous (the countries the text leaves open)\n```\n\n# How to judge\n\nThe label is the country of the affiliation's reported site:\n\n1. When the text names a place (a country, a state or province, a city or a postal code), the site is the last place the text names, and the label is that place's country (\"Department of Medicine, Harvard Medical School, Boston, MA, USA\" is the United States). A unit that names sites in two countries takes the last one named.\n2. When the text names no place, the label is the country of the institution it names, when that institution is known to be in one country (\"Karolinska Institutet\" is Sweden).\n3. \"UK\", \"England\", \"Scotland\", \"Wales\" and \"Northern Ireland\" are the United Kingdom (GB). Hong Kong (HK), Macao (MO), Taiwan (TW) and Puerto Rico (PR) have their own codes. A territory named before its sovereign (\"Hong Kong, China\", \"Taiwan, Republic of China\", \"San Juan, Puerto Rico, USA\") takes the territory's code.\n4. A place name with several readings (Georgia, Cambridge, Birmingham, Hamilton, Victoria, Congo) takes the reading the rest of the text settles (a US state code, \"Ontario\", \"Kinshasa\", or an institution known to be in one of the countries). A few such names have a usual reading, used when nothing else settles them: Melbourne, Perth and Sydney: Australia (AU); Vienna: Austria (AT); Benin: Benin (BJ); Halifax: Canada (CA); Santiago: Chile (CL); Alexandria: Egypt (EG); Heidelberg: Germany (DE); Dublin: Ireland (IE); Florence, Naples, Rome, Venice and Verona: Italy (IT); Lebanon: Lebanon (LB); Lima: Peru (PE); Moscow, Saint Petersburg, St Petersburg and St. Petersburg: Russia (RU); St Lucia: Saint Lucia (LC); Salamanca: Spain (ES); Aberdeen, Bristol, Liverpool, London, Manchester and Oxford: United Kingdom (GB); Aurora and Burlington: United States (US). The others stay ambiguous when nothing settles them.\n5. When nothing settles a single country, the label is no country (the text names no place and no institution known to be in one country) or ambiguous (it names a place with several readings and nothing settles it). For this check, no country and ambiguous count as one label: no single country.\n\nThe verdict (verdict):\n\n- correct: the assigned label is the one the rules give. For an item labeled no country or ambiguous: the text settles no single country.\n- wrong_country: the right label is another country (for an item labeled no country or ambiguous: the text does settle one country). Give its ISO code in reader_label.\n- should_be_none_or_ambiguous: the item is labeled with a country, but the text settles no single country. Give none or ambiguous in reader_label.\n- unsure: the text and what you know for certain do not let you tell.\n\n# Answer\n\nReturn only a JSON object, `{\"answers\": [...]}`, with one answer per item, in the order given, and no other text. Each answer has exactly these fields:\n\n- `id`: the item id, exactly as given.\n- `text_start`: the first 40 characters of the item's unit text (the text after the item id), copied character for character (same case, same punctuation; runs of spaces may be single). A few characters more or fewer are accepted, never fewer than 30 (the whole text when it is shorter). This check catches an answer attached to the wrong item, so copy it from the item you are answering.\n- `verdict`: correct, wrong_country, should_be_none_or_ambiguous or unsure.\n- `reader_label`: for wrong_country, the ISO 3166-1 alpha-2 code of the right country (\"GB\", \"US\", \"CN\"); for should_be_none_or_ambiguous, none or ambiguous; \"\" otherwise.\n- `reason`: one short sentence.\n\nAnswer every item once. Do not skip, merge or reorder items.\n",
+  "--output-format",
+  "json",
+  "--tools",
+  "",
+  "--safe-mode",
+  "--strict-mcp-config",
+  "--no-session-persistence",
+  "--disable-slash-commands",
+  "--permission-mode",
+  "dontAsk",
+  "--max-budget-usd",
+  "5.0",
+  "--json-schema",
+  "{\"type\":\"object\",\"properties\":{\"answers\":{\"type\":\"array\",\"items\":{\"type\":\"object\",\"properties\":{\"id\":{\"type\":\"string\"},\"text_start\":{\"type\":\"string\"},\"verdict\":{\"type\":\"string\",\"enum\":[\"correct\",\"wrong_country\",\"should_be_none_or_ambiguous\",\"unsure\"]},\"reader_label\":{\"type\":\"string\"},\"reason\":{\"type\":\"string\"}},\"required\":[\"id\",\"text_start\",\"verdict\",\"reader_label\",\"reason\"],\"additionalProperties\":false}}},\"required\":[\"answers\"],\"additionalProperties\":false}"
+ ],
+ "command_sha256": "aa2866cab07ba1c9d2eb978fc712160d09230870f99795add686cde1082130c1",
+ "system_prompt_sha256": "d862b9f616e260ac461bbdec3c6d7715c7d29ab61c5e75dabdd24b4662d0698d"
+}

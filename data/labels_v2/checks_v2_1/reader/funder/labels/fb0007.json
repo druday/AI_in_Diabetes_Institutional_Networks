@@ -1,0 +1,298 @@
+{
+ "batch_id": "fb0007",
+ "reading": "check_funder",
+ "attempt": 1,
+ "model_requested": "claude-opus-5-5",
+ "models_used": [
+  "claude-haiku-5-5",
+  "claude-opus-5-5"
+ ],
+ "answered_at": "2026-11-28T16:00:57+00:00",
+ "elapsed_s": 23.3,
+ "duration_ms": 22884,
+ "cost_usd": 0.0777766,
+ "usage": {
+  "duration_api_ms": 23561,
+  "num_turns": 2,
+  "input_tokens": 2,
+  "output_tokens": 2722,
+  "cache_creation_input_tokens": 2821,
+  "cache_read_input_tokens": 2087,
+  "web_search_requests": 0,
+  "web_fetch_requests": 0,
+  "web_search_requests_by_model": 0,
+  "model_usage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 3352,
+    "outputTokens": 16,
+    "cacheReadInputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "webSearchRequests": 0,
+    "costUSD": 0.0003432
+   },
+   "claude-opus-5-5": {
+    "inputTokens": 2,
+    "outputTokens": 2722,
+    "cacheReadInputTokens": 2087,
+    "cacheCreationInputTokens": 2821,
+    "webSearchRequests": 0,
+    "costUSD": 0.0774334
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "subtype": "success"
+ },
+ "records": [
+  {
+   "id": "1",
+   "text_start": "335524/Academy of Finland/",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All grants are from Finnish funders, and none is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f039",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "2",
+   "text_start": "U54 GM104942/GM/NIGMS NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from NIGMS, an NIH institute.",
+   "email_scrubbed": 0,
+   "unit_id": "f189",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "3",
+   "text_start": "No.BT/PR4256/BID/7/393/2012 dated 02.08.",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from India's Department of Biotechnology, which is not US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f177",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "4",
+   "text_start": "NA/Tel Aviv University Faculty of Medicine/",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The funders are an Israeli university and a private foundation, and neither is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f197",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "5",
+   "text_start": "202210055434/Nankai University/",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All grants are from Chinese funders.",
+   "email_scrubbed": 0,
+   "unit_id": "f056",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "6",
+   "text_start": "102738/International Development Researc",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The International Development Research Centre is a Canadian funder.",
+   "email_scrubbed": 0,
+   "unit_id": "f183",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "7",
+   "text_start": "K23 EY026518/EY/NEI NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grants are from NIH institutes (NEI, NIA, NCATS).",
+   "email_scrubbed": 0,
+   "unit_id": "f139",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "8",
+   "text_start": "RP-PG-0606-1184/DH_/Department of Health/United Kingdom",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The Department of Health grant is listed with the country United Kingdom.",
+   "email_scrubbed": 0,
+   "unit_id": "f108",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "9",
+   "text_start": "R01 HS026522/HS/AHRQ HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "AHRQ is a US federal agency within HHS.",
+   "email_scrubbed": 0,
+   "unit_id": "f079",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "10",
+   "text_start": "MR/T019050/1/MRC_/Medical Research Council/United Kingdom",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from the UK Medical Research Council.",
+   "email_scrubbed": 0,
+   "unit_id": "f077",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "11",
+   "text_start": "K23 DK067452/DK/NIDDK NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grants are from NIDDK and AHRQ, both US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f124",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "12",
+   "text_start": "R01 DK124789/DK/NIDDK NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from NIDDK, an NIH institute.",
+   "email_scrubbed": 0,
+   "unit_id": "f037",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "13",
+   "text_start": "MR/M016501/1/MRC_/Medical Research Council/United Kingdom",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from the UK Medical Research Council.",
+   "email_scrubbed": 0,
+   "unit_id": "f076",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "14",
+   "text_start": "K24 NR012226/NR/NINR NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grants are from NINR and NIDDK, both NIH institutes.",
+   "email_scrubbed": 0,
+   "unit_id": "f097",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "15",
+   "text_start": "U19 HS024075/HS/AHRQ HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "AHRQ is a US federal agency.",
+   "email_scrubbed": 0,
+   "unit_id": "f055",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "16",
+   "text_start": "K01 DK131287/DK/NIDDK NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grants are from NIDDK and NHLBI, both NIH institutes.",
+   "email_scrubbed": 0,
+   "unit_id": "f075",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "17",
+   "text_start": "2024ZD0532001/Noncommunicable Chronic Diseases",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "Both grants are from Chinese programs.",
+   "email_scrubbed": 0,
+   "unit_id": "f140",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "18",
+   "text_start": "202162106067/the National Natural Science",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All grants are from Chinese funders.",
+   "email_scrubbed": 0,
+   "unit_id": "f134",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "19",
+   "text_start": "T32 HS000084/HS/AHRQ HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grants are from AHRQ and NIDDK, both US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f053",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "20",
+   "text_start": "U01 DK048412/DK/NIDDK NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All grants are from NIDDK, an NIH institute.",
+   "email_scrubbed": 0,
+   "unit_id": "f049",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "21",
+   "text_start": "T2341016/National Natural Science Foundation of China/",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "All grants are from Chinese funders.",
+   "email_scrubbed": 0,
+   "unit_id": "f182",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "22",
+   "text_start": "ITAH0603230110010001000100100/Ministry of Science",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from a South Korean ministry.",
+   "email_scrubbed": 0,
+   "unit_id": "f199",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "23",
+   "text_start": "1 R21 DA024294/DA/NIDA NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grant is from NIDA, an NIH institute.",
+   "email_scrubbed": 0,
+   "unit_id": "f068",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "24",
+   "text_start": "P30 CA225520/CA/NCI NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "The grants are from NCI and NIGMS, both NIH institutes.",
+   "email_scrubbed": 0,
+   "unit_id": "f149",
+   "batch_id": "fb0007"
+  },
+  {
+   "id": "25",
+   "text_start": "P50 CA148596/CA/NCI NIH HHS/United States",
+   "verdict": "correct",
+   "reader_category": "",
+   "reason": "This is one NCI grant listed in two forms, and NCI is US federal.",
+   "email_scrubbed": 0,
+   "unit_id": "f180",
+   "batch_id": "fb0007"
+  }
+ ]
+}
