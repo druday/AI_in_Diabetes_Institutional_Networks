@@ -1,8 +1,62 @@
+# Python and tool caches
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .ruff_cache/
-.venv/
+.mypy_cache/
+.ipynb_checkpoints/
+*.egg-info/
+/build/
+/dist/
+/.venv/
+/venv/
+
+# Local settings and secrets (never committed)
 .env
-.DS_Store
 config/local/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+~$*
+.idea/
+.vscode/
+
+# Not published: PubMed records and the submitted analysis's data (see data/README.md)
+/data/raw/
+/data/processed/
+/data/llm/
+/outputs/
+
+# Restored from the Zenodo data record by extracting its parts (see data/README.md)
+/zenodo_data/
+data/labels_v2/ror/dump/
+data/labels_v2/ror/archive*.jsonl
+data/labels_v2/ror/matches*.parquet
+data/labels_v2/ror/pass2_details_pilot.parquet
+data/labels_v2/ror/pilot_draw.parquet
+data/labels_v2/ror/pilot_units.txt
+data/labels_v2/ror/unmatched_after_pass2_pilot.txt
+data/labels_v2/ror/local_v2_1/
+data/labels_v2/openalex/
+data/labels_v2/runs/
+data/labels_v2/runs_v2_1/*
+!data/labels_v2/runs_v2_1/full/
+data/labels_v2/runs_v2_1/full/*
+!data/labels_v2/runs_v2_1/full/final_labels.parquet
+!data/labels_v2/runs_v2_1/full/manifest.json
+data/labels_v2/countries_v2_1/unit_country_text_only.parquet
+manuscript_v13/network_explorer/graphml/*.graphml
+outputs_v2/l3_openalex/**/*.parquet
+
+# Not published (kept out of a working copy; see data/README.md)
+outputs_v2/l7_gold/record_v1/
+outputs_v2/l7_gold/record_v2/
+outputs_v2/l7_gold/record_v3/
+outputs_v2/l7_gold/record_v*.zip
+outputs_v2/l7_gold/record_v*_artifact.html
+outputs_v2/analysis_v2_1/interim/
+outputs_v2/analysis_v2_1/preview_d8/
+
+# Local output of the supplement assembler
+/Supplementary_Materials/

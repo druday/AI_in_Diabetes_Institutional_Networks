@@ -15,5 +15,6 @@ the imported labels are in `data/labels_v2/`.
 | `fresh_page/`, `fresh2_page/`, `final_page/` | rating pages of the practice and final labeling rounds |
 | `audit_page/` | the first author's audit of the adjudicated labels (L6) |
 
-Before any public copy: three files name the first author by given name (gold_page_B, settle_page,
-fresh_page/build.py); replace it with "rater A", as `scripts/revision/assemble_supplements.py` does.
+In the public copies the first author's given name, which three of these sources held
+(gold_page_B, settle_page, fresh_page/build.py), is replaced by "rater A" by the release export
+(`scripts/release/export_public.py`, rule "pages"); `RELEASE_MANIFEST.json` lists each changed file.

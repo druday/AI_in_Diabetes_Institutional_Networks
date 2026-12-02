@@ -1,0 +1,68 @@
+{
+  "title": "Temporal Institutional Network Analysis of the Global Evolution of Artificial Intelligence Research in Diabetes: code and data (v2.0.0)",
+  "upload_type": "software",
+  "version": "2.0.0",
+  "publication_date": "2026-12-02",
+  "description": "Code, frozen label tables, human labels and supplementary materials of the revised temporal institutional network analysis of 16,952 PubMed-indexed AI-related diabetes publications (1988-2025): affiliations matched to institutions (ROR v2.16 and local identifiers) and split into standardized units, 22 disciplinary domains under a frozen codebook, countries, funding categories, and the networks of institutions and of standardized units in five count-balanced periods (2016-2025). The large archives (ROR and OpenAlex responses, labeling runs, GraphML files) are in the Zenodo data record doi:10.5281/zenodo.24736183. The paper is in revision at npj Digital Medicine. It supersedes, for the revision, release v1.0.0 of the submitted analysis (doi:10.5281/zenodo.24089677). Licenses: code MIT (LICENSE); data, outputs and supplementary materials CC BY 4.0 (LICENSE-DATA); ROR's and OpenAlex's responses CC0 1.0 as their publishers released them, and the authors' requests archived with them also CC0 1.0.",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Singh, Uday Pratap",
+      "affiliation": "McWilliams School of Biomedical Informatics, University of Texas Health Science Center at Houston, Houston, TX, USA"
+    },
+    {
+      "name": "Misra, Anoop",
+      "affiliation": "Fortis C-DOC Hospital for Diabetes and Allied Sciences, National Diabetes, Obesity and Cholesterol Foundation (N-DOC), and Diabetes Foundation (India), New Delhi, India"
+    },
+    {
+      "name": "Khunti, Kamlesh",
+      "affiliation": "Diabetes Research Centre, University of Leicester, Leicester, UK"
+    },
+    {
+      "name": "Orlander, Philip R.",
+      "affiliation": "Division of Endocrinology, Diabetes and Metabolism, Department of Internal Medicine, McGovern Medical School, University of Texas Health Science Center at Houston, Houston, TX, USA"
+    },
+    {
+      "name": "Shah, Neel",
+      "affiliation": "Division of Endocrinology, Diabetes and Metabolism, Department of Internal Medicine, McGovern Medical School, University of Texas Health Science Center at Houston, Houston, TX, USA"
+    },
+    {
+      "name": "Benis, Arriel",
+      "affiliation": "Department of Biomedical Engineering, Duke University, Durham, NC, USA; Department of Biomedical Informatics, University at Buffalo, Buffalo, NY, USA"
+    },
+    {
+      "name": "Jiang, Xiaoqian",
+      "affiliation": "McWilliams School of Biomedical Informatics, University of Texas Health Science Center at Houston, Houston, TX, USA"
+    }
+  ],
+  "keywords": [
+    "artificial intelligence",
+    "diabetes",
+    "collaboration networks",
+    "interdisciplinarity",
+    "bibliometrics",
+    "digital medicine"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24736183",
+      "relation": "isSupplementedBy",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.24089677",
+      "relation": "isNewVersionOf",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.24378467",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "This release is a supplement to the paper, which is in revision at npj Digital Medicine; the article's DOI is added here when it is published."
+}

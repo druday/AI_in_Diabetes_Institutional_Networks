@@ -7,8 +7,13 @@ string, so the two must mask identically).
 
 - E-mail addresses: one regex, the union of the L2 cleaning rule (units_v2.EMAIL: a space
   before the "@", "163. com", an apostrophe in the local part) and the supplement assembler's
-  standard address regex. Each address becomes the same fixed token, "[e-mail address]": the
-  mask is deterministic, needs no salt, and no hash of an address is ever published.
+  standard address regex, and since 29 Nov 2026 the obfuscated shapes ("jdoe{at}example.org",
+  "jdoe (at) example (dot) org", "jdoe [at] example.org"; a dotted domain is required, so that prose
+  such as "measured (at) baseline" is not read as an address): the OpenAlex archive and the
+  tables parsed from it held six personal addresses written so, which the rule missed. Each
+  address becomes the same fixed token, "[e-mail address]": the mask is deterministic, needs no
+  salt, and no hash of an address is ever published. may_hold_email() is the cheap test before a
+  search ("@" or a bracketed "at"); email_spans() reads only around those anchors.
 - Account IDs (claude.ai user IDs, "u_" and 20 or more characters) become "[account id]", or
   the role the scrub file gives that ID.
 - Names: read from config/local/scrub_names.txt, which is git-ignored and never published, so
@@ -46,8 +51,27 @@ STANDARD_EMAIL = r"[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]
 ONE_LINE_UNITS_EMAIL = UNITS_EMAIL.replace(r"\s?@", r"[ \t]?@").replace(r"\.\s(", r"\.[ \t](")
 if ONE_LINE_UNITS_EMAIL.count("[ \\t]") != 2:  # pragma: no cover
     raise ImportError("units_v2.EMAIL changed: review src/ai_diabetology/deidentify.py")
-EMAIL = re.compile(f"(?:{ONE_LINE_UNITS_EMAIL})|(?:{STANDARD_EMAIL})")
+# An address with its "@" written as "{at}", "(at)" or "[at]" (any case, spaces around it or
+# inside the brackets allowed on the same line) and its dots optionally as "(dot)", "[dot]" or
+# "{dot}". The domain must have at least one dot, so "Nexus [at] One-North" is not an address.
+_SP = r"[ \t]*"
+OBF_AT = rf"(?i:\{{{_SP}at{_SP}\}}|\({_SP}at{_SP}\)|\[{_SP}at{_SP}\])"
+_BRACKET_DOT = rf"{_SP}(?i:\{{{_SP}dot{_SP}\}}|\({_SP}dot{_SP}\)|\[{_SP}dot{_SP}\]){_SP}"
+OBF_DOT = rf"(?:\.|{_BRACKET_DOT})"
+# In the local part a plain "." is already in the character class, so the repeated group's other
+# branch takes only the bracketed dots: the two branches never match the same text. Fault (29 Nov
+# 2026): with OBF_DOT there, both branches matched a ".", and a line with an "@" and a run of
+# dot-separated parts (the explorer's base64 data blocks) took 1.7 s at 22 parts, doubling with
+# each part. The language matched is unchanged.
+OBFUSCATED_EMAIL = (
+    rf"[A-Za-z0-9_%+-](?:[A-Za-z0-9._%+-]|{_BRACKET_DOT}(?=[A-Za-z0-9_%+-]))*{_SP}{OBF_AT}{_SP}"
+    rf"[A-Za-z0-9-]+(?:{OBF_DOT}[A-Za-z0-9-]+)*{OBF_DOT}[A-Za-z]{{2,}}\b"
+)
+EMAIL = re.compile(f"(?:{ONE_LINE_UNITS_EMAIL})|(?:{STANDARD_EMAIL})|(?:{OBFUSCATED_EMAIL})")
 EMAIL_TOKEN = "[e-mail address]"
+# where an address can be: an "@" or a bracketed "at"
+EMAIL_HINT = re.compile(rf"@|{OBF_AT}")
+WINDOW = 256
 
 ACCOUNT = re.compile(r"\bu_[A-Za-z0-9_-]{20,}")
 ACCOUNT_TOKEN = "[account id]"
@@ -60,6 +84,8 @@ RATER_ROLES = frozenset({"rater A", "rater B", "the first author"})
 RESERVED_DOMAIN = re.compile(
     r"(?i)@\s?(?:[\w-]+\.)*(?:example\.\s?(?:org|com|net)|[\w-]+\.(?:test|invalid))\b"
 )
+_OBF_AT_RE = re.compile(rf"{_SP}{OBF_AT}{_SP}")
+_OBF_DOT_RE = re.compile(rf"{_SP}(?i:\{{{_SP}dot{_SP}\}}|\({_SP}dot{_SP}\)|\[{_SP}dot{_SP}\]){_SP}")
 
 
 # ----------------------------------------------------------------------------- e-mail
@@ -80,9 +106,61 @@ def mask(text) -> str:
     return mask_emails(text)[0]
 
 
+def may_hold_email(text) -> bool:
+    """False when the text has neither an "@" nor a bracketed "at", so holds no address."""
+    return bool(text) and bool(EMAIL_HINT.search(text))
+
+
+def email_spans(text: str) -> list[tuple[int, int]]:
+    """The (start, end) of every address, read only within WINDOW characters of each anchor
+    ("@" or a bracketed "at"), so that a long text without addresses is not searched letter by
+    letter."""
+    if not may_hold_email(text):
+        return []
+    spans: set[tuple[int, int]] = set()
+    for h in EMAIL_HINT.finditer(text):
+        for m in EMAIL.finditer(text, max(0, h.start() - WINDOW), h.end() + WINDOW):
+            if m.start() <= h.start() < m.end():
+                spans.add((m.start(), m.end()))
+    return sorted(spans)
+
+
+def mask_lines(text: str, token: str = EMAIL_TOKEN, keep_reserved: bool = False
+               ) -> tuple[str, int]:
+    """Every address masked line by line, only on the lines that may hold one (an address never
+    spans a line); with keep_reserved, addresses on the reserved example domains are kept (the
+    pass every published file goes through: invented addresses in code and tests stay)."""
+    text = "" if text is None else str(text)
+    if not may_hold_email(text):
+        return text, 0
+    lines, n = text.split("\n"), 0
+    for i, line in enumerate(lines):
+        if may_hold_email(line):
+            if keep_reserved:
+                k = 0
+
+                def one(m: re.Match) -> str:
+                    nonlocal k
+                    if is_reserved(m.group(0)):
+                        return m.group(0)
+                    k += 1
+                    return token
+
+                lines[i] = EMAIL.sub(one, line)
+            else:
+                lines[i], k = EMAIL.subn(token, line)
+            n += k
+    return "\n".join(lines), n
+
+
+def normalize_address(address: str) -> str:
+    """An obfuscated address written plainly ("{at}" as "@", "(dot)" as ".")."""
+    return _OBF_DOT_RE.sub(".", _OBF_AT_RE.sub("@", address))
+
+
 def is_reserved(address: str) -> bool:
-    """True for an address on a domain reserved for examples."""
-    return bool(RESERVED_DOMAIN.search(address))
+    """True for an address on a domain reserved for examples (obfuscated or not)."""
+    return bool(RESERVED_DOMAIN.search(normalize_address(address)))
 
 
 # ----------------------------------------------------------------------------- account IDs
@@ -124,20 +202,30 @@ def parse_scrub_names(text: str) -> list[ScrubName]:
     return sorted(set(out), key=lambda e: (-len(e.name), e.name))
 
 
-def load_scrub_names(path: Path | None = None, required: bool = False) -> list[ScrubName]:
+def load_scrub_names(
+    path: Path | None = None, required: bool = False, warn: bool = True
+) -> list[ScrubName]:
     """The scrub file's entries. A missing or empty file warns and scrubs nothing, or, when
-    required, stops."""
+    required, stops; with warn=False it is silent (the record builders read the list at import
+    and stop without it when they write a record). Fault (29 Nov 2026): the two
+    record builders warned at import, so the public repository's test run, which has no scrub
+    list, printed 15 warnings that read like a failure of the release's de-identification."""
     path = path or scrub_path()
     entries = parse_scrub_names(path.read_text(encoding="utf-8")) if path.is_file() else []
     if not entries:
-        msg = (
-            f"No names to scrub: {path} is missing or empty. Names are not scrubbed. "
-            "Create it (one name per line, optionally ' -> ' and a role) before any public copy."
-        )
+        msg = no_names_message(path)
         if required:
             raise SystemExit(msg)
-        warnings.warn(msg, stacklevel=2)
+        if warn:
+            warnings.warn(msg, stacklevel=2)
     return entries
+
+
+def no_names_message(path: Path | None = None) -> str:
+    return (
+        f"No names to scrub: {path or scrub_path()} is missing or empty. Names are not scrubbed. "
+        "Create it (one name per line, optionally ' -> ' and a role) before any public copy."
+    )
 
 
 def require_scrub_names(path: Path | None = None) -> list[ScrubName]:

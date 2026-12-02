@@ -825,6 +825,7 @@ def _fake_inputs(tmp_path, monkeypatch, l8):
     monkeypatch.setattr(l8, "COHORT", tmp_path / "cohort.parquet")
 
 
+@pytest.mark.needs_git_head
 def test_dry_run_writes_under_out_and_may_repeat(tmp_path, monkeypatch):
     l8 = load_script()
     _fake_inputs(tmp_path, monkeypatch, l8)
@@ -854,6 +855,7 @@ def test_dry_run_writes_under_out_and_may_repeat(tmp_path, monkeypatch):
     l8.run("text_only", out, None, "country_code", dry_run=True)    # a dry run may repeat
 
 
+@pytest.mark.needs_git_head
 def test_final_stage_dry_run_records_the_registry(tmp_path, monkeypatch):
     l8 = load_script()
     _fake_inputs(tmp_path, monkeypatch, l8)

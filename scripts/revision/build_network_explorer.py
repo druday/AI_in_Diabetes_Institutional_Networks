@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Manuscript v7: one interactive explorer of the harmonized collaboration networks, by institution
-and by unit.
+"""Manuscript v11: one interactive explorer of the collaboration networks, by institution and by
+standardized unit.
 
 Replaces the submitted per-period pyvis files (outputs/networks_html/ and
 outputs/networks_html_funding/, drawn on raw affiliation strings; frozen, superseded) with one
@@ -14,21 +14,29 @@ standalone page with two views of the same publications:
   window, each whole and by funding stratum (24 views). The build stops unless every view's
   counts and metrics equal the run's (a3_network/network_by_window.csv,
   a10_funding/network_by_stratum.csv) and each period's institution table equals
-  a3_network/institutions_by_period.csv;
-- the unit view: nodes are the labeling units (data/labels_v2/units.parquet: the cleaned,
-  deduplicated affiliations, the departments, centers, schools and hospitals) on the same
-  network-series publications, including units whose institution was not identified; ties are
-  units sharing a publication, weight 1/(n_units - 1) per pair, as A13 counts unit pairs
-  (network_v2_1.unit_pair_table). The build stops unless, for every window and funding stratum,
-  the eligible publications (two or more units) and the unit pairs within one institution,
-  between institutions and with an unidentified unit equal a13_within_between/
-  pairs_by_window.csv. A unit whose text holds an e-mail address is left out of the unit view
-  (network_explorer.drop_unit; none in this run); the counts shown are then those of the kept
-  units, and both are recorded.
+  a3_network/institutions_by_period.csv. Unchanged from the v10 page;
+- the unit view (v11; Uday, 30 Nov 2026: "when it's at a unit level, it is like a standardized
+  unit"): nodes are the standardized units of rules v2 (config/units_std_v2.yaml, frozen by its
+  lock; data/labels_v2/units_std/v2/, built by scripts/revision/unit_std_build.py): the units of
+  one institution whose names are one after normalization, shown by their most frequent
+  spelling, with their members' majority domain. Units that name no department (V23) and units
+  without an institution are not nodes (S1, S6). Ties are standardized units sharing a
+  publication, weight 1/(n - 1) per pair for a publication with n standardized units. Every
+  unit view is the standardized-unit network network_v2_1 builds with the node set swapped
+  (network_explorer.std_unit_node_map -> publication_nodes, build_window, network_row,
+  edge_table, institution_table); the build stops unless, for every window and funding
+  stratum, the nodes, the publications of each node, the ties, their weights and publication
+  counts, strength, components, the largest component, isolates and the publications equal
+  that network (network_explorer.compare_unit_view). When the unit-level run
+  (outputs_v2/analysis_v2_1/units_std_v2/) exists, its network tables are compared too. The
+  v10 page drew the cleaned but unstandardized units (data/labels_v2/units.parquet), so one
+  department written three ways was three nodes.
 
-Every input file read here must have the sha256 the run's manifest records (outputs_v2/
-analysis_v2_1/institutions_validated/MANIFEST.json), and the run tables compared against must
-have the manifest's output sha256.
+Every input file read here must have the sha256 the institution run's manifest records
+(outputs_v2/analysis_v2_1/institutions_validated/MANIFEST.json), and the run tables compared
+against must have the manifest's output sha256. The standardized-unit tables must have the
+sha256 their build's manifest records (outputs_v2/unit_std/v2/manifest.json), the rules file
+the sha256 its lock records, and the inputs both builds share must be the same files.
 
 Layouts (network_explorer.structured_layout; seeds fixed): Louvain communities (networkx,
 weighted), each connected component laid out on its own, the large ones in two levels with every
@@ -39,42 +47,53 @@ turned onto the pooled view and strata onto their window. Unit views: the compon
 grid, largest first, left to right and top to bottom (most are one publication's clique, which
 rings would pack too tightly to read); one layout per window (the strata show the window's
 positions and communities), and a second one with each institution's units drawn together
-(grouped_layout). The page can run ForceAtlas2 live from these
-positions (a web worker written into the page; LinLog attraction, the mean tie weighted 1). The
-page draws ties inside a community clearly and ties between communities faintly (these are about
-a quarter of the ties drawn but most of their length). "Show its units" lays out one institution's
-units and their partner units in the browser by ForceAtlas2 on their ties, so that each
-publication's units gather into a clique (or, arranged by institution, each partner institution's
-units in a group around the middle).
+(grouped_layout). The page can run ForceAtlas2 live from these positions (a web worker written
+into the page; LinLog attraction, the mean tie weighted 1). The page draws ties inside a
+community clearly and ties between communities faintly. "Show its units" lays out one
+institution's standardized units and their partner units in the browser by ForceAtlas2 on their
+ties (or, arranged by institution, each partner institution's units in a group around the
+middle).
 
 Per institution the page also shows the domain mix of its units' final codes (audit overrides
-applied): for each code and analysis group A-H, the number of the view's publications in which
-the institution has a unit of it, its dominant group and its dominant domain code (the most such
-publications, ties to the first; over V01-V22 only, so V23 and unresolved never dominate;
-network_explorer.dominant). The map can be colored by either; the 22 code colors are tokens of
-the page, chosen to be told apart (not shades of the group colors) and validated with the
-dataviz palette checks. check.json holds the values the page must reproduce, per
-institution view and per unit view (scripts/revision/check_network_explorer.mjs).
+applied; the cleaned units, V23 included, as the institution-level run counts them): for each
+code and analysis group A-H, the number of the view's publications in which the institution has
+a unit of it, its dominant group and its dominant domain code (network_explorer.dominant). Its
+list of units is its standardized units with their publications in the view. A standardized
+unit is shown by its display name (S7; with its site after a comma when named sites split its
+name, S4), its institution, its domain (S5), its number of member units and of written forms
+(the distinct spellings of its members' names, unit_std.draw_key), listed in its panel.
+check.json holds the values the page must reproduce, per institution view and per unit view
+(scripts/revision/check_network_explorer.mjs), with a digest of every standardized unit's
+institution, domain and counts and of every unit view's nodes.
 
-Unit texts are the cleaned affiliations; the page shows them after network_explorer.
-display_unit_text (author tags, correspondence notes and personal names removed). ROR acronyms
-are shown without their language tags ("no_lang_code: BUH; en: HUB" -> "BUH, HUB"). No model
-calls and no network access; the page loads sigma.js 2.4.0 and graphology 0.25.4 from cdnjs
-(jsDelivr as fallback) unless --vendor DIR holds graphology.umd.min.js and sigma.min.js, which
-are then inlined so the page works offline. The data are embedded gzip-compressed and
-base64-encoded: one blob for the institution views, the units and the publications, unpacked
-when the page opens, and one per window for the unit layouts, unpacked when that unit view is
-first opened.
+Displayed names pass network_explorer.display_unit_text (author tags, correspondence notes and
+personal names removed) with three arguments (v11 review, 30 Nov 2026): the authors of the
+unit's own publications (FAU and AU of data/raw, read-only), whose names are removed (a bare name
+withheld, a name before a unit word or in a trailing quote cut); the gazetteer (every city and
+region of the ROR dump, the institutions' cities) and the institution's own names and acronyms,
+which are never read as a surname in parentheses. A unit that is the institution itself is shown
+by the institution's name (S7). The build stops when two units of one institution show one name
+made from different names (unless an author's name was removed) or a shown text holds a name of
+an author of the unit's publications; check.json carries SHA-256 digests of every cohort
+author's folded full name and lists the spans kept (eponyms, places, institution names). ROR
+acronyms are shown without their language tags. No model calls and no network access; the page
+loads sigma.js 2.4.0 and graphology 0.25.4 from cdnjs (jsDelivr as fallback) unless --vendor DIR
+holds graphology.umd.min.js and sigma.min.js, which are then inlined so the page works offline.
+The data are embedded gzip-compressed and base64-encoded: one blob for the institution views, the
+units and the publications, unpacked when the page opens, and one per window for the unit
+layouts, unpacked when that unit view is first opened.
 
 Usage:
-    python scripts/revision/build_network_explorer.py [--run DIR] [--out DIR] [--vendor DIR]
-        [--no-artifact-page]
-Writes (into --out, default manuscript_v7/network_explorer/):
+    python scripts/revision/build_network_explorer.py [--run DIR] [--units-run DIR] [--out DIR]
+        [--vendor DIR] [--no-artifact-page]
+Writes (into --out, default manuscript_v11/network_explorer/; manuscript_v7/ and v10/ are kept
+as they are):
     network_explorer.html, network_explorer.artifact.html (not with --no-artifact-page, the
     release build: the page without its document skeleton, for a claude.ai artifact; a stale
     copy from an earlier build is removed), check.json, build_manifest.json,
     data/views.csv, data/nodes.parquet, data/edges.parquet, data/institutions.parquet,
-    data/units.parquet, data/unit_views.csv, data/unit_nodes.parquet, data/unit_ties.parquet
+    data/units.parquet (the standardized units), data/unit_views.csv, data/unit_nodes.parquet,
+    data/unit_ties.parquet
 """
 
 from __future__ import annotations
@@ -108,7 +127,13 @@ from ai_diabetology.analysis_v2_1 import label_codes  # noqa: E402
 from ai_diabetology.geography_v2 import COUNTRY_NAME  # noqa: E402
 
 RUN_DEFAULT = ROOT / "outputs_v2/analysis_v2_1/institutions_validated"
-OUT_DEFAULT = ROOT / "manuscript_v7/network_explorer"
+OUT_DEFAULT = ROOT / "manuscript_v11/network_explorer"  # v7 and v10 copies are kept as built
+UNITS_RUN_DEFAULT = ROOT / "outputs_v2/analysis_v2_1/units_std_v2"
+STD_DATA = ROOT / "data/labels_v2/units_std/v2"
+STD_MANIFEST = ROOT / "outputs_v2/unit_std/v2/manifest.json"
+STD_RULES = ROOT / "config/units_std_v2.yaml"
+STD_LOCK = ROOT / "config/units_std_v2.lock.json"
+RAW = ROOT / "data/raw"  # the PubMed records (read-only): the cohort's author names
 TEMPLATE = ROOT / "scripts/revision/network_explorer_template.html"
 ANALYSIS_YAML = ROOT / "config/analysis_v2_1.yaml"
 CODEBOOK_PROMPT = ROOT / "config/prompts/codebook_v2_1_prompt.md"
@@ -130,6 +155,10 @@ ROUTE_LABELS = [
     "Local registry",
     "Not identifiable",
 ]
+# The standard name of an analysis group where the codebook draft's differs
+# (docs/revision/TERMINOLOGY_V10.md: group C is always "clinical medicine"; the draft's "Other
+# clinical medicine" reached the v7 page's highlight-by-group control).
+GROUP_NAME_STANDARD = {"C": "Clinical medicine"}
 TOP_COMMUNITIES = 10  # communities named in the legend
 MINW = (0, 0.05, 0.1, 0.25, 0.5, 1, 2, 5)  # the page's minimum tie weight steps
 MINW_DEFAULT = 2  # 0.1: ties from one publication with more than 11 nodes are hidden at first
@@ -211,11 +240,12 @@ def write_pages(out: Path, head: str, body: str, artifact: bool = True) -> tuple
     return page, artifact_page
 
 
-def page_fields(page: Path, artifact_page: Path | None) -> dict:
-    """The manifest's page entries; artifact_page only when that variant was written."""
-    fields = {"page": rel(page), "page_bytes": page.stat().st_size}
+def page_fields(page: Path, artifact_page: Path | None, out: Path | None = None) -> dict:
+    """The manifest's page entries; artifact_page only when that variant was written. Paths as
+    out_rel gives them (relative to the repository, or to out when out lies outside it)."""
+    fields = {"page": out_rel(page, out), "page_bytes": page.stat().st_size}
     if artifact_page is not None:
-        fields["artifact_page"] = rel(artifact_page)
+        fields["artifact_page"] = out_rel(artifact_page, out)
     return fields
 
 
@@ -229,6 +259,34 @@ def rel(path: Path) -> str:
     """The path relative to the repository, or absolute when it lies outside (a test build)."""
     p = path.resolve()
     return str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p)
+
+
+def out_rel(path: Path, out: Path | None = None) -> str:
+    """An output's path for the manifest: relative to the repository when --out lies inside it
+    (as the shipped manifest records), else relative to --out. Fault (29 Nov 2026): a build with
+    --out outside the repository wrote absolute paths, with the home folder, into
+    build_manifest.json."""
+    p = path.resolve()
+    if p.is_relative_to(ROOT) or out is None:
+        return rel(p)
+    o = out.resolve()
+    return p.relative_to(o).as_posix() if p.is_relative_to(o) else rel(p)
+
+
+DUMP_RECORD = (
+    "the ROR data dump v2.16, published by ROR (doi:10.5281/zenodo.24378467); it is not "
+    "redistributed with this release"
+)
+
+
+def require_dump(path: Path) -> None:
+    """Stops with the place to get the ROR dump from when it is not at its path. Fault (29 Nov
+    2026): a public clone has no dump, and the build ended in a raw FileNotFoundError."""
+    if not path.is_file():
+        raise BuildError(
+            f"The ROR dump is missing: {rel(path)}. The build needs {DUMP_RECORD}; place the zip "
+            "at data/labels_v2/ror/dump/v2.16-2026-11-19-ror-data.zip."
+        )
 
 
 def git_head() -> str:
@@ -300,6 +358,98 @@ def check_inputs(run: Path, paths: dict[str, Path]) -> dict[str, Any]:
     }
 
 
+STD_TABLES = ("std_units.parquet", "std_unit_table.parquet")
+
+
+def check_std_inputs(record: dict, std_data: Path = STD_DATA) -> dict[str, Any]:
+    """The standardized-unit tables are the ones their build recorded, built under the frozen
+    rules, from the same inputs as the institution run. Fault (30 Nov 2026): the unit view must
+    show the standardized units of rules v2; a table rebuilt under other rules, or from other
+    labels or institution matches than the run's, would draw another network than the
+    unit-level analysis."""
+    man = json.loads(STD_MANIFEST.read_text())
+    lock = json.loads(STD_LOCK.read_text())
+    problems = []
+    rules_sha = sha(STD_RULES)
+    if not (rules_sha == lock["sha256"] == man["rules_sha256"] == man["lock"]["sha256"]):
+        problems.append(f"{rel(STD_RULES)} is not the frozen rules its lock and build record")
+    tables = {}
+    for name in STD_TABLES:
+        path = std_data / name
+        got = sha(path)
+        tables[rel(path)] = got
+        if man["outputs_sha256"].get(rel(path)) != got:
+            problems.append(f"{rel(path)} differs from the standardized-unit build's output")
+    shared = sorted(set(man["inputs_sha256"]) & set(record["inputs_sha256"]))
+    for r in shared:
+        if man["inputs_sha256"][r] != record["inputs_sha256"][r]:
+            problems.append(f"{r}: the standardized units were built from another file")
+    if len(shared) < 6:
+        problems.append(f"only {len(shared)} inputs are shared with the institution run")
+    if problems:
+        raise BuildError("Standardized units: " + "; ".join(problems))
+    return {
+        "manifest": rel(STD_MANIFEST),
+        "manifest_sha256": sha(STD_MANIFEST),
+        "rules": rel(STD_RULES),
+        "rules_sha256": rules_sha,
+        "lock": rel(STD_LOCK),
+        "lock_sha256": sha(STD_LOCK),
+        "build_commit": man["commit"],
+        "tables_sha256": tables,
+        "inputs_shared_with_run": shared,
+    }
+
+
+UNITS_RUN_TABLES = ("a3_network/network_by_window.csv", "a10_funding/network_by_stratum.csv")
+
+
+def units_run_tables(units_run: Path, std: dict) -> dict[str, Any] | None:
+    """The unit-level run's network tables, when that run exists and was built from these
+    standardized-unit tables; None when it does not exist yet."""
+    man_path = units_run / "MANIFEST.json"
+    if not man_path.is_file():
+        return None
+    man = json.loads(man_path.read_text())
+    ins = man.get("inputs_sha256", {})
+    for r, digest in std["tables_sha256"].items():
+        if r in ins and ins[r] != digest:
+            raise BuildError(f"The unit-level run {rel(units_run)} read another {r}.")
+    out: dict[str, Any] = {
+        "run": rel(units_run),
+        "manifest_sha256": sha(man_path),
+        "commit": man.get("commit"),
+        "tables": {},
+    }
+    for t in UNITS_RUN_TABLES:
+        path = units_run / t
+        if path.is_file():
+            if man.get("outputs_sha256", {}).get(t) not in (None, sha(path)):
+                raise BuildError(f"{rel(path)} differs from its run's manifest.")
+            out["tables"][t] = run_names(pd.read_csv(path))
+    return out
+
+
+# the unit-level run names a network's nodes "nodes" (network_v2_1 says "institutions")
+RUN_COLUMN_NAMES = {
+    "n_nodes": "n_institutions",
+    "n_publications_no_node": "n_publications_no_institution",
+    "n_units_not_node": "n_units_unidentified",
+    "n_occurrences_not_node": "n_occurrences_unidentified",
+    "n_publications_with_not_node": "n_publications_with_unidentified",
+}
+
+
+def run_names(t: pd.DataFrame) -> pd.DataFrame:
+    """The unit-level run's table with network_v2_1's column names, standardized-unit rows only
+    (the run's network_by_window.csv holds every level of the four-level table). Fault (30 Nov
+    2026): the first comparison found four rows per window, one per level, and none of the
+    node counts under network_v2_1's names."""
+    if "level" in t.columns:
+        t = t.loc[t["level"] == "standardized_units"]
+    return t.rename(columns=RUN_COLUMN_NAMES).reset_index(drop=True)
+
+
 def code_and_group_names(cfg: dict) -> tuple[dict[str, str], dict[str, str], dict[str, str]]:
     names = {}
     for line in CODEBOOK_PROMPT.read_text().splitlines():
@@ -308,6 +458,7 @@ def code_and_group_names(cfg: dict) -> tuple[dict[str, str], dict[str, str], dic
             names[m.group(1)] = m.group(2).strip()
     names["UNRESOLVED"] = "Unresolved"
     group_names = dict(re.findall(r"\|\s*([A-H])\. ([^|]+?)\s*\|", CODEBOOK_DRAFT.read_text()))
+    group_names.update(GROUP_NAME_STANDARD)
     group_of = {c: g for g, cs in cfg["groups"].items() for c in cs}
     missing = [c for c in CODES if c not in names] + [g for g in GROUPS if g not in group_names]
     if missing:
@@ -336,8 +487,49 @@ def read_dump_csv(path: Path) -> pd.DataFrame:
             .str.strip(),
             "types": d["types"].str.replace(";", ",").str.strip(),
             "admin1": first(d["locations.geonames_details.country_subdivision_name"]),
+            # every name (display, label, alias, acronym; language tags dropped), ";"-joined
+            "names_all": (
+                d["names.types.ror_display"]
+                + ";"
+                + d["names.types.label"]
+                + ";"
+                + d["names.types.alias"]
+                + ";"
+                + d["names.types.acronym"]
+            ).str.replace(r"(?:^|(?<=;))\s*[a-z]{2,3}(?:_[a-z]+)*\s*:\s*", "", regex=True),
+            # every location's city and region, ";"-joined (the gazetteer unit_std reads from
+            # the same dump's JSON)
+            "places": d["locations.geonames_details.name"]
+            + ";"
+            + d["locations.geonames_details.country_subdivision_name"],
         }
     ).set_index("ror_id")
+
+
+def read_authors(raw: Path = RAW) -> tuple[dict[int, ne.PersonNames], ne.PersonNames, dict]:
+    """The authors of every PubMed record in data/raw (read-only): per PMID their full names
+    (FAU, "Surname, Forename") and short names (AU, surnames), folded
+    (network_explorer.person_names_from_authors); all of them together; and the files read
+    with their sha256. Fault (v11 review, 30 Nov 2026): rule S2 took an author's name as the
+    unit name in 14 standardized units, and display_unit_text did not catch it."""
+    files = sorted(raw.glob("*.jsonl"))
+    if not files:
+        raise BuildError(f"No PubMed records under {rel(raw)}.")
+    by_pmid: dict[int, ne.PersonNames] = {}
+    for f in files:
+        with f.open(encoding="utf-8") as fh:
+            for line in fh:
+                r = json.loads(line)
+                pm = int(r["PMID"])
+                one = ne.person_names_from_authors(r.get("FAU") or [], r.get("AU") or [])
+                by_pmid[pm] = ne.PersonNames.union([by_pmid[pm], one]) if pm in by_pmid else one
+    record = {"files_sha256": {rel(f): sha(f) for f in files}, "records": len(by_pmid)}
+    return by_pmid, ne.PersonNames.union(by_pmid.values()), record
+
+
+def name_sha(key: str) -> str:
+    """check.json's digest of a folded full name (network_explorer.name_key)."""
+    return hashlib.sha256(key.encode("utf-8")).hexdigest()
 
 
 def who_region(code: Any) -> str:
@@ -403,6 +595,85 @@ def check_institutions(t: pd.DataFrame, ref: pd.DataFrame, what: str) -> None:
 # --------------------------------------------------------------------------------------
 
 
+def check_shown_names(
+    su: pd.DataFrame,
+    labels: list[str],
+    forms_shown: list[list[str]],
+    inst_name: pd.Series,
+    inst_ids: np.ndarray,
+    all_authors: ne.PersonNames,
+    pn_of: dict[str, ne.PersonNames],
+    gazetteer: frozenset[str],
+) -> tuple[list[list[str]], list[list]]:
+    """Two checks of the names the page shows (v11 review, 30 Nov 2026).
+
+    1. Two standardized units of one institution that show one name (casefolded) must have had
+    one name before display_unit_text, or have lost a cohort author's name (the same unit
+    written with and without an author tag). Fault: "(Shenzhen)", "(Shanghai)" and other
+    places were cut as surnames, so two units at one university read the same; refused. The
+    pairs allowed are returned.
+
+    2. No shown text or written form holds, in the shapes network_explorer.name_spans takes, the
+    full name of an author of the unit's own publications (refused); a span that is another
+    cohort author's full name is listed with its reason (a place, the institution's own name,
+    or a name that is no author of the unit's publications: an eponym such as "<name> School of
+    Medicine"), so that check_network_explorer.mjs, which tests every span against the digests
+    of all the cohort's full names, accepts exactly these."""
+    before = [
+        (inst_name.iloc[int(g)] if it else lab).casefold()
+        for g, it, lab in zip(su["inst"], su["institution_itself"], labels, strict=True)
+    ]
+    shown = pd.DataFrame(
+        {
+            "inst": su["inst"].to_numpy(),
+            "text": [t.casefold() for t in su["text"]],
+            "before": before,
+            "edited": su["text_status"].eq("edited").to_numpy(),
+            "person": su["person_removed"].to_numpy(),
+            "id": su["std_unit_id"].to_numpy(),
+        }
+    ).loc[su["text_status"].ne("withheld").to_numpy()]
+    allowed, bad = [], []
+    for (_g, _t), grp in shown.groupby(["inst", "text"]):
+        if len(grp) < 2 or grp["before"].nunique() < 2:
+            continue
+        cut = grp.loc[grp["before"] != grp["text"]]
+        (allowed if cut["person"].all() else bad).append(sorted(grp["id"]))
+    if bad:
+        raise BuildError(
+            f"{len(bad)} sets of standardized units of one institution show one name that "
+            f"display_unit_text made from different names, e.g. {bad[:3]}."
+        )
+    digests = {name_sha(k) for k in all_authors.full_names()}
+    kept, leaked = [], []
+    for i, (k, text) in enumerate(zip(su["std_unit_id"], su["text"], strict=True)):
+        own = None
+        for fi, x in [(-1, text), *enumerate(forms_shown[i])]:
+            for span in ne.name_spans(x):
+                key = ne.name_key(span)
+                d = name_sha(key) if key else ""
+                if d not in digests:
+                    continue
+                if fi < 0 and su["institution_itself"].iloc[i]:
+                    reason = "the institution's name"
+                elif ne._is_place(span, gazetteer):
+                    reason = "a place"
+                else:
+                    if own is None:
+                        own = set(pn_of[k].full_names()) if k in pn_of else set()
+                    if key in own:
+                        leaked.append((k, fi))
+                        continue
+                    reason = "no author of the unit's publications"
+                kept.append([i, fi, d, reason])
+    if leaked:
+        raise BuildError(
+            f"{len(leaked)} shown unit texts or written forms hold the name of an author of "
+            f"the unit's publications, e.g. {leaked[:3]}."
+        )
+    return allowed, kept
+
+
 def community_names(comm: np.ndarray, owner: np.ndarray, score: np.ndarray, k: int) -> list:
     """For the k largest communities (labels ranked by size): [owner, size], owner the member
     institution (owner per node, -1 none) with the highest summed score (ties: the smaller
@@ -421,12 +692,21 @@ def community_names(comm: np.ndarray, owner: np.ndarray, score: np.ndarray, k: i
     return out
 
 
-def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True) -> dict:
+def build(
+    run: Path,
+    out: Path,
+    vendor: Path | None,
+    artifact_page: bool = True,
+    units_run: Path = UNITS_RUN_DEFAULT,
+) -> dict:
     t_start = time.perf_counter()
     times: dict[str, float] = {}
     cfg = yaml.safe_load(ANALYSIS_YAML.read_text())
     paths = input_paths(cfg)
+    require_dump(paths["ror_dump"])
     record = check_inputs(run, paths)
+    std_record = check_std_inputs(record)
+    units_run_info = units_run_tables(units_run, std_record)
     code_names, group_names, group_of = code_and_group_names(cfg)
     if sorted(group_of) != DOMAIN_CODES:  # the dominant code is taken over V01-V22 only
         raise BuildError(f"The analysis groups cover {sorted(group_of)}, not V01-V22.")
@@ -439,11 +719,23 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
         raise BuildError(f"Codes outside the codebook: {unknown}.")
     cohort = pd.read_parquet(paths["cohort"])
     occ = pd.read_parquet(paths["occurrences"], columns=["pmid", "unit_id"])
-    units = pd.read_parquet(paths["units"], columns=["unit_id", "unit_text"])
     institutions = pd.read_parquet(paths["institutions"])
     registry = pd.read_parquet(paths["local_registry"])
     funding = pd.read_parquet(paths["funding"])
     dump = read_dump_csv(paths["ror_dump"])
+    std_units = pd.read_parquet(
+        STD_DATA / "std_units.parquet",
+        columns=[
+            "unit_id",
+            "std_unit_id",
+            "is_node",
+            "institution_id",
+            "unit_name",
+            "n_publications",
+        ],
+    )
+    std_table = pd.read_parquet(STD_DATA / "std_unit_table.parquet")
+    authors_of, all_authors, authors_record = read_authors()
     times["read"] = time.perf_counter() - t_start
 
     # --- networks, exactly as the run built them --------------------------------------
@@ -555,10 +847,11 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
     region_rank = {r: i for i, r in enumerate(REGIONS)}
 
     # --- units and publications of the network series, 2016-2025 -----------------------
-    # Every unit on a network-series publication of the pooled window: those whose institution
-    # is identified first (by institution, then publications), then the others. Every such
-    # publication with a unit, its units ascending; f marks the publications of the institution
-    # networks (at least one identified institution).
+    # The cleaned units on a network-series publication of the pooled window give the
+    # institutions' domain mix (as the institution-level run counts units: V23 included): those
+    # whose institution is identified first (by institution, then publications), then the others.
+    # Every such publication with a unit, its units ascending; f marks the publications of the
+    # institution networks (at least one identified institution).
     t0 = time.perf_counter()
     series = pp.loc[pp["year"].between(*POOLED), ["pmid", "year"]]
     oa = occ.assign(
@@ -579,20 +872,12 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
     u["code"] = u["unit_id"].map(codes)
     if u["code"].isna().any():
         raise BuildError("A unit on a network-series publication has no final code.")
-    text = units.set_index("unit_id")["unit_text"].reindex(u["unit_id"])
-    if text.isna().any():
-        raise BuildError("A unit has no text in units.parquet.")
-    shown = [ne.display_unit_text(x) for x in text]
-    u["text"] = [s for s, _ in shown]
-    u["text_status"] = [k for _, k in shown]
-    u["dropped"] = [ne.drop_unit(x) for x in text]
     irow = institutions.assign(unit_id=institutions["unit_id"].astype(str)).set_index("unit_id")
     u["route"] = u["unit_id"].map(irow["route"])
     if not u["route"].isin(ROUTES).all():
         raise BuildError("A unit has a route outside the five routes.")
     if (u["unidentified"] != u["route"].eq("not_identifiable")).any():
         raise BuildError("Units without an institution are not exactly the not_identifiable ones.")
-    n_ident = int((~u["unidentified"]).sum())
     uidx = {k: i for i, k in enumerate(u["unit_id"])}
     oa["u"] = oa["unit_id"].map(uidx)
     oa = oa.sort_values(["pmid", "u"]).reset_index(drop=True)
@@ -614,8 +899,8 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
         raise BuildError("A publication of the series has no funding stratum.")
     pub_str = pub_str.to_numpy().astype(int)
     counts = oa.groupby("pmid").size().reindex(pmids_all).to_numpy()
-    unit_ptr = np.concatenate([[0], np.cumsum(counts)])
-    unit_list = oa["u"].to_numpy()
+    mix_ptr = np.concatenate([[0], np.cumsum(counts)])
+    mix_list = oa["u"].to_numpy()
     pooled_wi = len(wins) - 1
 
     def selection(wi: int, si: int, f_only: bool) -> np.ndarray:
@@ -628,6 +913,143 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
         if not np.array_equal(pmids_all[selection(v["wi"], v["si"], True)], np.sort(v["w"].pmids)):
             raise BuildError(f"{v['window']}: the page would select other publications.")
     times["units"] = time.perf_counter() - t0
+
+    # --- standardized units: the nodes of the unit views ---------------------------------
+    # Every standardized unit on a network-series publication of the pooled window, ordered by
+    # institution, then publications; each publication's standardized units ascending (none on
+    # a publication whose units are all V23 or without an institution).
+    t0 = time.perf_counter()
+    snm = ne.std_unit_node_map(std_units)
+    spn, spp = nw.publication_nodes(occ, snm, cohort)
+    stab = std_table.assign(std_unit_id=std_table["std_unit_id"].astype(str))
+    stab = stab.set_index("std_unit_id")
+    if stab.index.duplicated().any():
+        raise BuildError("The standardized unit table lists a unit more than once.")
+    spo = spn.loc[spn["year"].between(*POOLED), ["pmid", "node_id"]].copy()
+    spo["node_id"] = spo["node_id"].astype(str)
+    if not spo["pmid"].isin(pmids_all).all():
+        raise BuildError("A publication with a standardized unit has no unit.")
+    spubs = spo.groupby("node_id").size()
+    su = pd.DataFrame({"std_unit_id": spubs.index.astype(str), "pooled_pubs": spubs.to_numpy()})
+    if not su["std_unit_id"].isin(stab.index).all():
+        raise BuildError("A standardized unit of the node map is not in the unit table.")
+    srow_of = stab.reindex(su["std_unit_id"])
+    su["institution_id"] = srow_of["institution_id"].astype(str).to_numpy()
+    su["inst"] = su["institution_id"].map(gidx)
+    if su["inst"].isna().any():
+        raise BuildError("A standardized unit's institution is not in the pooled view.")
+    su = su.sort_values(["inst", "pooled_pubs", "std_unit_id"], ascending=[True, False, True])
+    su = su.reset_index(drop=True)
+    srow_of = stab.reindex(su["std_unit_id"])
+    su["code"] = srow_of["std_domain"].to_numpy()
+    if not su["code"].isin(CODES[:22] + ["UNRESOLVED"]).all():
+        raise BuildError("A standardized unit's domain is V23 or outside the codebook (S5, S6).")
+    for c in ("n_units", "n_names"):
+        su[c] = srow_of[c].astype(int).to_numpy()
+    su["site_split"] = srow_of["site_split"].astype(bool).to_numpy()
+    su["institution_itself"] = srow_of["institution_itself"].astype(bool).to_numpy()
+    su["country_code"] = country.reindex(su["institution_id"]).fillna("").to_numpy()
+    labels_shown = [
+        ne.std_unit_label(d, n, bool(x))
+        for d, n, x in zip(
+            srow_of["display_name"], srow_of["site_name"], srow_of["site_split"], strict=True
+        )
+    ]
+    su["dropped"] = [ne.drop_unit(x) for x in labels_shown]
+    if su["dropped"].any():
+        raise BuildError(
+            f"{int(su['dropped'].sum())} standardized unit names hold an e-mail address; the "
+            "unit view would no longer be the standardized-unit network."
+        )
+    # The names a unit text may hold without being a person's (v11 review, 30 Nov 2026): the
+    # gazetteer (every city and region of the ROR dump, and the institutions' cities) and the
+    # unit's institution's own names and acronyms; and the persons it may not name: the
+    # authors of its member units' publications (data/raw), so that an eponym ("<name> School
+    # of Medicine") that is no author of the unit's publications stays.
+    gazetteer = {
+        ne._place_key(x)
+        for v in dump["places"]
+        for x in str(v).split(";")
+        if x.strip()
+    } | {ne._place_key(x) for x in institutions["city"].dropna().astype(str).unique()}
+    gazetteer = frozenset(gazetteer - {""})
+    own_of: dict[str, frozenset[str]] = {}
+    for g, iid in enumerate(inst_ids):
+        nm_all = [inst_name.iloc[g]]
+        if is_ror[g]:
+            nm_all += str(dump["names_all"].get(iid, "")).split(";")
+        own_of[iid] = frozenset(ne.fold_name(x) for x in nm_all if x.strip()) - {""}
+    mem = std_units.loc[std_units["is_node"].astype(bool)].copy()
+    mem["std_unit_id"] = mem["std_unit_id"].astype(str)
+    mem = mem.loc[mem["std_unit_id"].isin(su["std_unit_id"])]
+    occ_m = occ.assign(unit_id=occ["unit_id"].astype(str), pmid=pd.to_numeric(occ["pmid"]))
+    occ_m = occ_m.merge(mem[["unit_id", "std_unit_id"]], on="unit_id", how="inner")
+    pmids_of = occ_m.groupby("std_unit_id")["pmid"].unique()
+    no_record = sorted({int(x) for x in occ_m["pmid"]} - set(authors_of))
+    empty = ne.PersonNames(frozenset(), frozenset())
+
+    def authors(k: str) -> ne.PersonNames:
+        return ne.PersonNames.union(authors_of.get(int(x), empty) for x in pmids_of.get(k, []))
+
+    texts, statuses, persons, pn_of = [], [], [], {}
+    for i, k in enumerate(su["std_unit_id"]):
+        g = int(su["inst"].iloc[i])
+        if su["institution_itself"].iloc[i]:
+            # S7: a unit that is the institution itself is shown by the institution's name,
+            # as it is (fault: "(Guangzhou)" was cut from "The Hong Kong University of Science
+            # and Technology (Guangzhou)", which then read as the main campus)
+            texts.append(inst_name.iloc[g])
+            statuses.append("kept")
+            persons.append(False)
+            continue
+        pn_of[k] = authors(k)
+        sh = ne.shown_unit_text(labels_shown[i], pn_of[k], gazetteer, own_of[inst_ids[g]])
+        texts.append(sh.text)
+        statuses.append(sh.status)
+        persons.append(sh.person)
+    su["text"] = texts
+    su["text_status"] = statuses
+    su["person_removed"] = persons
+    # written forms: the distinct spellings of the members' unit names (S2), as n_names counts
+    if mem.groupby("std_unit_id").size().reindex(su["std_unit_id"]).ne(su["n_units"].values).any():
+        raise BuildError("A standardized unit's members differ from its n_units.")
+    forms_of = {
+        k: ne.written_forms(g["unit_name"].fillna("").tolist(), g["n_publications"].tolist())
+        for k, g in mem.groupby("std_unit_id", sort=False)
+    }
+    forms = [forms_of[k] for k in su["std_unit_id"]]
+    if [len(f) for f in forms] != su["n_names"].tolist():
+        raise BuildError("The written forms of a standardized unit differ from its n_names.")
+    forms_shown, forms_edited, forms_withheld = [], 0, 0
+    for i, (k, fl) in enumerate(zip(su["std_unit_id"], forms, strict=True)):
+        keep_f = []
+        own = own_of[inst_ids[int(su["inst"].iloc[i])]]
+        for f in fl:
+            t, st = ne.display_unit_text(f, pn_of.get(k) or authors(k), gazetteer, own)
+            forms_edited += st == "edited"
+            forms_withheld += st == "withheld"
+            if st != "withheld":
+                keep_f.append(t)
+        forms_shown.append(keep_f)
+    same_name, person_names_kept = check_shown_names(
+        su, labels_shown, forms_shown, inst_name, inst_ids, all_authors, pn_of, gazetteer
+    )
+    n_std = len(su)
+    std_ids = su["std_unit_id"].to_numpy(dtype=object)
+    stdidx = {k: i for i, k in enumerate(std_ids)}
+    spl = spo.assign(s=spo["node_id"].map(stdidx)).sort_values(["pmid", "s"])
+    scounts = spl.groupby("pmid").size().reindex(pmids_all, fill_value=0).to_numpy()
+    unit_ptr = np.concatenate([[0], np.cumsum(scounts)])
+    unit_list = spl["s"].to_numpy().astype(np.int64)
+    inst_of_unit = su["inst"].astype(np.int64).to_numpy()
+    keep = ~su["dropped"].to_numpy()
+    unit_country = su["country_code"].to_numpy(dtype=object)
+    times["standardized_units"] = time.perf_counter() - t0
+    print(
+        f"  {n_std} standardized units on {int((scounts > 0).sum())} publications "
+        f"(of {len(pmids_all)} with a unit)",
+        flush=True,
+    )
 
     # --- domain mix per institution view (the values the page must reproduce) ----------
     t0 = time.perf_counter()
@@ -651,12 +1073,14 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
         v["code_counts"] = ctab.to_numpy()
         dcode = ne.dominant(ctab[DOMAIN_CODES].to_numpy())  # V23 and UNRESOLVED never dominate
         v["dominant_code"] = dcode
-        ucount = sub.groupby("u").size()
+        # each standardized unit's publications in the view (the institution's list of units)
+        ssub = spl.loc[spl["pmid"].isin(v["w"].pmids)]
+        ucount = ssub.groupby("s").size()
         top = np.argsort(-v["inst"]["n_publications"].to_numpy(), kind="stable")[:5]
         sample = []
         for li in top:
             g = int(nodes[li])
-            uu = sub.loc[sub["inst"] == g].groupby("u").size().sort_index()
+            uu = ssub.loc[inst_of_unit[ssub["s"].to_numpy()] == g].groupby("s").size().sort_index()
             sample.append(
                 {
                     "inst": g,
@@ -748,17 +1172,17 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
     times["institution_layouts"] = time.perf_counter() - t0
     print(f"  institution layouts done in {times['institution_layouts']:.1f} s", flush=True)
 
-    # --- unit views: the network, checked against A13, communities and layouts ---------
+    # --- unit views: the standardized-unit network, checked, communities and layouts ----
     t0 = time.perf_counter()
-    inst_of_unit = u["inst"].fillna(-1).astype(np.int64).to_numpy()
-    keep = ~u["dropped"].to_numpy()
-    unit_country = np.array([country.iloc[i] if i >= 0 else "" for i in inst_of_unit], dtype=object)
     pt = ne.unit_pairs(unit_ptr, unit_list)
-    a13 = pd.read_csv(run / "a13_within_between/pairs_by_window.csv")
     unit_windows = []
     unit_expected = []
-    a13_checked = 0
-    for wi, (fam, lab, _s, _e) in enumerate(wins):
+    net_checked = 0
+    run_checked = 0
+    run_tabs = units_run_info["tables"] if units_run_info else {}
+    rbw = run_tabs.get("a3_network/network_by_window.csv")
+    rbs = run_tabs.get("a10_funding/network_by_stratum.csv")
+    for wi, (fam, lab, s_, e_) in enumerate(wins):
         uv0 = ne.unit_view(pt, unit_ptr, unit_list, selection(wi, 0, False), keep, inst_of_unit)
         wnodes = uv0["nodes"]
         n = len(wnodes)
@@ -780,8 +1204,7 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
         order[rank] = np.arange(n)
         pos_c = ne.structured_layout(n, src, dst, wt, comm, order, seed=seed, pack="grid")
         own = inst_of_unit[wnodes]
-        group = np.where(own >= 0, own, len(inst_ids) + wnodes)
-        pos_i = ne.grouped_layout(n, src, dst, wt, group, order, seed=seed + 1, pack="grid")
+        pos_i = ne.grouped_layout(n, src, dst, wt, own, order, seed=seed + 1, pack="grid")
         uw = {
             "wi": wi,
             "window": lab,
@@ -798,7 +1221,7 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
             "ties": uv0,
             "strata": [],
         }
-        wloc = np.full(len(u), -1, np.int64)
+        wloc = np.full(n_std, -1, np.int64)
         wloc[wnodes] = np.arange(n)
         for si in range(len(STRATA) + 1):
             uv = (
@@ -809,25 +1232,33 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
                 )
             )
             what = f"units {lab} / {STRATUM_LABELS[si]}"
-            ref = a13.loc[
-                (a13["family"] == fam)
-                & (a13["window"] == lab)
-                & (a13["variant"] == "main")
-                & (a13["group_kind"] == ("all" if si == 0 else "stratum"))
-                & (a13["group"] == ("all" if si == 0 else STRATA[si - 1]))
-            ]
-            if len(ref) != 1:
-                raise BuildError(f"{what}: A13 has {len(ref)} rows for this view, not one.")
-            ref = ref.iloc[0]
-            got = {"n_eligible": uv["n_eligible"]} | {
-                f"n_pairs_{k}": uv["pairs_all"][k] for k in ne.PAIR_KINDS
-            }
-            bad = [f"{k} {x} vs {ref[k]}" for k, x in got.items() if int(ref[k]) != x]
+            # the standardized-unit network as network_v2_1 builds it, node set swapped
+            pm = None if si == 0 else by_stratum[STRATA[si - 1]]
+            sw = nw.build_window(spn, spp, fam, lab, s_, e_, pmids=pm, variant="main")
+            srow = nw.network_row(sw)
+            bad = ne.compare_unit_view(
+                std_ids, uv, srow, nw.edge_table(sw), nw.institution_table(sw)
+            )
             if bad:
-                raise BuildError(f"{what}: the unit pairs differ from A13 ({', '.join(bad)}).")
-            a13_checked += len(got)
-            if int(uv["n_shared"].sum()) != sum(uv["pairs_kept"].values()):
-                raise BuildError(f"{what}: the ties do not hold every kept unit pair.")
+                raise BuildError(f"{what}: differs from the standardized-unit network ({bad}).")
+            net_checked += 1
+            ref = None
+            if si == 0 and rbw is not None:
+                ref = rbw.loc[(rbw["family"] == fam) & (rbw["window"] == lab)]
+                ref = ref.loc[ref["variant"] == "main"] if "variant" in ref else ref
+            elif si > 0 and rbs is not None:
+                ref = rbs.loc[
+                    (rbs["family"] == fam)
+                    & (rbs["window"] == lab)
+                    & (rbs["stratum"] == STRATA[si - 1])
+                ]
+                for col, val in (("basis", "full"), ("variant", "main")):
+                    if col in ref:
+                        ref = ref.loc[ref[col] == val]
+            if ref is not None:
+                if len(ref) != 1:
+                    raise BuildError(f"{what}: the unit-level run has {len(ref)} rows, not one.")
+                run_checked += compare_row(srow, ref.iloc[0], f"{what} (unit-level run)")
             lnodes = wloc[uv["nodes"]]
             if (lnodes < 0).any():
                 raise BuildError(f"{what}: a unit is not in its window's view.")
@@ -862,11 +1293,24 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
                     "w": wi,
                     "s": si,
                     **{k: v for k, v in metrics.items() if k != "pairs_all"},
+                    "network": {
+                        "n_nodes": int(srow["n_institutions"]),
+                        "n_edges": int(srow["n_edges"]),
+                        "n_rows": int(srow["n_rows"]),
+                        "n_rows_k2plus": int(srow["n_rows_k2plus"]),
+                        "n_components": int(srow["n_components"]),
+                        "lcc_size": int(srow["lcc_size"]),
+                        "n_isolates": int(srow["n_isolates"]),
+                        "total_weight": float(srow["total_weight"]),
+                        "density": float(srow["density"]),
+                    },
+                    "nodes_sha256": ne.digest(std_ids[uv["nodes"]], uv["pubs"], deg),
+                    "strength_total": float(stg.sum()),
                     "community_legend": [int(x) for x in legend],
                     "sample": [
                         {
                             "u": int(uv["nodes"][i]),
-                            "id": u["unit_id"].iloc[int(uv["nodes"][i])],
+                            "id": std_ids[int(uv["nodes"][i])],
                             "pubs": int(uv["pubs"][i]),
                             "partners": int(deg[i]),
                             "strength": float(stg[i]),
@@ -925,11 +1369,24 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
         "layout": LAYOUT_NOTE,
         "minw": list(MINW),
         "minw_default": MINW_DEFAULT,
-        "texts_edited": int((u["text_status"] == "edited").sum()),
-        "texts_withheld": int((u["text_status"] == "withheld").sum()),
-        "units_dropped": int(u["dropped"].sum()),
+        "texts_edited": int((su["text_status"] == "edited").sum()),
+        "texts_withheld": int((su["text_status"] == "withheld").sum()),
+        "texts_person_removed": int(su["person_removed"].sum()),
+        "units_dropped": int(su["dropped"].sum()),
+        "forms_edited": forms_edited,
+        "forms_withheld": forms_withheld,
         "no_region": no_region,
-        "a13_values_checked": a13_checked,
+        "unit_level": "standardized units, rules v2",
+        "std_rules": std_record["rules"],
+        "std_rules_sha256": std_record["rules_sha256"],
+        "n_std_units": n_std,
+        "n_std_units_merged": int((su["n_units"] >= 2).sum()),
+        "n_std_units_multi_form": int((su["n_names"] >= 2).sum()),
+        "n_cleaned_units": int(len(u)),
+        "network_views_checked": net_checked,
+        "units_run": units_run_info["run"] if units_run_info else None,
+        "units_run_commit": units_run_info.get("commit") if units_run_info else None,
+        "units_run_values_checked": run_checked,
     }
     blob = {
         "v": 2,
@@ -970,20 +1427,32 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
             "f": ne.b64(pub_f.astype(int), "u1"),
             "up": ne.b64(unit_ptr, "u4"),
             "u": ne.b64(unit_list, "u4"),
+            "mp": ne.b64(mix_ptr, "u4"),
+            "mu": ne.b64(mix_list, "u4"),
         },
+        # the standardized units: the unit views' nodes
         "units": {
-            "n_ident": n_ident,
-            "id": [x[1:] if x.startswith("u") else x for x in u["unit_id"]],
+            "n_ident": n_std,
+            "id": [x[2:] for x in std_ids],
+            "i": ne.b64(su["inst"].astype(int), "u2"),
+            "c": ne.b64(su["code"].map(CODES.index), "u1"),
+            "t": list(su["text"]),
+            "h": ne.b64((su["text_status"] == "withheld").astype(int), "u1"),
+            "d": ne.b64(su["dropped"].astype(int), "u1"),
+            "nu": ne.b64(su["n_units"], "u2"),
+            "nn": ne.b64(su["n_names"], "u2"),
+            "it": ne.b64(su["institution_itself"].astype(int), "u1"),
+            # written forms, for the standardized units with two or more: [index, [forms]]
+            "f": [[i, f] for i, f in enumerate(forms_shown) if su["n_names"].iloc[i] >= 2],
+        },
+        # the cleaned units, for the institutions' domain mix only
+        "mix": {
             "i": ne.b64(u["inst"].fillna(65535).astype(int), "u2"),
             "c": ne.b64(u["code"].map(CODES.index), "u1"),
-            "r": ne.b64(u["route"].map(ROUTES.index), "u1"),
-            "t": list(u["text"]),
-            "h": ne.b64((u["text_status"] == "withheld").astype(int), "u1"),
-            "d": ne.b64(u["dropped"].astype(int), "u1"),
         },
     }
-    if not all(x.startswith("u") for x in u["unit_id"]):
-        raise BuildError("A unit ID does not start with u.")
+    if not all(x.startswith("su") for x in std_ids):
+        raise BuildError("A standardized unit ID does not start with su.")
 
     def pack(obj: Any) -> tuple[str, bytes, int]:
         raw = json.dumps(obj, separators=(",", ":"), ensure_ascii=False).encode("utf-8")
@@ -1089,9 +1558,13 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
             "top_parent_name": parent_name,
         }
     ).to_parquet(out / "data/institutions.parquet", index=False)
-    u.assign(institution_id=u["institution_id"].fillna(""), country_code=unit_country)[
-        ["unit_id", "institution_id", "route", "country_code", "code", "pooled_pubs", "text",
-         "text_status", "dropped"]
+    su.assign(
+        std_domain=su["code"],
+        written_forms=[json.dumps(f, ensure_ascii=False) for f in forms_shown],
+    )[
+        ["std_unit_id", "institution_id", "country_code", "std_domain", "n_units", "n_names",
+         "institution_itself", "site_split", "pooled_pubs", "text", "text_status",
+         "written_forms"]
     ].to_parquet(out / "data/units.parquet", index=False)  # fmt: skip
     uv_rows, un_rows, ut_rows = [], [], []
     for uw in unit_windows:
@@ -1101,17 +1574,16 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
                     "window": uw["window"],
                     "stratum": STRATUM_LABELS[si],
                     **{k: x for k, x in m.items() if k not in ("pairs", "pairs_all")},
-                    **{f"pairs_{k}": m["pairs"][k] for k in ne.PAIR_KINDS},
-                    **{f"a13_pairs_{k}": m["pairs_all"][k] for k in ne.PAIR_KINDS},
+                    **{f"pairs_{k}": m["pairs"][k] for k in ne.PAIR_KINDS[:2]},
                     "n_communities": uw["n_comm"] if si == 0 else None,
                 }
             )
-        ids = u["unit_id"].to_numpy()[uw["nodes"]]
+        ids = std_ids[uw["nodes"]]
         un_rows.append(
             pd.DataFrame(
                 {
                     "window": uw["window"],
-                    "unit_id": ids,
+                    "std_unit_id": ids,
                     "n_publications": uw["pubs"],
                     "community": uw["comm"],
                     "x": uw["xy"][:, 0],
@@ -1140,16 +1612,41 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
         "data_sha256": hashlib.sha256(packed).hexdigest(),
         "unit_data_sha256": [hashlib.sha256(b["packed"]).hexdigest() for b in unit_blobs],
         "n_institutions": len(inst_ids),
-        "n_units": len(u),
-        "n_units_identified": n_ident,
-        "n_units_dropped": int(u["dropped"].sum()),
+        "n_units": n_std,
+        "n_units_identified": n_std,
+        "n_units_dropped": int(su["dropped"].sum()),
+        "n_mix_units": int(len(u)),
         "n_pubs": len(pmids_all),
         "n_pubs_institution_networks": int(pub_f.sum()),
-        "n_unit_occurrences": int(len(oa)),
+        "n_pubs_with_std_unit": int((scounts > 0).sum()),
+        "n_unit_occurrences": int(len(unit_list)),
+        "n_mix_occurrences": int(len(mix_list)),
+        "std_units_sha256": ne.digest(
+            std_ids,
+            su["institution_id"],
+            su["code"],
+            su["n_units"],
+            su["n_names"],
+            su["pooled_pubs"],
+        ),
+        "n_forms_listed": int(
+            sum(len(f) for f, k in zip(forms_shown, su["n_names"], strict=True) if k >= 2)
+        ),
+        "std_unit_counts": {
+            "merged": int((su["n_units"] >= 2).sum()),
+            "multi_form": int((su["n_names"] >= 2).sum()),
+            "institution_itself": int(su["institution_itself"].sum()),
+            "by_domain": {c: int(x) for c, x in su["code"].value_counts().sort_index().items()},
+        },
         "minw": list(MINW),
         "minw_default": MINW_DEFAULT,
         "views": expected,
         "unit_views": unit_expected,
+        # the cohort's authors' full names, folded (network_explorer.name_key), as SHA-256
+        # digests only; the spans of shown texts that are one of them and stay, with why
+        # ([unit, written form or -1 for the text, digest, reason])
+        "author_name_sha256": sorted({name_sha(k) for k in all_authors.full_names()}),
+        "author_names_kept": person_names_kept,
     }
     (out / "check.json").write_text(json.dumps(check, indent=1))
     times["total"] = time.perf_counter() - t_start
@@ -1158,15 +1655,29 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
         "built_at": meta["built_at"],
         "builder_commit": meta["builder_commit"],
         "source": record,
+        "standardized_units": std_record,
+        "author_names": authors_record
+        | {
+            "full_names": len(all_authors.full_names()),
+            "publications_without_a_record": no_record,
+        },
+        "units_run": (
+            {k: v for k, v in units_run_info.items() if k != "tables"}
+            | {"tables": sorted(units_run_info["tables"])}
+            if units_run_info
+            else f"{rel(units_run)} not built yet; the unit views were checked against the "
+            "standardized-unit network network_v2_1 builds here"
+        ),
         "libraries": {k: v[1][0] for k, v in LIBS.items()},
         "libraries_inlined": inlined,
-        **page_fields(page, artifact_path),
+        **page_fields(page, artifact_path, out),
         "data_json_bytes": raw_len,
         "data_gzip_bytes": len(packed),
         "unit_data_json_bytes": [b["raw"] for b in unit_blobs],
         "unit_data_gzip_bytes": [len(b["packed"]) for b in unit_blobs],
         "values_checked_against_run": n_checked,
-        "unit_values_checked_against_a13": a13_checked,
+        "unit_views_checked_against_network": net_checked,
+        "unit_values_checked_against_units_run": run_checked,
         "layout": LAYOUT_NOTE,
         "views": [
             {
@@ -1192,15 +1703,31 @@ def build(run: Path, out: Path, vendor: Path | None, artifact_page: bool = True)
             for uw in unit_windows
             for si, m in enumerate(uw["strata"])
         ],
+        "standardized_units_shown": {
+            "units": n_std,
+            "merged_from_two_or_more_units": meta["n_std_units_merged"],
+            "with_two_or_more_written_forms": meta["n_std_units_multi_form"],
+            "written_forms_edited": forms_edited,
+            "written_forms_withheld": forms_withheld,
+        },
         "unit_texts": {
-            "shown": int((u["text_status"] == "kept").sum()),
+            "shown": int((su["text_status"] == "kept").sum()),
             "edited": meta["texts_edited"],
             "withheld": meta["texts_withheld"],
             "dropped_from_unit_view": meta["units_dropped"],
+            "institution_itself_shown_by_institution_name": int(su["institution_itself"].sum()),
+            "author_name_removed": sorted(su.loc[su["person_removed"], "std_unit_id"]),
+            "same_name_in_one_institution_after_author_name_removed": same_name,
+            "cohort_author_names_kept": {
+                r: sum(1 for x in person_names_kept if x[3] == r)
+                for r in sorted({x[3] for x in person_names_kept})
+            },
         },
         "countries_without_who_region": no_region,
         "seconds": {k: round(x, 2) for k, x in times.items()},
-        "outputs_sha256": {rel(p): sha(p) for p in hashed_outputs(out, page, artifact_path)},
+        "outputs_sha256": {
+            out_rel(p, out): sha(p) for p in hashed_outputs(out, page, artifact_path)
+        },
     }
     (out / "build_manifest.json").write_text(json.dumps(manifest, indent=1))
     return manifest
@@ -1210,6 +1737,12 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--run", type=Path, default=RUN_DEFAULT)
     ap.add_argument("--out", type=Path, default=OUT_DEFAULT)
+    ap.add_argument(
+        "--units-run",
+        type=Path,
+        default=UNITS_RUN_DEFAULT,
+        help="the unit-level run; its network tables are compared when it exists",
+    )
     ap.add_argument("--vendor", type=Path, default=None, help="folder with the two library files")
     ap.add_argument(
         "--no-artifact-page",
@@ -1221,7 +1754,13 @@ def main(argv: list[str] | None = None) -> int:
     for frozen in ("data", "outputs", "outputs_v2", "Reports"):
         if out.is_relative_to(ROOT / frozen):
             raise BuildError(f"--out may not lie under {frozen}/.")
-    man = build(args.run.resolve(), out, args.vendor, artifact_page=not args.no_artifact_page)
+    man = build(
+        args.run.resolve(),
+        out,
+        args.vendor,
+        artifact_page=not args.no_artifact_page,
+        units_run=args.units_run.resolve(),
+    )
     mb = man["page_bytes"] / 1e6
     print(f"  wrote {man['page']} ({mb:.1f} MB); data {man['data_gzip_bytes'] / 1e6:.1f} MB gzip")
     for v in man["views"]:
@@ -1239,4 +1778,7 @@ def main(argv: list[str] | None = None) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except BuildError as e:  # a message, not a traceback
+        sys.exit(f"build_network_explorer: {e}")

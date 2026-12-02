@@ -1,6 +1,7 @@
 """Plan step L1: fetch the 69 PMIDs the 2022-2025 retrieval block missed (9,999-record cap).
 
-Run in Uday's own terminal (PubMed E-utilities are not reachable from sandboxed sessions).
+Run in the first author's own terminal (PubMed E-utilities are not reachable from sandboxed
+sessions).
 Reads NCBI_EMAIL (and NCBI_API_KEY if set) from the environment or .env without printing them.
 
 Usage:

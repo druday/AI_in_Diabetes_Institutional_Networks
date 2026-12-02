@@ -101,7 +101,7 @@ MERGE_SPLIT_LOG = (
 # any name left in a version 3 section (the record's own check covers the raters' names in
 # every file). The names and their roles are read from the git-ignored scrub file
 # (config/local/scrub_names.txt, src/ai_diabetology/deidentify.py), so the code names nobody.
-SCRUB_NAMES = de.load_scrub_names()
+SCRUB_NAMES = de.load_scrub_names(warn=False)  # l7_gold_record.write() stops without
 NAMES_V3 = de.names_regex(SCRUB_NAMES)
 MARK = {"x": "done", "~": "in progress", " ": "open", "!": "waiting on a decision"}
 

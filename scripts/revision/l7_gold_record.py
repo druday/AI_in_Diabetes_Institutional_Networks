@@ -20,10 +20,15 @@ Version 3 (28 Nov 2026) adds a summary of the whole revision and the cohort, uni
 labels, institutions, countries, funders, checks and analysis protocol (scripts/revision/
 l7_record_v3.py); the combined page is the supplement's single file.
 
+Version 5 (30 Nov 2026) adds the standardized units: the rules S1-S7, the hand check of the
+standardization with every pair, the close-pairs-merged sensitivity, the four-level table and the
+timeline of the unit standardization (scripts/revision/l7_record_v5.py).
+
 Usage:
     python scripts/revision/l7_gold_record.py --version 1 [--out DIR]
     python scripts/revision/l7_gold_record.py --version 2 [--preview --out DIR]
     python scripts/revision/l7_gold_record.py --version 3 [--preview --out DIR]
+    python scripts/revision/l7_gold_record.py --version 5 [--preview --out DIR]
 Output (written once; the script stops if the folder exists):
     outputs_v2/l7_gold/record_v<version>/   gold_standard_record.html (all sections), cleaning.html,
         rater_A.html, rater_B.html, settlement.html, data/*.csv, record.json, MANIFEST.txt
@@ -64,7 +69,10 @@ EMAIL = de.EMAIL
 # The raters' names, from the git-ignored scrub file (config/local/scrub_names.txt), so the
 # code names nobody. A name inside an identifier counts too (only_<name>_no): underscores do not
 # end a word here.
-SCRUB_NAMES = de.load_scrub_names()
+# Read silently at import (the public repository has no scrub list, and its tests import this
+# module); write() stops without them (de.require_scrub_names), so no record is written
+# unscrubbed.
+SCRUB_NAMES = de.load_scrub_names(warn=False)
 NAMES = de.names_regex(SCRUB_NAMES, de.RATER_ROLES)
 # The full run's start is in the project log (TASKS.md, 25 Nov 2026); its end is the report's
 # own 'Generated' line. Only that line of the report is read: it holds model output.
@@ -970,6 +978,18 @@ def pages_nav(r: dict) -> tuple[dict, list]:
     return r.get("pages_nav") or ((PAGES_V2, NAV_V2) if r.get("v2") else (PAGES, NAV))
 
 
+def cross_page_links(body: str, ids: list, nav: list) -> str:
+    """On a standalone page, a link to a section that lives on another page names that page
+    ("units_std.html#std-units"). Fault (record v5 review): summary.html linked "#std-units",
+    a section on units_std.html, so the link pointed nowhere on that page."""
+    where = {sid: fname for sid, _, fname in nav if sid not in ids}
+    return re.sub(
+        r'href="#([^"]+)"',
+        lambda m: f'href="{where[m.group(1)]}#{m.group(1)}"' if m.group(1) in where else m.group(0),
+        body,
+    )
+
+
 def page(r: dict, name: str, parts: dict, standalone: bool) -> str:
     pages, nav = pages_nav(r)
     css = CSS + r.get("extra_css", "")
@@ -980,6 +1000,8 @@ def page(r: dict, name: str, parts: dict, standalone: bool) -> str:
         for sid, label, fname in nav
     )
     body = "".join(parts[i] for i in ids)
+    if standalone and not combined and r.get("cross_page_links"):  # version 5 on
+        body = cross_page_links(body, ids, nav)
     inner = (
         f'<header class="top"><div class="wrap"><span class="kicker">{E(r.get("kicker", "Reference standard · codebook version 2"))}</span>'
         f'<h1>{E(title)}</h1><span class="sub">{E(r["version_line"])}</span></div></header>'
@@ -1528,6 +1550,9 @@ def build(version: int, preview: bool = False) -> tuple[dict, dict]:
     if version >= 3:
         rec = SimpleNamespace(git_state=git_state, PAGES_V2=PAGES_V2, CENTRAL=CENTRAL)
         load("l7_record_v3").extend(r, csvs, preview, rec)
+    if version >= 5:
+        rec5 = SimpleNamespace(git_state=git_state, central=central, CENTRAL=CENTRAL)
+        load("l7_record_v5").extend(r, csvs, preview, rec5)
     return r, csvs
 
 
@@ -1702,8 +1727,17 @@ def extend_v2(r: dict, csvs: dict, preview: bool) -> None:
     )
 
 
+# An absolute path in a home folder (as scripts/release/export_public.py HOME_PATH): the folder's
+# name is the user's, a personal name on the record (fault of 28 Nov 2026: runs.log gave a stage
+# folder as an absolute path).
+HOME_PATH = re.compile(
+    r"(?<![\w.-])/(?:Users|home)/(?!(?:someone|user|runner|example)/)[A-Za-z0-9._-]+/"
+)
+
+
 def check_outputs(out: Path) -> None:
-    """Stop if any file of the record holds an e-mail address or a rater's name."""
+    """Stop if any file of the record holds an e-mail address, a rater's name or a path in a
+    home folder."""
     for p in sorted(out.rglob("*")):
         if p.is_file() and p.suffix in (".html", ".csv", ".json", ".txt"):
             t = p.read_text(encoding="utf-8")
@@ -1711,6 +1745,8 @@ def check_outputs(out: Path) -> None:
                 sys.exit(f"{p.name} holds an e-mail address. Stopping.")
             if NAMES.search(t):
                 sys.exit(f"{p.name} holds a rater's name. Stopping.")
+            if HOME_PATH.search(t):
+                sys.exit(f"{p.name} holds a path in a home folder. Stopping.")
 
 
 def write(r: dict, csvs: dict, out: Path, zip_path: Path, artifact_path: Path) -> None:
@@ -1742,6 +1778,8 @@ def write(r: dict, csvs: dict, out: Path, zip_path: Path, artifact_path: Path) -
         }
     if r.get("v3"):
         parts |= load("l7_record_v3").sections(helpers(r), r)
+    if r.get("v5"):
+        parts = load("l7_record_v5").sections(helpers(r), r, parts)
     for name in pages_nav(r)[0]:
         (out / name).write_text(page(r, name, parts, standalone=True), encoding="utf-8")
     slim = {

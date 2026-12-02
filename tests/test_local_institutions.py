@@ -1025,7 +1025,8 @@ def test_family_rule_university_of_colorado(index):
     assert r.ror_id == "03wmf1y16"
     # the decided family rule keeps a matched record in the unit's city, a System record too
     # (F3: B9's give-way to CU Boulder changed the decided rule without a decision; it is put to
-    # Uday with Drexel and Copenhagen University Hospital, which the give-way sent to a child)
+    # the first author with Drexel and Copenhagen University Hospital, which the give-way sent to
+    # a child)
     r = look(index, "University of Colorado", "US", "boulder")
     assert (r.ror_id, r.family_rule) == ("00jc20583", "city_equal")
     r = look(index, "University of Colorado", "US", "denver")
@@ -3404,7 +3405,12 @@ def test_the_read_pin_is_the_one_the_readings_start_with(real_pins):
     assert sha_text((ROOT / li.PROMPT_FILES["read"]).read_text()) == READ_PROMPT_SHA
 
 
-@pytest.mark.skipif(not PROD_PREPARE_MANIFEST.exists(), reason="no production prepare yet")
+# the pins hash the ROR match table, which the public release keeps in its Zenodo data record
+HAVE_MATCHES = (ROOT / "data/labels_v2/ror/matches_all.parquet").exists()
+
+
+@pytest.mark.skipif(not (PROD_PREPARE_MANIFEST.exists() and HAVE_MATCHES),
+                    reason="no production prepare, or no ROR match table (Zenodo data record)")
 def test_the_read_pin_equals_the_production_prepares(real_pins):
     """Once the production prepare exists: its read pin (settings, prompt, code, run wrapper,
     level rules r1-r3, input tables) is what the code and files give now."""
@@ -3417,7 +3423,8 @@ def test_the_read_pin_equals_the_production_prepares(real_pins):
 PROD_SETTLE_MANIFEST = ROOT / "outputs_v2/l3_local/settle_prepare_manifest.json"
 
 
-@pytest.mark.skipif(not PROD_SETTLE_MANIFEST.exists(), reason="no production settle-prepare yet")
+@pytest.mark.skipif(not (PROD_SETTLE_MANIFEST.exists() and HAVE_MATCHES),
+                    reason="no production settle-prepare, or no ROR match table (Zenodo)")
 def test_the_settle_pin_equals_the_production_settle_prepares(real_pins):
     """Once the production settle-prepare exists (27 Nov 2026, 23:00 CST; the settle reading and
     finalize followed): the read and settle pins it recorded are what the code and files give
@@ -5331,9 +5338,9 @@ def test_the_city_suffix_retry_tries_only_names_that_found_no_record(terms):
     exact lookup found no record is retried, a campus family with no one campus in the city
     included: 'Institute of Engineering Pulchowk' has the Pulchowk Campus (034bmrt60, in Patan)
     as its family's only member, none in Pulchowk, and rests on the Institute of Engineering
-    (03ny67e60), in Pulchowk (specified 27 Nov 2026, night, before resolve; put to Uday). A
-    name that found several records or an inactive one is not retried; an acronym-only name
-    (its normalized name a record's acronym) is."""
+    (03ny67e60), in Pulchowk (specified 27 Nov 2026, night, before resolve; put to the first
+    author). A name that found several records or an inactive one is not retried; an
+    acronym-only name (its normalized name a record's acronym) is."""
     idx = mini_index(
         org("03ny67e60", "Institute of Engineering", "NP", "Pulchowk", acronyms=["IOE"]),
         org(
@@ -5371,7 +5378,8 @@ def test_the_city_suffix_retry_keeps_the_acronym_rule_and_the_order_of_the_names
     not looked up unless it is a record's own name in the country, as for any tried name
     ('SINTEF Trondheim' takes SINTEF, 01f677e56); a city written in capitals does not make the
     rest an acronym; the rest is not folded ('Bayer AG Leverkusen' would take Bayer, 04hmn8g73,
-    only by the folded retry; specified, put to Uday); the link keeps the tried name's status;
+    only by the folded retry; specified, put to the first author); the link keeps the tried
+    name's status;
     institution_name's retry comes before the known names'."""
     niper = "National Institute of Pharmaceutical Education and Research"
     idx = mini_index(
@@ -5529,7 +5537,8 @@ def test_a_generic_campus_word_rest_needs_its_record_in_the_units_city(terms):
 
 
 def test_a_one_word_generic_rest_takes_the_one_campus_record_in_the_city(terms):
-    """RD2 (R3-Q3b, a known limit put to Uday): 'university', the rest of 'University of <city>',
+    """RD2 (R3-Q3b, a known limit put to the first author): 'university', the rest of
+    'University of <city>',
     goes through the campus pick of its family, which holds every 'University of <place> ...'
     record: 'University of Torino' takes the University of Turin (7 proxy units, right), but
     'University of Prague' would take the University of New York in Prague (042hb4t21). No unit

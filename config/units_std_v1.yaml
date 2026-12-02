@@ -1,0 +1,270 @@
+# Standardized units, version 1: the rules that turn units into the nodes of the unit network.
+#
+# Decided by Uday (first author), 30 Nov 2026: collaboration is reported at two levels, as
+# co-primary results: institutions (ROR records or local identifiers, as before) and
+# standardized units (departments, divisions, centers, institutes, laboratories named in
+# affiliations, standardized within each institution). Rules S1-S7 below were agreed with him the
+# same day; they are quoted in `text`. Where a rule leaves a detail open, `details` fixes it
+# (written 30 Nov 2026, before any unit-level network was computed; marked "specified").
+# Two details read more into S2 than its words and are flagged for Uday's confirmation: the
+# names of an institution's ROR parent organizations count as its own name
+# (S2 details.parent_organizations), and the cities and regions of every record in the archived
+# ROR dump count as places for segments without unit words (S2 details.address (a)). A change
+# after the build is logged as a deviation, with the results under both versions.
+#
+# This file is frozen by config/units_std_v1.lock.json (its SHA-256). The code
+# (src/ai_diabetology/unit_std.py) refuses to run when the file and the lock differ, and reads
+# every map, word list and threshold from here; the tests check the rules against the faults
+# that motivated them (tests/test_unit_std.py).
+
+version: units_std_v1
+status: decided
+decided_by: Uday (first author), 30 Nov 2026
+written_on: 2026-11-30
+
+inputs:
+  units: data/labels_v2/units.parquet
+  occurrences: data/labels_v2/unit_occurrences.parquet
+  cohort: data/labels_v2/cohort.parquet
+  institutions: data/labels_v2/ror/unit_institution_all.parquet
+  local_registry: data/labels_v2/ror/local_registry_v2_1.parquet
+  ror_dump: data/labels_v2/ror/dump/v2.16-2026-11-19-ror-data.zip
+  labels: data/labels_v2/runs_v2_1/full/final_labels.parquet
+  # the human audit's codes replace the adjudicated ones, as in every v2.1 analysis
+  # (config/analysis_v2_1.yaml labels.human_audit; analysis_v2_1.label_codes)
+  audit_overrides: data/labels_v2/audit_v2_1/overrides.parquet
+
+outputs:
+  data: data/labels_v2/units_std/
+  results: outputs_v2/unit_std/
+
+rules:
+  S1:
+    text: >-
+      Same institution only: units are compared and merged only within one institution (one ROR
+      record or one local identifier). Units without an identified institution are not
+      standardized and are not nodes of the unit network (report how many).
+  S2:
+    text: >-
+      The unit's name is the first named unit in the affiliation: the first comma-separated
+      segment of the unit's text that is not the institution's own name (its ROR name, aliases,
+      acronyms or labels from the archived registry; or the local identifier's name) and not an
+      address part (street, postcode, city, region, country). Example: in "Division of
+      Endocrinology, Department of Medicine, X University, Boston, MA, USA" the unit name is
+      "Division of Endocrinology" (the most specific named unit is kept; no roll-up to the
+      department).
+    details:
+      status: specified
+      text_cleaning: >-
+        The unit's text is read as the network explorer shows it
+        (network_explorer.display_unit_text: author tags, correspondence notes and personal-name
+        segments removed); where the explorer withholds a text (an e-mail address), the unit's
+        own text is read. Invisible formatting characters (Unicode category Cf, such as
+        right-to-left marks) are removed. Leading list markers are removed from each segment (a
+        single lowercase letter or a number of one or two digits, alone or followed by "]" or
+        ")", before a word: "a 1 Division of ..." is "Division of ...").
+      institution_name: >-
+        A segment is the institution's own name when its key (S3) equals the key of one of the
+        institution's names: for a ROR institution every name of its record in the archived
+        dump (ror_display, label, alias, acronym); for a local identifier the registry's name and
+        the names merged into it. Each name also counts without any parenthesized part ("Antaros
+        Medical (Sweden)" is "Antaros Medical"), and each name and segment also without a final
+        legal-form word (legal_forms below: "Klinikum Chemnitz gGmbH" is "Klinikum Chemnitz").
+        An acronym matches only a segment that is that acronym alone. A segment made only of
+        legal-form words ("LLC"; "Co., Ltd" gives the two segments "Co" and "Ltd") is part of the
+        institution's name. A name that itself holds commas ("Agency for Science, Technology and
+        Research") is matched against two or three consecutive segments joined again by commas;
+        the segments it covers are skipped together.
+      parent_organizations: >-
+        For a ROR institution, the names of the organizations its ROR record names as parent,
+        and their parents in turn, count as the institution's own name: in "Institute of
+        Diabetes Research, Helmholtz Zentrum Munchen, Neuherberg" with the institute as the
+        institution, "Helmholtz Zentrum Munchen" is the organization the institution belongs to,
+        not a unit of it. Child and related organizations are not skipped (a center that ROR
+        lists as a child of a university is a unit of that university).
+      address: >-
+        Words are compared after S3 steps 2-4 (folded, punctuation removed, abbreviations
+        expanded). A segment is an address part when
+        (a) it is a place: a country, region or city name or code that the country parser knows
+        (geography_v2 NAMES at the levels country, subdivision or city, and its codes such as
+        USA, UK, MA), or one of the institution's own places (the city, region and country of its
+        ROR record; the city the institution table gives; a local identifier's city), or, when
+        the segment holds none of the unit words below, a city or region of any record in the
+        archived ROR dump (its geonames locations); a place word (place_words below) before or
+        after it is ignored ("Henan Province");
+        (b) it is such a place, or nothing, with postal codes (tokens holding a digit) or state or
+        country codes around it ("Boston MA 02115", "38642 Goslar", "Oxford OX4 4GE", "MA");
+        (c) it holds none of the unit words and a postal code (a number of three or more digits,
+        or a postal code as the country parser reads them);
+        (d) it holds a digit and ends in a street ending (street_endings below: "873 Centre
+        Road"), unit words or not;
+        (e) it holds none of the unit words and either a street word (street_words below)
+        together with a digit, or a word ending in a street suffix (street_suffixes below:
+        "Landstrasse 1", "Fruebjergvej 3") together with a digit, or begins with a street start
+        (street_starts below: "Passeig de la Vall d'Hebron"), or ends in a street ending.
+      no_named_unit: >-
+        When every segment is the institution's name or an address part, the unit names no unit
+        beyond its institution: its unit name is empty, and all such units of one institution
+        are one standardized unit, the institution itself, shown with the institution's name.
+        Most of these units have the domain "unit not specified" and are left out by S6; the
+        others (an institution whose name gives its field, such as a diabetes center) are nodes.
+      unit_words: [department, departments, division, divisions, center, centers, institute,
+                   institutes, laboratory, laboratories, school, faculty, college, unit, units,
+                   group, program, clinic, clinics, hospital, service, services, section, team,
+                   chair, core, office, platform, facility, foundation, university, academy,
+                   council, ministry, agency, cluster, network, consortium, research, umr, inserm,
+                   cnrs, irccs, key, lab]
+      street_words: [street, st, road, rd, avenue, ave, av, avda, avenida, boulevard, blvd,
+                     drive, dr, lane, ln, way, square, sq, place, pl, plaza, floor, fl, building,
+                     bldg, room, rm, suite, ste, box, po, no, strasse, str, platz, weg, gasse,
+                     allee, calle, carrera, rua, via, viale, piazza, rue, sn, km, highway, hwy,
+                     parkway, pkwy, circle, court, ct, terrace, trg, ulica, ul, utca, strada,
+                     calea, jalan, jl, soi, sokak, sok, cad, caddesi, marg, passeig, carrer]
+      street_starts: [passeig, calle, carrer, rua, avenida, avda, rue, via, viale, piazza,
+                      plaza, strada, calea, jalan, jl, ulica, ul]
+      street_endings: [street, road, avenue, boulevard, drive, lane, strasse, platz, weg, gasse,
+                       allee, ro, gil, gu, dong, ku, cho, chome]
+      street_suffixes: [strasse, str, weg, platz, allee, gasse, vej, straat, laan, gatan,
+                        vagen, veien, gata, damm]
+      place_words: [province, state, city, county, district, prefecture, region, governorate,
+                    municipality, mun, borough, township, territory]
+      legal_forms: [inc, llc, ltd, limited, gmbh, ggmbh, ag, sa, sas, sarl, srl, spa, bv, nv, ab,
+                    as, aps, oy, plc, pc, co, corp, corporation, company, kk, pty, pvt, lp, llp,
+                    ltda, kg, sl, slu, se, ug, lda, bhd, sdn, tbk, jsc, ojsc, pjsc]
+  S3:
+    text: >-
+      Normalize the name: ignore case, punctuation and accents; expand abbreviations (Dept./Dep.
+      -> Department, Div. -> Division, Ctr/Cntr/Centre -> Center, Inst. -> Institute, Lab. ->
+      Laboratory, Sch. -> School, Univ. -> University, Coll. -> College, Fac. -> Faculty, Hosp.
+      -> Hospital, Med. -> Medicine/Medical only where unambiguous); convert British to American
+      spellings (paediatric->pediatric, haemat->hemat, orthopaed->orthoped, anaesth->anesth,
+      oesophag->esophag, gynaecol->gynecol, centre->center, programme->program,
+      behaviour->behavior); drop the words the, of, and, for, in, at, &; ignore word order
+      (compare the sorted set of remaining words); an acronym in parentheses is optional
+      ("Center for X (CX)" = "Center for X"), and an acronym used alone equals the full name
+      that contains it in parentheses at the same institution.
+    details:
+      status: specified
+      steps: >-
+        In order: (1) a parenthesized acronym is removed (and remembered for the acronym rule);
+        (2) accents are removed (Unicode NFKD, combining marks dropped) and case is folded; (3)
+        apostrophes are deleted ("Children's" is "childrens") and every other character that is
+        not a letter or a digit becomes a space; (4) each word in `abbreviations` is replaced by
+        its expansion, and "med" by "medicine" or "medical" as `med` says; (5) each British
+        spelling in `british_to_american` is replaced inside every word; (6) the stop words are
+        dropped; (7) the key is the sorted set of the remaining words, joined by spaces.
+      acronym: >-
+        A parenthesized acronym is one word of 2 to 15 characters, with at least two capital
+        letters and at least as many capital letters as lowercase ones ("(CIBERDEM)", "(SPOCRI)",
+        "(UBC)", "(IDIBAPS)", "(CX)"); other parenthesized text stays in the name.
+      acronym_alone: >-
+        A unit name that is one word, and whose folded form is the acronym that exactly one
+        standardized unit of the same institution carries in parentheses, joins that
+        standardized unit. When two or more standardized units of the institution carry the same
+        acronym, or none does, the name stands on its own.
+    abbreviations:
+      dept: department
+      dep: department
+      depts: departments
+      deps: departments
+      div: division
+      ctr: center
+      cntr: center
+      centre: center
+      inst: institute
+      lab: laboratory
+      labs: laboratories
+      sch: school
+      univ: university
+      coll: college
+      fac: faculty
+      hosp: hospital
+    med:
+      # "med" (written "Med." or "Med") is expanded only where unambiguous
+      medicine: the last word of the name, or the word after "of", "internal", "family",
+        "emergency", "nuclear", "sports", "preventive", "regenerative", "translational",
+        "molecular", "experimental", "clinical", "general", "respiratory", "laboratory" or
+        "veterinary"
+      medical: the word before "center", "centre", "ctr", "school", "sch", "college", "coll",
+        "university", "univ", "faculty", "fac", "hospital", "hosp", "sciences", "science",
+        "research", "informatics", "physics", "imaging", "education", "genetics", "oncology",
+        "statistics", "devices", "technology", "engineering", "affairs", "campus" or "branch"
+      otherwise: left as "med"
+      after_medicine: [of, internal, family, emergency, nuclear, sports, preventive, regenerative,
+                       translational, molecular, experimental, clinical, general, respiratory,
+                       laboratory, veterinary]
+      before_medical: [center, centre, ctr, school, sch, college, coll, university, univ,
+                       faculty, fac, hospital, hosp, sciences, science, research, informatics,
+                       physics, imaging, education, genetics, oncology, statistics, devices,
+                       technology, engineering, affairs, campus, branch]
+    british_to_american:
+      paediatr: pediatr
+      haemat: hemat
+      orthopaed: orthoped
+      anaesth: anesth
+      oesophag: esophag
+      gynaecol: gynecol
+      centre: center
+      programme: program
+      behaviour: behavior
+    stop_words: [the, of, and, for, in, at, "&"]
+  S4:
+    text: >-
+      Two units of the same institution are one standardized unit when their normalized names
+      are identical (after S3). Translations, renamings, units at different levels (a division
+      and its department, a laboratory and its department) and different named sites or
+      branches are NOT merged automatically.
+  S5:
+    text: >-
+      A standardized unit's domain is the most common domain among its member units (ties broken
+      by the larger number of publications, then by code order); report how many standardized
+      units have members with more than one domain.
+    details:
+      status: specified
+      publications: >-
+        A code's publications are the distinct PMIDs of the members that carry it, in the
+        network series (cohort in_network_series), all years; a unit's publications likewise.
+      unresolved: >-
+        Members whose code is UNRESOLVED are not counted for the majority; a standardized unit
+        whose members are all UNRESOLVED has the domain UNRESOLVED.
+  S6:
+    text: >-
+      Units that name no department (domain code V23, "unit not specified") are not nodes of the
+      unit network; report their count and share of unit occurrences.
+    details:
+      status: specified
+      order: >-
+        S6 is applied before S4: a V23 unit is never a member of a standardized unit. Unit
+        occurrences are the rows of unit_occurrences.parquet on network-series publications
+        (distinct publication and unit).
+  S7:
+    text: >-
+      Display name: the most frequent original spelling of the unit name among its member units.
+    details:
+      status: specified
+      frequency: >-
+        Spellings are counted over member units weighted by their network-series publications
+        (ties: more member units, then alphabetical order). A standardized unit with an empty
+        unit name (S2 no_named_unit) is shown with its institution's name.
+
+check:
+  status: specified
+  seed: 20261130
+  merged_pairs: 100
+  close_pairs: 75
+  close_jaccard_min: 0.5
+  merged_draw: >-
+    Standardized units (nodes only) with at least two distinct original unit names are drawn
+    without replacement, with probability proportional to their network-series publications; in
+    each, two distinct original names are drawn at random. Original names that differ only in
+    case, spacing or surrounding punctuation count as one name for the draw.
+  close_draw: >-
+    Close pairs: two standardized units (nodes only, non-empty names) of one institution with the
+    same domain, whose keys (S3) have a token Jaccard of at least 0.5. Pairs are drawn without
+    replacement with probability proportional to the two units' network-series publications
+    together, at most one pair per institution; if fewer institutions have a close pair than are
+    needed, the rest are drawn the same way from the remaining pairs. Each standardized unit is
+    shown by its display name (S7).
+  order: >-
+    The 175 pairs are shuffled with the seed and numbered 1 to 175; within each pair the two
+    names are put in random order.

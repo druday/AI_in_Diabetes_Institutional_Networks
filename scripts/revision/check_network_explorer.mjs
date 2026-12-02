@@ -1,22 +1,30 @@
 #!/usr/bin/env node
-// Headless check of manuscript_v7/network_explorer/network_explorer.html.
+// Headless check of manuscript_v11/network_explorer/network_explorer.html (any build of
+// build_network_explorer.py since v11, whose unit views draw the standardized units).
 //
 // Runs the page's own data code (the script with id "explorer-core") in Node on the embedded
 // data blobs and compares what it computes with check.json, written by build_network_explorer.py:
 // - per institution view (network_v2_1 rebuild): institutions, ties, largest component, total tie
 //   weight, the domain mix (code and group totals, the dominant group and dominant domain code of
-//   every institution, five sampled institutions in
-//   full), unit counts and the community legend;
-// - per unit view (the A13 unit-pair rule): units, ties, total weight, components, largest
-//   component, isolates, publications, eligible publications, unit pairs within one institution,
-//   between institutions and with an unidentified unit, the community legend and five sampled
-//   units (publications, partners, strength);
+//   every institution, five sampled institutions in full; from the cleaned units, as the
+//   institution-level run counts them), the institutions' standardized units and their
+//   publications, and the community legend;
+// - every standardized unit: its institution, domain (never V23), member units, written forms
+//   and pooled publications (one digest over all of them, recomputed here);
+// - per unit view (standardized units as nodes, 1/(n - 1) per pair): the node count, ties,
+//   publications, publications with two or more units, components, largest component, isolates
+//   and total weight equal the standardized-unit network network_v2_1 builds (check.json's
+//   "network"); every node's publications and partners (a digest), total strength, unit pairs
+//   within and between institutions, the community legend and five sampled units;
 // - every index in the blobs resolves, no unit text holds an e-mail address, deep links
 //   round-trip, the ego arrangement around the largest institution covers exactly its units and
 //   their direct partners (grouped: no two institution discs overlap; force layout: finite,
 //   deterministic, no two units on top of each other, each publication's units gathered); no
-//   unit text keeps a correspondence note, a named subject or an initials tag; no acronym keeps
-//   a language tag; and times the data load and the per-view computations.
+//   unit text keeps a correspondence note, a named subject or an initials tag; no unit text or
+//   written form shows a cohort author's full name (SHA-256 digests in check.json) other than
+//   the spans check.json lists as kept with a reason; a unit that is the institution itself
+//   shows the institution's name; no acronym keeps a language tag; and times the data load and
+//   the per-view computations.
 //
 // Usage: node scripts/revision/check_network_explorer.mjs [page.html] [check.json]
 // Prints a JSON report; exits 1 on any mismatch.
@@ -29,7 +37,7 @@ import { fileURLToPath } from "node:url";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, "../..");
-const pagePath = process.argv[2] || path.join(root, "manuscript_v7/network_explorer/network_explorer.html");
+const pagePath = process.argv[2] || path.join(root, "manuscript_v11/network_explorer/network_explorer.html");
 const checkPath = process.argv[3] || path.join(path.dirname(pagePath), "check.json");
 
 const html = readFileSync(pagePath, "utf8");
@@ -67,6 +75,11 @@ if (D.nUnits !== check.n_units) fail(`units ${D.nUnits} vs ${check.n_units}`);
 if (D.nIdent !== check.n_units_identified) fail(`identified units ${D.nIdent} vs ${check.n_units_identified}`);
 if (D.nPubs !== check.n_pubs) fail(`publications ${D.nPubs} vs ${check.n_pubs}`);
 if (D.pubs.u.length !== check.n_unit_occurrences) fail(`unit occurrences ${D.pubs.u.length} vs ${check.n_unit_occurrences}`);
+if (D.pubs.mu.length !== check.n_mix_occurrences) fail(`cleaned unit occurrences ${D.pubs.mu.length} vs ${check.n_mix_occurrences}`);
+if (D.mix.inst.length !== check.n_mix_units || D.mix.code.length !== check.n_mix_units) fail(`cleaned units ${D.mix.inst.length} vs ${check.n_mix_units}`);
+let withStd = 0;
+for (let p = 0; p < D.nPubs; p++) if (D.pubs.up[p + 1] > D.pubs.up[p]) withStd++;
+if (withStd !== check.n_pubs_with_std_unit) fail(`publications with a standardized unit ${withStd} vs ${check.n_pubs_with_std_unit}`);
 let nf = 0;
 for (let p = 0; p < D.nPubs; p++) nf += D.pubs.f[p];
 if (nf !== check.n_pubs_institution_networks) fail(`institution-network publications ${nf} vs ${check.n_pubs_institution_networks}`);
@@ -79,17 +92,39 @@ for (const v of D.views) {
   for (const c of v.cn) if (c[0] >= D.nInst) bad++;
 }
 for (let j = 0; j < D.pubs.u.length; j++) if (D.pubs.u[j] >= D.nUnits) bad++;
+for (let j = 0; j < D.pubs.mu.length; j++) if (D.pubs.mu[j] >= D.mix.inst.length) bad++;
 for (let p = 0; p < D.nPubs; p++) for (let j = D.pubs.up[p] + 1; j < D.pubs.up[p + 1]; j++) if (D.pubs.u[j] <= D.pubs.u[j - 1]) bad++;
+for (let p = 0; p < D.nPubs; p++) for (let j = D.pubs.mp[p] + 1; j < D.pubs.mp[p + 1]; j++) if (D.pubs.mu[j] <= D.pubs.mu[j - 1]) bad++;
+if (D.pubs.mp[D.nPubs] !== D.pubs.mu.length) bad++;
+for (let u = 0; u < D.mix.inst.length; u++) if ((D.mix.inst[u] !== core.NONE && D.mix.inst[u] >= D.nInst) || D.mix.code[u] >= D.codes.length) bad++;
+// a standardized unit always has an institution and a domain (V01-V22 or unresolved, never V23:
+// rules S1 and S6), at least one member unit, and as many listed forms as written forms
+const V23 = D.codes.findIndex((c) => c.k === "V23");
+let badStd = 0, formsListed = 0;
 for (let u = 0; u < D.nUnits; u++) {
   const g = D.units.inst[u];
-  if ((g !== core.NONE && g >= D.nInst) || D.units.code[u] >= D.codes.length || D.units.route[u] >= D.routes.length) bad++;
-  if ((g === core.NONE) !== (D.routes[D.units.route[u]].k === "not_identifiable")) bad++;
+  if (g === core.NONE || g >= D.nInst || D.units.code[u] >= D.codes.length || D.units.code[u] === V23 || D.units.nu[u] < 1) badStd++;
+  if (D.units.self[u] && D.units.nn[u] !== 0) badStd++;
+  const f = D.units.forms.get(u);
+  if (f) { formsListed += f.length; if (D.units.nn[u] < 2 || f.length > D.units.nn[u]) badStd++; }
+  else if (D.units.nn[u] >= 2) badStd++;
+}
+if (badStd) fail(`${badStd} standardized units lack an institution, a domain, a member or their forms`);
+if (formsListed !== check.n_forms_listed) fail(`written forms listed ${formsListed} vs ${check.n_forms_listed}`);
+{
+  const pooledPubs = new Uint32Array(D.nUnits);
+  for (let j = 0; j < D.pubs.u.length; j++) pooledPubs[D.pubs.u[j]]++;
+  const rows = [];
+  for (let u = 0; u < D.nUnits; u++) rows.push(["su" + D.units.id[u], D.inst.id[D.units.inst[u]], D.codes[D.units.code[u]].k, D.units.nu[u], D.units.nn[u], pooledPubs[u]].join("\t"));
+  const got = createHash("sha256").update(rows.join("\n"), "utf8").digest("hex");
+  if (got !== check.std_units_sha256) fail("the standardized units' institutions, domains, members, written forms or publications differ from the build's");
 }
 for (let g = 0; g < D.nInst; g++) if (D.inst.co[g] !== 65535 && D.inst.co[g] >= D.countries.length) bad++;
 if (D.pubs.up[D.nPubs] !== D.pubs.u.length) bad++;
 if (bad) fail(`${bad} indices do not resolve`);
 const EMAIL = /[\w.+-]+@[\w-]+\.[\w.-]+/;
 for (let u = 0; u < D.nUnits; u++) if (EMAIL.test(D.units.text[u])) { fail(`unit ${u} text holds an e-mail address`); break; }
+for (const [u, f] of D.units.forms) if (f.some((x) => EMAIL.test(x))) { fail(`a written form of unit ${u} holds an e-mail address`); break; }
 // texts that would still carry a name: a correspondence note, a sentence naming its subject
 // ("<First> <Last> is ..."), a parenthetical author tag of initials
 const NAMED = [
@@ -99,7 +134,65 @@ const NAMED = [
 ];
 let named = 0;
 for (let u = 0; u < D.nUnits; u++) if (NAMED.some((re) => re.test(D.units.text[u]))) named++;
+for (const f of D.units.forms.values()) for (const x of f) if (NAMED.some((re) => re.test(x))) named++;
 if (named) fail(`${named} unit texts still look like they carry a personal name`);
+// a cohort author's full name in a shown unit text or written form (v11 review, 30 Nov 2026:
+// rule S2 took an author's name as the unit name in 14 units): the spans
+// network_explorer.name_spans takes, each folded (name_key) and compared with check.json's
+// SHA-256 digests of the cohort's folded full names (never the names); a hit fails unless
+// check.json lists that span as kept with its reason (an eponym, a place, the institution's own
+// name).
+const INITIAL = /^[A-Z]\.?(?:-?[A-Z]\.?)?$/;
+const LEADING = /^\s*((?:[A-Z][\p{L}\p{N}_'’.-]*\s+){2,5}?)(?=(?:Department|Division|Center|Centre|Institute|Laboratory|School|Unit)\b)/u;
+const QUOTED_END = /\s*["“„«‘]\s*([^"“”„«»‘’]+?)\s*["”»’]?\s*[.;,]?$/u;
+const foldName = (s) => s.normalize("NFKD").replace(/[^\p{L}]/gu, "").toLowerCase();
+function nameKey(span) {
+  const words = span.trim().split(/\s+/).filter(Boolean);
+  const coreW = words.filter((w) => !INITIAL.test(w));
+  if (words.length < 2 || words.length > 6 || coreW.length < 2) return "";
+  return foldName(coreW.join(""));
+}
+function nameSpans(text) {
+  const t = String(text || "").trim();
+  if (!t) return [];
+  const out = [t];
+  for (let seg of t.split(/[,;]/)) {
+    seg = seg.trim();
+    if (seg && seg !== t) out.push(seg);
+    const m = seg.match(LEADING);
+    if (m) out.push(m[1].trim());
+  }
+  const q = t.match(QUOTED_END);
+  if (q) out.push(q[1].trim());
+  return out;
+}
+const authorDigests = new Set(check.author_name_sha256 || []);
+if (!authorDigests.size) fail("check.json carries no author name digests");
+const keptNames = new Set((check.author_names_kept || []).map(([u, fi, d]) => `${u}\t${fi}\t${d}`));
+let nameSpansChecked = 0, authorNameHits = 0, authorNamesKept = 0;
+const nameLeaks = [];
+function checkNames(u, fi, x) {
+  for (const span of nameSpans(x)) {
+    const k = nameKey(span);
+    if (!k) continue;
+    nameSpansChecked++;
+    const d = createHash("sha256").update(k, "utf8").digest("hex");
+    if (!authorDigests.has(d)) continue;
+    authorNameHits++;
+    if (keptNames.has(`${u}\t${fi}\t${d}`)) authorNamesKept++;
+    else nameLeaks.push(`su${D.units.id[u]}${fi < 0 ? "" : ` form ${fi}`}`);
+  }
+}
+for (let u = 0; u < D.nUnits; u++) {
+  if (!D.units.held[u]) checkNames(u, -1, D.units.text[u]);
+  const f = D.units.forms.get(u);
+  if (f) f.forEach((x, fi) => checkNames(u, fi, x));
+}
+if (nameLeaks.length) fail(`${nameLeaks.length} unit texts or written forms show a cohort author's full name: ${nameLeaks.slice(0, 5).join(", ")}`);
+// a unit that is the institution itself shows the institution's name (S7)
+let selfName = 0;
+for (let u = 0; u < D.nUnits; u++) if (D.units.self[u] && D.units.text[u] !== D.inst.nm[D.units.inst[u]]) selfName++;
+if (selfName) fail(`${selfName} units that are the institution itself do not show the institution's name`);
 let tagged = 0;
 for (let g = 0; g < D.nInst; g++) if (/\b[a-z_]{2,}:\s/.test(D.inst.ac[g] || "")) tagged++;
 if (tagged) fail(`${tagged} acronyms keep a language tag`);
@@ -210,7 +303,24 @@ for (const exp of check.unit_views) {
   eq(m.n_pubs, exp.n_pubs, "publications");
   eq(m.n_eligible, exp.n_eligible, "eligible publications");
   eq(m.missing, 0, "units on the publications but not in the window");
-  eq(m.n_units_unidentified, exp.n_units_unidentified, "units without an institution");
+  eq(m.n_units_unidentified, 0, "units without an institution");
+  eq(m.pairs.unknown, 0, "unit pairs with a unit without an institution");
+  // the standardized-unit network as network_v2_1 builds it
+  const N = exp.network;
+  eq(m.n_units, N.n_nodes, "nodes of the standardized-unit network");
+  eq(m.n_ties, N.n_edges, "ties of the standardized-unit network");
+  eq(m.n_pubs, N.n_rows, "publications of the standardized-unit network");
+  eq(m.n_eligible, N.n_rows_k2plus, "publications with two or more units");
+  eq(m.n_components, N.n_components, "components of the standardized-unit network");
+  eq(m.lcc_size, N.lcc_size, "largest component of the standardized-unit network");
+  eq(m.n_isolates, N.n_isolates, "isolates of the standardized-unit network");
+  if (Math.abs(m.total_weight - N.total_weight) > 1e-6 * Math.max(1, N.total_weight)) fail(`${tag}: total weight ${m.total_weight} vs the network's ${N.total_weight}`);
+  // every node: its publications and partners
+  const rows = [];
+  let stTot = 0;
+  for (let i = 0; i < V.n; i++) { rows.push(["su" + D.units.id[V.nd[i]], V.p[i], V.pt[i]].join("\t")); stTot += V.st[i]; }
+  if (createHash("sha256").update(rows.join("\n"), "utf8").digest("hex") !== exp.nodes_sha256) fail(`${tag}: a node's publications or partners differ from the build's`);
+  if (Math.abs(stTot - exp.strength_total) > 1e-4 * Math.max(1, exp.strength_total)) fail(`${tag}: total strength ${stTot} vs ${exp.strength_total}`);
   for (const k of ["within", "between", "unknown"]) eq(m.pairs[k], exp.pairs[k], `unit pairs ${k}`);
   if (Math.abs(m.total_weight - exp.total_weight) > 1e-6 * Math.max(1, exp.total_weight)) fail(`${tag}: total weight ${m.total_weight} vs ${exp.total_weight}`);
   // the stored metrics the summary shows are the computed ones
@@ -222,12 +332,12 @@ for (const exp of check.unit_views) {
   if (legend.join() !== exp.community_legend.join()) fail(`${tag}: community legend ${legend} vs ${exp.community_legend}`);
   for (const smp of exp.sample) {
     const li = V.local[smp.u];
-    if (li < 0 || D.units.id[smp.u] !== smp.id.slice(1)) { fail(`${tag}: sampled unit ${smp.id} not found`); continue; }
+    if (li < 0 || D.units.id[smp.u] !== smp.id.slice(2)) { fail(`${tag}: sampled unit ${smp.id} not found`); continue; }
     eq(V.p[li], smp.pubs, `${smp.id} publications`);
     eq(V.pt[li], smp.partners, `${smp.id} partners`);
     if (Math.abs(V.st[li] - smp.strength) > 1e-4 * Math.max(1, smp.strength)) fail(`${tag}: ${smp.id} strength ${V.st[li]} vs ${smp.strength}`);
   }
-  report.push({ view: tag, nodes: m.n_units, ties: m.n_ties, lcc_share: +m.lcc_share.toFixed(4), publications: m.n_pubs, pairs: m.pairs, compute_ms: +netMs.toFixed(1) });
+  report.push({ view: tag, nodes: m.n_units, network_nodes: N.n_nodes, ties: m.n_ties, lcc_share: +m.lcc_share.toFixed(4), publications: m.n_pubs, pairs: { within: m.pairs.within, between: m.pairs.between }, compute_ms: +netMs.toFixed(1) });
 }
 
 // the ego arrangement: the institution with most units in the pooled window
@@ -346,6 +456,17 @@ const out = {
   },
   institutions: D.nInst,
   units: D.nUnits,
+  units_merged: Array.from(D.units.nu).filter((x) => x >= 2).length,
+  units_with_two_or_more_written_forms: Array.from(D.units.nn).filter((x) => x >= 2).length,
+  written_forms_listed: formsListed,
+  author_names: {
+    digests: authorDigests.size,
+    spans_checked: nameSpansChecked,
+    hits: authorNameHits,
+    kept_as_listed: authorNamesKept,
+    shown: nameLeaks.length,
+  },
+  cleaned_units_for_the_domain_mix: D.mix.inst.length,
   publications: D.nPubs,
   views: report,
   dominance_checked: {

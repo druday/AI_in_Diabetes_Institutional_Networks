@@ -1350,7 +1350,7 @@ def test_every_reader_message_structure_is_blind():
         assert not ck.blinding_problems(prompt, prompt), s
 
 
-# --- Import of Uday's answers ------------------------------------------------------------------
+# --- Import of the first author's answers -----------------------------------------------------
 
 
 def page_doc():
@@ -1537,8 +1537,8 @@ def test_ac1_beside_kappa_when_one_verdict_dominates():
 
 
 def test_merge_and_split_agreement_leave_out_items_with_nothing_listed():
-    """Review F3: 11 of Uday's 50 list no other units, both sides none_listed by rule. 33 of the
-    39 listed items agreeing is reported as 33 of 39, not 44 of 50."""
+    """Review F3: 11 of the first author's 50 list no other units, both sides none_listed by
+    rule. 33 of the 39 listed items agreeing is reported as 33 of 39, not 44 of 50."""
     items = [f"v{i:03d}" for i in range(50)]
     listed = {v: i >= 11 for i, v in enumerate(items)}
     uday = {v: ("none_listed" if not listed[v] else "all_same") for v in items}
@@ -1663,8 +1663,8 @@ def test_the_page_build_refuses_an_id_in_the_items_file():
 
 
 def test_country_scoring_counts_an_ambiguous_item_called_none_correct(script):
-    """The Hamilton unit, labeled ambiguous: should_be_none_or_ambiguous from Opus or Uday is a
-    correct label (no country and ambiguous are one label)."""
+    """The Hamilton unit, labeled ambiguous: should_be_none_or_ambiguous from Opus or the first
+    author is a correct label (no country and ambiguous are one label)."""
     items = [
         {"item": "c001", "label": "ambiguous"},
         {"item": "c002", "label": "GB"},
@@ -1878,7 +1878,7 @@ def test_end_to_end_in_scratch_mode(script, tmp_path, capsys):
     for text in (html, json.dumps(store)):
         assert sentinel not in text and "first_round" not in text and "LOC-" not in text
         assert "offline_ror" not in text
-    # decision.lean_path: Uday checks the 50 institution items only
+    # decision.lean_path: the first author checks the 50 institution items only
     assert [it["item"] for it in store["items"]][:2] == ["I01", "I02"] and store["n"] == 50
     assert {it["set"] for it in store["items"]} == {"institution"}
     assert all(c in html for c in ck.VERDICTS["institution"])
@@ -1912,8 +1912,8 @@ def test_end_to_end_in_scratch_mode(script, tmp_path, capsys):
         "--store",
         str(store_dir / "checks/rater_A.json"),
     )
-    # the blind answers (before Uday saw any AI verdict): here every item correct; the imported
-    # ones changed I03 after review
+    # the blind answers (before the first author saw any AI verdict): here every item correct;
+    # the imported ones changed I03 after review
     write_answers(store_dir / "blind", store, at)
     run("score", "--blind-answers", str(store_dir / "blind"))
     res = json.loads((out / "records/score/results.json").read_text())

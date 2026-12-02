@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ai-in-diabetology-temporal-network"
-version = "0.1.0"
+version = "2.0.0"
 description = "Reproducible temporal network analysis of institutional collaboration in AI-driven diabetology research."
 readme = "README.md"
 requires-python = ">=3.12,<3.14"
@@ -54,6 +54,44 @@ testpaths = ["tests"]
 [tool.ruff]
 line-length = 100
 target-version = "py312"
+# Not linted: the files of the submitted analysis, kept byte-identical to release v1.0.0
+# (doi:10.5281/zenodo.24089677) so that they can be checked against it, and the labeling-page
+# sources copied as they ran (scripts/revision/pages/). Every other file is linted.
+extend-exclude = [
+  "scripts/revision/pages",
+  "scripts/fetch_pubmed.py",
+  "scripts/generate_flow_prototypes.py",
+  "scripts/llm_classify_affiliations.py",
+  "scripts/llm_compare_classifiers.py",
+  "scripts/llm_extract_affiliations.py",
+  "scripts/llm_ingest_batch_results.py",
+  "scripts/llm_prepare_batch_requests.py",
+  "scripts/llm_rebuild_cache_index.py",
+  "scripts/llm_run_parallel_analysis.py",
+  "scripts/llm_run_sidecar.py",
+  "scripts/llm_submit_batches.py",
+  "scripts/llm_sync_batch_status.py",
+  "scripts/refresh_analysis_summary_tables.py",
+  "scripts/run_pipeline.py",
+  "src/ai_diabetology/affiliations.py",
+  "src/ai_diabetology/classification.py",
+  "src/ai_diabetology/classifier_loader.py",
+  "src/ai_diabetology/config.py",
+  "src/ai_diabetology/funding.py",
+  "src/ai_diabetology/network_metrics.py",
+  "src/ai_diabetology/pipeline.py",
+  "src/ai_diabetology/pubmed.py",
+  "src/ai_diabetology/role_flow.py",
+  "src/ai_diabetology/visualization.py",
+  "src/ai_diabetology_llm/config.py",
+  "src/ai_diabetology_llm/pipeline.py",
+  "tests/test_classification.py",
+  "tests/test_config.py",
+  "tests/test_funding.py",
+  "tests/test_llm_sidecar.py",
+  "tests/test_network_metrics.py",
+  "tests/test_pipeline.py",
+]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]

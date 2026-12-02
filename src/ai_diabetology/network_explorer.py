@@ -10,6 +10,9 @@ institution_table); this module holds what the explorer adds around them:
 - unit_pairs and unit_view: the unit co-occurrence network, counted as A13 counts unit pairs
   (network_v2_1.unit_pair_table): every pair of distinct units on a publication, weight
   1/(n_units - 1);
+- std_unit_node_map, std_unit_label, written_forms, compare_unit_view, digest (v11): the unit
+  views draw the standardized units (config/units_std_v2.yaml) as network_v2_1 builds their
+  network with the node set swapped, shown by their display name, with their written forms;
 - louvain (communities), structured_layout and grouped_layout (a layout that keeps communities
   apart and packs small components around as separate cliques; see the section comment),
   forceatlas2 (Barnes-Hut, numba, a fixed seed), quantize and rotate_onto;
@@ -19,15 +22,21 @@ institution_table); this module holds what the explorer adds around them:
 from __future__ import annotations
 
 import base64
+import hashlib
 import re
-from collections.abc import Sequence
+import unicodedata
+from collections.abc import Collection, Iterable, Sequence
 from dataclasses import dataclass
+from typing import NamedTuple
 
 import numba as nb
 import numpy as np
+import pandas as pd
 
+from ai_diabetology import geography_v2 as gv
 from ai_diabetology.geography_v2 import COUNTRY_NAME
 from ai_diabetology.ror import has_email
+from ai_diabetology.unit_std import draw_key
 
 # --------------------------------------------------------------------------------------
 # Unit texts
@@ -151,19 +160,45 @@ def _is_name_list(inner: str) -> bool:
     return all(_SURNAME_ITEM.match(s) and not s.isupper() for s in items)
 
 
-def _is_author_tag(inner: str, at_end: bool) -> bool:
+def _is_author_tag(
+    inner: str,
+    at_end: bool,
+    person_names: PersonNames | None = None,
+    places: Collection[str] = frozenset(),
+    own: Collection[str] = frozenset(),
+) -> bool:
     """A parenthetical of author initials or surnames: every item an initials tag ("S.-A.C.",
     "Y. Yang", "Liu L"); or, at the very end of the text, one or two single surnames
-    ("(Santos)", "(Xue, Zou)") that are not a place or an organization."""
+    ("(Santos)", "(Xue, Zou)") that are not a place or an organization.
+
+    With places (folded place keys: the gazetteer) or own (folded names and acronyms of the
+    unit's institution), a word that is one of them is not a surname; with person_names (the
+    cohort's authors), a single word is a surname only when it is an author's surname. Fault
+    (v11 review, 30 Nov 2026): "(Shenzhen)", "(Shanghai)", "(Alberta)", "(Inserm)", "(Hons)"
+    were removed as surnames, so two units of one institution showed one name; and "(Microbiologia
+    I)" as "Liu L". Without these arguments the rule is as rules v2 (unit_std_build) applied
+    it."""
     items = [x for x in _LIST_SPLIT.split(inner.strip()) if x]
     if not items:
         return False
-    if all(_TAG_ITEM.match(x) or (at_end and _TAG_ITEM_END.match(x)) for x in items):
+
+    def end_item(x: str) -> bool:  # "Liu L"; with person_names, an author's surname only
+        return bool(at_end and _TAG_ITEM_END.match(x)) and (
+            person_names is None or fold_name(x.split()[0]) in person_names.surnames
+        )
+
+    if all(_TAG_ITEM.match(x) or end_item(x) for x in items):
         return True
     if not at_end or len(items) > 2 or _KEEP_WORDS.search(inner):
         return False
     single = re.compile(r"^(?:(?:van|de|von|da|di|del)\s)?[A-Z][a-z'’-]+$")
-    return all(single.match(x) and x.lower() not in _PLACE_WORDS for x in items)
+    if not all(single.match(x) and x.lower() not in _PLACE_WORDS for x in items):
+        return False
+    if any(_place_key(x) in places or fold_name(x) in own for x in items):
+        return False
+    if person_names is not None:
+        return all(fold_name(x) in person_names.surnames for x in items)
+    return True
 
 
 def _is_degree(item: str) -> bool:
@@ -220,13 +255,46 @@ def _strip_name_subjects(t: str) -> str:
     return "".join(out)
 
 
-def display_unit_text(text: str) -> tuple[str, str]:
+class ShownText(NamedTuple):
+    """A unit text as the explorer shows it: the text, what was done ("kept", "edited",
+    "withheld") and whether a cohort author's name was among what was removed."""
+
+    text: str
+    status: str
+    person: bool
+
+
+def display_unit_text(
+    text: str,
+    person_names: PersonNames | None = None,
+    places: Collection[str] = frozenset(),
+    own: Collection[str] = frozenset(),
+) -> tuple[str, str]:
     """The unit text the explorer shows, and what was done: "kept", "edited" (author tags,
     correspondence notes, a personal-name segment or a sentence's named subject removed) or
-    "withheld" (an e-mail address, or nothing left)."""
+    "withheld" (an e-mail address, or nothing left).
+
+    person_names (the cohort's authors, person_names_from_authors), places and own (see
+    _is_author_tag) are optional; without them the text is shown as rules v2 (unit_std_build)
+    read it. With person_names (v11 review, 30 Nov 2026: rule S2 took an author's name as the
+    unit name in 14 standardized units, and the page showed it) a segment that is only an
+    author's forename, initials and surname is removed, a leading "<forename> <surname>"
+    before a unit word ("Department", "Division", ...) is cut, and so is a trailing quoted
+    author's name; a place is never read as a name."""
+    return shown_unit_text(text, person_names, places, own)[:2]
+
+
+def shown_unit_text(
+    text: str,
+    person_names: PersonNames | None = None,
+    places: Collection[str] = frozenset(),
+    own: Collection[str] = frozenset(),
+) -> ShownText:
+    """display_unit_text, and whether a cohort author's name was removed (ShownText.person)."""
     raw = str(text or "")
     if has_email(raw):
-        return "", "withheld"
+        return ShownText("", "withheld", False)
+    person = False
     t = _PREFIX.sub("", raw.strip())
     t = _CORRESPONDENCE.sub("", t)
     t = _AUTHORSHIP.sub("", t)
@@ -234,15 +302,26 @@ def display_unit_text(text: str) -> tuple[str, str]:
     t = re.sub(r"\x00(\w)", lambda m: m.group(1).upper(), t).replace("\x00", "")
     t = _PAREN_TITLE.sub("", t)
     t = _PAREN_INITIALS.sub("", t)
-    t = _PAREN.sub(
-        lambda m: (
-            ""
-            if _is_name_list(m.group(1))
-            or _is_author_tag(m.group(1), m.end() >= len(m.string.rstrip(" .;,")))
-            else m.group(0)
-        ),
-        t,
-    )
+
+    def paren(m: re.Match) -> str:
+        nonlocal person
+        inner = m.group(1)
+        if _is_name_list(inner):
+            return ""
+        at_end = m.end() >= len(m.string.rstrip(" .;,"))
+        if _is_author_tag(inner, at_end, person_names, places, own):
+            # with person_names, every item but an initials tag was matched to an author
+            person = person or person_names is not None and not all(
+                _TAG_ITEM.match(x) for x in _LIST_SPLIT.split(inner.strip()) if x
+            )
+            return ""
+        return m.group(0)
+
+    t = _PAREN.sub(paren, t)
+    if person_names is not None:
+        q = _QUOTED_END.search(t)
+        if q and _is_listed_person(q.group(1), person_names, places):
+            t, person = t[: q.start()], True
     parts = _SEP.split(t)  # segment, separator, segment, ...
     segs = parts[0::2]
     kept = []
@@ -263,14 +342,166 @@ def display_unit_text(text: str) -> tuple[str, str]:
             last = re.split(r"[\s.]+", st.rstrip("."))[-1].lower() if st else ""
             if last not in _PLACE_WORDS and not re.search(r"(?i)china|\bbox\b", st):
                 continue
+        if person_names is not None:
+            if _is_listed_person(st, person_names, places):
+                person = True
+                continue
+            lead = _LEADING_NAME.match(seg)
+            if lead and _is_listed_person(lead.group(1), person_names, places):
+                seg, person = seg[: lead.start(1)] + seg[lead.end(0) :], True
         kept.append(_RUNON_NAME.sub("", seg) + sep)
     t = "".join(kept)
     t = re.sub(r"\s{2,}", " ", t)
     t = re.sub(r"\s+([,;.)])", r"\1", t)
     t = re.sub(r"\(\s*\)", "", t).strip(" ,;")
-    if not t or all(_DEGREE.match(x.strip()) for x in t.split(",")):  # nothing, or degrees only
-        return "", "withheld"
-    return t, ("kept" if t == raw.strip() else "edited")
+    # a degree with "(Hons)", which the person-name rules no longer read as a surname
+    degrees = re.sub(r"\s*\(Hons\.?\)", "", t) if person_names is not None else t
+    if not t or all(_DEGREE.match(x.strip()) for x in degrees.split(",")):  # nothing, or degrees
+        return ShownText("", "withheld", person)
+    return ShownText(t, ("kept" if t == raw.strip() else "edited"), person)
+
+
+# --------------------------------------------------------------------------------------
+# The cohort's authors (v11 review, 30 Nov 2026)
+# --------------------------------------------------------------------------------------
+
+# a token that is an initial: "N", "N.", "J.-P."
+_INITIAL = re.compile(r"^[A-Z]\.?(?:-?[A-Z]\.?)?$")
+_NAME_TOKEN = re.compile(r"^[A-Z][\w'’.-]*$")
+# a leading "<forename> [initials] <surname> " before a unit word
+_UNIT_WORDS = r"(?:Department|Division|Center|Centre|Institute|Laboratory|School|Unit)\b"
+_LEADING_NAME = re.compile(rf"^\s*((?:[A-Z][\w'’.-]*\s+){{2,5}}?)(?={_UNIT_WORDS})")
+# whole words that make a text an organization's (a surname may hold "care": "Carey")
+_ORG_WORD = re.compile(
+    r"(?i)\b(?:department|dept|division|cent(?:er|re)|institute|laborator\w*|school|unit|"
+    r"hospital|universit\w*|college|clinic|faculty|foundation|program|section|service)\b"
+)
+# a trailing quoted name, the closing quote optional: ' Department "<name>' or '... «<name>»'
+_QUOTED_END = re.compile(r"\s*[\"“„«‘]\s*([^\"“”„«»‘’]+?)\s*[\"”»’]?\s*[.;,]?$")
+
+
+def fold_name(text: str) -> str:
+    """A name's letters only: accents removed, lower case ("Caballero-Alvarado" ->
+    "caballeroalvarado"); check_network_explorer.mjs folds the same way."""
+    t = unicodedata.normalize("NFKD", str(text or ""))
+    return "".join(ch for ch in t if not unicodedata.combining(ch) and ch.isalpha()).lower()
+
+
+def _place_key(text: str) -> str:
+    return gv._key(text)
+
+
+@dataclass(frozen=True)
+class PersonNames:
+    """The cohort's authors: (forename, surname) pairs, each folded (fold_name); the forename
+    without initials, whole and its first word; and every surname (from full and short author
+    names)."""
+
+    pairs: frozenset[tuple[str, str]]
+    surnames: frozenset[str]
+
+    def full_names(self) -> list[str]:
+        """Each pair's folded full name, forename then surname: what check.json digests."""
+        return sorted({f + s for f, s in self.pairs})
+
+    @staticmethod
+    def union(parts: Iterable[PersonNames]) -> PersonNames:
+        pairs: set[tuple[str, str]] = set()
+        surnames: set[str] = set()
+        for x in parts:
+            pairs |= x.pairs
+            surnames |= x.surnames
+        return PersonNames(frozenset(pairs), frozenset(surnames))
+
+
+def name_key(span: str) -> str:
+    """A span's folded words without initials, joined: compared with PersonNames.full_names
+    (check_network_explorer.mjs: nameKey). Empty unless the span holds two to six words, two of
+    them not initials."""
+    words = span.split()
+    core = [w for w in words if not _INITIAL.match(w)]
+    if not 2 <= len(words) <= 6 or len(core) < 2:
+        return ""
+    return fold_name("".join(core))
+
+
+def name_spans(text: str) -> list[str]:
+    """The spans of a shown unit text that could be a person's name alone, in the shapes the
+    person-name rules remove: the whole text, each segment between commas or semicolons, a
+    segment's words before a unit word, and a trailing quoted span. check_network_explorer.mjs
+    (nameSpans) takes the same spans and fails on one whose name_key is a cohort author's full
+    name, unless check.json lists it as kept with a reason."""
+    t = str(text or "").strip()
+    if not t:
+        return []
+    out = [t]
+    for seg in re.split(r"[,;]", t):
+        seg = seg.strip()
+        if seg and seg != t:
+            out.append(seg)
+        lead = _LEADING_NAME.match(seg)
+        if lead:
+            out.append(lead.group(1).strip())
+    q = _QUOTED_END.search(t)
+    if q:
+        out.append(q.group(1).strip())
+    return out
+
+
+def _forename_forms(forename: str) -> set[str]:
+    words = [w for w in re.split(r"\s+", forename.strip()) if w and not _INITIAL.match(w)]
+    if not words:
+        return set()
+    return {x for x in (fold_name("".join(words)), fold_name(words[0])) if x}
+
+
+def person_names_from_authors(
+    full_names: Iterable[str], short_names: Iterable[str] = ()
+) -> PersonNames:
+    """PersonNames from PubMed author names: full names "Surname, Forename [Initials]" (FAU)
+    and short names "Surname AB" (AU, surnames only). A full name without a comma (a
+    collective author) is not a person's name."""
+    pairs: set[tuple[str, str]] = set()
+    surnames: set[str] = set()
+    for n in full_names:
+        sur, comma, fore = str(n or "").partition(",")
+        s = fold_name(sur)
+        if not comma or not s:
+            continue
+        surnames.add(s)
+        pairs.update((f, s) for f in _forename_forms(fore))
+    for n in short_names:
+        words = str(n or "").split()
+        if len(words) >= 2 and re.fullmatch(r"[A-Z]{1,4}", words[-1]):
+            s = fold_name(" ".join(words[:-1]))
+            if s:
+                surnames.add(s)
+    return PersonNames(frozenset(pairs), frozenset(surnames))
+
+
+def _is_place(text: str, places: Collection[str]) -> bool:
+    k = _place_key(text)
+    return k in _PLACE_WORDS or k in places or (k in gv.NAMES and gv.NAMES[k].kind != "blocker")
+
+
+def _is_listed_person(text: str, person_names: PersonNames, places: Collection[str]) -> bool:
+    """text is only a cohort author's forename, initials and surname, in that order, and not
+    a place or an organization ("Hong Kong" is never a forename and a surname). The
+    organization words are whole words here, not _KEEP_WORDS' stems ("Carey" holds "care")."""
+    t = text.strip().rstrip(".")
+    words = t.split()
+    if not 2 <= len(words) <= 6 or _ORG_WORD.search(t) or _is_place(t, places):
+        return False
+    if not all(_NAME_TOKEN.match(w) for w in words):
+        return False
+    core = [w for w in words if not _INITIAL.match(w)]
+    if len(core) < 2 or _INITIAL.match(words[0]):
+        return False
+    for i in range(1, len(core)):
+        f, s = fold_name("".join(core[:i])), fold_name("".join(core[i:]))
+        if (f, s) in person_names.pairs:
+            return True
+    return False
 
 
 def drop_unit(text: str) -> bool:
@@ -401,6 +632,157 @@ def unit_view(
         "pairs_all": kinds(m_all),
         "pairs_kept": kinds(m_keep),
     }
+
+
+# --------------------------------------------------------------------------------------
+# Standardized units (config/units_std_v2.yaml): the nodes of the unit views
+# --------------------------------------------------------------------------------------
+
+
+def std_unit_node_map(std_units: pd.DataFrame) -> pd.DataFrame:
+    """unit_id -> node_id (the standardized unit, or NA for a unit that is not a node), one row
+    per unit, in the form network_v2_1.publication_nodes reads, so the unit views are built by
+    the same functions as the institution views with the node set swapped.
+
+    Refused (fault, 30 Nov 2026: the v10 explorer drew the cleaned units, so one department
+    written three ways was three nodes; the unit views must draw the standardized units, and
+    only the nodes rules S1 and S6 keep): a duplicated unit; a node without a standardized
+    unit or a non-node with one (a V23 unit or one without an institution is never a node); a
+    standardized unit spanning two institutions."""
+    need = ["unit_id", "std_unit_id", "is_node", "institution_id"]
+    missing = [c for c in need if c not in std_units.columns]
+    if missing:
+        raise ValueError(f"The standardized unit table lacks {missing}.")
+    t = std_units[need].copy()
+    t["unit_id"] = t["unit_id"].astype(str)
+    if t["unit_id"].duplicated().any():
+        raise ValueError("The standardized unit table lists a unit more than once.")
+    node = t["is_node"].astype(bool)
+    sid = t["std_unit_id"].astype("string")
+    has = sid.notna() & sid.str.strip().ne("")
+    if (node & ~has).any():
+        raise ValueError("A node unit has no standardized unit.")
+    if (~node & has).any():
+        raise ValueError("A unit that is not a node (V23, no institution) has a standardized unit.")
+    span = t.loc[node].groupby("std_unit_id")["institution_id"].nunique()
+    if span.gt(1).any():
+        first = span[span.gt(1)].index[0]
+        raise ValueError(f"A standardized unit spans two institutions: {first}.")
+    return pd.DataFrame(
+        {"unit_id": t["unit_id"].to_numpy(), "node_id": sid.where(node, pd.NA).to_numpy()}
+    ).astype({"node_id": "string"})
+
+
+def std_unit_label(display_name: str, site_name: str = "", site_split: bool = False) -> str:
+    """The name a standardized unit is shown by: its display name (S7), and, when its key is
+    split by named sites (S4), the site after a comma ("Department of Urology, Union
+    Hospital"), so that two units of one name at two sites read apart."""
+    name = str(display_name or "").strip()
+    site = str(site_name or "").strip() if site_split else ""
+    return f"{name}, {site}" if site and site.casefold() not in name.casefold() else name
+
+
+def form_key(name: str) -> str:
+    """Two written forms are one when they differ only in case, spacing or surrounding
+    punctuation: unit_std.draw_key, by which the table counts a unit's n_names."""
+    return draw_key(name)
+
+
+def written_forms(names: Sequence[str], pubs: Sequence[int]) -> list[str]:
+    """The distinct written forms of a standardized unit's members' names (form_key), each by
+    its spelling with the most publications (ties: more members, then alphabetical order), most
+    publications first; empty names are not forms."""
+    by: dict[str, dict[str, list[int]]] = {}
+    for n, p in zip(names, pubs, strict=True):
+        n = str(n or "").strip()
+        if not n:
+            continue
+        s = by.setdefault(form_key(n), {}).setdefault(n, [0, 0])
+        s[0] += int(p)
+        s[1] += 1
+    out = []
+    for spellings in by.values():
+        best = sorted(spellings, key=lambda n: (-spellings[n][0], -spellings[n][1], n))[0]
+        out.append((sum(v[0] for v in spellings.values()), best))
+    return [n for _p, n in sorted(out, key=lambda x: (-x[0], x[1]))]
+
+
+def digest(*columns: Sequence) -> str:
+    """SHA-256 of the rows of the columns, each row its values as text joined by tabs, rows
+    joined by newlines: the form check_network_explorer.mjs recomputes from the page, so every
+    node's values are checked, not a sample."""
+    cols = [list(c) for c in columns]
+    if len({len(c) for c in cols}) > 1:
+        raise ValueError("The columns differ in length.")
+    rows = ["\t".join(str(_plain(v)) for v in row) for row in zip(*cols, strict=True)]
+    return hashlib.sha256("\n".join(rows).encode("utf-8")).hexdigest()
+
+
+def _plain(v):
+    return v.item() if isinstance(v, np.generic) else v
+
+
+def compare_unit_view(
+    ids: np.ndarray, uv: dict, row: dict, edges: pd.DataFrame, nodes: pd.DataFrame
+) -> list[str]:
+    """What differs between a unit view (unit_view on the standardized units; ids: the
+    standardized unit ID of each global index) and the same window's standardized-unit network
+    built by network_v2_1 (network_row, edge_table, institution_table on the swapped node map).
+    Empty when nodes, publications per node, ties, tie weights and publication counts, strength,
+    components, the largest component, isolates and the publication counts all agree."""
+    bad: list[str] = []
+    ids = np.asarray(ids, dtype=object)
+    vid = ids[uv["nodes"]].astype(str)
+    order = np.argsort(vid, kind="stable")
+    nt = nodes.assign(node_id=nodes["node_id"].astype(str)).set_index("node_id")
+    if len(vid) != int(row["n_institutions"]) or set(vid) != set(nt.index):
+        return [f"nodes {len(vid)} vs {int(row['n_institutions'])} in the network"]
+    if not np.array_equal(
+        np.asarray(uv["pubs"])[order], nt.loc[vid[order], "n_publications"].to_numpy()
+    ):
+        bad.append("publications per node")
+    a, b = vid[uv["src"]], vid[uv["dst"]]
+    swap = a > b
+    lo, hi = np.where(swap, b, a), np.where(swap, a, b)
+    mine = pd.DataFrame({"node_a": lo, "node_b": hi, "w": uv["weight"], "n": uv["n_shared"]})
+    mine = mine.sort_values(["node_a", "node_b"]).reset_index(drop=True)
+    ref = edges.assign(node_a=edges["node_a"].astype(str), node_b=edges["node_b"].astype(str))
+    ref = ref.sort_values(["node_a", "node_b"]).reset_index(drop=True)
+    if len(mine) != len(ref) or len(mine) != int(row["n_edges"]):
+        bad.append(f"ties {len(mine)} vs {len(ref)} ({int(row['n_edges'])} in the row)")
+    elif not (
+        np.array_equal(mine["node_a"], ref["node_a"])
+        and np.array_equal(mine["node_b"], ref["node_b"])
+    ):
+        bad.append("tie pairs")
+    else:
+        if not np.allclose(mine["w"], ref["weight"], rtol=1e-9, atol=1e-12):
+            bad.append("tie weights")
+        if not np.array_equal(mine["n"].to_numpy(), ref["n_publications"].to_numpy()):
+            bad.append("tie publication counts")
+    n = len(vid)
+    stg = np.bincount(
+        np.concatenate([uv["src"], uv["dst"]]),
+        weights=np.concatenate([uv["weight"], uv["weight"]]),
+        minlength=n,
+    )
+    if not np.allclose(stg[order], nt.loc[vid[order], "strength"].to_numpy(), atol=1e-9):
+        bad.append("strength")
+    comp = components_of(n, uv["src"], uv["dst"])
+    csize = np.bincount(comp) if n else np.zeros(0, int)
+    got = {
+        "n_rows": uv["n_pubs"],
+        "n_rows_k2plus": uv["n_eligible"],
+        "n_components": len(csize),
+        "lcc_size": int(csize.max()) if n else 0,
+        "n_isolates": int((csize == 1).sum()),
+    }
+    for k, x in got.items():
+        if int(row[k]) != int(x):
+            bad.append(f"{k} {x} vs {row[k]}")
+    if not np.isclose(float(uv["weight"].sum()), float(row["total_weight"]), rtol=1e-9):
+        bad.append(f"total weight {uv['weight'].sum()} vs {row['total_weight']}")
+    return bad
 
 
 # --------------------------------------------------------------------------------------

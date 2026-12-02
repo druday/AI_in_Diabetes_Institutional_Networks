@@ -292,7 +292,7 @@ def check_against_interim(
         raise GuardError(
             "The audited run must differ from the interim run by the overrides alone: "
             + "; ".join(problems)
-            + ". Log a deviation and decide with Uday before re-running."
+            + ". Log a deviation and decide with the first author before re-running."
         )
 
 

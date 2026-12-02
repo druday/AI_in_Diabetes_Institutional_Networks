@@ -1,0 +1,80 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this release."
+type: software
+title: "Temporal Institutional Network Analysis of the Global Evolution of Artificial Intelligence Research in Diabetes: code and data"
+version: 2.0.0
+date-released: 2026-12-02
+license: MIT
+repository-code: "https://github.com/druday/AI_in_Diabetes_Institutional_Networks"
+abstract: >-
+  Code, frozen label tables, human labels, outputs and supplementary materials of the revised
+  temporal institutional network analysis of 16,952 PubMed-indexed AI-related diabetes
+  publications (1988-2025): affiliations matched to institutions (ROR v2.16 and local
+  identifiers) and split into standardized units, 22 disciplinary domains under a frozen
+  codebook, countries, funding categories, and the networks of institutions and of standardized
+  units in five count-balanced periods (2016-2025). The large archives are in the Zenodo data
+  record doi:10.5281/zenodo.24736183. Licenses: code MIT (LICENSE); data, outputs and
+  supplementary materials CC BY 4.0 (LICENSE-DATA); ROR's data and OpenAlex's responses CC0
+  1.0 as their publishers released them, and the authors' requests archived with them also CC0
+  1.0. The paper is in revision at npj Digital Medicine.
+keywords:
+  - artificial intelligence
+  - diabetes
+  - collaboration networks
+  - interdisciplinarity
+  - bibliometrics
+  - digital medicine
+authors:
+  - given-names: Uday Pratap
+    family-names: Singh
+    affiliation: "McWilliams School of Biomedical Informatics, University of Texas Health Science Center at Houston, Houston, TX, USA"
+  - given-names: Anoop
+    family-names: Misra
+    affiliation: "Fortis C-DOC Hospital for Diabetes and Allied Sciences, National Diabetes, Obesity and Cholesterol Foundation (N-DOC), and Diabetes Foundation (India), New Delhi, India"
+  - given-names: Kamlesh
+    family-names: Khunti
+    affiliation: "Diabetes Research Centre, University of Leicester, Leicester, UK"
+  - given-names: Philip R.
+    family-names: Orlander
+    affiliation: "Division of Endocrinology, Diabetes and Metabolism, Department of Internal Medicine, McGovern Medical School, University of Texas Health Science Center at Houston, Houston, TX, USA"
+  - given-names: Neel
+    family-names: Shah
+    affiliation: "Division of Endocrinology, Diabetes and Metabolism, Department of Internal Medicine, McGovern Medical School, University of Texas Health Science Center at Houston, Houston, TX, USA"
+  - given-names: Arriel
+    family-names: Benis
+    affiliation: "Department of Biomedical Engineering, Duke University, Durham, NC, USA; Department of Biomedical Informatics, University at Buffalo, Buffalo, NY, USA"
+  - given-names: Xiaoqian
+    family-names: Jiang
+    affiliation: "McWilliams School of Biomedical Informatics, University of Texas Health Science Center at Houston, Houston, TX, USA"
+references:
+  - type: dataset
+    title: "Data for: Temporal Institutional Network Analysis of the Global Evolution of Artificial Intelligence Research in Diabetes"
+    doi: 10.5281/zenodo.24736183
+    authors:
+      - given-names: Uday Pratap
+        family-names: Singh
+      - given-names: Anoop
+        family-names: Misra
+      - given-names: Kamlesh
+        family-names: Khunti
+      - given-names: Philip R.
+        family-names: Orlander
+      - given-names: Neel
+        family-names: Shah
+      - given-names: Arriel
+        family-names: Benis
+      - given-names: Xiaoqian
+        family-names: Jiang
+  - type: software
+    title: "AI in Diabetes: Temporal Institutional Collaboration Trends (1988–2025)"
+    version: 1.0.0
+    doi: 10.5281/zenodo.24089677
+    url: "https://github.com/druday/AI_in_Diabetes_Trends_1988_2025"
+    authors:
+      - given-names: Uday Pratap
+        family-names: Singh
+  - type: dataset
+    title: "ROR Data, version 2.16"
+    doi: 10.5281/zenodo.24378467
+    authors:
+      - name: "Research Organization Registry"

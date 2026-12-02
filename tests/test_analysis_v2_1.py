@@ -20,6 +20,7 @@ import numpy as np
 import pandas as pd
 import pytest
 import yaml
+from conftest import names_the_first_author
 from scipy import stats
 
 from ai_diabetology import analysis_v2_1 as a
@@ -2064,7 +2065,8 @@ def test_the_institution_stage_runs_once_per_label_in_scratch_mode(tmp_path):
         assert rel in man["inputs_sha256"]
     block = man["protocol_block"]
     assert block["accepted"] and block["every_item_decided"] and len(block["sha256"]) == 64
-    assert "Uday" not in json.dumps(block)  # the accepted_by text names a person: kept out
+    # the accepted_by text names a person: kept out
+    assert not names_the_first_author(json.dumps(block))
     assert man["seeds"]["block_reference"] == 20261305 != man["seeds"]["paper_level"]
     # the domain outputs this block does not change are the audited stage's, byte for byte
     audited = root / "outputs_v2/analysis_v2_1/audited"

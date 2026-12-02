@@ -6,8 +6,9 @@ local_registry), decided by Uday on 27 Nov 2026; level rules r1-r4: config/insti
 Every subcommand stops unless that file reads `status: decided`; every write-once subcommand stops
 unless everything under scripts/revision, config and src is committed and both prompts are files
 git tracks under config/prompts. Only `run` (without --dry-run) calls a model: one `claude -p`
-call per batch, on Uday's subscription, in his own terminal, with the CLI's own WebSearch and
-WebFetch as the only tools (not a Google search; the CLI version is logged at each run's start).
+call per batch, on the first author's subscription, in his own terminal, with the CLI's own
+WebSearch and WebFetch as the only tools (not a Google search; the CLI version is logged at each
+run's start).
 
 Subcommands:
     prepare --set S --input F   once per set (S: pilot or all). F lists the units to search

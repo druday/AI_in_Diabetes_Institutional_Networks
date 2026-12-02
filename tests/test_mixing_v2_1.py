@@ -1453,6 +1453,7 @@ def _dry(pv, root, cfg, out, n=5):
     return pv.run(root, cfg, dry_run=True, out=out, n_permutations=n)
 
 
+@pytest.mark.needs_git_head
 def test_preview_runs_on_the_audited_inputs_only(project):
     # End to end on a fake project: the interim and audited runs, then the preview, written once,
     # with the paper-level reference as primary and the unit-level one beside it, both with

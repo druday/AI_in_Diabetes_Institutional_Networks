@@ -5,6 +5,7 @@ quote that is not in its source, a person named, a rater page read, a version 1 
 changed, a section missing.
 """
 
+import hashlib
 import importlib.util
 import json
 import re
@@ -296,7 +297,7 @@ def fake_score(folder: Path) -> dict:
             },
             "revised_after_review": ["I07", "I22"],
         },
-        "rules": {"gates": "decided by Uday"},
+        "rules": {"gates": "decided by the first author"},
         "inputs": {"collect_manifests_sha256": digests, "import_manifest_sha256": imp},
     }
     for key, k, labels in (
@@ -457,6 +458,21 @@ def test_pages_of_versions_1_and_2_are_unchanged_and_version_3_holds_them_all():
 HAVE_OUTPUTS = (ROOT / "outputs_v2/l3_local/report.json").exists() and (
     ROOT / "outputs_v2/l7_gold/gold_lock.json"
 ).exists()
+
+
+def _settlement_is_original() -> bool:
+    """False in the public release, whose settlement page is a de-identified copy (the settling
+    account's ID replaced by "rater A"), so it no longer matches its import record and the
+    record builder stops, as it should."""
+    page = ROOT / "data/labels_v2/gold/settlement_page.csv"
+    rec = ROOT / "outputs_v2/l7_gold/settlement_import.json"
+    if not (page.exists() and rec.exists()):
+        return False
+    want = json.loads(rec.read_text()).get("csv_sha256")
+    return hashlib.sha256(page.read_bytes()).hexdigest() == want
+
+
+HAVE_OUTPUTS = HAVE_OUTPUTS and _settlement_is_original()
 
 
 @pytest.mark.skipif(not HAVE_OUTPUTS, reason="needs the saved outputs of the revision")

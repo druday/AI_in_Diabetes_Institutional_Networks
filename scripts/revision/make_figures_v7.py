@@ -2771,13 +2771,13 @@ def table_2(src: Sources, outputs: list[str]) -> None:
     if m_seen != {"2,000"}:
         raise ValueError(f"size-matched draws of {sorted(m_seen)} publications, not 2,000")
     blank = {c: "" for c in columns[1:]}
-    rows = [{"Measure": "*All institutions (main network)*", **blank}]
+    rows = [{"Measure": "All institutions (main network)", **blank}]
     for label in order:
         row = {"Measure": label}
         row.update({c: main[label].get(c, "") for c in columns[1:-1]})
         row[columns[-1]] = added.get(label, {}).get(columns[1], EM)
         rows.append(row)
-    rows.append({"Measure": "*ROR institutions only (s06)*", **blank})
+    rows.append({"Measure": "ROR institutions only (s06)", **blank})
     for label in order:
         if label in ("Network-series publications", "Unit occurrences"):
             continue
@@ -2980,7 +2980,7 @@ def table_3(src: Sources, outputs: list[str]) -> None:
             sm_line = f(v["sm"]["mean"]) if v["sm"] is not None else EM
             row[name] = f"{obs}\n{null_line}\n{sm_line}"
         compact.append(row)
-    compact.append({first: "*Sensitivity analyses*", **{name: "" for _, name in TABLE3_COMPACT}})
+    compact.append({first: "Sensitivity analyses", **{name: "" for _, name in TABLE3_COMPACT}})
     windows_of = {variant: windows for _, variant, _, windows, _ in plan}
     for variant, label, shown in TABLE3_SENSITIVITY_ROWS:
         row = {first: f"{label}\n{period_label(shown)}"}
@@ -2991,7 +2991,7 @@ def table_3(src: Sources, outputs: list[str]) -> None:
             if any(c is not None for c in per_window):  # a measure under the prespecified rule
                 if any(c is None for c in per_window):
                     raise ValueError(f"{variant} {metric}: the rule covers only some windows")
-                text += f"\n*{band_flag([x for c in per_window for x in c])}*"
+                text += f"\n{band_flag([x for c in per_window for x in c])}"
             row[name] = text
         compact.append(row)
     write_table(pd.DataFrame(compact), "table3_cohesion_null", outputs)

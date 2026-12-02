@@ -1,5 +1,5 @@
 <title>Diabetes AI Collaboration Networks</title>
-<meta name="description" content="Interactive explorer of the collaboration networks in AI research on diabetes, 2016-2025, by institution and by unit, by period and funding stratum.">
+<meta name="description" content="Interactive explorer of the collaboration networks in AI research on diabetes, 2016-2025, by institution and by standardized unit, by period and funding stratum.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -353,6 +353,9 @@ a { color: var(--accent); }
 .ulist .ut { min-width: 0; overflow-wrap: anywhere; color: var(--ink); }
 .ulist .ut.held { color: var(--muted); font-style: italic; }
 .ulist .uc { font: 12px var(--font-mono); color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.ulist .ut small { color: var(--muted); font-size: 11.5px; white-space: nowrap; }
+.forms { list-style: none; margin: 0 0 4px; padding: 0; display: grid; }
+.forms li { font-size: 13px; padding: 5px 2px; border-top: 1px solid var(--line-soft); overflow-wrap: anywhere; }
 .sec-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .more { align-self: flex-start; }
 .not-in { padding: 10px 12px; border-radius: 8px; background: var(--accent-soft); font-size: 13px; }
@@ -430,7 +433,7 @@ a { color: var(--accent); }
   <header class="topbar">
     <div class="brand">
       <h1>Diabetes AI Collaboration Networks</h1>
-      <p class="tagline">Who collaborates with whom in AI research on diabetes, 2016&ndash;2025: institutions harmonized to the Research Organization Registry, or the departments, centers and hospitals themselves; ties weighted by shared publications.</p>
+      <p class="tagline">Who collaborates with whom in AI research on diabetes, 2016&ndash;2025: institutions harmonized to the Research Organization Registry, or their units (departments, divisions, centers, institutes and laboratories, standardized within each institution); ties weighted by shared publications.</p>
     </div>
     <div class="actions">
       <button id="btn-filters" class="btn only-narrow" type="button" aria-controls="controls" aria-expanded="false">Filters</button>
@@ -481,7 +484,6 @@ a { color: var(--accent); }
       <fieldset class="ctl"><legend>WHO region</legend><div class="chips" id="f-regions"></div></fieldset>
       <div class="ctl"><label for="f-country">Country</label><select id="f-country"></select></div>
       <fieldset class="ctl" id="ctl-kinds"><legend>Registry</legend><div class="chips" id="f-kinds"></div></fieldset>
-      <fieldset class="ctl" id="ctl-routes" hidden><legend>Matching route</legend><div class="chips" id="f-routes"></div></fieldset>
       <div class="ctl"><label for="f-minpubs">Minimum publications <output id="o-minpubs" for="f-minpubs">1</output></label><input type="range" id="f-minpubs" min="0" max="6" step="1" value="0"></div>
       <div class="ctl"><label for="f-minw">Minimum tie weight <output id="o-minw" for="f-minw">0.1</output></label><input type="range" id="f-minw" min="0" max="7" step="1" value="2"></div>
       <label class="check"><input type="checkbox" id="f-hide"> <span id="lbl-hide">Hide institutions outside the highlight</span></label>
@@ -512,8 +514,9 @@ a { color: var(--accent); }
 <!--LIBS-->
 <script id="explorer-core">
 /* Data functions: decode the embedded blobs, select a view, compute each institution's domain
-   mix, the unit networks (as A13 counts unit pairs), components, the ego arrangement around an
-   institution, deep links. No DOM; check_network_explorer.mjs runs them. */
+   mix (from the cleaned units, as the institution-level run counts them), the networks of
+   standardized units, components, the ego arrangement around an institution, deep links. No
+   DOM; check_network_explorer.mjs runs them. */
 (function (root) {
   "use strict";
   const T = { u1: Uint8Array, u2: Uint16Array, u4: Uint32Array, i2: Int16Array, f4: Float32Array };
@@ -580,14 +583,29 @@ a { color: var(--accent); }
         ea: arr(v.ea, "u2"), eb: arr(v.eb, "u2"), ew: arr(v.ew, "f4"), en: arr(v.en, "u2"),
       };
     });
-    D.pubs = { w: arr(raw.pubs.w, "u1"), s: arr(raw.pubs.s, "u1"), f: arr(raw.pubs.f, "u1"), up: arr(raw.pubs.up, "u4"), u: arr(raw.pubs.u, "u4") };
+    /* per publication: its standardized units (up, u: the unit views' nodes) and its cleaned
+       units (mp, mu: the institutions' domain mix), each list ascending */
+    D.pubs = {
+      w: arr(raw.pubs.w, "u1"), s: arr(raw.pubs.s, "u1"), f: arr(raw.pubs.f, "u1"),
+      up: arr(raw.pubs.up, "u4"), u: arr(raw.pubs.u, "u4"), mp: arr(raw.pubs.mp, "u4"), mu: arr(raw.pubs.mu, "u4"),
+    };
     D.nPubs = D.pubs.w.length;
-    let maxUnits = 0;
-    for (let p = 0; p < D.nPubs; p++) maxUnits = Math.max(maxUnits, D.pubs.up[p + 1] - D.pubs.up[p]);
+    let maxUnits = 0, maxMix = 0;
+    for (let p = 0; p < D.nPubs; p++) {
+      maxUnits = Math.max(maxUnits, D.pubs.up[p + 1] - D.pubs.up[p]);
+      maxMix = Math.max(maxMix, D.pubs.mp[p + 1] - D.pubs.mp[p]);
+    }
     D.maxUnitsPerPub = maxUnits;
+    D.maxMixPerPub = maxMix;
+    /* the standardized units: institution, domain, the name shown, member units (nu), written
+       forms (nn; the forms themselves for those with two or more), the institution itself (it) */
     const U = raw.units;
-    D.units = { inst: arr(U.i, "u2"), code: arr(U.c, "u1"), route: arr(U.r, "u1"), text: U.t, held: arr(U.h, "u1"), drop: arr(U.d, "u1"), id: U.id };
+    D.units = {
+      inst: arr(U.i, "u2"), code: arr(U.c, "u1"), text: U.t, held: arr(U.h, "u1"), drop: arr(U.d, "u1"), id: U.id,
+      nu: arr(U.nu, "u2"), nn: arr(U.nn, "u2"), self: arr(U.it, "u1"), forms: new Map(U.f),
+    };
     D.nUnits = D.units.text.length;
+    D.mix = { inst: arr(raw.mix.i, "u2"), code: arr(raw.mix.c, "u1") };
     D.nIdent = U.n_ident;
     D.unitStart = new Uint32Array(D.nInst + 1);
     for (let u = 0; u < D.nUnits; u++) {
@@ -621,29 +639,30 @@ a { color: var(--accent); }
   }
 
   /* For each institution of view V: per code and per group A-H, the number of the view's
-     publications in which it has a unit of that code or group; its dominant group (the group with
-     most such publications, ties to the earlier group; NG when it has no A-H unit) and dominant
-     domain code (the same over V01-V22; ND when it has none); and per unit,
-     the number of the view's publications that carry it. Publications outside the institution
-     networks (no identified institution) and units without an institution are skipped. */
+     publications in which it has a (cleaned) unit of that code or group; its dominant group (the
+     group with most such publications, ties to the earlier group; NG when it has no A-H unit)
+     and dominant domain code (the same over V01-V22; ND when it has none); and per standardized
+     unit, the number of the view's publications that carry it. Publications outside the
+     institution networks (no identified institution) and units without an institution are
+     skipped. */
   function computeMix(D, V) {
     const NC = D.codes.length, NG = D.groups.length;
     const codeCnt = new Uint32Array(V.n * NC), grpCnt = new Uint32Array(V.n * NG);
     const unitCnt = new Uint32Array(D.nUnits);
-    const P = D.pubs, U = D.units, gOf = D.groupOfCode;
+    const P = D.pubs, U = D.mix, gOf = D.groupOfCode;
     const pooled = V.w === D.pooledWindow;
-    const entL = new Int32Array(D.maxUnitsPerPub + 1), entM = new Uint32Array(D.maxUnitsPerPub + 1);
+    const entL = new Int32Array(D.maxMixPerPub + 1), entM = new Uint32Array(D.maxMixPerPub + 1);
     let nPubs = 0, missing = 0;
     for (let p = 0; p < D.nPubs; p++) {
       if (!P.f[p]) continue;
       if (!pooled && P.w[p] !== V.w) continue;
       if (V.s > 0 && P.s[p] !== V.s - 1) continue;
       nPubs++;
+      for (let j = P.up[p]; j < P.up[p + 1]; j++) unitCnt[P.u[j]]++;
       let m = 0;
-      for (let j = P.up[p]; j < P.up[p + 1]; j++) {
-        const u = P.u[j];
+      for (let j = P.mp[p]; j < P.mp[p + 1]; j++) {
+        const u = P.mu[j];
         if (U.inst[u] === NONE) continue;
-        unitCnt[u]++;
         const li = V.local[U.inst[u]];
         if (li < 0) { missing++; continue; }
         let e = 0;
@@ -752,10 +771,10 @@ a { color: var(--accent); }
     return UW;
   }
 
-  /* The unit network of window UW.w and stratum s: nodes are the kept units (not dropped) on the
-     selected publications; every pair of distinct units on a publication with n units adds
-     1/(n - 1) to their tie (n counts every unit of the publication). Pair occurrences are
-     counted by kind over all pairs (as A13) and over the kept pairs. */
+  /* The unit network of window UW.w and stratum s: nodes are the standardized units (not
+     dropped) on the selected publications; every pair of distinct standardized units on a
+     publication with n of them adds 1/(n - 1) to their tie, as network_v2_1 weighs ties with the
+     standardized units as nodes. Pairs are counted within one institution and between two. */
   function unitNetwork(D, UW, s) {
     const t0 = now();
     const P = D.pubs, U = D.units;
@@ -1415,12 +1434,12 @@ onmessage = function (e) {
       let c;
       if (mode === "comm") c = V.cm[i] < 10 ? PAL.comm[V.cm[i]] : PAL.none;
       else if (mode === "region") c = PAL.regions[regionOf(instOfNode(i))] || PAL.regions[""];
+      else if (mode === "route") c = PAL.kinds[D.inst.kind[instOfNode(i)]];
       else if (isUnit()) {
         const u = V.nd[i];
-        if (mode === "route") c = PAL.routes[D.units.route[u]];
-        else if (mode === "code") c = codeColor(D.units.code[u]);
+        if (mode === "code") c = codeColor(D.units.code[u]);
         else c = groupColorOfCode(D.units.code[u]);
-      } else if (mode === "route") c = PAL.kinds[D.inst.kind[V.nd[i]]];
+      }
       else if (mode === "code") { const d = cur.mix.domc[i]; c = d < D.nDomainCodes ? PAL.code[d] : PAL.none; }
       else { const d = cur.mix.dom[i]; c = d < 8 ? PAL.groups[d] : PAL.none; }
       cur.colors[i] = c;
@@ -1429,7 +1448,7 @@ onmessage = function (e) {
   }
   function filtersActive() {
     const base = S.groups.size || S.codes.size || S.regions.size || S.country || S.minPubs || S.comms.size;
-    return !!(base || (isUnit() ? S.routes.size : S.kinds.size));
+    return !!(base || S.kinds.size);
   }
   function passes(i) {
     const V = cur.V, NG = D.groups.length, NC = D.codes.length;
@@ -1442,7 +1461,7 @@ onmessage = function (e) {
       const u = V.nd[i], ci = D.units.code[u], gi = D.codes[ci].g;
       if (S.groups.size && !S.groups.has(gi >= 0 ? D.groups[gi].k : "N")) return false;
       if (S.codes.size && !S.codes.has(D.codes[ci].k)) return false;
-      if (S.routes.size && !S.routes.has(D.units.route[u])) return false;
+      if (S.kinds.size && !S.kinds.has(D.inst.kind[g] === 0 ? "ror" : "local")) return false;
       return true;
     }
     const M = cur.mix;
@@ -1587,6 +1606,14 @@ onmessage = function (e) {
     return n.length > 46 ? n.slice(0, 44) + "…" : n;
   }
   function unitText(u) { return D.units.held[u] ? "Text withheld" : D.units.text[u]; }
+  /* what a standardized unit was made from: its member units and the written forms of their
+     names ("3 units · 2 written forms"); long: for its panel */
+  function plural(n, one, many) { return NF.format(n) + " " + (n === 1 ? one : many); }
+  function unitFacts(u, long) {
+    const nu = D.units.nu[u], nn = D.units.nn[u];
+    if (D.units.self[u]) return (long ? "Standardized from " : "") + plural(nu, "unit", "units") + " naming only the institution";
+    return (long ? "Standardized from " : "") + plural(nu, "unit", "units") + " · " + plural(nn, "written form", "written forms");
+  }
   function unitShort(u, max) { const t = unitText(u); return t.length > max ? t.slice(0, max - 1) + "…" : t; }
   function nodeLabel(i) { return isUnit() ? unitShort(cur.V.nd[i], 40) : shortName(cur.V.nd[i]); }
 
@@ -1679,10 +1706,8 @@ onmessage = function (e) {
     $("lbl-size").textContent = u ? "Size units by" : "Size institutions by";
     $("lbl-hide").textContent = u ? "Hide units outside the highlight" : "Hide institutions outside the highlight";
     $("lbl-groups").textContent = u ? "Domain group of the unit" : "Domain group (any unit)";
-    $("lbl-code").textContent = u ? "Domain code of the unit" : "Domain code (any unit)";
+    $("lbl-code").textContent = u ? "Domain of the unit" : "Domain code (any unit)";
     $("ctl-arrange").hidden = !u;
-    $("ctl-kinds").hidden = u;
-    $("ctl-routes").hidden = !u;
     $("q").placeholder = u ? "Find a unit or an institution" : "Find an institution, acronym or ROR ID";
     renderControls();
   }
@@ -1719,7 +1744,6 @@ onmessage = function (e) {
   async function showUnitsOf(g, unit) {
     const wasUnit = isUnit();
     S.net = "unit"; S.focus = g; S.usel = unit == null ? null : unit;
-    if (!wasUnit && S.color === "route") S.color = "group";
     clearQuery();
     await setView(S.w, S.s, true);
   }
@@ -1748,7 +1772,6 @@ onmessage = function (e) {
   async function setNet(net) {
     if (S.net === net) return;
     if (net === "inst" && S.focus != null && S.sel == null) S.sel = S.focus;
-    if (S.color === "route") S.color = "group";
     S.net = net;
     if (net === "inst") S.focus = null;
     clearQuery();
@@ -1938,16 +1961,11 @@ onmessage = function (e) {
       });
     }
     if (mode === "route") {
-      if (isUnit()) {
-        const c = new Uint32Array(D.routes.length);
-        for (let i = 0; i < V.n; i++) c[D.units.route[V.nd[i]]]++;
-        return D.routes.map(function (r, k) { return { key: String(k), label: r.l, color: PAL.routes[k], n: c[k], on: S.routes.has(k), kind: "route" }; }).filter(function (r) { return r.n; });
-      }
       const c = [0, 0];
-      for (let i = 0; i < V.n; i++) c[D.inst.kind[V.nd[i]]]++;
+      for (let i = 0; i < V.n; i++) c[D.inst.kind[instOfNode(i)]]++;
       return [
-        { key: "ror", label: "ROR registry", color: PAL.kinds[0], n: c[0], on: S.kinds.has("ror"), kind: "kind" },
-        { key: "local", label: "Local registry (no ROR record)", color: PAL.kinds[1], n: c[1], on: S.kinds.has("local"), kind: "kind" },
+        { key: "ror", label: "ROR record", color: PAL.kinds[0], n: c[0], on: S.kinds.has("ror"), kind: "kind" },
+        { key: "local", label: "Local identifier (no ROR record)", color: PAL.kinds[1], n: c[1], on: S.kinds.has("local"), kind: "kind" },
       ];
     }
     if (mode === "code") {
@@ -1980,20 +1998,20 @@ onmessage = function (e) {
     const rows = D.groups.map(function (g, i) {
       return { key: g.k, label: g.k + ". " + g.n, color: PAL.groups[i], n: c[i], on: S.groups.has(g.k), kind: "group" };
     });
-    rows.push({ key: "N", label: isUnit() ? "Unit not specified or unresolved" : "Unit not specified only", color: PAL.none, n: c[8], on: S.groups.has("N"), kind: "group" });
+    rows.push({ key: "N", label: isUnit() ? "Domain unresolved" : "Unit not specified only", color: PAL.none, n: c[8], on: S.groups.has("N"), kind: "group" });
     return rows;
   }
   function legendTitle() {
     const mode = colorMode();
     if (mode === "comm") return "Largest communities";
     if (mode === "region") return "WHO region";
-    if (mode === "route") return isUnit() ? "Matching route" : "Identified by";
+    if (mode === "route") return isUnit() ? "Institution identified by" : "Identified by";
     if (mode === "code") return isUnit() ? "Domain code" : "Dominant domain code";
     return isUnit() ? "Domain group" : "Dominant domain group";
   }
   function legendHint() {
     const mode = colorMode();
-    if (mode === "comm") return "Louvain communities of the " + (isUnit() ? "period's unit network" : "view") + ", named by their " + (isUnit() ? "institution with the most units" : "institution with the most publications") + ". Click one to highlight it.";
+    if (mode === "comm") return "Louvain communities of the " + (isUnit() ? "period's network of standardized units" : "view") + ", named by their " + (isUnit() ? "institution with the most units" : "institution with the most publications") + ". Click one to highlight it.";
     if (mode === "group" && !isUnit()) return "Counts are institutions by dominant group. Click a group to highlight every institution with a unit in it.";
     if (mode === "code" && !isUnit()) return "Counts are institutions by dominant code: the code most of their publications here carry. Code colors are chosen to be told apart, not to match the group colors. Click a code to highlight every institution with a unit in it.";
     return "Counts are " + (isUnit() ? "units" : "institutions") + " in this view. Click a row to highlight it.";
@@ -2022,20 +2040,19 @@ onmessage = function (e) {
   }
   function renderControls() {
     const modes = isUnit()
-      ? [["group", "Domain group"], ["code", "Domain code"], ["comm", "Community"], ["region", "WHO region"], ["route", "Matching route"]]
+      ? [["group", "Domain group"], ["code", "Domain"], ["comm", "Community"], ["region", "WHO region"], ["route", "Registry"]]
       : [["group", "Domain group"], ["code", "Domain code"], ["comm", "Community"], ["region", "WHO region"], ["route", "Registry"]];
     const cm = colorMode();
     $("color-mode").innerHTML = modes.map(function (c) { return chip("data-color", c[0], c[1], cm === c[0]); }).join("");
     $("size-mode").innerHTML = [["pubs", "Publications"], ["strength", "Tie strength"]].map(function (c) { return chip("data-size", c[0], c[1], S.size === c[0]); }).join("");
     $("arrange-mode").innerHTML = [["comm", "By community"], ["inst", "By institution"]].map(function (c) { return chip("data-arrange", c[0], c[1], S.arrange === c[0]); }).join("");
-    $("f-groups").innerHTML = D.groups.map(function (g, i) { return chip("data-group", g.k, g.k + ". " + g.n, S.groups.has(g.k), PAL.groups[i]); }).join("") + chip("data-group", "N", isUnit() ? "Not specified or unresolved" : "Not specified only", S.groups.has("N"), PAL.none);
+    $("f-groups").innerHTML = D.groups.map(function (g, i) { return chip("data-group", g.k, g.k + ". " + g.n, S.groups.has(g.k), PAL.groups[i]); }).join("") + chip("data-group", "N", isUnit() ? "Domain unresolved" : "Not specified only", S.groups.has("N"), PAL.none);
     $("f-regions").innerHTML = D.regions.map(function (r) { return chip("data-region", r, r, S.regions.has(r), PAL.regions[r]); }).join("");
-    $("f-kinds").innerHTML = chip("data-kind", "ror", "ROR", S.kinds.has("ror")) + chip("data-kind", "local", "Local registry", S.kinds.has("local"));
-    $("f-routes").innerHTML = D.routes.map(function (r, k) { return chip("data-route", String(k), r.l, S.routes.has(k), PAL.routes[k]); }).join("");
+    $("f-kinds").innerHTML = chip("data-kind", "ror", "ROR", S.kinds.has("ror")) + chip("data-kind", "local", "Local identifier", S.kinds.has("local"));
     const sel = $("f-code");
     sel.innerHTML = "<option value=''>Add a code…</option>" + D.groups.map(function (g) {
       return "<optgroup label='" + esc(g.k + ". " + g.n) + "'>" + g.c.map(function (ci) { const c = D.codes[ci]; return "<option value='" + c.k + "'>" + c.k + " " + esc(c.n) + "</option>"; }).join("") + "</optgroup>";
-    }).join("") + "<optgroup label='Not a domain'><option value='V23'>V23 " + esc(D.codes[22].n) + "</option>" + (isUnit() ? "<option value='UNRESOLVED'>Unresolved</option>" : "") + "</optgroup>";
+    }).join("") + "<optgroup label='Not a domain'>" + (isUnit() ? "<option value='UNRESOLVED'>Unresolved</option>" : "<option value='V23'>V23 " + esc(D.codes[22].n) + "</option>") + "</optgroup>";
     $("f-minpubs").value = S.minPubs; $("o-minpubs").textContent = MINPUBS[S.minPubs];
     $("f-minw").value = S.minW; $("o-minw").textContent = S.minW ? MINW[S.minW] : "any";
     $("f-hide").checked = S.hideDim;
@@ -2055,7 +2072,6 @@ onmessage = function (e) {
     document.querySelectorAll("#f-groups .chip").forEach(function (b) { b.setAttribute("aria-pressed", S.groups.has(b.dataset.group)); });
     document.querySelectorAll("#f-regions .chip").forEach(function (b) { b.setAttribute("aria-pressed", S.regions.has(b.dataset.region)); });
     document.querySelectorAll("#f-kinds .chip").forEach(function (b) { b.setAttribute("aria-pressed", S.kinds.has(b.dataset.kind)); });
-    document.querySelectorAll("#f-routes .chip").forEach(function (b) { b.setAttribute("aria-pressed", S.routes.has(+b.dataset.route)); });
     document.querySelectorAll("#color-mode .chip").forEach(function (b) { b.setAttribute("aria-pressed", colorMode() === b.dataset.color); });
     document.querySelectorAll("#size-mode .chip").forEach(function (b) { b.setAttribute("aria-pressed", S.size === b.dataset.size); });
     document.querySelectorAll("#arrange-mode .chip").forEach(function (b) { b.setAttribute("aria-pressed", S.arrange === b.dataset.arrange); });
@@ -2088,7 +2104,7 @@ onmessage = function (e) {
   }
   function idsLine(g) {
     const id = D.inst.id[g], ror = D.inst.kind[g] === 0;
-    return (ror ? "<span>ROR <a href='https://ror.org/" + esc(id) + "' target='_blank' rel='noopener'><code>" + esc(id) + "</code></a></span>" : "<span>Local registry <code>" + esc(id) + "</code></span>") +
+    return (ror ? "<span>ROR <a href='https://ror.org/" + esc(id) + "' target='_blank' rel='noopener'><code>" + esc(id) + "</code></a></span>" : "<span>Local identifier <code>" + esc(id) + "</code></span>") +
       (D.inst.ty[g] ? "<span>" + esc(D.inst.ty[g]) + "</span>" : "") +
       (D.inst.ac[g] ? "<span>Also " + esc(D.inst.ac[g]) + "</span>" : "");
   }
@@ -2157,9 +2173,10 @@ onmessage = function (e) {
     h += "<section class='d-sec'><div class='sec-head'><h3>Units (" + NF.format(units.length) + ")</h3><button type='button' class='btn small' data-inst='" + g + "'>Show them as a network</button></div><ul class='ulist'>" +
       units.slice(0, limit).map(function (u) {
         const ci = D.units.code[u], held = D.units.held[u];
-        return "<li><button type='button' data-unit='" + u + "' data-inst='" + g + "'><span class='code'><span class='sw' style='background:" + codeColor(ci) + "'></span>" + D.codes[ci].k.replace("UNRESOLVED", "Unres.") + "</span><span class='ut" + (held ? " held" : "") + "'>" + (held ? "Text withheld" : esc(D.units.text[u])) + "</span><span class='uc' title='Publications in this view'>" + NF.format(cur.mix.unitCnt[u]) + "</span></button></li>";
+        const nn = D.units.nn[u];
+        return "<li><button type='button' data-unit='" + u + "' data-inst='" + g + "' title='" + esc(unitFacts(u, false)) + "'><span class='code'><span class='sw' style='background:" + codeColor(ci) + "'></span>" + D.codes[ci].k.replace("UNRESOLVED", "Unres.") + "</span><span class='ut" + (held ? " held" : "") + "'>" + (held ? "Text withheld" : esc(D.units.text[u])) + (nn > 1 ? " <small>· " + NF.format(nn) + " written forms</small>" : "") + "</span><span class='uc' title='Publications in this view'>" + NF.format(cur.mix.unitCnt[u]) + "</span></button></li>";
       }).join("") + "</ul>" + (units.length > limit ? "<button type='button' class='btn more' id='units-all'>Show all " + NF.format(units.length) + " units</button>" : "") +
-      "<p class='note'>Departments, centers, schools and hospitals as their affiliations name them, with the domain code each was labeled with and its publications in this view. Click one to open it in the unit network.</p></section>";
+      "<p class='note'>Its units: the departments, divisions, centers, institutes and laboratories its affiliations name, standardized within the institution (spellings of one name are one unit), each with its domain (the most common domain of its members) and its publications in this view. Units coded V23 (unit not specified) are not listed. Click one to open it in the unit network.</p></section>";
     h += "</div>";
     showDetails(h, "i" + g);
   }
@@ -2175,12 +2192,19 @@ onmessage = function (e) {
     const u = S.usel, V = cur.V, li = V.local[u];
     const g = D.units.inst[u], ci = D.units.code[u], gi = D.codes[ci].g, held = D.units.held[u];
     const codeName = D.codes[ci].k === "UNRESOLVED" ? "Unresolved" : D.codes[ci].n;
-    let h = "<div class='d-head'><p class='d-kind'>Unit</p><div class='d-top'><h2 class='d-name" + (held ? " held" : "") + "'>" + esc(unitText(u)) + "</h2><button class='btn ghost d-close' type='button' id='d-close' aria-label='Close details'>Close</button></div>" +
+    let h = "<div class='d-head'><p class='d-kind'>Unit (standardized)</p><div class='d-top'><h2 class='d-name" + (held ? " held" : "") + "'>" + esc(unitText(u)) + "</h2><button class='btn ghost d-close' type='button' id='d-close' aria-label='Close details'>Close</button></div>" +
       "<p class='d-meta'><span class='code'><span class='sw' style='background:" + codeColor(ci) + "'></span>" + esc(D.codes[ci].k === "UNRESOLVED" ? "Unres." : D.codes[ci].k) + "</span> " + esc(codeName) + (gi >= 0 ? " · group " + esc(D.groups[gi].k + ". " + D.groups[gi].n) : "") + "</p>" +
       "<p class='d-meta'>" + (g === NONE ? "Institution not identified" : "<button type='button' class='linkish' data-open-inst='" + g + "'>" + esc(D.inst.nm[g] || D.inst.id[g]) + "</button>" + (locationLine(g) ? " · " + locationLine(g) : "")) + "</p>" +
-      "<div class='d-ids'><span>Matched by " + esc(D.routes[D.units.route[u]].l.toLowerCase()) + "</span>" + (g !== NONE ? idsLine(g) : "") + "<span>Unit <code>u" + esc(D.units.id[u]) + "</code></span></div>" +
+      "<div class='d-ids'><span>" + esc(unitFacts(u, true)) + "</span>" + (g !== NONE ? idsLine(g) : "") + "<span>Unit <code>su" + esc(D.units.id[u]) + "</code></span></div>" +
       "<div class='d-acts'>" + (g !== NONE ? "<button type='button' class='btn primary' data-inst='" + g + "'>" + (S.focus === g ? "Fit its units" : "All units of this institution") + "</button><button type='button' class='btn' data-open-inst='" + g + "'>Open the institution</button>" : "") + "</div>" +
       "</div><div class='d-body'>";
+    const forms = D.units.forms.get(u);
+    if (D.units.self[u]) {
+      h += "<section class='d-sec'><h3>Only the institution named</h3><p class='note'>Its affiliations name only the institution, with a domain but no department, division, center, institute or laboratory; they are one unit, shown with the institution's name.</p></section>";
+    } else if (forms && forms.length > 1) {
+      h += "<section class='d-sec'><h3>Written forms (" + NF.format(forms.length) + ")</h3><ul class='forms'>" + forms.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") +
+        "</ul><p class='note'>The spellings of this unit's name in its " + NF.format(D.units.nu[u]) + " member units' affiliations, most publications first. They are one unit because they belong to one institution and their names are the same after normalization (case, punctuation, abbreviations, British and American spelling, word order).</p></section>";
+    }
     const app = unitAppearances(u);
     h += "<section class='d-sec'><h3>Appears in (" + esc(D.strata[S.s].l.toLowerCase()) + ")</h3><div class='appear'>" + D.windows.map(function (w, wi) {
       return "<button type='button' data-goto='" + wi + "'" + (wi === S.w ? " aria-current='true'" : "") + (!app[wi] ? " disabled" : "") + "><span>" + esc(w.l) + "</span><b>" + (app[wi] ? NF.format(app[wi]) : "–") + "</b></button>";
@@ -2220,15 +2244,15 @@ onmessage = function (e) {
     if (isU) {
       const g = D.units.inst[id], ci = D.units.code[id];
       tip.innerHTML = "<div class='t-name'>" + esc(unitText(id)) + "</div><div class='t-meta'>" + esc(shortName(g)) + (g !== NONE && countryOf(g) ? " · " + esc(countryOf(g).n) : "") + "</div>" +
-        "<div class='t-stats'>" + NF.format(V.p[li]) + " pubs · " + NF.format(V.pt[li]) + " partner units</div>" +
+        "<div class='t-stats'>" + plural(V.p[li], "pub", "pubs") + " · " + NF.format(V.pt[li]) + " partner units</div>" +
         "<div class='t-dom'><span class='sw' style='background:" + codeColor(ci) + "'></span><span>" + esc(D.codes[ci].k === "UNRESOLVED" ? "Unresolved" : D.codes[ci].k + " " + D.codes[ci].n) + "</span></div>" +
-        "<div class='t-meta'>" + esc(D.routes[D.units.route[id]].l) + "</div>";
+        "<div class='t-meta'>" + esc(unitFacts(id, false)) + "</div>";
     } else {
       const d = cur.mix.dom[li], dc = cur.mix.domc[li], byCode = colorMode() === "code";
       const dom = byCode
         ? "<span class='sw' style='background:" + (dc < D.nDomainCodes ? PAL.code[dc] : PAL.none) + "'></span><span>" + esc(dc < D.nDomainCodes ? D.codes[dc].k + " " + D.codes[dc].n : "No domain code") + "</span>"
         : "<span class='sw' style='background:" + (d < 8 ? PAL.groups[d] : PAL.none) + "'></span><span>" + esc(d < 8 ? D.groups[d].k + ". " + D.groups[d].n : "Unit not specified only") + "</span>";
-      tip.innerHTML = "<div class='t-name'>" + esc(D.inst.nm[id] || D.inst.id[id]) + "</div><div class='t-meta'>" + locationLine(id) + "</div><div class='t-stats'>" + NF.format(V.p[li]) + " pubs · " + NF.format(V.pt[li]) + " partners</div><div class='t-dom'>" + dom + "</div>";
+      tip.innerHTML = "<div class='t-name'>" + esc(D.inst.nm[id] || D.inst.id[id]) + "</div><div class='t-meta'>" + locationLine(id) + "</div><div class='t-stats'>" + plural(V.p[li], "pub", "pubs") + " · " + NF.format(V.pt[li]) + " partners</div><div class='t-dom'>" + dom + "</div>";
     }
     tip.hidden = false;
     placeTooltip();
@@ -2264,7 +2288,10 @@ onmessage = function (e) {
     return hits.slice(0, limit);
   }
   function unitHits(q, limit) {
-    if (!unitKeys) { unitKeys = new Array(D.nUnits); for (let u = 0; u < D.nUnits; u++) unitKeys[u] = D.units.held[u] ? "" : core.fold(D.units.text[u]); }
+    if (!unitKeys) {
+      unitKeys = new Array(D.nUnits);
+      for (let u = 0; u < D.nUnits; u++) unitKeys[u] = D.units.held[u] ? "" : core.fold(D.units.text[u] + (D.units.forms.has(u) ? " | " + D.units.forms.get(u).join(" | ") : ""));
+    }
     const hits = [];
     for (let u = 0; u < D.nUnits; u++) {
       if (D.units.drop[u]) continue;
@@ -2287,18 +2314,18 @@ onmessage = function (e) {
       qResults = ih.concat(uh);
       if (ih.length) html += "<li class='q-head' aria-disabled='true'>Institutions: show their units</li>" + ih.map(function (r, i) {
         const n = unitCountInView(r.g), c = countryOf(r.g);
-        return "<li role='option' id='q-opt-" + i + "' aria-selected='" + (i === 0) + "' data-k='" + i + "'><span class='q-name'>" + esc(D.inst.nm[r.g] || D.inst.id[r.g]) + "</span><span class='q-pubs'>" + (n ? NF.format(n) + " units" : "<span class='q-out'>none here</span>") + "</span><span class='q-meta'>" + esc([c ? c.n : "", D.inst.ac[r.g]].filter(Boolean).join(" · ")) + "</span></li>";
+        return "<li role='option' id='q-opt-" + i + "' aria-selected='" + (i === 0) + "' data-k='" + i + "'><span class='q-name'>" + esc(D.inst.nm[r.g] || D.inst.id[r.g]) + "</span><span class='q-pubs'>" + (n ? plural(n, "unit", "units") : "<span class='q-out'>none here</span>") + "</span><span class='q-meta'>" + esc([c ? c.n : "", D.inst.ac[r.g]].filter(Boolean).join(" · ")) + "</span></li>";
       }).join("");
       if (uh.length) html += "<li class='q-head' aria-disabled='true'>Units</li>" + uh.map(function (r, j) {
         const i = ih.length + j, li = V.local[r.u], g = D.units.inst[r.u];
-        return "<li role='option' id='q-opt-" + i + "' aria-selected='" + (i === 0) + "' data-k='" + i + "'><span class='q-name'>" + esc(unitShort(r.u, 110)) + "</span><span class='q-pubs'>" + (li >= 0 ? NF.format(V.p[li]) + " pubs" : "<span class='q-out'>not in view</span>") + "</span><span class='q-meta'>" + esc(shortName(g)) + "</span></li>";
+        return "<li role='option' id='q-opt-" + i + "' aria-selected='" + (i === 0) + "' data-k='" + i + "'><span class='q-name'>" + esc(unitShort(r.u, 110)) + "</span><span class='q-pubs'>" + (li >= 0 ? plural(V.p[li], "pub", "pubs") : "<span class='q-out'>not in view</span>") + "</span><span class='q-meta'>" + esc(shortName(g)) + "</span></li>";
       }).join("");
       if (!qResults.length) html = "<li aria-disabled='true'><span class='q-name'>No unit or institution matches</span></li>";
     } else {
       qResults = instHits(q, 12);
       html = qResults.length ? qResults.map(function (r, i) {
         const g = r.g, li = V.local[g], c = countryOf(g);
-        return "<li role='option' id='q-opt-" + i + "' aria-selected='" + (i === 0) + "' data-k='" + i + "'><span class='q-name'>" + esc(D.inst.nm[g] || D.inst.id[g]) + "</span><span class='q-pubs'>" + (li >= 0 ? NF.format(V.p[li]) + " pubs" : "<span class='q-out'>not in view</span>") + "</span><span class='q-meta'>" + esc([c ? c.n : "", D.inst.ac[g], D.inst.id[g]].filter(Boolean).join(" · ")) + "</span></li>";
+        return "<li role='option' id='q-opt-" + i + "' aria-selected='" + (i === 0) + "' data-k='" + i + "'><span class='q-name'>" + esc(D.inst.nm[g] || D.inst.id[g]) + "</span><span class='q-pubs'>" + (li >= 0 ? plural(V.p[li], "pub", "pubs") : "<span class='q-out'>not in view</span>") + "</span><span class='q-meta'>" + esc([c ? c.n : "", D.inst.ac[g], D.inst.id[g]].filter(Boolean).join(" · ")) + "</span></li>";
       }).join("") : "<li aria-disabled='true'><span class='q-name'>No institution matches</span></li>";
     }
     qActive = qResults.length ? 0 : -1;
@@ -2350,27 +2377,30 @@ onmessage = function (e) {
     const t = D.timings || {};
     $("about").innerHTML =
       "<div class='about-top'><h2 id='about-title'>About these networks</h2><button class='btn' type='button' id='about-close'>Close</button></div>" +
-      "<p>The page shows the same publications two ways: as a network of institutions and as a network of their units. Every view is rebuilt from the validated institution-level analysis run for the revised manuscript, and its counts are checked against that run when the page is built.</p>" +
+      "<p>The page shows the same publications two ways: as a network of institutions and as a network of their units, the departments, divisions, centers, institutes and laboratories the affiliations name, standardized within each institution. The institution views are rebuilt from the validated institution-level analysis run for the revised manuscript and checked against it; the unit views are the network of standardized units that the analysis code builds with units as nodes, checked against it when the page is built.</p>" +
       "<h3>Institution view</h3><ul>" +
-      "<li><b>Node:</b> an institution, identified by its Research Organization Registry (ROR) record or, where ROR has none, by an entry in the project's local registry. It appears in a view when at least one network-series publication of that view lists a unit belonging to it.</li>" +
+      "<li><b>Node:</b> an institution, identified by its Research Organization Registry (ROR) record or, where ROR has none, by a local identifier we assigned. It appears in a view when at least one network-series publication of that view lists a unit belonging to it.</li>" +
       "<li><b>Tie:</b> two institutions that share at least one publication in the view. A publication with <i>k</i> institutions adds 1/(<i>k</i>&minus;1) to each of its ties, so it adds exactly 1 to each institution's total; an institution's tie strength equals its number of multi-institution publications.</li>" +
       "<li><b>Color:</b> by default the institution's dominant analysis group: of the view's publications in which it has a unit coded in group A to H, the group most of them carry (ties go to the earlier letter). Units coded V23 (unit not specified) or unresolved do not count; institutions with only such units are gray. “Domain code” colors each institution by its dominant code instead, by the same rule over the 22 domain codes V01 to V22. The 22 code colors are chosen to be told apart rather than to match the group colors; in the light theme every pair of them clears the palette checks, while in the dark theme, whose range of usable lightness is narrower, some pairs from different groups are close, so click a code in the legend to highlight it.</li>" +
+      "<li><b>Domain mix:</b> counted over every unit the institution's affiliations name, as the institution-level analysis counts them (units that name no department included, as V23).</li>" +
       "<li><b>Show its units:</b> select an institution and choose “Show its units” to open the unit view with only that institution's units and the units they share publications with (ties of at least the minimum weight), laid out by ForceAtlas2 on their ties so that each publication's or collaboration's units form their own cluster. Arrange units by institution to draw each partner institution's units together instead.</li></ul>" +
       "<h3>Unit view</h3><ul>" +
-      "<li><b>Node:</b> a labeling unit: a department, center, school or hospital as the cleaned affiliations name it, deduplicated across spellings. Units whose institution could not be identified are drawn too (route “not identifiable”).</li>" +
-      "<li><b>Tie:</b> two units on the same publication. A publication with <i>n</i> units adds 1/(<i>n</i>&minus;1) to each of its unit pairs, the rule the A13 analysis uses for unit pairs. For every period and funding stratum, the number of publications with two or more units and the unit pairs within one institution, between institutions and with an unidentified unit equal the run's A13 table (" + NF.format(m.a13_values_checked) + " values checked).</li>" +
-      "<li><b>Color:</b> the unit's own domain group or code (V23 and unresolved in gray), its community, its institution's WHO region, or how its institution was matched (ROR ID in the text, ROR affiliation match, ROR dump offline match, local registry, not identifiable).</li>" +
+      "<li><b>Node:</b> a unit: a department, division, center, institute or laboratory named in the affiliations, standardized within its institution. Units were standardized by fixed rules written before any unit-level network was computed: each affiliation unit is named by the first department, division, center, institute or laboratory it names once the institution's own name and the address are set aside, and the affiliation units of one institution whose names are the same after normalizing case, punctuation, abbreviations, British and American spelling and word order are one unit (named sites kept apart), shown by its most frequent spelling. A unit carries its institution and its domain, the most common domain of its member units. Units coded V23 (unit not specified) and units whose institution could not be identified are not nodes; affiliation units that name only the institution, with a domain, are one unit shown with the institution's name. The pooled view has " + NF.format(m.n_std_units) + " units; " + NF.format(m.n_std_units_merged) + " of them merge two or more affiliation units and " + NF.format(m.n_std_units_multi_form) + " have two or more written forms, listed in the unit's panel.</li>" +
+      "<li><b>Tie:</b> two units on the same publication. A publication with <i>n</i> units adds 1/(<i>n</i>&minus;1) to each of its unit pairs, the rule the institution networks use. For every period and funding stratum, the nodes, each node's publications, the ties, their weights, the components and the largest component equal the network of standardized units built by the analysis code (" + NF.format(m.network_views_checked) + " views checked" + (m.units_run ? "; and the unit-level run's tables, " + NF.format(m.units_run_values_checked) + " values" : "") + ").</li>" +
+      "<li><b>Color:</b> the unit's domain group or domain (unresolved in gray), its community, its institution's WHO region, or its institution's registry (ROR record or local identifier).</li>" +
       "<li><b>Arrange by institution:</b> draws each institution's units together, the institutions placed by their ties.</li></ul>" +
       "<div class='formula'>weight(i, j) = Σ over shared publications p of 1 / (n<sub>p</sub> − 1)</div>" +
-      "<h3>Periods and funding strata</h3><p>The five periods (2016–2019, 2020–2021, 2022–2023, 2024, 2025) are count-balanced: each holds a similar number of network-series publications. The pooled view covers 2016–2025. The funding strata are the run’s three labels: US federal grant support, non-US or international grant support, and no grant recorded in PubMed.</p>" +
+      "<h3>Periods and funding strata</h3><p>The five periods (2016–2019, 2020–2021, 2022–2023, 2024, 2025) are count-balanced: each holds a similar number of network-series publications. The pooled view covers 2016–2025. The funding strata are the three funding categories: US federal grant support, non-US or international grant support, and no grant recorded in PubMed.</p>" +
       "<h3>Layout</h3><p>The positions are computed when the page is built so that groups of collaborators sit apart: " + esc(m.layout) + " Distance means nothing beyond that. Institution views each have their own layout; unit views have one per period, which the funding strata share. Ties below weight " + MINW[MINW_DEFAULT] + " are hidden at first (a single publication with more than 11 institutions or units gives weaker ties); set Minimum tie weight to “any” to draw them all.</p>" +
       "<p>Ties inside a community are drawn clearly. Ties between communities are hidden at first (“Show ties between communities” draws them faintly): they are about a quarter of the ties but most of their length, and drawn they cover the groups. Clicking a node shows all its ties. With units arranged by institution, ties inside one institution are drawn clearly and ties between institutions faintly.</p>" +
       "<p><b>Live physics</b> runs ForceAtlas2 from the computed positions on the nodes and ties shown, like the physics of the earlier interactive networks, with LinLog attraction so communities stay apart; Repulsion and Gravity change its forces, and “Restore the computed layout” brings the positions back.</p>" +
       "<h3>Communities</h3><p>Communities are Louvain communities (weighted, resolution 1, fixed seed) of each institution view and of each period's unit network. The legend names the ten largest by their institution with the most publications (institution view) or the most units (unit view). Communities organize this display; they are not a result of the analysis.</p>" +
-      "<h3>Unit texts</h3><p>Units are listed by their cleaned affiliation text. Author tags and personal names that some affiliations carry were removed for display (" + NF.format(m.texts_edited) + " texts edited, " + NF.format(m.texts_withheld) + " withheld). A unit whose text holds an e-mail address is left out of the unit view (" + NF.format(m.units_dropped) + " in this run); no e-mail address is shown.</p>" +
+      "<h3>Unit names</h3><p>A unit is shown by its display name, the spelling of its name with the most publications among its member units, with the site after a comma when named sites of one institution are kept apart. Its panel lists every written form of the name. A unit that is the institution itself is shown by the institution's name. Author tags, and the names of authors of a unit's own publications that some affiliations carry, were removed for display (" + NF.format(m.texts_edited) + " names and " + NF.format(m.forms_edited) + " written forms edited, " + NF.format(m.texts_withheld + m.forms_withheld) + " withheld); a name that belongs to no author of the unit's publications, such as the person a school or department is named after, stays, and so do places and acronyms in parentheses. No e-mail address is shown.</p>" +
       "<h3>Source</h3><dl><dt>Run</dt><dd><code>" + esc(m.run) + "</code> (" + esc(m.run_label) + ")</dd><dt>Run commit</dt><dd><code>" + esc(short) + "</code>, created " + esc(String(m.run_created_at).slice(0, 10)) + "</dd><dt>Built by</dt><dd><code>" + esc(m.builder) + "</code> on " + esc(String(m.built_at).slice(0, 10)) + "</dd>" +
+      (m.units_run ? "<dt>Unit-level run</dt><dd><code>" + esc(m.units_run) + "</code>" + (m.units_run_commit ? " (commit <code>" + esc(String(m.units_run_commit).slice(0, 7)) + "</code>)" : "") + "</dd>" : "") +
+      (m.std_rules ? "<dt>Standardization rules</dt><dd><code>" + esc(m.std_rules) + "</code> (sha256 <code>" + esc(String(m.std_rules_sha256 || "").slice(0, 8)) + "</code>)</dd>" : "") +
       "<dt>Data load</dt><dd>" + (t.gzip_bytes ? (t.gzip_bytes / 1e6).toFixed(1) + " MB unpacked in " + Math.round(t.base64_ms + t.gunzip_ms + t.parse_ms + t.prepare_ms) + " ms; unit layouts unpacked when first opened" : "–") + "</dd></dl>" +
-      "<p class='sup'>The interactive networks submitted with the first version (<code>outputs/networks_html/</code> and <code>outputs/networks_html_funding/</code>) were drawn on raw affiliation strings, so one unit could appear as several nodes and one institution as many. They are superseded by this explorer, whose units are deduplicated and whose institutions are harmonized.</p>";
+      "<p class='sup'>The interactive networks submitted with the first version (<code>outputs/networks_html/</code> and <code>outputs/networks_html_funding/</code>) were drawn on raw affiliation strings, so one unit could appear as several nodes and one institution as many. They are superseded by this explorer, whose institutions are harmonized and whose units are standardized. An earlier build of this page drew the cleaned affiliation units before standardization, so one department written several ways was several nodes.</p>";
   }
   function openAbout() { renderAbout(); $("about").hidden = false; $("scrim").hidden = false; $("about-close").focus(); }
   function closeAbout() { $("about").hidden = true; if (!$("controls").classList.contains("open")) $("scrim").hidden = true; $("btn-about").focus(); }

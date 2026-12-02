@@ -13,6 +13,7 @@ from pathlib import Path
 import pandas as pd
 import pytest
 import yaml
+from conftest import names_the_first_author
 
 from ai_diabetology import funding as submitted
 from ai_diabetology import funding_v2 as fv
@@ -774,6 +775,7 @@ def _read_only(path: Path) -> bool:
     return not path.stat().st_mode & 0o222
 
 
+@pytest.mark.needs_git_head
 def test_dry_run_end_to_end_on_fake_inputs(tmp_path, monkeypatch):
     l9 = load_script()
     (tmp_path / "in").mkdir()
@@ -830,7 +832,7 @@ def test_dry_run_end_to_end_on_fake_inputs(tmp_path, monkeypatch):
     assert y25["n_no_grant_recorded"] == 2
     assert by.loc[("network", 2025), "n_pubs"] == 3
     report = (out / l9.OUTPUT_NAMES["report"]).read_text()
-    assert "Uday" not in report and "marked for the human check" in report
+    assert not names_the_first_author(report) and "marked for the human check" in report
     assert "dry run" in report
     # a dry run can be repeated into the same folder
     assert l9.run(True, out)["complete"]
@@ -848,6 +850,7 @@ def test_dry_run_report_states_tree_status_separately(tmp_path, monkeypatch):
     assert "dry run; tree clean" in report
 
 
+@pytest.mark.needs_git_head
 def test_dry_run_stops_when_an_input_changes_during_the_build(tmp_path, monkeypatch):
     l9 = load_script()
     (tmp_path / "in").mkdir()

@@ -58,7 +58,8 @@ def _labels(n_adj: int = 40) -> pd.DataFrame:
 
 
 def _decided(block):
-    """The block with every "status" in it set to decided, as it will be once Uday confirms it."""
+    """The block with every "status" in it set to decided, as it will be once the first author
+    confirms it."""
     if isinstance(block, dict):
         return {k: ("decided" if k == "status" else _decided(v)) for k, v in block.items()}
     if isinstance(block, list):

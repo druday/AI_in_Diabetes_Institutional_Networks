@@ -1,0 +1,42 @@
+Data license
+
+Copyright (c) 2026 the authors of the paper "Temporal Institutional Network Analysis of the
+Global Evolution of Artificial Intelligence Research in Diabetes"
+
+The data, outputs and supplementary materials in this repository and in its Zenodo data record
+(everything under data/, outputs_v2/, manuscript_v13/, docs/, supplements/ and Reports/, except source
+code in these folders, which is under the MIT License (LICENSE); and every other file that is
+not source code) are licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0).
+
+You are free to share (copy and redistribute the material in any medium or format) and adapt
+(remix, transform and build upon the material) for any purpose, even commercially, under the
+following term: Attribution. You must give appropriate credit (cite the paper and this release),
+provide a link to the license, and indicate if changes were made. You may do so in any reasonable
+manner, but not in any way that suggests the licensor endorses you or your use. No additional
+restrictions: you may not apply legal terms or technological measures that legally restrict
+others from doing anything the license permits.
+
+Summary: https://creativecommons.org/licenses/by/4.0/
+Legal code (the license itself): https://creativecommons.org/licenses/by/4.0/legalcode
+
+Exceptions, which keep the dedication their publishers gave them (only these two):
+
+- The ROR data: the ROR API's responses archived in data/labels_v2/ror/archive_*.jsonl (and
+  the ROR data dump v2.16, doi:10.5281/zenodo.24378467, which is not redistributed) are CC0 1.0, as the Research
+  Organization Registry released them; the authors' requests archived with them are also
+  released under CC0 1.0.
+- The OpenAlex responses (data/labels_v2/openalex/archive.jsonl) are CC0 1.0, as OurResearch
+  released them; the authors' requests archived with them are also released under CC0 1.0.
+
+CC0 1.0 legal code: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+The tables derived from these sources (the ROR match tables and the local route under
+data/labels_v2/ror/, the tables parsed from OpenAlex under outputs_v2/l3_openalex/, including the
+data record's part l3_openalex_parquet) are the authors' work and are under CC BY 4.0 like the
+rest of the data.
+
+Note (not an exception): the PubMed bibliographic data in the tables (PMIDs, affiliation strings,
+grant entries) come from the National Library of Medicine; see NOTICE.
+
+The source code is licensed separately under the MIT License (LICENSE).

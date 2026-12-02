@@ -2,13 +2,13 @@
 
 Plan section 3: steps A2 (structural checks), A3, A4, A5 (within and between institutions), A6 (institutions term), A7, A8, A9, A10, A11 (deferred sensitivities), A12 and A13.
 
-Written 28 November 2026, after L3, L8 and L9, before any institution-level result existed. The protocol is the block `institution_level` of `config/analysis_v2_1.yaml`. Its items are decided (with a source) or proposed (with a recommendation and a reason). The proposed items wait for Uday to accept them as a list. Section 11 holds the six questions only he can answer.
+Written 28 November 2026, after L3, L8 and L9, before any institution-level result existed. The protocol is the block `institution_level` of `config/analysis_v2_1.yaml`. Its items are decided (with a source) or proposed (with a recommendation and a reason). The proposed items wait for the first author to accept them as a list. Section 11 holds the six questions only he can answer.
 
 ## 1. Rules for the builders
 
 - No result on the real tables until the protocol block is committed. Builders work on synthetic data. The first real run is the driver's `provisional` label (section 8).
 - Write code only in the files your role owns (section 3). Another workflow is building the `checks_v2_1.*` files now. Do not touch them.
-- No model calls and no network. No git writes unless Uday asks.
+- No model calls and no network. No git writes unless the first author asks.
 - Never write under `data/`, `outputs/` or `Reports/`. `outputs/` and `data/processed/publications.parquet` are read only. Results go only to `outputs_v2/analysis_v2_1/institutions_<label>/`, and only from the driver.
 - No unit text in any output. Institution names are allowed in the top-institution tables. s08 reads unit text for the crosswalk's text branches (as L7a did); its outputs hold codes and counts only.
 - Each new rule gets a test built from the fault that motivated it (CLAUDE.md).
@@ -79,7 +79,7 @@ Order of work:
 1. Builders N and G work in parallel, each with an adversarial review.
 2. The integrator and the driver follow.
 3. One review covers the whole stage.
-4. The provisional run comes after Uday commits the protocol.
+4. The provisional run comes after the first author commits the protocol.
 
 ## 4. Shared conventions
 
@@ -377,7 +377,7 @@ The driver computes the network metrics per stratum with network_v2_1 on each st
 - s05_codes(codes, healthcare_unit_ids, target) returns a copy of the codes with V23 replaced by the target for those units. The healthcare unit IDs come from geofund_v2_1.unit_types, through the driver.
 - s08 uses a unit-level v1 label function:
   - The driver loads the Crosswalk class of scripts/revision/l7a_anchor.py (as it loads l7_draw_final) and builds it with registry_applied=True. Each unit's registry types come from unit_types.
-  - The obstetrics branch is added only if Uday says so (question 5). Its patterns then live in the analysis protocol's s08 block, so the signed-off crosswalk file and the finished L7a anchor are untouched.
+  - The obstetrics branch is added only if the first author says so (question 5). Its patterns then live in the analysis protocol's s08 block, so the signed-off crosswalk file and the finished L7a anchor are untouched.
 - Tests:
   - s05 recodes only V23 units at healthcare-not-education ROR records; a local-ID V23 unit stays V23.
   - s08 sends V23 at a healthcare record to General_Clinical_Medicine, and V23 at a local ID to the medical-school branch or Other.
@@ -464,12 +464,12 @@ Memory stays small: a sample keeps only its metric vector, never the matrix.
 | A13 | within/between shares by period and stratum; the share of submitted ties within one institution | Results on collaboration within and between institutions; Supplementary table; response to R2-1 |
 | A9 | WHO region shares by period; the leading region | Fig. 4; Table 4; Supplementary Table S5 |
 | A9 | country series; the US series with growth | Supplementary annual country counts; response to R2-7 |
-| A9 | admin1 tables; corresponding-author coverage (s12, or not run) | Supplement; response to Prof. Benis |
+| A9 | admin1 tables; corresponding-author coverage (s12, or not run) | Supplement; response to a co-author |
 | A10 | network_by_stratum (pooled), medians beside means, within/between by stratum, grant reporting | Table 5; Supplementary grant reporting by country and year |
 | Missingness | by country and by institution type | Supplementary residual missingness table; response to R3-4 |
 | A11 | s01-s05 beside the result each tests; s06, s07, s08 and s12 | Main text (s01-s05); Supplementary sensitivity tables |
 
-## 11. Questions only Uday can answer
+## 11. Questions only the first author can answer
 
 1. **Fig. 2.** The tiers become fixed partner counts: no partner, 1-2, 3-9, 10 or more.
    - Example: an institution with 4 distinct partners is in the 3-9 tier in every window.

@@ -15,7 +15,7 @@ Files (outputs_v2/l2_units/):
     handcheck_recheck.csv                the sampled strings a rule fix changed after the draw,
                                          as they are now (judged after the other rows)
     handcheck_page_answers.json          the phone page's answers as read back, one per row
-    handcheck_agreement.json             Uday's answers against the blind second reading
+    handcheck_agreement.json             the first author's answers against the blind second reading
     handcheck_flagged_rows.csv           every row either reader marked no
 The page (go day, 25 Nov 2026) keeps one document per row, id <m|s|r>-<string_id>-<part>;
 DIR holds them as JSON files, as the ArtifactData tool saves them.
@@ -171,7 +171,8 @@ def page_answers(csv: pd.DataFrame, docs: list[dict], sheet: str) -> pd.DataFram
 
 
 def compare(human: pd.DataFrame, second: pd.DataFrame) -> tuple[dict, pd.DataFrame]:
-    """Uday's answers against the blind second reading, row by row (sheet, string, part)."""
+    """The first author's answers against the blind second reading, row by row (sheet, string,
+    part)."""
     keys = ["sheet"] + KEY
     second = second.assign(
         sheet=second["source_file"].map(lambda s: "mappings" if "mappings" in s else "splits"),

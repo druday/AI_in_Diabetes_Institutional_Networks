@@ -610,7 +610,7 @@ def test_settlement_import_guards(tmp_path):
 
 
 def test_settlement_rule_is_optional():
-    # Uday's request: recording a decision must not require choosing a rule.
+    # The first author's request: recording a decision must not require choosing a rule.
     import pytest
 
     st = load("l7_settlement")

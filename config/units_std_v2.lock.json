@@ -1,0 +1,6 @@
+{
+  "frozen_at": "2026-11-30T15:34:10+00:00",
+  "file": "config/units_std_v2.yaml",
+  "sha256": "ca149522fd62024fe51df68eb7357b9c1b70e84d443cd3dfbd3a10716362ebcf",
+  "note": "frozen before any unit-level network was computed (Uday, 30 Nov 2026: S1-S7); version 2 after the review of the version 1 build"
+}

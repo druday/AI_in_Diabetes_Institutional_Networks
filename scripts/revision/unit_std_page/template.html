@@ -1,0 +1,175 @@
+<title>Rater A Unit Check</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one pair at a time, as the L6 audit and label-check pages: sticky progress and tabs on
+   top; the rules (collapsible) above the item; the institution and the two unit names; the note;
+   the three verdicts; Back / Next open docked at thumb height. Tokens as the earlier rater
+   pages. */
+:root {
+  --bg: #f5f6f4;
+  --panel: #ffffff;
+  --ink: #1c2320;
+  --muted: #5b6761;
+  --line: #d8ded9;
+  --accent: #0f6b5c;
+  --accent-ink: #ffffff;
+  --accent-soft: #e1efea;
+  --mark: #8a5a00;
+  --mark-soft: #fdf0d2;
+  --err: #b3261e;
+  --done: #1c7a3e;
+  --done-soft: #e3f3e8;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121614; --panel: #1b201e; --ink: #e5ebe8; --muted: #9aa8a1; --line: #2e3633;
+    --accent: #5cc3ac; --accent-ink: #0d1b17; --accent-soft: #1d3530; --mark: #ffd27a; --mark-soft: #3d3014;
+    --err: #ff8a80; --done: #6fd08f; --done-soft: #1c3324;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121614; --panel: #1b201e; --ink: #e5ebe8; --muted: #9aa8a1; --line: #2e3633;
+  --accent: #5cc3ac; --accent-ink: #0d1b17; --accent-soft: #1d3530; --mark: #ffd27a; --mark-soft: #3d3014;
+  --err: #ff8a80; --done: #6fd08f; --done-soft: #1c3324;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); margin: 0; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--panel); }
+.wrap { max-width: 720px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line); }
+header.bar .wrap { padding-block: 10px; display: grid; gap: 8px; }
+.titlerow { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+h1 { font-size: 17px; font-weight: 600; margin: 0; letter-spacing: 0.01em; text-wrap: balance; }
+.count { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 13px; }
+.progress { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+.progress > i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .2s; }
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.tab { font: 500 13px var(--sans); border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+.tab[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+main .wrap { padding-block: 14px 150px; display: grid; gap: 12px; }
+.view { display: grid; gap: 12px; min-width: 0; }
+.meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+.meta b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.jump { display: flex; gap: 6px; align-items: center; }
+.jump input { width: 4.5em; font: 16px var(--sans); padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); }
+.jump button { font: 500 13px var(--sans); padding: 5px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); cursor: pointer; }
+.state { font: 600 12px var(--sans); padding: 2px 8px; border-radius: 4px; letter-spacing: .02em; }
+.state.open { background: var(--line); color: var(--muted); }
+.state.ok { background: var(--accent-soft); color: var(--accent); }
+.state.err { background: var(--mark-soft); color: var(--err); }
+.block { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; min-width: 0; display: grid; gap: 8px; }
+.label { font: 600 11px var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); display: block; }
+.inst { font: 600 16px/1.45 var(--sans); overflow-wrap: anywhere; }
+.names { display: grid; gap: 8px; }
+.name { display: grid; grid-template-columns: 1.8em 1fr; gap: 8px; align-items: baseline; }
+.name > span:first-child { font: 600 14px var(--mono); color: var(--accent); }
+.name > div { display: grid; gap: 2px; min-width: 0; }
+.name .nm { font: 500 17px/1.5 var(--sans); overflow-wrap: anywhere; }
+.name .ctx { font: 400 13px/1.45 var(--sans); color: var(--muted); overflow-wrap: anywhere; }
+.choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.choice { display: grid; gap: 2px; justify-items: center; text-align: center; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 12px 6px; min-height: 56px; cursor: pointer; }
+.choice b { font-weight: 600; font-size: 15px; }
+.choice kbd { font: 500 11px var(--mono); color: var(--muted); }
+.choice[aria-checked="true"] { border: 2px solid var(--accent); background: var(--accent-soft); padding: 11px 5px; }
+.choice:disabled { cursor: default; opacity: .55; }
+textarea { width: 100%; min-height: 48px; font: 16px/1.5 var(--sans); color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; resize: vertical; }
+textarea:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+details.rules-top > summary { cursor: pointer; font-weight: 600; font-size: 14px; }
+.dock { position: fixed; left: 0; right: 0; bottom: 0; background: var(--panel); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom, 0px); z-index: 5; }
+.dock .wrap { padding-block: 8px 10px; display: grid; gap: 6px; }
+.dock .nav { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+.btn { font: 600 15px var(--sans); border-radius: 10px; padding: 12px 8px; border: 2px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.btn.primary { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
+.btn:disabled { opacity: .4; cursor: default; }
+.status { font-size: 13px; color: var(--muted); min-height: 19px; overflow-wrap: anywhere; }
+.status.err { color: var(--err); }
+.empty { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px; color: var(--muted); }
+.done { background: var(--done-soft); color: var(--done); border-radius: 10px; padding: 14px; font-weight: 500; }
+.ref h2 { font-size: 15px; letter-spacing: .02em; margin: 6px 0 4px; }
+.ref p, .ref li { max-width: 68ch; font-size: 14px; line-height: 1.6; margin: 4px 0; }
+.ref ul { margin: 0; padding-left: 20px; }
+.rule b { font-weight: 600; }
+@media (max-width: 420px) { .choice kbd { display: none; } }
+@media (prefers-reduced-motion: reduce) { .progress > i { transition: none; } }
+</style>
+<header class="bar">
+  <div class="wrap">
+    <div class="titlerow">
+      <h1>Unit check · rater A</h1>
+      <span class="count" id="count">Loading…</span>
+    </div>
+    <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" id="tab-check" data-view="check" aria-selected="true">Check</button>
+      <button class="tab" role="tab" id="tab-rules" data-view="rules" aria-selected="false">Rules</button>
+      <button class="tab" role="tab" id="tab-howto" data-view="howto" aria-selected="false">How to</button>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <section class="view" id="view-check">
+      <details class="block rules-top" id="rules-top" open>
+        <summary>Rules</summary>
+        <div class="ref" id="rules-top-body"></div>
+      </details>
+      <div class="empty" id="loading">Loading your items and saved answers…</div>
+      <div class="empty" id="notice" hidden></div>
+      <div class="view" id="card" hidden>
+        <div class="meta">
+          <span><b id="pos"></b></span>
+          <span class="jump">
+            <label for="jump-to">Go to</label>
+            <input id="jump-to" type="text" inputmode="numeric" autocomplete="off" placeholder="12">
+            <button id="jump-go" type="button">Go</button>
+          </span>
+          <span class="state open" id="state">Open</span>
+        </div>
+        <div class="block">
+          <span class="label">Institution</span>
+          <div class="inst" id="inst"></div>
+          <span class="label">Unit names</span>
+          <div class="names">
+            <div class="name"><span>A</span><div><span class="nm" id="name-a"></span><span class="ctx" id="ctx-a"></span></div></div>
+            <div class="name"><span>B</span><div><span class="nm" id="name-b"></span><span class="ctx" id="ctx-b"></span></div></div>
+          </div>
+        </div>
+        <div class="block">
+          <span class="label" id="verdict-q">Are A and B the same unit?</span>
+          <div class="choices" id="verdict" role="radiogroup" aria-labelledby="verdict-q"></div>
+        </div>
+        <div class="block">
+          <label class="label" for="note">Note (optional)</label>
+          <textarea id="note" placeholder="Anything you want to record about this pair."></textarea>
+        </div>
+      </div>
+      <div class="done" id="alldone" hidden></div>
+    </section>
+    <section class="view ref" id="view-rules" hidden>
+      <div class="block" id="rules"></div>
+    </section>
+    <section class="view ref" id="view-howto" hidden>
+      <div class="block" id="howto"></div>
+    </section>
+  </div>
+</main>
+<div class="dock">
+  <div class="wrap">
+    <div class="status err" id="warn" role="alert" hidden></div>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+    <div class="nav">
+      <button class="btn" id="prev" disabled>‹ Back</button>
+      <button class="btn" id="next" disabled>Next ›</button>
+      <button class="btn primary" id="next-open" disabled>Next open</button>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="check-data">/*DATA*/</script>
+<!--SCRIPT-->
