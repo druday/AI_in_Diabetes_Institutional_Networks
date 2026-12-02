@@ -1,0 +1,37 @@
+{
+  "written_at": "2026-11-30T15:50:27+00:00",
+  "seed": 20261130,
+  "store_document": "unitcheck/rater_A",
+  "n": 175,
+  "merged_pairs": 100,
+  "close_pairs": 75,
+  "eligible": {
+    "merged": {
+      "multi_member_standardized_units": 6723,
+      "multi_member_publications": 23388,
+      "members_all_alike": 1664,
+      "members_all_alike_publications": 4329,
+      "members_differ": 5059,
+      "members_differ_publications": 19059
+    },
+    "close_pairs": 4921,
+    "close_pair_institutions": 1245,
+    "close_pairs_from_distinct_institutions": 75,
+    "close_pairs_at_a_site_split_key": 11,
+    "institutions_in_both_strata": 8,
+    "standardized_units_in_both_strata": 0
+  },
+  "items_sha256": "99f9a9011760727edcab3d01bf5e44e9dc577fdc2ef78e7cceea41e064c8e9c3",
+  "files_sha256": {
+    "items.json": "9233d421cbda445609cb5962153cae70a55c669b42c877c2bf29d5b67c570594",
+    "key.json": "d8612ca1f57a242256748b90fb580d791aa0359768314ccf496e834c023bcdd0",
+    "std_units.parquet": "72e5fc8928223c2865af540abf9d3d7fc8faba6dce889a7cc8210a79f5595e2c",
+    "std_unit_table.parquet": "b48bdf928ccc6dd1512fa419c7078a8782abe441f83ad777213f39b4ad071aa4",
+    "build_manifest.json": "349e0d59da917196e8847c37aa8e758f4e8a6ab82c2d682f76c4b95ac2c17ef5"
+  },
+  "rules": "config/units_std_v2.yaml",
+  "rules_sha256": "ca149522fd62024fe51df68eb7357b9c1b70e84d443cd3dfbd3a10716362ebcf",
+  "code_sha256": {
+    "scripts/revision/unit_std_check.py": "0df10719b22d42946d8b6b9153fd4247a637a4e9b90ac1ec48575be4fd3c86a2"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "built_at": "2026-11-30T15:50:27+00:00",
+  "store_document": "unitcheck/rater_A",
+  "items_file": "outputs_v2/unit_std/v2/check/items.json",
+  "rules": "config/units_std_v2.yaml",
+  "awaiting": "the first author's confirmation of the details flagged for confirmation in the rules, including the added page line, before the page is published",
+  "answers": "answers/A-<item, 3 digits>",
+  "n": 175,
+  "items_sha256": "99f9a9011760727edcab3d01bf5e44e9dc577fdc2ef78e7cceea41e064c8e9c3",
+  "files_sha256": {
+    "rater_A.html": "adad10d240f5f5f393f0265aef34f6025d874fc0239e32e0eab29e063be04982",
+    "items.json": "9233d421cbda445609cb5962153cae70a55c669b42c877c2bf29d5b67c570594",
+    "draw_manifest.json": "716b08694d9470387ceb99c8e9dc7322d2a74d37cf777caa1cd58786ff54f42c"
+  },
+  "sources_sha256": {
+    "scripts/revision/unit_std_page.py": "ad09c3f5a3ad947306eb80d6f0a2fdd37237a6982de6beba4edde5799f98e65d",
+    "scripts/revision/unit_std_page/template.html": "3090a4f3c5d668158048132be01b466103a3a3b908c009911bf8b91bb6e1bee1",
+    "scripts/revision/unit_std_page/script.js": "49fabc0997d81bf859fd94875a8f1d9fa7421c8914cb93acf3c6876146b28df1"
+  },
+  "capabilities": {
+    "db": {
+      "rules": [
+        {
+          "path": "unitcheck",
+          "read": "view",
+          "write": "owner"
+        },
+        {
+          "path": "answers",
+          "read": "view",
+          "write": "owner"
+        }
+      ]
+    },
+    "user": {}
+  },
+  "sizes_bytes": {
+    "page": 27147,
+    "store": 53287
+  },
+  "time_estimate": {
+    "seconds_per_item": 10
+  }
+}

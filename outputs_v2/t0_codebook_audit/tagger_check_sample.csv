@@ -1,0 +1,201 @@
+i,unit,family,decisive_segment,may_labels
+0,"Institute of Artificial Intelligence, University of Science and Technology Beijing, Beijing, China. GRID: grid.69775.3a. ISNI: 0000 0004 0369 0705",computing_ai,institute of artificial intelligence,Tech
+1,"Department of Industrial and Systems Engineering, Korea Advanced Institute of Science and Technology, Daejeon, Republic of Korea",engineering_other,department of industrial and systems engineering,Tech
+2,"Division of Endocrinology, Diabetes, Metabolism, and Nutrition, Department of Internal Medicine, Mayo Clinic and Foundation, Rochester, Minnesota, USA",endocrinology_diabetes,division of endocrinology,Endo
+3,"University of California: San Diego Health System, San Diego, CA; Department of Urology, IRCCS Humanitas Clinical and Research Hospital, Rozzano, Italy; Department of Biomedical Sciences, Humanitas University, Pieve Emanuele, Italy",org:hospital_health_system,,FAILED
+4,"School of Data Science, Fudan University, Shanghai 200433, China",computing_ai,school of data science,Tech
+5,"Pe&ntilde;afiel Healthcare Centre, Salud Castilla y Leon, Avenida de la Cruz Roja s/n Pe&ntilde;afiel, 47300, Valladolid, Spain",org:unrecognized,,Clin
+6,"Departamento de Analisis Instrumental, Facultad de Farmacia, Universidad de Concepcion, Chile",pharmacy_pharmaceutical,facultad de farmacia,FAILED
+7,"Department of Endocrinology, Lithuanian University of Health Sciences, 50161 Kaunas, Lithuania",endocrinology_diabetes,department of endocrinology,Endo
+8,"Cheryl Spencer Department of Nursing, University of Haifa, Haifa, Israel",nursing_midwifery,cheryl spencer department of nursing,Nurs
+9,"Centre for Pregnant Women with Diabetes, Department of Obstetrics, Rigshospitalet, Copenhagen, Denmark",obstetrics_gynecology,department of obstetrics,Ped
+10,"Deutsches Diabetes-Zentrum, Leibniz-Institut an der Heinrich-Heine-Universitat Dusseldorf, Institut fur Biometrie und Epidemiologie/Institut fur Klinische Diabetologie",statistics_biostatistics,institut fur biometrie und epidemiologie/institut fur klinische diabetologie,FAILED
+11,"Department of Pharmacy, Taishan Vocational College of Nursing Tai'an 271099, Shandong, China",pharmacy_pharmaceutical,department of pharmacy,FAILED
+12,"Boston Children's Hospital, Harvard Medical School, Boston, MA, United States",pediatrics,boston children's hospital,Ped
+13,"UK National Screening Committee, London, UK",org:unrecognized,,PH
+14,"Department of Endocrinology, People's Hospital of Macheng City, Hubei, China",endocrinology_diabetes,department of endocrinology,Endo
+15,"Logan Hospital, Metro South Hospital and Health Service, Brisbane, Australia",org:hospital_health_system,,Clin
+16,"University of Ferrara, Ferrara, Italy. ISNI: 0000 0004 1757 2064. GRID: grid.8484.0",org:university,,FAILED
+17,"DiabetesMine/Healthline Media, San Francisco, CA, USA",endocrinology_diabetes,diabetesmine/healthline media,Ind
+18,"Hospital for Special Surgery, New York, NY, USA",surgery_general,hospital for special surgery,FAILED
+19,"Institute for Nutritional Medicine, School of Medicine, Technical University of Munich, 81675, Munich, Germany",nutrition_dietetics,institute for nutritional medicine,Nutr
+20,"Department of Neurosciences, University of California, San Diego, La Jolla, CA, USA",neurology_neuroscience,department of neurosciences,Compl
+21,"Guangxi Key Laboratory of Immunology and Metabolism for Liver Disease, The First Affiliated Hospital of Guangxi Medical University, Nanning, China",immunology_allergy_rheumatology,guangxi key laboratory of immunology and metabolism for liver disease,FAILED
+22,"Department of Anthropology, Case Western Reserve University, Cleveland, OH 44106 USA",social_sciences_humanities_law,department of anthropology,Other
+23,"Department of Preventive Medicine and Public Health, Keio University School of Medicine, Tokyo, Japan",public_health_epidemiology,department of preventive medicine and public health,PH
+24,"Department of Pharmaceutics and Pharmaceutical Technology, Faculty of Pharmacy, Universitas Padjadjaran, Sumedang, 45363, Indonesia",pharmacy_pharmaceutical,department of pharmaceutics and pharmaceutical technology,FAILED
+25,"Infection and Immunity Program, Biomedicine Discovery Institute and The Department of Biochemistry and Molecular Biology, Monash University, Clayton, VIC 3800, Australia. and Monash Centre for Data Science, Faculty of Information Technology, Monash University, Clayton, VIC 3800, Australia and National Engineering Laboratory for Industrial Enzymes and Key Laboratory of Systems Microbial Biotechnology, Tianjin Institute of Industrial Biotechnology, Chinese Academy of Sciences, Tianjin, 300308, China",infectious_disease,infection and immunity program,FAILED
+26,"Office of Data Science, Taipei Medical University, Taipei, Taiwan",computing_ai,office of data science,Tech
+27,"School of Agriculture and Food Science, University College Dublin, Belfield, Dublin, Ireland",veterinary_agriculture,school of agriculture and food science,Nutr
+28,"Department of Nephrology, Tongji Hospital, Tongji Medical College, Huazhong University of Science and Technology, Wuhan, China",nephrology_renal,department of nephrology,Compl
+29,"Jiangsu Key Laboratory of New Drug Research and Clinical Pharmacy, School of Pharmacy, Xuzhou Medical University, Xuzhou, 221000, Jiangsu, China",pharmacy_pharmaceutical,jiangsu key laboratory of new drug research and clinical pharmacy,FAILED
+30,"Department of Cardiology, Prevention and Sports Medicine, Faculty of Health, School of Medicine, University Witten/Herdecke, 58095 Hagen, Germany",cardiology_cardiovascular,department of cardiology,FAILED
+31,"School of Computer Science, Qufu Normal University, Rizhao, China",computing_ai,school of computer science,Tech
+32,"Brain Korea 21 Four Community-Based Intelligent Novel Drug Discovery Education Unit, College of Pharmacy and Research Institute of Pharmaceutical Sciences, Kyungpook National University, Daegu, Republic of Korea",neurology_neuroscience,brain korea 21 four community-based intelligent novel drug discovery education unit,FAILED
+33,"Current address: IRCM, Montreal Research Institute, Montreal, Quebec, Canada",org:research_institute,,FAILED
+34,"Medical Center - University of Freiburg, Institute for Quality Management and Social Medicine, Germany",business_management_economics,institute for quality management and social medicine,PH
+35,"Department of Medicine, Division of Biomedical Informatics Research, Stanford University, Stanford, California 94304, USA",informatics,division of biomedical informatics research,Tech
+36,"Graduate School of Changchun University of CM, Changchun 130000, Jilin Province, China",org:university,,FAILED
+37,"Obesity Research Unit, Paracelsus Medical University, Salzburg, Austria",endocrinology_diabetes,obesity research unit,FAILED
+38,Department of Nutrition and Food Technology Jashore University of Science and Technology Jashore Bangladesh,nutrition_dietetics,department of nutrition and food technology jashore university of science and technology jashore bangladesh,Nutr
+39,"Dept. of Public Health Sciences, University of Virginia",public_health_epidemiology,dept. of public health sciences,PH
+40,"Faculty of Electrical Engineering, University of Belgrade, 11000 Belgrade, Serbia",electrical_electronic,faculty of electrical engineering,Tech
+41,"School of Psychology, Applied Psychology Department, University of Minho, Campus Gualtar, 4710-057 Braga, Portugal",psychology_psychiatry,applied psychology department,Beh
+42,"Diabetes and Endocrinology, Vijayratna Diabetes Diagnosis & Treatment Centre, Ahmedabad, IND",endocrinology_diabetes,vijayratna diabetes diagnosis & treatment centre,Endo
+43,"Charite - Universitatsmedizin Berlin, Department of Paediatric Gastroenterology, Nephrology and Metabolic Diseases, Berlin, Germany",pediatrics,department of paediatric gastroenterology,Ped
+44,"Department of Ophthalmology, St. Michael's Hospital/Unity Health Toronto, Toronto, Ontario, Canada",ophthalmology_vision,department of ophthalmology,Oph
+45,"Department of Computer Science and Engineering, SVR Engineering College, affiliated with JNTUA, Nandyala, Andhra Pradesh, 518502, India",computing_ai,department of computer science and engineering,Tech
+46,"Metabolism and Diabetes Unit, ASLTO 5, Regione Piemonte, Italy",endocrinology_diabetes,metabolism and diabetes unit,Endo
+47,"Department of Biomedical Sciences, School of Infection, Inflammation and Immunology, College of Medicine and Health University of Birmingham Birmingham United Kingdom",biology_life_sciences,department of biomedical sciences,FAILED
+48,"Department of Public Health, Division of Health Sciences, Universidad del Norte, Km 5 via Puerto Colombia, Barranquilla, Colombia; School of Basic Sciences, Technology, and Engineering, Universidad Nacional Abierta y a Distancia-UNAD, Barranquilla, Colombia",public_health_epidemiology,department of public health,PH
+49,"Kyowa Kirin Co., Ltd., Tokyo, Japan",org:company,,Ind
+50,"Department of Medicine, Phramongkutklao Hospital, Bangkok, Thailand",internal_medicine,department of medicine,Clin
+51,"Department of Statistics, Seoul National University, Seoul, 08826, Republic of Korea",statistics_biostatistics,department of statistics,Tech
+52,"Department of Medicine, Korea University College of Medicine, Seoul, Korea",internal_medicine,department of medicine,Clin
+53,"Students' Scientific Research Center, Qazvin University of Medical Sciences, Qazvin, Iran",org:medical_school,,FAILED
+54,"Basque Health Service (Osakidetza), Debagoiena Integrated Healthcare Organisation, Research Unit, Arrasate-Mondragon, Guipuzcoa, Spain",org:hospital_health_system,,Clin
+55,"Department of Nursing, Tzu Chi University of Science and Technology, Hualien 973302, Taiwan",nursing_midwifery,department of nursing,Nurs
+56,"Institute for Medical Informatics, Statistics and Documentation, Medical University of Graz, Austria",informatics,institute for medical informatics,Tech
+57,"Department of Pathology and Molecular Medicine, Michael G. DeGroote School of Medicine, McMaster University, Hamilton, Ontario, Canada",pathology_laboratory,department of pathology and molecular medicine,FAILED
+58,"Department of Endocrinology, Frederiksberg-Bisbebjerg Hospital, Copenhagen, Denmark",endocrinology_diabetes,department of endocrinology,Endo
+59,"Department of Medicine, School of Medicine, Universidad Peruana Cayetano Heredia, Lima, Peru",internal_medicine,department of medicine,Clin
+60,"Department of Social Medicine, Universidade Federal do Rio Grande do Sul, Porto Alegre, Brazil",public_health_epidemiology,department of social medicine,PH
+61,"Computer and Information Science College, King Saud University, Riyadh, Saudi Arabia",computing_ai,computer and information science college,Tech
+62,"APC Microbiome Ireland, Department of Medicine, and School of Microbiology, University College Cork, Cork, Ireland",internal_medicine,department of medicine,FAILED
+63,"Unit of Biostatistics, Maimonides Biomedical Research Institute of Cordoba (IMIBIC), Cordoba, Cordoba, 14004, Spain",statistics_biostatistics,unit of biostatistics,FAILED
+64,"The Centre for Physical Activity Research, Rigshospitalet, 4321University of Copenhagen, Copenhagen, Denmark",exercise_sport,the centre for physical activity research,Exer
+65,"School of Information Systems and Technology, Lucas School of Business, San Jose State University, San Jose, CA, USA",computing_ai,school of information systems and technology,Tech
+66,"King's College London, London, United Kingdom",org:university,,FAILED
+67,"Amity School of Engineering and Technology, Amity University Uttar Pradesh, Noida 201301, India",engineering_other,amity school of engineering and technology,Tech
+68,"Peter L. Reichertz Institute for Medical Informatics, Hannover Medical School, Carl-Neuberg-Str. 1, 30625, Hannover, Germany",informatics,peter l. reichertz institute for medical informatics,Tech
+69,"IdeaCoding Lab, Rua Timbopeba, 24, Ouro Preto, 35411000, Brazil, 55 31988624279",org:unrecognized,,Tech
+70,"Department of Biomedical, Surgical and Dental Sciences, University of Milan, Milan, Italy",surgery_general,surgical and dental sciences,FAILED
+71,"Department of Biomedical Sciences, Faculty of Health and Medical Sciences, University of Copenhagen, Blegdamsvej 3B, 2200 Copenhagen, Denmark",biology_life_sciences,department of biomedical sciences,FAILED
+72,"Dipartimento di Informatica e Sistemistica, Universita di Pavia, via Ferrata 1, I-27100, Pavia, Italy",computing_ai,dipartimento di informatica e sistemistica,Tech
+73,"Biomedical Beamline ID17, European Synchrotron Radiation Facility, Grenoble Cedex, France",org:unrecognized,,FAILED
+74,"Hubei Provincial Clinical Research Center for Precision Radiology & Interventional Medicine, Wuhan, Hubei Province, 430022, People's Republic of China",clinical_research_trials,hubei provincial clinical research center for precision radiology & interventional medicine,FAILED
+75,"Department of Medico-Surgical Sciences and Biotechnologies, Faculty of Pharmacy and Medicine, University of Rome La Sapienza, 04100 Latina, Italy",surgery_general,department of medico-surgical sciences and biotechnologies,FAILED
+76,"Department of Health Information Management and Technology, College of Public Health, Imam Abdulrahman Bin Faisal University, Dammam, Saudi Arabia",informatics,department of health information management and technology,FAILED
+77,"Machine Vision Lab., Ferdowsi University of Mashhad, Mashhad, Iran",ophthalmology_vision,machine vision lab.,Tech
+78,"P. R. Pote College of Engineering and Management, Kathora Road, Amravati, 444602, India",engineering_other,p. r. pote college of engineering and management,Tech
+79,"MetaEyes, Seoul, South Korea",org:unrecognized,,Ind
+80,"Research Institute of the Diabetes Academy Mergentheim, Diabetes Center Mergentheim (DZM), Bad Mergentheim, Germany",endocrinology_diabetes,research institute of the diabetes academy mergentheim,Endo
+81,"Department of Computer Engineering, ST.C., Islamic Azad University, Tehran, Iran. ROR: https://ror.org/01kzn7k21. GRID: grid.411463.5. ISNI: 0000 0001 0706 2472",computing_ai,department of computer engineering,Tech
+82,"Institute of Population Health Sciences, National Health Research Institutes, Zhunan, Miaoli County, Taiwan",public_health_epidemiology,institute of population health sciences,PH
+83,"School of Pharmacy and Biomolecular Sciences, Liverpool John Moores University, Liverpool L2 2QP, UK",pharmacy_pharmaceutical,school of pharmacy and biomolecular sciences,FAILED
+84,"Electrocardiology Department, People's Hospital of Xinjiang Uygur Autonomous Region, Urumqi, 830011 China. ROR: https://ror.org/02r247g67. GRID: grid.410644.3",cardiology_cardiovascular,electrocardiology department,Compl
+85,"Emergency Hospital Public Assistance, Santiago, Chile",emergency_critical_anesthesia,emergency hospital public assistance,Clin
+86,"Department of Transplant, Mayo Clinic Florida, Jacksonville, FL, United States",surgery_general,department of transplant,FAILED
+87,"Department of Bioengineering, The University of Toledo College of Engineering, 3000 Arlington Avenue, Toledo, OH, 43614, USA",biomedical_engineering,department of bioengineering,Tech
+88,"Department of Ophthalmology, Yeungnam University College of Medicine, #170 Hyunchungro, Nam-gu, Daegu, 42415, South Korea",ophthalmology_vision,department of ophthalmology,Oph
+89,"Yuncos Health Centre, Servicio de Salud de Castilla La Mancha, Toledo, Spain",org:hospital_health_system,,Clin
+90,"University of Uyo Teaching Hospital, Internal Medicine, Akwa Ibom, Nigeria",internal_medicine,internal medicine,Clin
+91,"Guangzhou Women and Children's Medical Center, Guangzhou Medical University, Guangzhou, China",obstetrics_gynecology,guangzhou women and children's medical center,Ped
+92,"Department of Radiology, Jiangsu Taizhou People's Hospital, Taizhou, 225300, China",radiology_imaging,department of radiology,FAILED
+93,"Ophthalmology, Icahn School of Medicine at Mount Sinai, New York, New York, USA",ophthalmology_vision,ophthalmology,Oph
+94,"Institute of New Structural Economics & Intellectual Property, Zhenjiang, China",business_management_economics,institute of new structural economics & intellectual property,FAILED
+95,"School of Medicine and Public Health, The University of Newcastle, Callaghan, NSW 2308, Australia",public_health_epidemiology,school of medicine and public health,FAILED|PH
+96,"Division of Maternal-Fetal Medicine, Department of Obstetrics and Gynecology, Samsung Medical Center, Sungkyunkwan University School of Medicine, Seoul 06351, Korea",obstetrics_gynecology,division of maternal-fetal medicine,Ped
+97,"Digillect LLC, San Francisco, CA 94158, USA",org:company,,Ind
+98,"Centro de Salud La Paz, Badajoz, 06011 Badajoz Espana",org:unrecognized,,Clin
+99,"Department of Neonatology, Tai'an Maternal and Child Health Hospital, Tai'an, China",pediatrics,department of neonatology,Ped
+100,"LIMSI-CNRS, Orsay, France",org:research_institute,,FAILED|Tech
+101,"Lewis Katz School of Medicine at Temple University, Philadelphia, PA, USA",org:medical_school,,Clin
+102,"Cardiovascular Disease Group, China Center for Evidence-Based Medicine of TCM, China Academy of Chinese Medical Sciences, Beijing, China",cardiology_cardiovascular,cardiovascular disease group,Compl
+103,"Office of the Deputy Director General of Health (Public Health), Ministry of Health, Putrajaya, Malaysia",public_health_epidemiology,office of the deputy director general of health (public health),PH
+104,"Department of Dermatology, Zhaotong Hospital of Traditional Chinese Medicine, Zhaotong, Yunnan, China",dermatology,department of dermatology,Clin
+105,"Department of Pharmaceutical Chemistry, Bharati Vidyapeeth College of Pharmacy, Kolhapur, India",pharmacy_pharmaceutical,department of pharmaceutical chemistry,Other
+106,"Department of Medical Genetics and Fundamental Medicine, Faculty of General Medicine, Bashkir State Medical University, 450008 Ufa, Russia",genetics_genomics,department of medical genetics and fundamental medicine,Clin
+107,"HFR Freiburg - Kantonsspital, Fribourg, Switzerland",org:unrecognized,,Clin
+108,"Department of Neurology, The Affiliated Hiser Hospital of Qingdao University, Qingdao, China",neurology_neuroscience,department of neurology,Compl
+109,"Department of Diabetes, School of Cardiovascular, Metabolic Medicine and Sciences, King's College London, Department of Diabetes and Endocrinology, Guy's & St Thomas' NHS Foundation Trust, London, United Kingdom",endocrinology_diabetes,department of diabetes,Endo
+110,"Department of Radiology, Seoul National University Hospital, Seoul, Republic of Korea",radiology_imaging,department of radiology,Clin|FAILED
+111,"Health Promotion Graduate Program, Cesumar, University Center of Maringa and ICETI, Cesumar Institute of Science, Technology, and Innovation, Parana, Brazil",public_health_epidemiology,health promotion graduate program,PH
+112,"Association for Cardiac Research, Rome, Italy",cardiology_cardiovascular,association for cardiac research,Compl
+113,"Division of Gastroenterology and Hepatology, Department of Medicine, University of North Carolina, Chapel Hill, North Carolina, United States of America",gastro_hepatology,division of gastroenterology and hepatology,FAILED
+114,"Centre for Disease Modelling, York University, Toronto, ON, Canada",org:university,,PH
+115,"UOS Integrazione Cure Primarie e Specialistiche, Azienda Ospedaliera ICP, Milan Dipartimento di Farmacologia Clinica ed Epidemiologia, Consorzio Mario Negri Sud, Via Nazionale 66030, Santa Maria Imbaro (CH), Italy",pharmacy_pharmaceutical,milan dipartimento di farmacologia clinica ed epidemiologia,FAILED
+116,"Federal University of Sao Carlos, Department of Computing, Rod. Washington Luis, Km 235, Sao Carlos, 13565-905, Brazil",computing_ai,department of computing,Tech
+117,"Department of Medical Education, Hospital, National Center for Geriatrics and Gerontology, Obu, Japan",medical_education,department of medical education,FAILED
+118,"Diabetes Research Group, Swansea University, Swansea SA2 8PP, UK",endocrinology_diabetes,diabetes research group,Endo
+119,"Graduate School, Changzhi Medical College, Changzhi, China",org:medical_school,,Clin
+120,"Department of Industrial and Data Engineering, Hongik University, Seoul, 04066, Republic of Korea",engineering_other,department of industrial and data engineering,Tech
+121,"Department of Nutritional Sciences and Dietetics, International Hellenic University, Thessaloniki, Greece",nutrition_dietetics,department of nutritional sciences and dietetics,Nutr
+122,"Department of Medicine, McGill University Health Centre, Montreal, QC, Canada",internal_medicine,department of medicine,Clin
+123,"Atlanta VA Medical Center, Decatur, GA, USA Nutrition and Health Sciences, Graduate Division of Biological and Biomedical Sciences, Emory University, Atlanta, GA, USA",biology_life_sciences,graduate division of biological and biomedical sciences,Nutr
+124,"School of Population Health, University of New South Wales, Sydney, Australia",public_health_epidemiology,school of population health,PH
+125,"Abhijit N Gurav, Department of Periodontology, Tatyasaheb Kore Dental College and Research Centre, New Pargaon, Kolhapur 416137, Maharashtra State, India",dentistry_oral,department of periodontology,Other
+126,"College of Medicine Office of Research, University of South Florida, Tampa, FL, USA",org:medical_school,,FAILED
+127,Clinical Directors Network (CDN),org:hospital_health_system,,FAILED
+128,"Nutrition Program, Department of Food Science and Nutrition, California Polytechnic State University, San Luis Obispo, CA 93407, USA",nutrition_dietetics,nutrition program,Nutr
+129,"Health Management and Policy, University of Kentucky, College of Public Health, Lexington, KY 40536 USA",public_health_epidemiology,college of public health,PH
+130,"Department of Family Medicine, Boston University School of Medicine, Boston, MA, United States",family_primary_care,department of family medicine,Clin
+131,"Kenya Medical Research Institute, Nairobi, Kenya",org:research_institute,,PH
+132,"Department of Internal Medicine, Division of Infectious Diseases, Wayne State University School of Medicine, 540 E Canfield St., Detroit, MI, 48201",infectious_disease,division of infectious diseases,FAILED
+133,"University Vascular Centre West, Leiden, The Hague, Delft, The Netherlands",vascular_angiology,university vascular centre west,FAILED
+134,"ICMR - National Centre for Disease Informatics and Research (NCDIR), Bengaluru, Karnataka, 562 110, India",informatics,icmr - national centre for disease informatics and research (ncdir),FAILED
+135,"Department of Orthopaedics, Atal Bihari Vajpayee Institute of Medical Sciences, Dr Ram Manohar Lohia Hospital, New Delhi 110001, India",orthopedics_trauma,department of orthopaedics,FAILED
+136,"Department of Health Management and Policy, Faculty of Medicine, Jordan University of Science and Technology, Irbid 22110, Jordan",health_services_policy_econ,department of health management and policy,PH
+137,"Department of Ophthalmology, Southend University Hospital, Southend-on-Sea, United Kingdom",ophthalmology_vision,department of ophthalmology,Oph
+138,"Department of Pediatrics, Division of Neonatal and Developmental Medicine, Stanford University School of Medicine, Stanford, CA, USA",pediatrics,division of neonatal and developmental medicine,Ped
+139,"Department of Biostatistics, University of Iowa College of Public Health, Iowa City, IA, USA",statistics_biostatistics,department of biostatistics,PH
+140,"School of Medicine, The University of Adelaide, Adelaide, South Australia, Australia",org:medical_school,,Clin
+141,"Weill Cornell Medical College, New York, NY, USA",org:medical_school,,FAILED
+142,"UNIKLINIKUM JENA, JENA, Germany",org:hospital_health_system,,Clin
+143,"Breakthrough T1D, New York, New York, USA",org:unrecognized,,FAILED
+144,"Kuwait College of Science and Technology (KCST), Doha Area, 7 Ring Road, Kuwait",org:university,,FAILED
+145,Duke University Fuqua School of Business Durham NC USA,business_management_economics,duke university fuqua school of business durham nc usa,Other
+146,"National Clinical Research Center for Chinese Medicine Acupuncture and Moxibustion, Tianjin, People's Republic of China",clinical_research_trials,national clinical research center for chinese medicine acupuncture and moxibustion,FAILED
+147,"Department of Obstetrics and Gynecology, The Second Affiliated Hospital of Zhejiang Chinese Medical University, Hangzhou, China",obstetrics_gynecology,department of obstetrics and gynecology,Ped
+148,"Department of Pulmonary and Critical Care Medicine, Zhejiang Rongjun Hospital, Jiaxing City, Zhejiang Province, China",pulmonary_respiratory,department of pulmonary and critical care medicine,Clin
+149,"University of Calgary, Department of Clinical Neurosciences, Calgary, Alberta, Canada",neurology_neuroscience,department of clinical neurosciences,Compl
+150,"Klinikum rechts der Isar, Department of Neurosurgery, Technical University of Munich (TUM), Munich, Germany",cardiac_vascular_neuro_surgery,department of neurosurgery,FAILED
+151,"Laboratory of Information Technologies and Mathematical Simulation, Pavlov Institute of Physiology, 195213, St. Petersburg, Granitnaya Str., 46/2-79, Russia",computing_ai,laboratory of information technologies and mathematical simulation,Tech
+152,"Center for Information Technology Leadership, Partners HealthCare System, Wellesley, MA, USA",computing_ai,center for information technology leadership,Tech
+153,"University of Alcala, Madrid",org:university,,FAILED
+154,"School of Informatics, Hunan University of Chinese Medicine, Changsha, Hunan Province, 410208, China; University of Chinese Academy of Sciences (UCAS), Beijing, 100049, China; Research Center of Precision Sensing and Control, Institute of Automation, Chinese Academy of Sciences, Beijing, 100190, China",informatics,school of informatics,Tech
+155,"School of Population Medicine and Public Health, Chinese Academy of Medical Sciences & Peking Union Medical College, Beijing, China",public_health_epidemiology,school of population medicine and public health,PH
+156,"Temerty Faculty of Medicine, University of Toronto, Canada",org:medical_school,,Clin
+157,"Centre for Nursing Research, Jewish General Hospital - Centre integre universitaire de sante et de services sociaux West-Central, Montreal, QC, Canada",nursing_midwifery,centre for nursing research,Nurs
+158,"Department of Ophthalmology, Dijon University Hospital, Dijon, Burgundy, France",ophthalmology_vision,department of ophthalmology,Oph
+159,"Department of Diabetes and Endocrinology, Takatsuki General Hospital, 1-3-13 Kosobe-cho, Takatsuki, Osaka, 569-1192, Japan",endocrinology_diabetes,department of diabetes and endocrinology,Endo
+160,"Graduate Institute of Acupuncture Science, College of Chinese Medicine, China Medical University, Taichung, Taiwan",traditional_integrative,graduate institute of acupuncture science,FAILED
+161,"College of Pharmaceutical Sciences, Wenzhou Medical University, Wenzhou, China",pharmacy_pharmaceutical,college of pharmaceutical sciences,Other
+162,"Department of Gastrointestinal Surgery, The Second Affiliated Hospital of Fujian Medical University, Quanzhou, 362000, Fujian Province, China",gastro_hepatology,department of gastrointestinal surgery,Clin
+163,"Department of Medicine, University of Auckland, PO Box 1142, Auckland, New Zealand",internal_medicine,department of medicine,Clin
+164,"Shimada Hospital of Medical Corporation Chouseikai, Saga, Japan",org:company,,Clin
+165,"Voxeleron Inc., Austin, USA",org:company,,Ind
+166,"Division of Cardiology, Faculty of Health Sciences, McMaster University, Hamilton, ON, Canada",cardiology_cardiovascular,division of cardiology,Compl
+167,"Information Technology Analytics, University of Pittsburgh, Pittsburgh, PA, USA",computing_ai,information technology analytics,Tech
+168,"Center for Clinical Management Research, VA Ann Arbor Health Care System, Ann Arbor, Michigan",business_management_economics,center for clinical management research,FAILED
+169,"Department of Cardiac Rehabilitation, The Bieganski Hospital, 91-347 Lodz, Poland",cardiology_cardiovascular,department of cardiac rehabilitation,Compl
+170,"Department of Ophthalmology, Busan Paik Hospital, Inje University College of Medicine, 75 Bokji-ro, Busanjin-gu, Busan, 47392, Korea",ophthalmology_vision,department of ophthalmology,Oph
+171,"Department of Diabetes and Metabolic Diseases, ""Pius Brinzeu"" Emergency Hospital, Timisoara, Romania",endocrinology_diabetes,department of diabetes and metabolic diseases,Endo
+172,"The Fifth School of Clinical Medicine, Anhui Medical University, Anhui, 230022, China",org:hospital_health_system,,Clin
+173,"Institute of Endocrinology and Diabetes, Max Healthcare, New Delhi, India",endocrinology_diabetes,institute of endocrinology and diabetes,Endo
+174,"Department of Biochemistry and Molecular Biology, Monash University, Clayton, VIC, Australia",biochemistry_molecular_cell,department of biochemistry and molecular biology,FAILED
+175,"College of Medicine and Public Health, Flinders University, Adelaide, SA 5042, Australia",public_health_epidemiology,college of medicine and public health,FAILED
+176,"CIBERCV, Carlos III Institute of Health, Madrid, Spain",org:research_institute,,FAILED
+177,"Health Informatics Research Group, Department of Business Management and Social Sciences, University of Applied Sciences Osnabruck, Osnabruck, Germany",informatics,health informatics research group,Tech
+178,"Department of Biochemistry, School of Medicine, Ningbo University, Ningbo, China",biochemistry_molecular_cell,department of biochemistry,FAILED
+179,"Diabetes, Obesity and Nutrition Strategic Clinical Network, Alberta Health Services, Calgary, Alberta, Canada",endocrinology_diabetes,diabetes,FAILED
+180,"Centre for Eye Research Australia, Royal Victorian Eye and Ear Hospital, University of Melbourne, Melbourne, Victoria, Australia",ophthalmology_vision,centre for eye research australia,Oph
+181,"Department of Design Innovation, Faculty of Social Sciences, Maynooth University, Maynooth, Ireland",social_sciences_humanities_law,faculty of social sciences,Other
+182,"Department of Nephrology, First Affiliated Hospital of Jishou University, Hunan, China",nephrology_renal,department of nephrology,Compl
+183,"Department of Ophthalmology, Lee Kong Chian School of Medicine, Nanyang Technological University, Singapore, Singapore",ophthalmology_vision,department of ophthalmology,Oph
+184,"ICES, Toronto, ON, USA",org:unrecognized,,FAILED
+185,"Key Laboratory of Symbol Computation and Knowledge Engineering of Ministry of Education, Jilin University, Changchun, Jilin Province, China",computing_ai,key laboratory of symbol computation and knowledge engineering of ministry of education,Tech
+186,"Gnomon Informatics SA, Thessaloniki, Greece",informatics,gnomon informatics sa,FAILED
+187,"Department of Computer Science and Information Engineering, College of Electrical Engineering and Computer Science, National Cheng Kung University, Tainan, Taiwan",computing_ai,department of computer science and information engineering,Tech
+188,"School of Computing, Dublin City University, Glasnevin, Dublin, D09 V209, Ireland, 353 1 700 8803",computing_ai,school of computing,Tech
+189,Division of Cardiovascular Medicine and Cardiovascular Institute Stanford University Stanford CA,cardiology_cardiovascular,division of cardiovascular medicine and cardiovascular institute stanford university stanford ca,Compl
+190,"WELBIO, Universite Libre de Bruxelles, Brussels, Belgium",org:university,,FAILED
+191,"Division of Diabetes, Endocrinology, and Metabolism, Department of Internal Medicine, Banner University Medical Center, and Carl T. Hyden VA Medical Center, Phoenix, Arizona",endocrinology_diabetes,division of diabetes,Endo
+192,"Senior Department of Infectious Disease, The Fifth Medical Center of Chinese PLA General Hospital, Beijing 100039, China",infectious_disease,senior department of infectious disease,Clin
+193,"Osakidetza Basque Health Service, Cruces University Hospital, Barakaldo, Spain",org:hospital_health_system,,Clin
+194,"Department of Information and Communication Engineering, Yeungnam University, Gyeongsan, 38541, Republic of Korea",electrical_electronic,department of information and communication engineering,Tech
+195,"Department of Orthopaedic surgery, Odense University Hospital, Denmark",orthopedics_trauma,department of orthopaedic surgery,Clin
+196,"The Wallenberg Laboratory, Department of Molecular and Clinical Medicine, Sahlgrenska Academy, University of Gothenburg, Bruna Straket 16, 41345 Gothenburg, Sweden; Region Vastra Gotaland, Sahlgrenska University Hospital, Department of Clinical Physiology, Gothenburg, Sweden; Novo Nordisk Foundation Center for Basic Metabolic Research, Section for Metabolic Receptology and Enteroendocrinology, Faculty of Health Science University of Copenhagen, Copenhagen, Denmark",biochemistry_molecular_cell,department of molecular and clinical medicine,FAILED
+197,"Department of Medicine, University of Sunderland, City Hospitals Sunderland, United Kingdom",internal_medicine,department of medicine,Clin
+198,"Department of Statistics, University of South Carolina, Columbia, South Carolina, USA",statistics_biostatistics,department of statistics,Tech
+199,"Laboratory of Computer Proteomics, Federal Research Center Institute of Cytology and Genetics, Siberian Branch of the Russian Academy of Sciences (ICG SB RAS), 630090 Novosibirsk, Russia",computing_ai,laboratory of computer proteomics,Tech

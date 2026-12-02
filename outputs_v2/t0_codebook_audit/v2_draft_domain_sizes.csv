@@ -1,0 +1,24 @@
+v2_domain,units,units_share,pubs_2016_2025,pubs_2016_2025_share,may_failed_share,may_top1,may_top1_share,may_top3,families
+"V01 Computing, AI & Engineering",7069,0.1150,4301,0.2954,0.0660,Tech,0.9740,Tech 97%; Ind 2%; Other 0%,"biomedical_engineering, computing_ai, electrical_electronic, engineering_other, mathematics_physics"
+V02 Biomedical & Health Informatics,1490,0.0242,1269,0.0872,0.2237,Tech,0.9370,Tech 94%; Ind 3%; PH 1%,"bioinformatics_compbio, informatics"
+V03 Statistics & Biostatistics,810,0.0132,757,0.0520,0.2336,Tech,0.6720,Tech 67%; PH 32%; Ind 1%,statistics_biostatistics
+"V04 Endocrinology, Diabetes & Metabolism",4401,0.0716,2882,0.1979,0.1158,Endo,0.9520,Endo 95%; Ped 2%; Ind 2%,"diabetes_patient_professional_org, endocrinology_diabetes"
+V05 Ophthalmology & Vision,2985,0.0485,1564,0.1074,0.0266,Oph,0.9930,Oph 99%; Ind 1%; Tech 0%,ophthalmology_vision
+V06 Diabetes Complications Specialties,4372,0.0711,2289,0.1572,0.1751,Compl,0.9560,Compl 96%; Beh 2%; Ind 1%,"cardiac_vascular_neuro_surgery, cardiology_cardiovascular, cardiometabolic, nephrology_renal, neurology_neuroscience, podiatry_foot_wound, vascular_angiology"
+V07 Pediatrics & Maternal Health,2171,0.0353,1301,0.0894,0.1337,Ped,0.9690,Ped 97%; PH 1%; Clin 1%,"obstetrics_gynecology, pediatrics"
+"V08 General & Internal Medicine, Primary Care",3314,0.0539,2364,0.1624,0.1910,Clin,0.9010,Clin 90%; Endo 4%; Compl 2%,"family_primary_care, geriatrics_ageing, internal_medicine, medical_education"
+"V09 Surgery, Anesthesia & Critical Care",2392,0.0389,1497,0.1028,0.4077,Clin,0.8950,Clin 89%; Oph 3%; Compl 3%,"emergency_critical_anesthesia, orthopedics_trauma, otolaryngology, surgery_general, urology_andrology"
+V10 Other Medical Specialties,2223,0.0362,1357,0.0932,0.6790,Clin,0.5670,Clin 57%; Other 23%; PH 11%,"dentistry_oral, dermatology, gastro_hepatology, immunology_allergy_rheumatology, infectious_disease, oncology_hematology, pulmonary_respiratory"
+V11 Diagnostic Imaging & Laboratory Medicine,1356,0.0221,923,0.0634,0.4928,Clin,0.8340,Clin 83%; Tech 10%; Ped 3%,"pathology_laboratory, radiology_imaging"
+V12 Traditional & Integrative Medicine,513,0.0083,347,0.0238,0.5959,Clin,0.5470,Clin 55%; Other 35%; Compl 5%,traditional_integrative
+V13 Nursing & Diabetes Education,1009,0.0164,763,0.0524,0.0950,Nurs,0.9860,Nurs 99%; Ped 1%; PH 0%,"diabetes_education, nursing_midwifery"
+V14 Nutrition & Dietetics,562,0.0091,442,0.0304,0.1459,Nutr,0.9650,Nutr 97%; PH 2%; Ind 1%,nutrition_dietetics
+"V15 Exercise, Rehabilitation & Lifestyle",597,0.0097,425,0.0292,0.1150,Exer,0.9780,Exer 98%; Compl 1%; Beh 0%,"exercise_sport, rehabilitation_physio"
+V16 Behavioral & Mental Health,893,0.0145,648,0.0445,0.1267,Beh,0.9120,Beh 91%; PH 6%; Nurs 2%,psychology_psychiatry
+V17 Pharmacy & Pharmacology,1469,0.0239,952,0.0654,0.7637,Other,0.3590,Other 36%; Clin 31%; Ind 21%,"pharmacology_toxicology, pharmacy_pharmaceutical"
+"V18 Public Health, Epidemiology & Health Services",4359,0.0709,2975,0.2043,0.1559,PH,0.9250,PH 93%; Clin 4%; Compl 1%,"health_services_policy_econ, org:government_agency, public_health_epidemiology"
+V19 Clinical & Translational Research,364,0.0059,352,0.0242,0.4821,Clin,0.5960,Clin 60%; PH 17%; Ind 6%,clinical_research_trials
+V20 Basic & Life Sciences,3238,0.0527,2048,0.1407,0.6941,Other,0.3890,Other 39%; Tech 20%; Clin 12%,"biochemistry_molecular_cell, biology_life_sciences, chemistry, genetics_genomics, microbiology_virology, physiology_anatomy"
+V21 Industry,1324,0.0215,1068,0.0734,0.1233,Ind,0.8740,Ind 87%; Tech 7%; Clin 3%,org:company
+V22 Other Fields,1172,0.0191,974,0.0669,0.3465,Other,0.5570,Other 56%; Tech 24%; PH 8%,"business_management_economics, library_information_services, social_sciences_humanities_law, veterinary_agriculture"
+V23 Unit Not Specified,13405,0.2180,6963,0.4782,0.4185,Clin,0.6200,Clin 62%; Tech 12%; PH 8%,"org:hospital_health_system, org:medical_school, org:research_institute, org:university, org:unrecognized"

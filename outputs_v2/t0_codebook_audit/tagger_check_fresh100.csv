@@ -1,0 +1,101 @@
+i,unit,family,decisive_segment
+0,"Shanghai Skin Disease Hospital, School of Medicine, Tongji University, Shanghai 200443, China; Institute of Dermatology, Shanghai Academy of Traditional Chinese Medicine, Shanghai 201203, China",dermatology,shanghai skin disease hospital
+1,"Diabetes Research Institute, Miller School of Medicine, University of Miami, Miami, Florida 33136, USA",endocrinology_diabetes,diabetes research institute
+2,"Pulmonary Clinic, General Hospital G.P. Papanikolaou, Thessaloniki, Greece",pulmonary_respiratory,pulmonary clinic
+3,"Department of Endocrinology, First People's Hospital of Huzhou, Huzhou University, Huzhou 313000, Zhejiang Province, China",endocrinology_diabetes,department of endocrinology
+4,"Department of Endocrinology, Suzhou Xiangcheng People's Hospital, Suzhou, China",endocrinology_diabetes,department of endocrinology
+5,"Department of Ophthalmology, UZ Leuven, Leuven, Belgium",ophthalmology_vision,department of ophthalmology
+6,"INFOTECH Soft, Inc., 1201 Brickell Ave. Suite 220, Miami, FL 33131, USA",org:company,
+7,"College of Chemistry & Chemical Engineering, Central South University Changsha Hunan 410083 China",chemistry,college of chemistry & chemical engineering
+8,"Department of Ophthalmology, Yitzhak Shamir Medical Center, Tzrifin, Israel",ophthalmology_vision,department of ophthalmology
+9,"Department of Pharmacology, University of Athens, 75 Mikras Asias Avenue, 11527 Goudi, Greece",pharmacology_toxicology,department of pharmacology
+10,"Union Hospital of Jilin University, Jilin Province, Neurosurgery, Changchun, 130033, People's Republic of China",cardiac_vascular_neuro_surgery,neurosurgery
+11,"Department of Neurosurgery, Nanxishan Hospital of Guangxi Zhuang Autonomous Region, Guilin, China",cardiac_vascular_neuro_surgery,department of neurosurgery
+12,"Houston Research Institute and Houston Methodist Hospital, Houston, TX, USA",org:hospital_health_system,
+13,"Department of Medicine, College of Medicine, National Taiwan University, Taipei, Taiwan",internal_medicine,department of medicine
+14,"Improving Health Outcomes, American Medical Association, Chicago, Illinois, USA",org:unrecognized,
+15,"Rutgers New Jersey Medical School, Newark, NJ",org:medical_school,
+16,"Health Discovery & Innovations, University of Virginia, Charlottesville, Virginia, USA",org:university,
+17,"Department of Clinical Sciences, College of Health and Life Sciences, Brunel University London, London, United Kingdom",biology_life_sciences,college of health and life sciences
+18,"Curo Payer Evidence, Envision Pharma Group, Horsham, United Kingdom",org:unrecognized,
+19,"Center for Evidence-based Healthcare, University Hospital and Faculty of Medicine Carl Gustav Carus, Technische Universitat Dresden, Dresden, Germany",clinical_research_trials,center for evidence-based healthcare
+20,"Diabetes and Endocrinology Unit, ASLSULCIS Carbonia-Iglesias, Italy",endocrinology_diabetes,diabetes and endocrinology unit
+21,"Institute of Public Health, College of Medicine and Health Sciences, United Arab Emirates University, P.O. Box 15551, Al Ain, United Arab Emirates",public_health_epidemiology,institute of public health
+22,"Department of Medicine, Yonsei University College of Medicine, Republic of Korea",internal_medicine,department of medicine
+23,"Omada Health, 500 Sansome St., Suite 200, San Francisco, CA 94111, USA",org:company,
+24,"Department of Public Health and Clinical Medicine, Unit of Research, Education, and Development Ostersund Hospital, Umea University, Umea, Sweden",public_health_epidemiology,department of public health and clinical medicine
+25,"Laboratorio Subterraneo de Canfranc, Canfranc-Estacion, Huesca, Spain",org:research_institute,
+26,"Departments of Translational Research, College of Osteopathic Medicine of the Pacific, Western University of Health Sciences, Pomona, California 91766 USA",clinical_research_trials,departments of translational research
+27,"University of Sao Paulo Medical School, Sao Paulo, SP, Brazil",org:medical_school,
+28,"Medical Program Royal College of Surgeons, Ireland, Manama, Bahrain",surgery_general,medical program royal college of surgeons
+29,"Department of Medicine, University of Maryland, Baltimore School of Medicine, Baltimore, MD, USA",internal_medicine,department of medicine
+30,"Unidad de Gestion Clinica (UGC) de Endocrinologia y Nutricion, Hospital Universitario Puerto Real, Cadiz, Espana",endocrinology_diabetes,unidad de gestion clinica (ugc) de endocrinologia y nutricion
+31,"Yiducloud Technologies Co, Ltd, Beijing, China",org:company,
+32,"Centers for Disease Control and Prevention, 1600 Clifton Rd, Mail Stop E76, Atlanta, GA 30333, USA",public_health_epidemiology,centers for disease control and prevention
+33,"Department of Family and Preventive Medicine, Faculty of Medicine, Prince of Songkla University, Hat Yai, Songkhla, Thailand",public_health_epidemiology,department of family and preventive medicine
+34,"Faculty of Health, Science, Social Care and Education, Kingston University, KT2 7LB London, UK",org:medical_school,
+35,"Factor 50 Limited, Nottingham UK",org:company,
+36,"MyWay Digital Health, Dundee, United Kingdom",informatics,myway digital health
+37,"Johns Hopkins University-Pompeu Fabra University Public Policy Center, Barcelona, Spain",org:university,
+38,"Reanimation polyvalente, Le Havre, France",org:unrecognized,
+39,"Fisiatris - Recuperacao Fisica, Lda, Sacavem, 2685-010 Portugal",org:unrecognized,
+40,"Department of Biostatistics and bioinformatics, King Abdullah International Medical Research Centre, Riyadh, Saudi Arabia",statistics_biostatistics,department of biostatistics and bioinformatics
+41,"Department of Cardiology, Rabin Medical Center (Beilinson Campus), Petah Tikva, Israel",cardiology_cardiovascular,department of cardiology
+42,"Guilin Medical University, Guilin, 541001, Guangxi, China",org:medical_school,
+43,"Department of Community Nutrition, School of Nutritional Sciences and Dietetics, Tehran University of Medical Sciences, Tehran, Iran",nutrition_dietetics,department of community nutrition
+44,"Department of Ophthalmology, Jinan Aier Eye Hospital, No. 1916, Erhuan East Road, Licheng District, Jinan City, Shandong Province, People's Republic of China",ophthalmology_vision,department of ophthalmology
+45,"Department of Computer Science, University of Jaen, Jaen, 23071, Spain",computing_ai,department of computer science
+46,"New York University Rory Meyers College of Nursing, New York, NY, United States",nursing_midwifery,new york university rory meyers college of nursing
+47,"Department of Interventional Radiology, Ningbo Medical Center LiHuiLi Hospital (The Affiliated LiHuiLi Hospital of Ningbo University), Ningbo, Zhejiang, China",radiology_imaging,department of interventional radiology
+48,"From the College of Medicine, King Saud bin Abdulaziz University for Health Sciences, Riyadh, Saudi Arabia",org:medical_school,
+49,"Lirio, Nashville, TN, USA",org:unrecognized,
+50,"Universita degli studi di Pavia, Pavia, Italy. ISNI: 0000 0004 1762 5736. GRID: grid.8982.b",org:university,
+51,"Dean's Office, AA152, School of Medicine, Medical College of Georgia, 1120 Fifteenth Street, Augusta, GA 30912, USA",org:medical_school,
+52,"Department of Nutrition, the First Affiliated Hospital of Wenzhou Medical University, Wenzhou, China",nutrition_dietetics,department of nutrition
+53,"Department of Physiology, Abhishek I Mishra Memorial Medical College and Research, Bhilai, Durg, Chhattisgarh, India",physiology_anatomy,department of physiology
+54,"2Department of Otorhinolaryngology and Head and Neck Surgery, KG Medical University, Lucknow, India. ISNI: 0000 0004 0645 6578. GRID: grid.411275.4",otolaryngology,2department of otorhinolaryngology and head and neck surgery
+55,"Musculoskeletal Radiology, The Russell H. Morgan Department of Radiology and Radiological Science, Johns Hopkins University School of Medicine, 601 N Caroline St, JHOC 5165, Baltimore, MD, 21287, USA",radiology_imaging,musculoskeletal radiology
+56,"Faculty of Pharmacy, Kindai University, Higashi-Osaka, Osaka 577‑8502, Japan",pharmacy_pharmaceutical,faculty of pharmacy
+57,"Department of Bioinformatics and Medical Engineering, Asia University, Taichung, 41354, Taiwan",bioinformatics_compbio,department of bioinformatics and medical engineering
+58,"Department of General Medicine, The Royal Melbourne Hospital, 300 Grattan St, Melbourne, VIC, 3010, Australia",internal_medicine,department of general medicine
+59,"Department of Neurology, Massachusetts General Hospital, Boston, MA, 02114, USA",neurology_neuroscience,department of neurology
+60,"School of Chemical and Biomedical Engineering, Nanyang Technological University, Singapore, Singapore",chemistry,school of chemical and biomedical engineering
+61,"Kliniken der Stadt Koln, Pneumology and Critical Care Medicine, Witten/ Herdecke University, Ostmerheimer Str. 200, 51109 Cologne, Germany. ISNI: 0000 0000 9024 6397. GRID: grid.412581.b",pulmonary_respiratory,pneumology and critical care medicine
+62,"From the Laboratory of Hepato-Gastroenterology, Institut de Recherche Experimentale et Clinique, UCLouvain, Brussels, Belgium (M.N., I.A.L.); Service d'Hepato-Gastro-Enterologie, Cliniques Universitaires Saint-Luc, Brussels, Belgium (Y.H.); Imaging Biomarkers and Computer-Aided Diagnosis Laboratory, Radiology and Imaging Sciences, National Institutes of Health Clinical Center, Bethesda, Md (R.M.S.); and Department of Radiology, University of Wisconsin School of Medicine & Public Health, Madison, Wis (P.J.P.)",gastro_hepatology,from the laboratory of hepato-gastroenterology
+63,"Department of Endocrinology, The First Affiliated Hospital of Jinan University, Guangzhou, China",endocrinology_diabetes,department of endocrinology
+64,"CEMKA, Bourg-la-Reine, France",org:unrecognized,
+65,"Institute of the Environment, University of Ottawa, 555 King Edward St., Ottawa, Ont., Canada K1N 6N5",org:university,
+66,"Department of Medical Laboratory Science & Biotechnology, Asia University, Taichung, 413005, Taiwan",pathology_laboratory,department of medical laboratory science & biotechnology
+67,"Department of Ophthalmology, Byers Eye Institute at Stanford, Stanford University School of Medicine, Palo Alto, CA, USA",ophthalmology_vision,department of ophthalmology
+68,"Beijing Institute of Ophthalmology, Beijing Tongren Hospital, Capital Medical University, Beijing, China",ophthalmology_vision,beijing institute of ophthalmology
+69,"Hamilton Eye Institute, University of Tennessee Science Center, Memphis, TN, USA",ophthalmology_vision,hamilton eye institute
+70,"Division of Maternal-Fetal Medicine, Department of Obstetrics and Gynecology, Yonsei University College of Medicine, Yonsei University Health System, Seoul 03722, Korea",obstetrics_gynecology,division of maternal-fetal medicine
+71,"Butler University College of Pharmacy and Health Sciences, Indianapolis, IN",pharmacy_pharmaceutical,butler university college of pharmacy and health sciences
+72,"School of Medicine, New York Medical College, Valhalla, NY 10595, USA",org:medical_school,
+73,"Oral Health Institute, Hamad Medical Corporation, Doha, Qatar",dentistry_oral,oral health institute
+74,"Vanderbilt Eye Institute, Vanderbilt University, Nashville, Tennessee",ophthalmology_vision,vanderbilt eye institute
+75,"Department of Medical Genetics, Faculty of Medicine, Umm Al-Qura University, Makkah, Saudi Arabia",genetics_genomics,department of medical genetics
+76,"Westmead Applied Research Centre, Westmead Clinical School, Faculty of Medicine and Health, The University of Sydney, Sydney, NSW 2145, Australia",org:medical_school,
+77,"OTEHM, Manchester Metropolitan University, Manchester, United Kingdom",org:university,
+78,"Prince of Songkla University, Songkla, Thailand. ISNI: 0000 0004 0470 1162. GRID: grid.7130.5",org:university,
+79,"Department of Endocrinology, Manipal Hospital, Bangalore, India",endocrinology_diabetes,department of endocrinology
+80,"Rainier Clinical Research Center, Renton, Washington, USA",clinical_research_trials,rainier clinical research center
+81,"Department of Acupuncture and Moxibustion, Shenzhen Traditional Chinese Medicine Hospital, Shenzhen, China",traditional_integrative,department of acupuncture and moxibustion
+82,"Medisch Spectrum Twente, Enschede, The Netherlands",org:unrecognized,
+83,"Department of Computer Science, School of Computer Science, University of Petroleum and Energy Studies, Dehradun, 248007, India",computing_ai,department of computer science
+84,"Population Health Data Center, National Cheng Kung University, Tainan, Taiwan",public_health_epidemiology,population health data center
+85,"From the *Mech-Sense, Department of Gastroenterology and Hepatology, Aalborg University Hospital, Aalborg, Denmark; daggerPain and Nociception Neuroscience Research Group, Department of Surgery, and double daggerDepartment of Anesthesiology, Pain and Palliative Care, Radboud University Nijmegen Medical Centre, Nijmegen, The Netherlands; section signDepartment of Clinical Medicine and Center for Sensory-Motor Interaction (SMI), Aalborg University, Aalborg, Denmark",gastro_hepatology,department of gastroenterology and hepatology
+86,"Faculty of Health and Medical Sciences, The University of Adelaide, Adelaide, South Australia, Australia",org:medical_school,
+87,"School of Nutrition, Universite Laval, Quebec, QC, Canada",nutrition_dietetics,school of nutrition
+88,"College of Veterinary Medicine, Samara University, Samara, Ethiopia",veterinary_agriculture,college of veterinary medicine
+89,"Department of Neurosurgery, Xuzhou Central Hospital, Xuzhou, Jiangsu, 221009, China",cardiac_vascular_neuro_surgery,department of neurosurgery
+90,"Richard L. Roudebush VA Medical Center, Indianapolis, IN, USA",org:hospital_health_system,
+91,"UQ Centre for Clinical Research, Faculty of Medicine, The University of Queensland, Brisbane, Australia",clinical_research_trials,uq centre for clinical research
+92,"Department of Anesthesiology, The Ohio State University Wexner Medical Center, 410 West 10th Avenue, Columbus, OH, 43210, USA",emergency_critical_anesthesia,department of anesthesiology
+93,"Department of Data Management and Analysis, Vastra Gotalandsregionen, Gothenburg, Sweden",computing_ai,department of data management and analysis
+94,"Health Management and Research Institute, Chinese PLA General Hospital, Beijing100853, China",health_services_policy_econ,health management and research institute
+95,"School of Computer Science and Technology, Harbin Institute of Technology, Harbin, China",computing_ai,school of computer science and technology
+96,"Institute of Medical Data Science, University Hospital Wurzburg, Wurzburg, Germany",computing_ai,institute of medical data science
+97,"Chan Division of Occupational Science and Occupational Therapy, University of Southern California, Los Angeles, CA, United States",rehabilitation_physio,chan division of occupational science and occupational therapy
+98,"Information Technology Department, Faculty of Computers and Artificial Intelligence, Beni-Suef University, Beni-Suef, Egypt",computing_ai,information technology department
+99,"Nokia Research Center and Rolf Nevanlinna Institute, University of Helsinki, Finland",org:university,

@@ -1,0 +1,65 @@
+{
+  "scored_at": "2026-11-27T01:19:05+00:00",
+  "run": "gold2",
+  "final_labels_sha256": "d5cbd3c91fdbd0f60fd8d4ad17c3ad4dd4058601db0010a385f7c6343c2bcaea",
+  "manifest": {
+    "protocol_v2_1.yaml": "0ae7b8e7f9ec6be65fb8cf706989c185fee03dae29b45ab4565e5e20ff0dbda3",
+    "labeler_system_prompt": "db9c89c8c3e4ac84a60f1f9b300b647c3865355f4793eabd0052c82c24ee935b",
+    "adjudicator_system_prompt": "18b9383f29288280f92016e698a7ab9b2fb6400d16f56d5b523a44aca3e6a73e"
+  },
+  "note": "diagnostic: the codebook was fitted to these units; not a validation result",
+  "all": {
+    "n": 254,
+    "agree": 249,
+    "agreement": 0.9803149606299213,
+    "agreement_ci95": [
+      0.9547548132607326,
+      0.991563133883991
+    ],
+    "kappa": 0.9792642904958611,
+    "kappa_ci95": [
+      0.9584892709473924,
+      0.9958376349900857
+    ]
+  },
+  "random": {
+    "n": 100,
+    "agree": 97,
+    "agreement": 0.97,
+    "agreement_ci95": [
+      0.9154806357094724,
+      0.9897454759759611
+    ],
+    "kappa": 0.967159277504105,
+    "kappa_ci95": [
+      0.9226091763405196,
+      1.0
+    ]
+  },
+  "enriched": {
+    "n": 154,
+    "agree": 152,
+    "agreement": 0.987012987012987,
+    "agreement_ci95": [
+      0.9538894269441661,
+      0.9964312373522662
+    ],
+    "kappa": 0.9862958843159065,
+    "kappa_ci95": [
+      0.965507973481455,
+      1.0
+    ]
+  },
+  "by_status": [
+    {
+      "status": "adjudicated",
+      "n": 25,
+      "correct": 24
+    },
+    {
+      "status": "agreed",
+      "n": 229,
+      "correct": 225
+    }
+  ]
+}

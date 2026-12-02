@@ -1,0 +1,130 @@
+{
+  "units": {
+    "total": 61610,
+    "no_institution_S1": 839,
+    "no_institution_and_V23": 174,
+    "unit_not_specified_V23_S6": 5443,
+    "unresolved_code_nodes": 18,
+    "nodes_standardized": 55328,
+    "unit_name_empty_nodes": 4574,
+    "unit_name_position": {
+      "-1": 4574,
+      "0": 48743,
+      "1": 1742,
+      "2": 227,
+      "3": 34,
+      "4": 6,
+      "5": 1,
+      "6": 1
+    },
+    "parent_name_skipped_nodes": 174,
+    "joined_by_acronym_alone": 14
+  },
+  "standardized_units": {
+    "total": 40826,
+    "units_merged_away": 14502,
+    "with_two_or_more_units": 7402,
+    "units_in_those": 21904,
+    "with_two_or_more_distinct_names": 1397,
+    "institution_itself": 3399,
+    "named": 37427,
+    "members_with_more_than_one_domain_S5": 470,
+    "units_in_multi_domain": 1908,
+    "domain_unresolved": 16,
+    "institutions": 12382,
+    "per_institution": {
+      "median": 1.0,
+      "p90": 6.0,
+      "max": 176
+    },
+    "by_domain": {
+      "V01": 5311,
+      "V08": 4355,
+      "V06": 3442,
+      "V04": 3127,
+      "V18": 2899,
+      "V10": 2461,
+      "V20": 2131,
+      "V09": 2019,
+      "V05": 1875,
+      "V02": 1872,
+      "V21": 1858,
+      "V19": 1609,
+      "V11": 1314,
+      "V22": 1279,
+      "V17": 1149,
+      "V07": 727,
+      "V13": 720,
+      "V16": 713,
+      "V03": 603,
+      "V15": 556,
+      "V14": 406,
+      "V12": 384,
+      "UNRESOLVED": 16
+    },
+    "by_id_kind": {
+      "ror": 34575,
+      "local": 6251
+    }
+  },
+  "network_series_occurrences": {
+    "note": "distinct (publication, unit) pairs on network-series publications",
+    "total": 66443,
+    "no_institution_S1": 862,
+    "no_institution_share": 0.013,
+    "unit_not_specified_V23_S6": 5295,
+    "unit_not_specified_share": 0.0797,
+    "nodes": 60286,
+    "nodes_share": 0.9073
+  },
+  "network_series_publications": {
+    "with_a_unit": 16840,
+    "with_a_node_unit": 16432,
+    "with_two_or_more_standardized_units": 12359,
+    "with_no_node_unit": 408,
+    "max_units_on_one_publication": 130
+  },
+  "v2_details": {
+    "name_continued_over_commas": 1692,
+    "moved_to_most_specific": 287,
+    "with_a_site": 5349,
+    "institution_name_removed_from_unit_name_S3_step0": 1437,
+    "site_split": {
+      "unit_keys_split_by_site": 320,
+      "standardized_units_from_them": 873,
+      "of_which_naming_no_site": 61,
+      "units_in_them": 1270,
+      "institutions": 147
+    }
+  },
+  "diagnostics": {
+    "embedded_institution_name_keys_all_names": 20,
+    "examples": [
+      [
+        "000e0be47",
+        "galter health library northwestern sciences university",
+        "galter health library sciences"
+      ],
+      [
+        "001w7jn25",
+        "charite economics epidemiology health institute medicine social",
+        "economics epidemiology health institute medicine social"
+      ],
+      [
+        "00cfam450",
+        "diabetes e forschergruppe helmholtz munchen v zentrum",
+        "diabetes e forschergruppe v"
+      ],
+      [
+        "015xq7480",
+        "health institute netherlands nivel research services",
+        "health institute netherlands research services"
+      ],
+      [
+        "0190ak572",
+        "grossman medicine new school university york",
+        "grossman medicine school"
+      ]
+    ]
+  }
+}

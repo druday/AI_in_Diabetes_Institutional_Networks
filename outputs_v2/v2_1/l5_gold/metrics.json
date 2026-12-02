@@ -1,0 +1,78 @@
+{
+  "run": "gold",
+  "units": 254,
+  "pass1": {
+    "batches": 2,
+    "done": 2,
+    "failed": 0,
+    "pending": 0,
+    "calls": 2,
+    "invalid": 0,
+    "infra": 0,
+    "models": [
+      "claude-haiku-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "median_s": 20.9,
+    "mean_cost": 0.07740195
+  },
+  "pass2": {
+    "batches": 2,
+    "done": 2,
+    "failed": 0,
+    "pending": 0,
+    "calls": 2,
+    "invalid": 0,
+    "infra": 0,
+    "models": [
+      "claude-haiku-5-5",
+      "claude-sonnet-5-5"
+    ],
+    "median_s": 39.3,
+    "mean_cost": 0.1338104
+  },
+  "adjudication": {
+    "batches": 1,
+    "done": 1,
+    "failed": 0,
+    "pending": 0,
+    "calls": 1,
+    "invalid": 0,
+    "infra": 0,
+    "models": [
+      "claude-haiku-5-5",
+      "claude-opus-5-5"
+    ],
+    "median_s": 42.9,
+    "mean_cost": 0.1927775
+  },
+  "reproducibility": {
+    "units_both_passes": 254,
+    "agree": 240,
+    "agreement": 0.9448818897637795,
+    "agreement_ci": [
+      0.9096208058937707,
+      0.9668868008878173
+    ],
+    "kappa": 0.9420799739392458,
+    "kappa_ci": [
+      0.9126647564469915,
+      0.970980430560316
+    ],
+    "low_confidence_units": 29
+  },
+  "final_status": {
+    "agreed": 220,
+    "adjudicated": 34
+  },
+  "extrapolation": {
+    "full_units": 61610,
+    "label_batches_two_passes": 618,
+    "median_s_per_batch": 25.5,
+    "workers": 4,
+    "label_hours_at_workers": 1.094375,
+    "label_cost_usd": 107.53909581925927,
+    "share_needing_adjudication": 0.13385826771653545,
+    "adjudication_cost_usd": 31.79675120866142
+  }
+}

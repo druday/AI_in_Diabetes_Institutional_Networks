@@ -1,0 +1,444 @@
+<title>Rater A Unit Check</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one pair at a time, as the L6 audit and label-check pages: sticky progress and tabs on
+   top; the rules (collapsible) above the item; the institution and the two unit names; the note;
+   the three verdicts; Back / Next open docked at thumb height. Tokens as the earlier rater
+   pages. */
+:root {
+  --bg: #f5f6f4;
+  --panel: #ffffff;
+  --ink: #1c2320;
+  --muted: #5b6761;
+  --line: #d8ded9;
+  --accent: #0f6b5c;
+  --accent-ink: #ffffff;
+  --accent-soft: #e1efea;
+  --mark: #8a5a00;
+  --mark-soft: #fdf0d2;
+  --err: #b3261e;
+  --done: #1c7a3e;
+  --done-soft: #e3f3e8;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121614; --panel: #1b201e; --ink: #e5ebe8; --muted: #9aa8a1; --line: #2e3633;
+    --accent: #5cc3ac; --accent-ink: #0d1b17; --accent-soft: #1d3530; --mark: #ffd27a; --mark-soft: #3d3014;
+    --err: #ff8a80; --done: #6fd08f; --done-soft: #1c3324;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121614; --panel: #1b201e; --ink: #e5ebe8; --muted: #9aa8a1; --line: #2e3633;
+  --accent: #5cc3ac; --accent-ink: #0d1b17; --accent-soft: #1d3530; --mark: #ffd27a; --mark-soft: #3d3014;
+  --err: #ff8a80; --done: #6fd08f; --done-soft: #1c3324;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--sans); margin: 0; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--panel); }
+.wrap { max-width: 720px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--panel); border-bottom: 1px solid var(--line); }
+header.bar .wrap { padding-block: 10px; display: grid; gap: 8px; }
+.titlerow { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+h1 { font-size: 17px; font-weight: 600; margin: 0; letter-spacing: 0.01em; text-wrap: balance; }
+.count { font-variant-numeric: tabular-nums; color: var(--muted); font-size: 13px; }
+.progress { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+.progress > i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .2s; }
+.tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+.tab { font: 500 13px var(--sans); border: 1px solid var(--line); background: var(--bg); color: var(--ink); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+.tab[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+main .wrap { padding-block: 14px 150px; display: grid; gap: 12px; }
+.view { display: grid; gap: 12px; min-width: 0; }
+.meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+.meta b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.jump { display: flex; gap: 6px; align-items: center; }
+.jump input { width: 4.5em; font: 16px var(--sans); padding: 5px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); }
+.jump button { font: 500 13px var(--sans); padding: 5px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); cursor: pointer; }
+.state { font: 600 12px var(--sans); padding: 2px 8px; border-radius: 4px; letter-spacing: .02em; }
+.state.open { background: var(--line); color: var(--muted); }
+.state.ok { background: var(--accent-soft); color: var(--accent); }
+.state.err { background: var(--mark-soft); color: var(--err); }
+.block { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; min-width: 0; display: grid; gap: 8px; }
+.label { font: 600 11px var(--sans); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); display: block; }
+.inst { font: 600 16px/1.45 var(--sans); overflow-wrap: anywhere; }
+.names { display: grid; gap: 8px; }
+.name { display: grid; grid-template-columns: 1.8em 1fr; gap: 8px; align-items: baseline; }
+.name > span:first-child { font: 600 14px var(--mono); color: var(--accent); }
+.name > div { display: grid; gap: 2px; min-width: 0; }
+.name .nm { font: 500 17px/1.5 var(--sans); overflow-wrap: anywhere; }
+.name .ctx { font: 400 13px/1.45 var(--sans); color: var(--muted); overflow-wrap: anywhere; }
+.choices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.choice { display: grid; gap: 2px; justify-items: center; text-align: center; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 12px 6px; min-height: 56px; cursor: pointer; }
+.choice b { font-weight: 600; font-size: 15px; }
+.choice kbd { font: 500 11px var(--mono); color: var(--muted); }
+.choice[aria-checked="true"] { border: 2px solid var(--accent); background: var(--accent-soft); padding: 11px 5px; }
+.choice:disabled { cursor: default; opacity: .55; }
+textarea { width: 100%; min-height: 48px; font: 16px/1.5 var(--sans); color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; resize: vertical; }
+textarea:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+details.rules-top > summary { cursor: pointer; font-weight: 600; font-size: 14px; }
+.dock { position: fixed; left: 0; right: 0; bottom: 0; background: var(--panel); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom, 0px); z-index: 5; }
+.dock .wrap { padding-block: 8px 10px; display: grid; gap: 6px; }
+.dock .nav { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
+.btn { font: 600 15px var(--sans); border-radius: 10px; padding: 12px 8px; border: 2px solid var(--line); background: var(--panel); color: var(--ink); cursor: pointer; }
+.btn.primary { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
+.btn:disabled { opacity: .4; cursor: default; }
+.status { font-size: 13px; color: var(--muted); min-height: 19px; overflow-wrap: anywhere; }
+.status.err { color: var(--err); }
+.empty { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px; color: var(--muted); }
+.done { background: var(--done-soft); color: var(--done); border-radius: 10px; padding: 14px; font-weight: 500; }
+.ref h2 { font-size: 15px; letter-spacing: .02em; margin: 6px 0 4px; }
+.ref p, .ref li { max-width: 68ch; font-size: 14px; line-height: 1.6; margin: 4px 0; }
+.ref ul { margin: 0; padding-left: 20px; }
+.rule b { font-weight: 600; }
+@media (max-width: 420px) { .choice kbd { display: none; } }
+@media (prefers-reduced-motion: reduce) { .progress > i { transition: none; } }
+</style>
+<header class="bar">
+  <div class="wrap">
+    <div class="titlerow">
+      <h1>Unit check · rater A</h1>
+      <span class="count" id="count">Loading…</span>
+    </div>
+    <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" id="tab-check" data-view="check" aria-selected="true">Check</button>
+      <button class="tab" role="tab" id="tab-rules" data-view="rules" aria-selected="false">Rules</button>
+      <button class="tab" role="tab" id="tab-howto" data-view="howto" aria-selected="false">How to</button>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <section class="view" id="view-check">
+      <details class="block rules-top" id="rules-top" open>
+        <summary>Rules</summary>
+        <div class="ref" id="rules-top-body"></div>
+      </details>
+      <div class="empty" id="loading">Loading your items and saved answers…</div>
+      <div class="empty" id="notice" hidden></div>
+      <div class="view" id="card" hidden>
+        <div class="meta">
+          <span><b id="pos"></b></span>
+          <span class="jump">
+            <label for="jump-to">Go to</label>
+            <input id="jump-to" type="text" inputmode="numeric" autocomplete="off" placeholder="12">
+            <button id="jump-go" type="button">Go</button>
+          </span>
+          <span class="state open" id="state">Open</span>
+        </div>
+        <div class="block">
+          <span class="label">Institution</span>
+          <div class="inst" id="inst"></div>
+          <span class="label">Unit names</span>
+          <div class="names">
+            <div class="name"><span>A</span><div><span class="nm" id="name-a"></span><span class="ctx" id="ctx-a"></span></div></div>
+            <div class="name"><span>B</span><div><span class="nm" id="name-b"></span><span class="ctx" id="ctx-b"></span></div></div>
+          </div>
+        </div>
+        <div class="block">
+          <span class="label" id="verdict-q">Are A and B the same unit?</span>
+          <div class="choices" id="verdict" role="radiogroup" aria-labelledby="verdict-q"></div>
+        </div>
+        <div class="block">
+          <label class="label" for="note">Note (optional)</label>
+          <textarea id="note" placeholder="Anything you want to record about this pair."></textarea>
+        </div>
+      </div>
+      <div class="done" id="alldone" hidden></div>
+    </section>
+    <section class="view ref" id="view-rules" hidden>
+      <div class="block" id="rules"></div>
+    </section>
+    <section class="view ref" id="view-howto" hidden>
+      <div class="block" id="howto"></div>
+    </section>
+  </div>
+</main>
+<div class="dock">
+  <div class="wrap">
+    <div class="status err" id="warn" role="alert" hidden></div>
+    <div class="status" id="status" role="status" aria-live="polite"></div>
+    <div class="nav">
+      <button class="btn" id="prev" disabled>‹ Back</button>
+      <button class="btn" id="next" disabled>Next ›</button>
+      <button class="btn primary" id="next-open" disabled>Next open</button>
+    </div>
+  </div>
+</div>
+<script type="application/json" id="check-data">{"rater": "A", "items_doc": "unitcheck/rater_A", "n": 175, "choices": [{"code": "same", "label": "Same", "keys": ["s", "1"]}, {"code": "different", "label": "Different", "keys": ["d", "2"]}, {"code": "cant_tell", "label": "Can't tell", "keys": ["c", "3"]}], "rules": [{"term": "", "text": "Each item shows two unit names from the same institution (with the institution's name). Answer: Same, Different or Can't tell. Optionally add a note."}, {"term": "", "text": "Below each name is the rest of its affiliation as written, without the address. Use it to tell named sites or branches apart."}, {"term": "SAME", "text": "the same unit written differently: spelling, abbreviation, punctuation, word order, an acronym added or used alone, a translation, or the same name with or without its address, city, country or the institution's name. Examples: \"Dept. of Ophthalmology\" and \"Department of Ophthalmology\"; \"CIBERDEM\" and \"CIBER de Diabetes y Enfermedades Metabólicas Asociadas\"."}, {"term": "DIFFERENT", "text": "two different units: two differently named departments, divisions, centers, institutes or laboratories (e.g. \"Department of Urology\" and \"Department of General Surgery\"); a unit and the unit it belongs to (e.g. \"Division of Endocrinology\" and \"Department of Medicine\"; a laboratory and its department); a center and a department in similar fields (e.g. \"Diabetes Center\" and \"Department of Endocrinology\"); different named sites or branches."}, {"term": "CAN'T TELL", "text": "the names alone do not settle it (for example a probable renaming, or an acronym you cannot place)."}, {"term": "", "text": "Use only the names and widely known acronyms. Ignore the domain. You will not see whether the rules merged the pair."}], "howto": ["Unit check: rater A.", "175 pairs of unit names. Both names of a pair come from one institution, whose name is shown above them. Below each name, in grey, is the rest of its affiliation as written (without the address); a dash means the affiliation names nothing else.", "Tap Same, Different or Can't tell (keys S, D, C or 1, 2, 3). The answer is saved at once and the next open item opens. To add a note, type it before you tap, or come back to the item (key N moves to the note; Esc leaves it).", "Back and Next (keys ← and →) move one item; Next open (Enter) goes to the next item without an answer; R opens and closes the rules. Go to opens an item by its number.", "Work alone, and do not look up how the rules treated a pair until you have finished.", "About 10 seconds an item; about 30 minutes in all. You can stop and come back at any time.", "Every tap saves at once, on the phone or the Mac; the page opens at the first item that is not done. If an item could not be saved, a red line at the bottom names it: go back to it and tap your choice again."]}</script>
+<script>
+// Rater A's unit check: pairs of unit names from one institution. The items come from the
+// store document ITEMS_DOC; each answer is saved at once to answers/A-<item, 3 digits>. The
+// page holds no item and nothing of the rules' decision: the store holds only the items and
+// these answers.
+const D = JSON.parse(document.getElementById("check-data").textContent);
+const RATER = D.rater;
+const ITEMS_DOC = D.items_doc;
+const CONTACT = "Claude";
+const CANT_SAVE = "This view can't save answers. Open the page in Claude, signed in as its owner, then reload it.";
+const FATAL = ["quota_exceeded", "revoked", "not_granted", "capability_disabled", "capability_removed", "invalid_argument", "transform_error"];
+const CODES = new Set(D.choices.map(c => c.code));
+const els = id => document.getElementById(id);
+let ITEMS = null, answers = {}, idx = 0, view = "check";
+let db = null, loadedAnswers = false, confirmed = false, started = false, broken = false;
+let readOnly = false, fatalMsg = "", loadFinal = false;
+let noteDirty = false, noteTimer = null, advanceTimer = null;
+const queues = {}, pending = {}, unsaved = new Set();
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+function pad(n) { return String(n).padStart(3, "0"); }
+function docId(item) { return RATER + "-" + pad(item); }
+function ans(item) { return answers[docId(item)] || null; }
+function complete(it) { const a = ans(it.item); return !!(a && CODES.has(a.verdict) && !unsaved.has(docId(it.item))); }
+function make(tag, cls, t) { const e = document.createElement(tag); if (cls) e.className = cls; if (t !== undefined) e.textContent = t; return e; }
+
+function ruleBlock(box) {
+  // The hand-check rules, verbatim: an intro line, then one paragraph per verdict and a closing line.
+  D.rules.forEach(r => {
+    const p = make("p", "rule");
+    if (r.term) { p.append(make("b", "", r.term)); p.append(document.createTextNode(" = " + r.text)); }
+    else p.textContent = r.text;
+    box.append(p);
+  });
+}
+
+function buildReference() {
+  ruleBlock(els("rules-top-body"));
+  const rules = els("rules");
+  rules.append(make("h2", "", "Rules"));
+  ruleBlock(rules);
+  const how = els("howto");
+  D.howto.forEach((t, i) => how.append(make(i ? "p" : "h2", "", t)));
+  try { if (localStorage.getItem("unitRulesClosed") === "1") els("rules-top").open = false; } catch (e) {}
+  els("rules-top").addEventListener("toggle", () => {
+    try { localStorage.setItem("unitRulesClosed", els("rules-top").open ? "0" : "1"); } catch (e) {}
+  });
+}
+
+function choiceButtons(current, can, it) {
+  const box = els("verdict");
+  box.replaceChildren();
+  D.choices.forEach(c => {
+    const b = make("button", "choice"); b.type = "button"; b.setAttribute("role", "radio");
+    b.setAttribute("aria-checked", String(current === c.code)); b.disabled = !can;
+    b.append(make("b", "", c.label), make("kbd", "", c.keys.join(" / ")));
+    b.onclick = () => pick(it, c.code);
+    box.append(b);
+  });
+}
+
+function render() {
+  document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-selected", String(t.dataset.view === view)));
+  ["check", "rules", "howto"].forEach(v => els("view-" + v).hidden = v !== view);
+  const warn = els("warn");
+  if (unsaved.size) {
+    const list = [...unsaved].map(id => String(Number(id.slice(RATER.length + 1)))).sort((a, b) => a - b);
+    warn.textContent = `Not saved: ${list.join(", ")}. ` + (broken ? "This view can't save answers." : `Go back to ${list.length > 1 ? "each" : "it"} and tap your choice again.`);
+    warn.hidden = false;
+  } else warn.hidden = true;
+  const notice = els("notice");
+  notice.hidden = !(readOnly || fatalMsg);
+  notice.textContent = fatalMsg || (readOnly ? `You can read this page but not save answers. Ask ${CONTACT} to check the page's sharing, then reload it.` : "");
+  if (!ITEMS || !started) return;
+  const n = ITEMS.length, done = ITEMS.filter(complete).length;
+  els("count").textContent = `${done} of ${n} done`;
+  els("bar").style.width = (100 * done / n) + "%";
+  const it = ITEMS[idx], a = ans(it.item), id = docId(it.item);
+  els("loading").hidden = true;
+  els("card").hidden = false;
+  els("pos").textContent = `Item ${it.item} of ${n}`;
+  const st = els("state");
+  if (unsaved.has(id)) { st.className = "state err"; st.textContent = "Not saved"; }
+  else if (complete(it)) { st.className = "state ok"; st.textContent = "Done"; }
+  else { st.className = "state open"; st.textContent = "Open"; }
+  els("inst").textContent = it.institution || "(no name)";
+  els("name-a").textContent = it.name_a;
+  els("name-b").textContent = it.name_b;
+  els("ctx-a").textContent = it.context_a || "–";
+  els("ctx-b").textContent = it.context_b || "–";
+  const can = !!db && confirmed && !broken && !readOnly;
+  choiceButtons(a && a.verdict, can, it);
+  const note = els("note");
+  if (!noteDirty) note.value = (a && a.note) || "";
+  note.disabled = !can;
+  els("prev").disabled = view === "check" && idx === 0;
+  els("next").disabled = view === "check" && idx === n - 1;
+  els("next-open").disabled = view === "check" && done === n;
+  const ad = els("alldone");
+  ad.hidden = !(done === n && !unsaved.size);
+  ad.textContent = `All ${n} items are done. Tell ${CONTACT} you're finished; your answers are saved here.`;
+}
+
+function setStatus(t, err) { const s = els("status"); s.textContent = t; s.className = "status" + (err ? " err" : ""); }
+
+function save(it, patch) {
+  if (readOnly || !confirmed || broken) return;
+  const id = docId(it.item), prev = answers[id] || {};
+  const body = { rater: RATER, item: it.item, verdict: prev.verdict || "", note: prev.note || "", ...patch, at: new Date().toISOString() };
+  if (patch.note === undefined && noteDirty) body.note = takeNote();
+  answers[id] = body;
+  pending[id] = (pending[id] || 0) + 1;
+  render();
+  setStatus("Saving…");
+  // One write at a time per document: a slow write is waited out, never overlapped.
+  const put = () => {
+    const t = setTimeout(() => setStatus(`Still saving item ${it.item}…`), 15000);
+    return db.doc("answers/" + id).set(body).finally(() => clearTimeout(t));
+  };
+  queues[id] = (queues[id] || Promise.resolve())
+    .then(put)
+    .catch(e => { if (FATAL.includes(e && e.code)) throw e; return sleep(300 + Math.random() * 1200).then(put); })
+    .then(() => { unsaved.delete(id); setStatus(`Saved · item ${it.item}`); },
+      e => {
+        unsaved.add(id);
+        const code = e && e.code;
+        if (code === "quota_exceeded") { fatalMsg = `The page's store is full. Tell ${CONTACT}.`; setStatus(fatalMsg, true); }
+        else if (FATAL.includes(code)) { broken = true; fatalMsg = CANT_SAVE; setStatus(CANT_SAVE, true); }
+        else setStatus(`Item ${it.item} was not saved: the connection dropped.`, true);
+      })
+    .finally(() => { pending[id] -= 1; render(); });
+}
+
+function pick(it, code) {
+  // A verdict saves at once (with the note as typed) and opens the next open item. The first
+  // verdict folds the rules at the top away (they stay one tap away there and in Rules).
+  if (!db || !confirmed || broken || readOnly) return;
+  if (els("rules-top").open) els("rules-top").open = false;
+  save(it, { verdict: code });
+  clearTimeout(advanceTimer);
+  advanceTimer = setTimeout(() => { if (ITEMS[idx] === it) nextOpen(); }, 350);
+}
+
+function takeNote() { clearTimeout(noteTimer); noteDirty = false; return els("note").value.trim(); }
+function flushNote() {
+  clearTimeout(noteTimer);
+  if (!noteDirty || !ITEMS || !db || !confirmed || broken || readOnly) return;
+  const it = ITEMS[idx], a = ans(it.item) || {}, v = takeNote();
+  if (v !== (a.note || "")) save(it, { note: v });
+}
+function leaveItem() { flushNote(); noteDirty = false; els("note").blur(); }
+function go(i, toCheck) {
+  if (!ITEMS) return;
+  clearTimeout(advanceTimer);
+  if (view !== "check") { view = "check"; if (!toCheck) { render(); window.scrollTo({ top: 0 }); return; } }
+  leaveItem();
+  idx = Math.max(0, Math.min(ITEMS.length - 1, i));
+  setStatus(fatalMsg, !!fatalMsg); render();
+  if (!els("rules-top").open) els("card").scrollIntoView({ block: "start" });
+}
+function firstOpen() { const i = ITEMS.findIndex(it => !complete(it)); return i < 0 ? 0 : i; }
+function nextOpen() {
+  if (view !== "check") return go(idx);
+  const n = ITEMS.length;
+  for (let s = 1; s <= n; s++) { const i = (idx + s) % n; if (!complete(ITEMS[i])) return go(i); }
+  render();
+}
+
+els("note").addEventListener("input", () => { noteDirty = true; clearTimeout(noteTimer); noteTimer = setTimeout(flushNote, 900); });
+els("note").addEventListener("blur", flushNote);
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") flushNote(); });
+window.addEventListener("pagehide", flushNote);
+els("prev").onclick = () => go(idx - 1);
+els("next").onclick = () => go(idx + 1);
+els("next-open").onclick = nextOpen;
+els("jump-go").onclick = () => {
+  const v = Number(els("jump-to").value.trim());
+  const i = ITEMS ? ITEMS.findIndex(it => it.item === v) : -1;
+  if (i >= 0) { els("jump-to").value = ""; els("jump-to").blur(); go(i, true); }
+  else setStatus(`Enter an item number from 1 to ${ITEMS ? ITEMS.length : D.n}.`, true);
+};
+els("jump-to").addEventListener("keydown", e => { if (e.key === "Enter") els("jump-go").click(); });
+document.querySelectorAll(".tab").forEach(t => t.onclick = () => { leaveItem(); view = t.dataset.view; render(); window.scrollTo({ top: 0 }); });
+document.addEventListener("keydown", e => {
+  if (["TEXTAREA", "INPUT"].includes(e.target.tagName)) {
+    if (e.key === "Escape") e.target.blur();
+    return;
+  }
+  // Enter or Space on a button, the Rules heading or a link is that control's own action
+  // (a click or a toggle), never also a move to the next item.
+  if ((e.key === "Enter" || e.key === " ") && e.target.closest && e.target.closest("button, summary, a")) return;
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === "r" || e.key === "R") { leaveItem(); view = view === "rules" ? "check" : "rules"; render(); return; }
+  if (view !== "check" || !ITEMS || !started) return;
+  if (e.key === "ArrowRight") { go(idx + 1); return; }
+  if (e.key === "ArrowLeft") { go(idx - 1); return; }
+  if (e.key === "Enter") { nextOpen(); return; }
+  if (e.key === "n" || e.key === "N") { e.preventDefault(); els("note").focus(); return; }
+  const c = D.choices.find(x => x.keys.includes(e.key.toLowerCase()));
+  if (c) pick(ITEMS[idx], c.code);
+});
+
+function maybeStart() {
+  // Open only on the store's confirmed answers, so a copy cached on another visit never
+  // decides the start item or feeds a save.
+  if (started || !ITEMS || !confirmed) return;
+  started = true; idx = firstOpen(); setStatus("");
+}
+
+function validItems(d) {
+  if (!d || d.rater !== RATER || !Array.isArray(d.items) || d.items.length !== d.n || d.n !== D.n) return false;
+  return d.items.every((it, i) => it && it.item === i + 1 && typeof it.name_a === "string" && typeof it.name_b === "string"
+    && typeof it.context_a === "string" && typeof it.context_b === "string");
+}
+
+async function start() {
+  buildReference();
+  render();
+  const use = globalThis.claude && typeof globalThis.claude.use === "function" ? globalThis.claude.use.bind(globalThis.claude) : null;
+  const capable = use ? await use("db") : null;
+  if (!capable) { els("loading").textContent = "Your items can't be loaded in this view. Open the page in Claude, signed in as its owner."; return; }
+  db = capable;
+  const user = await use("user");
+  if (user && (await user.can("data.write")) === false) readOnly = true;
+  render();
+  setTimeout(() => {
+    if (loadFinal) return;
+    if (!ITEMS) els("loading").textContent = "Your items haven't loaded yet; the connection may be slow. Keep the page open.";
+    else if (!confirmed) els("loading").textContent = "Your saved answers haven't loaded yet; the connection may be slow. Keep the page open.";
+  }, 10000);
+  setTimeout(() => {
+    // Fallback: if the store only ever answers from its cache, open anyway, with a warning.
+    if (!confirmed && loadedAnswers && ITEMS) {
+      confirmed = true; maybeStart();
+      setStatus("Your saved answers may be out of date: the store hasn't confirmed them. Check the item before you change it.", true);
+      render();
+    }
+  }, 25000);
+  db.doc(ITEMS_DOC).onSnapshot(snap => {
+    if (!snap.exists) {
+      if (!snap.metadata || !snap.metadata.fromCache) { loadFinal = true; els("loading").textContent = `Your items aren't in the page yet. Tell ${CONTACT}.`; }
+      return;
+    }
+    const d = snap.data();
+    if (!validItems(d)) { loadFinal = true; els("loading").textContent = `The items stored in this page are not rater ${RATER}'s unit check. Tell ${CONTACT}.`; return; }
+    ITEMS = d.items;
+    if (idx >= ITEMS.length) idx = 0;
+    maybeStart(); render();
+  }, () => { loadFinal = true; els("loading").textContent = "Your items stopped loading. Reload the page."; });
+  db.collection("answers").onSnapshot(snap => {
+    // A document with a write still queued here, or one whose last write failed, keeps the
+    // newer local body, so a re-tap sends the latest choice.
+    snap.docs.forEach(d => {
+      const v = d.data();
+      if (!v) return;
+      if (unsaved.has(d.id) && answers[d.id] && v.at === answers[d.id].at) unsaved.delete(d.id);
+      if (!pending[d.id] && !unsaved.has(d.id)) answers[d.id] = v;
+    });
+    loadedAnswers = true;
+    if (!snap.metadata || !snap.metadata.fromCache) confirmed = true;
+    maybeStart(); render();
+  }, () => {
+    broken = true; loadFinal = true; fatalMsg = "Answers stopped syncing. Reload the page to continue.";
+    if (!started) els("loading").textContent = fatalMsg;
+    setStatus(fatalMsg, true); render();
+  });
+}
+start();
+</script>
+

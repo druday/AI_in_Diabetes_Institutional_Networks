@@ -1,0 +1,16 @@
+{
+  "rater": "A",
+  "n": 175,
+  "answered": 175,
+  "verdicts": {
+    "same": 135,
+    "different": 27,
+    "cant_tell": 13
+  },
+  "with_note": 0,
+  "earliest_last_save": "2026-11-30T19:10:47.400Z",
+  "last_save": "2026-11-30T20:00:31.965Z",
+  "items_sha256": "99f9a9011760727edcab3d01bf5e44e9dc577fdc2ef78e7cceea41e064c8e9c3",
+  "csv_sha256": "1ccbef6ed7c30c7d45ca830adb70c9802eac9ecdbd80ab7efa1781d084ea142c",
+  "imported_at": "2026-11-30T20:01:01+00:00"
+}

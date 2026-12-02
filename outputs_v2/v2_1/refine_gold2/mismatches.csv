@@ -1,0 +1,6 @@
+unit_id,sample,text,gold_code,model_code,status,code_1,code_2,code_adj,model_note
+u23024ab056d1,random,"Taipei Veterans General Hospital, Integrated Brain Research Unit, Department of Medical Research, Taipei, Taiwan",V08,V06,adjudicated,V06,V06,V06,Rule 3/4: research unit named for brain (neuroscience) is most specific; takes V06.
+udd63902a5ce0,random,"Faculty of Health, Medical and Applied Sciences, Central Queensland University, Mackay, Australia",V08,V23,agreed,V23,V23,,Health only qualifiers; university
+ua330264a3107,random,"Key Laboratory of Precision and Intelligent Chemistry, School of Chemistry and Materials Science, University of Science and Technology of China, Hefei, Anhui 230026, China",V11,V01,agreed,V01,V01,,
+u198c339f6e81,enriched,"Yale Center for Clinical Investigation, 2 Church Street South, New Haven, 06519 CT, USA",V11,V19,agreed,V19,V19,,
+u0974542580b5,enriched,"National Institute for Health Research Applied Research Collaboration East Midlands, Leicester Diabetes Centre, UK",V19,V04,agreed,V04,V04,,Leicester Diabetes Centre

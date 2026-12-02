@@ -1,0 +1,41 @@
+{
+  "built_at": "2026-11-30T15:50:24+00:00",
+  "rules": "config/units_std_v2.yaml",
+  "supersedes": "config/units_std_v1.yaml (build commit e10141c; never rated)",
+  "rules_sha256": "ca149522fd62024fe51df68eb7357b9c1b70e84d443cd3dfbd3a10716362ebcf",
+  "lock": {
+    "frozen_at": "2026-11-30T15:34:10+00:00",
+    "file": "config/units_std_v2.yaml",
+    "sha256": "ca149522fd62024fe51df68eb7357b9c1b70e84d443cd3dfbd3a10716362ebcf",
+    "note": "frozen before any unit-level network was computed (Uday, 30 Nov 2026: S1-S7); version 2 after the review of the version 1 build"
+  },
+  "inputs_sha256": {
+    "data/labels_v2/units.parquet": "b475f32d669ab1454fa3b9af8b8a63d7d4054003a38dc47f9f8fbbcb63ee15cf",
+    "data/labels_v2/unit_occurrences.parquet": "4cb2e26ad43e3110d867b88cff14c4815e8cffb9013efe6b03ac84b4afb24caa",
+    "data/labels_v2/cohort.parquet": "7c7714b02fd05f365934d11501dc519730932164eda8b5eeb19116d76a791941",
+    "data/labels_v2/ror/unit_institution_all.parquet": "421d451ea6c837376d99f40256997d12d2a5b45a36473b91f122f1cbc9b6380c",
+    "data/labels_v2/ror/local_registry_v2_1.parquet": "e12dfaa425549e75417d33a4ca8f11e869d77c9e8f6d924dfdf4ea82daa97446",
+    "data/labels_v2/ror/dump/v2.16-2026-11-19-ror-data.zip": "40bdfe53bcf8c5216ce9f1af35ab07b4851aa6083738654ac6c570834f98136b",
+    "data/labels_v2/runs_v2_1/full/final_labels.parquet": "e983d7f99c48257cae5a0382e0084055ab37c43eacdf7b8193866bd849c1912c",
+    "data/labels_v2/audit_v2_1/overrides.parquet": "1eddce7754049242ea70c52b564a74885b1931e8689b42b1e75347aecc830fcf"
+  },
+  "code_sha256": {
+    "scripts/revision/unit_std_build.py": "5a8975f10e64869028d403744657a513b2dabd83913d7b595e5c035847768351",
+    "src/ai_diabetology/unit_std.py": "858f6ddf9ae337bcc8fb98e272f1a2f524d04beb34b33a3ef0c206a58726c99f",
+    "src/ai_diabetology/network_explorer.py": "13fe7e2db8b820ba093157fad8fb8a1eb11271612d17225a766dde5722973abc",
+    "src/ai_diabetology/geography_v2.py": "88452ccf57988edfc97ac56d8d264e7b51a52a4505f6ea155c5cf6976b642264"
+  },
+  "commit": "5752c3639c93206677bd7629f0dbd26f7777b3ff",
+  "dirty": false,
+  "counts": {
+    "units": 61610,
+    "nodes": 55328,
+    "standardized_units": 40826
+  },
+  "seconds": 99.5,
+  "outputs_sha256": {
+    "data/labels_v2/units_std/v2/std_units.parquet": "72e5fc8928223c2865af540abf9d3d7fc8faba6dce889a7cc8210a79f5595e2c",
+    "data/labels_v2/units_std/v2/std_unit_table.parquet": "b48bdf928ccc6dd1512fa419c7078a8782abe441f83ad777213f39b4ad071aa4",
+    "outputs_v2/unit_std/v2/summary.json": "8c4bdbaf26c9cc8444a1094ae5cf45bdf612ef78c8d11595fe503ea14669fc05"
+  }
+}

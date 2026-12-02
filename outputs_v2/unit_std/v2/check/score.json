@@ -1,0 +1,542 @@
+{
+  "merge_precision": {
+    "definition": "merged pairs judged Same, of merged pairs judged Same or Different. One pair per standardized unit, drawn among standardized units with two or more members that do not all look alike on the page, with probability proportional to their network-series publications: a publication-weighted rate per standardized unit",
+    "pairs": 100,
+    "same": 96,
+    "different": 2,
+    "cant_tell": 2,
+    "unanswered": 0,
+    "judged": 98,
+    "share_same": 0.9796,
+    "wilson95": [
+      0.9286,
+      0.9944
+    ],
+    "share_same_counting_cant_tell_as_not_same": 0.96
+  },
+  "merge_precision_all_multi_member": {
+    "definition": "publication-weighted over all standardized units with two or more members: units whose members all show the same unit name and rest of the affiliation count as right; the others at the drawn merge precision",
+    "share_alike_publications": 0.1851,
+    "estimate": 0.9834,
+    "wilson95_carried": [
+      0.9418,
+      0.9954
+    ]
+  },
+  "missed_merge_rate": {
+    "definition": "close pairs the rules kept apart judged Same, of close pairs judged Same or Different. Close pairs only: same institution and domain, token Jaccard of unit keys >= 0.5; translations and acronyms used inside a longer name are outside it",
+    "pairs": 75,
+    "same": 39,
+    "different": 25,
+    "cant_tell": 11,
+    "unanswered": 0,
+    "judged": 64,
+    "share_same": 0.6094,
+    "wilson95": [
+      0.4869,
+      0.7194
+    ],
+    "share_same_counting_cant_tell_as_not_same": 0.52
+  },
+  "merged_judged_different": [
+    {
+      "item": 11,
+      "institution": "Abu Dhabi University",
+      "name_a": "Department of Electrical and Computer Engineering",
+      "context_a": "Abu Dhabi University, Abu Dhabi",
+      "name_b": "Electrical and Computer Engineering Department",
+      "context_b": "Abu Dhabi University",
+      "note": ""
+    },
+    {
+      "item": 20,
+      "institution": "New York University",
+      "name_a": "Department of Ophthalmology",
+      "context_a": "New York University, New York",
+      "name_b": "New York University Department of Ophthalmology",
+      "context_b": "NYU Langone Health",
+      "note": ""
+    }
+  ],
+  "merged_cant_tell": [
+    {
+      "item": 112,
+      "institution": "Icahn School of Medicine at Mount Sinai",
+      "name_a": "Division of Endocrinology, Diabetes and Bone Disease and the Diabetes",
+      "context_a": "Obesity, Metabolism Institute, Icahn School of Medicine at Sinai",
+      "name_b": "Division of Endocrinology, Diabetes, and Bone Disease",
+      "context_b": "Icahn School of Medicine at Mount Sinai",
+      "note": ""
+    },
+    {
+      "item": 132,
+      "institution": "University of Miami",
+      "name_a": "Department of Medicine",
+      "context_a": "University of Miami Miller School of Medicine, Graduate Medical Education, Devision of Cardiology at JFK Medical Center",
+      "name_b": "Department of Medicine",
+      "context_b": "Leonard M. Miller School of Medicine, University of Miami, Miami",
+      "note": ""
+    }
+  ],
+  "kept_apart_judged_same": [
+    {
+      "item": 8,
+      "institution": "Duke University",
+      "name_a": "Division of Endocrinology, Metabolism, and Nutrition",
+      "context_a": "Duke University School of Medicine",
+      "name_b": "Division of Endocrinology, Diabetes and Metabolism",
+      "context_b": "Department of Medicine, Duke University School of Medicine",
+      "note": ""
+    },
+    {
+      "item": 14,
+      "institution": "Western University of Health Sciences",
+      "name_a": "Departments of Translational Research",
+      "context_a": "College of Osteopathic Medicine of the Pacific, Western University of Health Sciences",
+      "name_b": "Department of Translational Research",
+      "context_b": "College of Osteopathic Medicine of the Pacific, Western University of Health Sciences",
+      "note": ""
+    },
+    {
+      "item": 19,
+      "institution": "Moorfields Eye Hospital NHS Foundation Trust",
+      "name_a": "NIHR Biomedical Research Centre for Ophthalmology",
+      "context_a": "Moorfield Eye Hospital, NHS Foundation Trust, and UCL Institute of Ophthalmology",
+      "name_b": "NIHR Biomedical Research Centre for Ophthalmology",
+      "context_b": "Moorfields Eye Hospital, NHS Foundation Trust and UCL Institute of Ophthalmology",
+      "note": ""
+    },
+    {
+      "item": 26,
+      "institution": "Bharti Hospital",
+      "name_a": "Endocrinology",
+      "context_a": "Bharti Hospital",
+      "name_b": "Department of Endocrinology",
+      "context_b": "Bharti Hospital",
+      "note": ""
+    },
+    {
+      "item": 34,
+      "institution": "Capital Medical University",
+      "name_a": "Department of Endocrinology",
+      "context_a": "Beijing Tongren Hospital, Capital Medical University",
+      "name_b": "Department of Endocrinology",
+      "context_b": "Beijing Chao-Yang Hospital, Capital Medical University",
+      "note": ""
+    },
+    {
+      "item": 35,
+      "institution": "University of Jyväskylä",
+      "name_a": "Faculty of Sports and Health Sciences",
+      "context_a": "University of Jyvaskyla, Jyvaskyla",
+      "name_b": "Faculty of Sport and Health Sciences",
+      "context_b": "University of Jyvaskyla, Jyvaskyla",
+      "note": ""
+    },
+    {
+      "item": 43,
+      "institution": "University Hospital of North Norway",
+      "name_a": "Norwegian Centre for eHealth Research",
+      "context_a": "University Hospital of North Norway",
+      "name_b": "Norwegian Centre for E-health Research",
+      "context_b": "University Hospital of North Norway",
+      "note": ""
+    },
+    {
+      "item": 46,
+      "institution": "Stanford University",
+      "name_a": "Department of Anesthesiology, Perioperative and Pain Medicine",
+      "context_a": "Stanford University",
+      "name_b": "Department of Anesthesia, Pain and Perioperative Medicine",
+      "context_b": "Stanford University School of Medicine",
+      "note": ""
+    },
+    {
+      "item": 47,
+      "institution": "University of Genoa",
+      "name_a": "Department of Neuroscience, Rehabilitation, Ophtalmology, Genetics, Maternal and Child Health",
+      "context_a": "University of Genova",
+      "name_b": "Department of Neuroscience, Rehabilitation, Ophthalmology, Genetics, Maternal and Child Health",
+      "context_b": "University Of Genoa, Genoa",
+      "note": ""
+    },
+    {
+      "item": 49,
+      "institution": "Arsenal.IT Veneto's Research Centre for eHealth Innovation",
+      "name_a": "Clinical Psychologist of Arsenal.IT Veneto's Research Centre for eHealth Innovation",
+      "context_a": "",
+      "name_b": "Project Manager of Arsenal.IT Veneto's Research Centre for eHealth Innovation",
+      "context_b": "",
+      "note": ""
+    },
+    {
+      "item": 56,
+      "institution": "University of Bonn",
+      "name_a": "Bonn-Aachen International Center for IT",
+      "context_a": "Rheinische Friedrich-Wilhelms-Universitat Bonn",
+      "name_b": "Bonn-Aachen International Center for Information Technology (B-IT)",
+      "context_b": "Universitat Bonn",
+      "note": ""
+    },
+    {
+      "item": 65,
+      "institution": "Harvard T.H. Chan School of Public Health",
+      "name_a": "Department of Global Health and Population and Department of Epidemiology",
+      "context_a": "Harvard TH Chan School of Public Health",
+      "name_b": "Departments of Global Health and Population and Epidemiology",
+      "context_b": "Harvard TH Chan School of Public Health",
+      "note": ""
+    },
+    {
+      "item": 66,
+      "institution": "Instituto de Investigación Biomédica de Málaga",
+      "name_a": "Instituto de Investigacion Biomedica de Malaga (IBIMA)- Plataforma BIONAND",
+      "context_a": "",
+      "name_b": "Instituto de Investigacion Biomedica de Malaga y Plataforma en Nanomedicina-IBIMA Plataforma BIONAND",
+      "context_b": "",
+      "note": ""
+    },
+    {
+      "item": 67,
+      "institution": "Catholic University of Korea",
+      "name_a": "Department of Ophthalmology",
+      "context_a": "Yeouido St. Mary's Hospital, College of Medicine, The Catholic University of Korea",
+      "name_b": "Department of Ophthalmology",
+      "context_b": "St. Vincent Hospital, College of Medicine, The Catholic University of Korea",
+      "note": ""
+    },
+    {
+      "item": 68,
+      "institution": "New York University",
+      "name_a": "College of Nursing",
+      "context_a": "New York University, New York",
+      "name_b": "Rory Meyers College of Nursing",
+      "context_b": "New York University, New York",
+      "note": ""
+    },
+    {
+      "item": 71,
+      "institution": "University of Leicester",
+      "name_a": "NIHR Leicester Biomedical Research Centre",
+      "context_a": "University Hospitals of Leicester NHS Trust and the University of Leicester",
+      "name_b": "National Institute for Health Research (NIHR) Leicester Biomedical Research Centre",
+      "context_b": "University Hospitals of Leicester NHS Trust and the University of Leicester",
+      "note": ""
+    },
+    {
+      "item": 72,
+      "institution": "Liverpool Heart and Chest Hospital",
+      "name_a": "Liverpool Centre for Cardiovascular Science",
+      "context_a": "University of Liverpool and Liverpool Heart & Chest Hospital",
+      "name_b": "Liverpool Centre for Cardiovascular Sciences at University of Liverpool",
+      "context_b": "Liverpool John Moores University and Liverpool Heart and Chest Hospital",
+      "note": ""
+    },
+    {
+      "item": 73,
+      "institution": "Manipal Academy of Higher Education",
+      "name_a": "Department of General Medicine",
+      "context_a": "Kasturba Medical College, Manipal Academy of Higher Education, Manipal",
+      "name_b": "Department of Medicine",
+      "context_b": "Kasturba Medical College, Manipal University",
+      "note": ""
+    },
+    {
+      "item": 76,
+      "institution": "Harvard University",
+      "name_a": "Departments of Global Health and Population",
+      "context_a": "Harvard TH Chan School of Public Health, USA (JPGR)",
+      "name_b": "Department of Global Health and Population",
+      "context_b": "Harvard University",
+      "note": ""
+    },
+    {
+      "item": 83,
+      "institution": "Baylor College of Medicine",
+      "name_a": "Interdisciplinary Consortium for Advanced Motion Performance (iCAMP)",
+      "context_a": "Division of Vascular Surgery and Endovascular Therapy, Michael E. DeBakey Department of Surgery, Baylor College of Medicine",
+      "name_b": "Interdisciplinary Consortium on Advanced Motion Performance (iCAMP)",
+      "context_b": "Michael E. DeBakey Department of Surgery, Baylor College of Medicine",
+      "note": ""
+    },
+    {
+      "item": 88,
+      "institution": "University of the Witwatersrand",
+      "name_a": "Division of Epidemiology and Biostatistics",
+      "context_a": "School of Public Health, Faculty of Health Sciences, University of the Witwatersrand",
+      "name_b": "Department of Epidemiology and Biostatistics",
+      "context_b": "School of Public Health, University of the Witwatersrand",
+      "note": ""
+    },
+    {
+      "item": 90,
+      "institution": "University College London",
+      "name_a": "Institute of Health Informatics",
+      "context_a": "University College London, London",
+      "name_b": "Health Data Research UK and Institute of Health Informatics",
+      "context_b": "University College London, London",
+      "note": ""
+    },
+    {
+      "item": 101,
+      "institution": "Academia Sinica",
+      "name_a": "Institute of Information Science",
+      "context_a": "Academia Sinica",
+      "name_b": "Institution of Information Science",
+      "context_b": "Academia Sinica",
+      "note": ""
+    },
+    {
+      "item": 106,
+      "institution": "Medical University of Vienna",
+      "name_a": "Department of Ophthalmology and Optometry",
+      "context_a": "Medical University of Vienna, Vienna",
+      "name_b": "Department of Ophthalmology and Optometrics",
+      "context_b": "Medical University of Vienna",
+      "note": ""
+    },
+    {
+      "item": 117,
+      "institution": "Shandong Medical and Pharmaceutical University",
+      "name_a": "College of Traditional Chinese Medicine",
+      "context_a": "Binzhou Medical University",
+      "name_b": "School of Traditional Chinese Medicine",
+      "context_b": "Binzhou Medical University",
+      "note": ""
+    },
+    {
+      "item": 121,
+      "institution": "Guangzhou University of Chinese Medicine",
+      "name_a": "Guangzhou University of Traditional Chinese Medicine",
+      "context_a": "",
+      "name_b": "School of Traditional Chinese Medicine",
+      "context_b": "Guangzhou University of Chinese Medicine, Guangzhou",
+      "note": ""
+    },
+    {
+      "item": 125,
+      "institution": "Chinese PLA General Hospital",
+      "name_a": "Department of Endocrinology",
+      "context_a": "Chinese PLA General Hospital",
+      "name_b": "Department of Endocrinology",
+      "context_b": "the Fourth Medical Centre, Chinese PLA General Hospital",
+      "note": ""
+    },
+    {
+      "item": 133,
+      "institution": "Beijing Tongren Hospital",
+      "name_a": "Beijing Tongren Hospital; Capital Medical University; Beijing Institute of Ophthalmology; Beijing",
+      "context_a": "",
+      "name_b": "Beijing Institute of Ophthalmology",
+      "context_b": "Beijing Tongren Eye Center, Beijing Tongren Hospital, Capital Medical University",
+      "note": ""
+    },
+    {
+      "item": 134,
+      "institution": "University of Southern California",
+      "name_a": "Suzanne Dworak-Peck School of Social Work",
+      "context_a": "University of Southern California",
+      "name_b": "School of Social Work",
+      "context_b": "University of Southern California",
+      "note": ""
+    },
+    {
+      "item": 141,
+      "institution": "Tongji University",
+      "name_a": "Department of Endocrinology and Metabolism",
+      "context_a": "Shanghai Tenth People's Hospital, Tongji University School of Medicine",
+      "name_b": "Department of Endocrinology and Metabolism",
+      "context_b": "Tongji Hospital, School of Medicine, Tongji University",
+      "note": ""
+    },
+    {
+      "item": 143,
+      "institution": "Yonsei University",
+      "name_a": "Department of Ophthalmology",
+      "context_a": "Institute of Vision Research, Severance Hospital, Yonsei University College of Medicine",
+      "name_b": "Department of Ophthalmology",
+      "context_b": "College of Medicine, Yonsei University",
+      "note": ""
+    },
+    {
+      "item": 144,
+      "institution": "Hong Kong Polytechnic University",
+      "name_a": "Research Centre for SHARP Vision (RCSV)",
+      "context_a": "The Hong Kong Polytechnic University",
+      "name_b": "Study Centre for SHARP Vision",
+      "context_b": "The Hong Kong Polytechnic University, Hong Kong",
+      "note": ""
+    },
+    {
+      "item": 152,
+      "institution": "Chongqing University",
+      "name_a": "Key Laboratory of Biorheological Science and Technology",
+      "context_a": "Ministry of Education, Bioengineering College, Chongqing University, Chongqing",
+      "name_b": "Key Laboratory of Biorheological Science and Technology of Ministry of Education",
+      "context_b": "Chongqing University, Chongqing",
+      "note": ""
+    },
+    {
+      "item": 158,
+      "institution": "University of Pennsylvania",
+      "name_a": "Department of Biostatistcs, Epidemiology and Informatics",
+      "context_a": "Perelman School of Medicine, University of Pennsylvania",
+      "name_b": "Department of Biostatistics, Epidemiology and Informatics",
+      "context_b": "Perelman School of Medicine, University of Pennsylvania",
+      "note": ""
+    },
+    {
+      "item": 160,
+      "institution": "Imperial College London",
+      "name_a": "Department of Electrical and Electronical Engineering",
+      "context_a": "Imperial College London",
+      "name_b": "Department of Electrical and Electronic Engineering",
+      "context_b": "Imperial College London, London",
+      "note": ""
+    },
+    {
+      "item": 162,
+      "institution": "Huazhong University of Science and Technology",
+      "name_a": "Department of Ophthalmology",
+      "context_a": "The Central Hospital of Wuhan, Tongji Medical College, Huazhong University of Science and Technology",
+      "name_b": "Department of Ophthalmology",
+      "context_b": "Tongji Hospital, Huazhong University of Science and Technology",
+      "note": ""
+    },
+    {
+      "item": 164,
+      "institution": "Moorfields Eye Hospital",
+      "name_a": "NIHR Moorfields Biomedical Research Centre",
+      "context_a": "Moorfields Eye Hospital",
+      "name_b": "Moorfields Biomedical Research Centre",
+      "context_b": "Moorfields Eye Hospital",
+      "note": ""
+    },
+    {
+      "item": 169,
+      "institution": "National Yang Ming Chiao Tung University",
+      "name_a": "Institute of Clinical Medicine",
+      "context_a": "National Yang Ming Chiao Tung University",
+      "name_b": "Institute of Clinical Medicine and Faculty of Medicine",
+      "context_b": "National Yang Ming Chiao Tung University",
+      "note": ""
+    },
+    {
+      "item": 172,
+      "institution": "Xuzhou Medical University",
+      "name_a": "School of Medical Informatics and Engineering",
+      "context_a": "Xuzhou Medical University, Xuzhou",
+      "name_b": "School of Medical Information and Engineering",
+      "context_b": "Xuzhou Medical University, Xuzhou",
+      "note": ""
+    }
+  ],
+  "kept_apart_cant_tell": [
+    {
+      "item": 40,
+      "institution": "University of Toronto",
+      "name_a": "Department of Family and Community Medicine",
+      "context_a": "University of Toronto, Toronto",
+      "name_b": "Department of Family and Community Medicine",
+      "context_b": "Women's College Hospital and University of Toronto",
+      "note": ""
+    },
+    {
+      "item": 52,
+      "institution": "Johns Hopkins University",
+      "name_a": "Division of Endocrinology, Diabetes & Metabolism",
+      "context_a": "The Johns Hopkins University",
+      "name_b": "Division of Endocrinology",
+      "context_b": "Diabetes & Metabolism Johns Hopkins University School of Medicine",
+      "note": ""
+    },
+    {
+      "item": 55,
+      "institution": "Louis Stokes Cleveland VA Medical Center",
+      "name_a": "Louis Stokes Veterans Affairs Medical Center",
+      "context_a": "",
+      "name_b": "Louis Stokes Cleveland Veterans Affair Medical Center",
+      "context_b": "",
+      "note": ""
+    },
+    {
+      "item": 59,
+      "institution": "Vall d'Hebron Institut de Recerca",
+      "name_a": "Diabetes and Metabolism Research Unit",
+      "context_a": "Vall d'Hebron Research Institute",
+      "name_b": "Diabetes and Metabolism Research Group",
+      "context_b": "VHIR, Endocrinology Department, Vall d'Hebron University Hospital, Autonomous University Barcelona",
+      "note": ""
+    },
+    {
+      "item": 61,
+      "institution": "University of Virginia",
+      "name_a": "Division of Pediatric Endocrinology and Center for Diabetes Technology",
+      "context_a": "University of Virginia, School of Medicine",
+      "name_b": "Division of Pediatric Endocrinology",
+      "context_b": "Department of Pediatrics School of Medicine, University of Virginia",
+      "note": ""
+    },
+    {
+      "item": 102,
+      "institution": "Centre Hospitalier Universitaire de Lille",
+      "name_a": "Department of Diabetology",
+      "context_a": "University Hospital",
+      "name_b": "Department of Diabetology, Endocrinology, Metabolism and",
+      "context_b": "Nutrition, Lille University Hospital, CHU Lille",
+      "note": ""
+    },
+    {
+      "item": 107,
+      "institution": "University Hospital Coventry",
+      "name_a": "Warwickshire Institute for the Study of Diabetes",
+      "context_a": "Endocrinology and Metabolism Centre, University Hospitals Coventry and Warwickshire",
+      "name_b": "Warwickshire Institute for the Study of Diabetes, Endocrinology and Metabolism",
+      "context_b": "University Hospitals Coventry and Warwickshire",
+      "note": ""
+    },
+    {
+      "item": 110,
+      "institution": "Weill Cornell Medicine-Qatar",
+      "name_a": "Genetic Medicine",
+      "context_a": "Weill Cornell Medicine-Qatar, Qatar Foundation",
+      "name_b": "Department of Genetic Medicine",
+      "context_b": "Weill Cornell Medicine",
+      "note": ""
+    },
+    {
+      "item": 127,
+      "institution": "Tel Aviv University",
+      "name_a": "Gray Faculty of Medicine",
+      "context_a": "Tel Aviv University, Tel Aviv",
+      "name_b": "Sackler Faculty of Medicine",
+      "context_b": "Tel Aviv University, Tel Aviv",
+      "note": ""
+    },
+    {
+      "item": 137,
+      "institution": "The University of Sydney",
+      "name_a": "Westmead Applied Research Centre",
+      "context_a": "Faculty of Medicine and Health, University of Sydney, Sydney",
+      "name_b": "Westmead Applied Research Centre and Faculty of Medicine and Health",
+      "context_b": "The University of Sydney, Sydney",
+      "note": ""
+    },
+    {
+      "item": 147,
+      "institution": "Heinrich Heine University Düsseldorf",
+      "name_a": "Division of Endocrinology and Diabetology",
+      "context_a": "Faculty of Medicine, Heinrich Heine University",
+      "name_b": "Department of Endocrinology and Diabetology",
+      "context_b": "Medical Faculty and University Hospital, Heinrich Heine University Dusseldorf",
+      "note": ""
+    }
+  ],
+  "complete": true,
+  "scored_at": "2026-11-30T20:01:01+00:00",
+  "inputs_sha256": {
+    "answers": "1ccbef6ed7c30c7d45ca830adb70c9802eac9ecdbd80ab7efa1781d084ea142c",
+    "items.json": "9233d421cbda445609cb5962153cae70a55c669b42c877c2bf29d5b67c570594",
+    "key.json": "d8612ca1f57a242256748b90fb580d791aa0359768314ccf496e834c023bcdd0"
+  }
+}
